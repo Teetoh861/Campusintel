@@ -1,0 +1,482 @@
+[
+ {
+  "id": "TAX313-001 to TAX313-200",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "audited version from the 22 Dec package used (the update file carried the pre-audit text). Only TAX313-136 differs in wording, plus the topic labels without number prefixes. The update did not change any of these 200 on purpose",
+  "old": "update file text",
+  "new": "audited text",
+  "finding_severity": "rule",
+  "source": "comparison of src bank with packages_before_ehrm2/TAX-CM313 bank (Python): 1 wording difference (TAX313-136) + topic prefixes"
+ },
+ {
+  "id": "TAX313-136",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "audited stem re-applied (the update had reverted it); answer D and explanation unchanged",
+  "old": "Under the received common law in Nigeria, a loan to an infant (a person under 21) is:",
+  "new": "Under the received English law in Nigeria (Infants Relief Act 1874), a loan to an infant (a person under 21) is:",
+  "finding_severity": "unclear",
+  "source": "earlier audit CHANGES.json; Infants Relief Act 1874 s.1"
+ },
+ {
+  "id": "TAX313-201 to TAX313-357 (157 new questions)",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "topic label number prefix removed so every label equals the guide/live topic name",
+  "old": "\"N. <topic>\"",
+  "new": "\"<topic>\"",
+  "finding_severity": "rule",
+  "source": "findings_guide.json (topic labels); OWNER rule on topic labels"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "stem reworded: the old key was the union of the other three options",
+  "old": "A contract can be discharged by:",
+  "new": "Which of the following is a way in which a contract is discharged?",
+  "finding_severity": "rule",
+  "source": "findings_bank01; guide Lesson 2.7 and recap (discharge: performance, agreement, frustration, breach)"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option A now a single method",
+  "old": "Frustration, breach and agreement",
+  "new": "Frustration",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "distractor replaced",
+  "old": "Agreement only",
+  "new": "Supply of necessaries",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "distractor replaced",
+  "old": "Breach only",
+  "new": "Ratification",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "distractor replaced",
+  "old": "Frustration only",
+  "new": "Non est factum",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-263",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "explanation rewritten to match the new options (key A unchanged)",
+  "old": "Discharge may happen by performance, agreement, frustration or breach, so all of frustration, breach and agreement are ways a contract ends.",
+  "new": "Frustration discharges a contract, as do performance, agreement and breach. Supply of necessaries concerns what a minor must pay for, ratification adopts an act or contract rather than ending it, and non est factum is a plea that a signed document is not binding at all.",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "stem reworded: the old key combined the other three options",
+  "old": "Implied terms in a contract may arise from:",
+  "new": "Which of the following is NOT a source of implied terms in a contract?",
+  "finding_severity": "rule",
+  "source": "findings_bank01; guide Lesson 2.5 (implied by statute, custom, the court)"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option reworded",
+  "old": "Statute only",
+  "new": "Statute",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option reworded",
+  "old": "The courts only",
+  "new": "The courts (to give business efficacy)",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option C now the correct answer (key C unchanged)",
+  "old": "Statute, the courts, and custom or usage",
+  "new": "The parties' unexpressed private intentions",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option reworded",
+  "old": "Custom and usage only",
+  "new": "Custom or usage",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-255",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "explanation rewritten to match",
+  "old": "Terms may be implied by statute (e.g. Sale of Goods Act), by the courts (to give business efficacy) and by custom or usage of a trade or locality.",
+  "new": "A party's private intention that was never expressed cannot become a term. Terms are implied by statute (e.g. the Sale of Goods Act), by the courts to give the contract business efficacy, and by a reasonable, certain and notorious custom or usage.",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "stem reworded: the old key combined the other options and used \"constructive\", which the guide does not teach",
+  "old": "Forms of delivery under the Sale of Goods Act include:",
+  "new": "Under the Sale of Goods Act, handing over the keys of the warehouse where the goods are stored is an example of:",
+  "finding_severity": "rule",
+  "source": "findings_bank01; guide Lesson 4.4 (symbolic delivery: keys to the warehouse)"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option reworded (key A unchanged)",
+  "old": "Physical, symbolic and constructive delivery, and attornment",
+  "new": "Symbolic delivery",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "option reworded",
+  "old": "Attornment only",
+  "new": "Attornment",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "distractor replaced",
+  "old": "Physical delivery only",
+  "new": "Stoppage in transit",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "distractor replaced",
+  "old": "Symbolic delivery only",
+  "new": "The unpaid seller's lien",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-321",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "explanation rewritten to match",
+  "old": "Delivery is the voluntary transfer of possession. It may be physical, symbolic (handing over keys), constructive, or by attornment where a third party holding the goods acknowledges the buyer.",
+  "new": "Handing over the keys gives the buyer control of the goods, which is symbolic delivery. Attornment is where a third party holding the goods acknowledges that he now holds them for the buyer. Stoppage in transit and the lien are remedies of an unpaid seller, not forms of delivery.",
+  "finding_severity": "rule",
+  "source": "same"
+ },
+ {
+  "id": "TAX313-266",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "stem reworded so it tests the intended point (key B and explanation unchanged)",
+  "old": "Privity of contract rules apply to agency agreements. This statement is:",
+  "new": "Privity of contract prevents a principal from suing on a contract his agent made with a third party within his authority. This statement is:",
+  "finding_severity": "unclear",
+  "source": "findings_bank01; guide Lessons 2.4 and 3.1 (agency is an exception to privity)"
+ },
+ {
+  "id": "TAX313-337",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "goods made a car so the Act would apply to the example (key A unchanged)",
+  "old": "Under the common law, an owner could repossess the goods on the hirer's breach even after he had paid ₦49,000 of ₦50,000, without going to court. This harsh rule was mitigated by the:",
+  "new": "Under the common law, an owner could repossess the goods on the hirer's breach, without going to court, even after the hirer of a car had paid ₦49,000 of ₦50,000. This harsh rule was mitigated by the:",
+  "finding_severity": "unclear",
+  "source": "findings_bank01; Hire Purchase Act s.1 (motor vehicles of any price; other goods up to ₦2,000); 50,000 > 2,000 checked in Python"
+ },
+ {
+  "id": "TAX313-347",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "stem no longer contradicts the key (key B unchanged)",
+  "old": "Under the common law, where the hire purchase agreement says nothing about it, the owner's remedies on the hirer's breach are determined mainly by:",
+  "new": "Under the common law (where the Hire Purchase Act does not apply), the owner's remedies on the hirer's breach are determined mainly by:",
+  "finding_severity": "unclear",
+  "source": "findings_bank02; guide Lesson 4.5"
+ },
+ {
+  "id": "TAX313-341",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "explanation no longer reads as a complete list",
+  "old": "Section 4(1) implies a warranty of quiet possession, a condition that the owner has the right to sell when property is to pass, and a warranty that the goods are free from third-party charges.",
+  "new": "Section 4(1) implies a warranty of quiet possession, a condition that the owner has the right to sell when property is to pass, and a warranty that the goods are free from third-party charges (it also implies a condition of merchantable quality). Options B to D each name only one of these terms.",
+  "finding_severity": "unclear",
+  "source": "findings_bank02; Hire Purchase Act s.4(1) (lawcarenigeria.com/hire-purchase-act/); guide Lesson 4.6"
+ },
+ {
+  "id": "TAX313-230",
+  "file": "TAX-CM313_Question_Bank.json",
+  "what_changed": "topic moved to the topic that teaches the court hierarchy; question moved into that topic in the file",
+  "old": "Distinction Between Civil and Criminal Liability",
+  "new": "Introduction to Business Law and Legal Framework",
+  "finding_severity": "rule",
+  "source": "findings_bank02; guide Lesson 1.6 (appeals from a State High Court)"
+ },
+ {
+  "id": "TAX-CM313-T001 to T024",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "audited versions from the 22 Dec package used (the update file carried the pre-audit text): T008 question (c) sentence and T020 model answer (b) point 1 re-applied, topic labels without number prefixes. The update did not change these 24 on purpose",
+  "old": "update file text",
+  "new": "audited text",
+  "finding_severity": "wrong fact",
+  "source": "earlier audit CHANGES.json entries TAX-CM313-T008, TAX-CM313-T020 and theory topic labels; findings_guide.json"
+ },
+ {
+  "id": "TAX-CM313-T020",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "re-applied: directors/officers (not members) liable under CAMA 2020 s.118",
+  "old": "1. Members may become **personally liable** for company debts where the company carries on business with **fewer members than the legal minimum**.",
+  "new": "1. Where a **public company** or a **company limited by guarantee** carries on business for **more than six months without at least two members**, every **director or officer** (not the members) is **liable jointly and severally with the company** for the debts it contracts during that time (CAMA 2020, s. 118).",
+  "finding_severity": "wrong fact",
+  "source": "CAMA 2020 s.118 (earlier audit)"
+ },
+ {
+  "id": "TAX-CM313-T008",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "re-applied: question (c) says the money has not been paid over, so the ₦1,260,000 total follows",
+  "old": "which he keeps without telling Q Ltd. Advise",
+  "new": "which he keeps without telling Q Ltd. He has not yet paid any of the money over to Q Ltd. Advise",
+  "finding_severity": "unclear",
+  "source": "1,200,000 + 60,000 = 1,260,000 (Python)"
+ },
+ {
+  "id": "TAX-CM313-T025 to T034",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "topic label number prefix removed",
+  "old": "\"N. <topic>\"",
+  "new": "\"<topic>\"",
+  "finding_severity": "rule",
+  "source": "findings_guide.json"
+ },
+ {
+  "id": "TAX-CM313-T025 to T034 (10 items)",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "label line reworded so the question stands on its own (no reference to course notes)",
+  "old": "*Course note review question (EHRM Business Law course note)*",
+  "new": "*Review question*",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" phrases"
+ },
+ {
+  "id": "TAX-CM313-T027",
+  "file": "TAX-CM313_Theory_Questions.json",
+  "what_changed": "marking point per-item figure removed (6 x 0.9 = 5.4, not 5.5); part and question totals unchanged",
+  "old": "(a) Exceptions (6 at 0.9 marks each) (5.5 marks)",
+  "new": "(a) Six exceptions (5.5 marks)",
+  "finding_severity": "typo",
+  "source": "Python 6*0.9=5.4; 2+5.5=7.5"
+ },
+ {
+  "id": "T0.md header",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "re-applied audited level line and added EHRM 300L, since the course is now shared as LAG-EHR313",
+  "old": "**Study Guide · 200L · First Semester · 2 Units**",
+  "new": "**Study Guide · 200L Accounting / 300L Taxation / 300L EHRM (LAG-EHR313) · First Semester · 2 Units**",
+  "finding_severity": "unclear",
+  "source": "earlier audit CHANGES.json \"T0.md header\"; findings_guide.json; owner note (list under EHRM 300L as LAG-EHR313)"
+ },
+ {
+  "id": "T0.md \"The law in this guide\"",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "re-applied audited list of every law the guide relies on, by topic, and the \"Update:\" explanation; the new EHRM bullet is kept",
+  "old": "- This guide follows the law in force in **December 2026**, mainly: **Companies and Allied Matters Act 2020**; **Arbitration and Mediation Act 2023**; **Nigerian Insurance Industry Reform Act 2025**; **Constitution of the Federal Republic of Nigeria 1999 (as amended)**.\n- Other statutes used: **Sale of Goods Act 1893** (and the Lagos and old Western Region **Sale of Goods Laws**), **Hire Purchase Act Cap H4 LFN 2004**, the **Illiterates Protection Laws** of the states, and the **Infants Relief Act 1874**.\n",
+  "new": "- This guide follows the law in force in **December 2026**. The laws it relies on are:\n    - **Legal framework (Topic 1):** **Constitution of the Federal Republic of Nigeria 1999 (as amended)**; **Investments and Securities Act 2025**; **Federal Competition and Consumer Protection Act 2018**; **Labour Act**.\n    - **Contract and agency (Topics 2 and 3):** the received English law (common law, equity and statutes of general application), including the **Infants Relief Act 1874**, the **Married Women's Property Act 1882** and the **Factors Act 1889**; the **Illiterates Protection Law**.\n    - **Sale of goods and hire purchase (Topic 4):** **Sale of Goods Act 1893** (and the State **Sale of Goods Laws**); **Hire Purchase Act** (Cap H4, LFN 2004).\n    - **Carriage and negotiable instruments (Topic 5):** **Carriage of Goods by Sea Act** (Cap C2, LFN 2004); **United Nations Convention on the Carriage of Goods by Sea (Ratification and Enforcement) Act 2005**; **Civil Aviation Act 2022**; **Bills of Exchange Act**; **Dishonoured Cheques (Offences) Act**.\n    - **Banking and insurance (Topic 6):** **Banks and Other Financial Institutions Act 2020**; **Central Bank of Nigeria Act 2007**; **Nigerian Insurance Industry Reform Act 2025**.\n    - **Company law (Topic 7):** **Companies and Allied Matters Act 2020**.\n    - **Civil and criminal liability (Topic 8):** **Evidence Act 2011**; **Administration of Criminal Justice Act 2015**; **Criminal Code** and **Penal Code**; **Land Use Act 1978**; **Arbitration and Mediation Act 2023**.\n- Where a law changed recently, the guide gives the long-taught rule first and shows the change in a line marked **\"Update:\"**.\n",
+  "finding_severity": "rule",
+  "source": "earlier audit CHANGES.json \"T0.md The law in this guide\"; findings_guide.json"
+ },
+ {
+  "id": "T1.md Lesson 1.4",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "re-applied audited \"Update:\" line",
+  "old": "4. **Delegated (subsidiary) legislation:** regulations, orders and bye-laws made by ministers or bodies under powers given by an Act.\n",
+  "new": "4. **Delegated (subsidiary) legislation:** regulations, orders and bye-laws made by ministers or bodies under powers given by an Act.\n\n> **Update:** the Insurance Act 2003 was replaced by the **Nigerian Insurance Industry Reform Act 2025** (see Lesson 1.5).\n",
+  "finding_severity": "wrong fact",
+  "source": "earlier audit CHANGES.json; NIIRA 2025 long title"
+ },
+ {
+  "id": "T6.md Lesson 6.3",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "re-applied audited \"Update:\" line",
+  "old": "- The **common-law principles** below still govern the insurance contract itself.\n",
+  "new": "- The **common-law principles** below still govern the insurance contract itself.\n\n> **Update:** NIIRA 2025 modifies the duty of disclosure for most policies (see the Update in Lesson 6.4).\n",
+  "finding_severity": "wrong fact",
+  "source": "earlier audit CHANGES.json; NIIRA 2025"
+ },
+ {
+  "id": "T6.md Lesson 6.4",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "re-applied audited \"Update:\" box (NIIRA 2025 ss. 64, 65, 74, 132)",
+  "old": "6. **Proximate cause:** the insurer is liable only if the loss was **proximately** (most effectively) **caused** by an insured peril.\n",
+  "new": "6. **Proximate cause:** the insurer is liable only if the loss was **proximately** (most effectively) **caused** by an insured peril.\n\n> **Update:** NIIRA 2025 modifies utmost good faith. Where the insurer requires a **proposal form**, the form must ask for the information the insurer considers material, and any information **not specifically requested is deemed not material** (s. 64). An insurer may repudiate the contract or a claim for breach of a term only where the breach amounts to **fraud** or is a breach of a **fundamental term** (s. 65). These two sections do not apply to marine insurance (s. 74), where the insured must make a **fair presentation of the risk** (s. 132).\n",
+  "finding_severity": "wrong fact",
+  "source": "earlier audit CHANGES.json; NIIRA 2025"
+ },
+ {
+  "id": "T7.md Lesson 7.4",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "re-applied audited fix: directors and officers, not members, are liable (CAMA 2020 s. 118)",
+  "old": "e.g. members may become **personally liable** for company debts where the company carries on business with **fewer members than the legal minimum**; directors",
+  "new": "e.g. where a **public company** or a **company limited by guarantee** carries on business for **more than six months without at least two members**, every **director or officer** (not the members) is **liable jointly and severally with the company** for the debts it contracts during that time (s. 118); directors",
+  "finding_severity": "wrong fact",
+  "source": "earlier audit CHANGES.json; CAMA 2020 s.118"
+ },
+ {
+  "id": "T1.md Lesson 1.6",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "stray blank line removed so the Must know list is one list",
+  "old": "\n\n- **Arms of government:**",
+  "new": "\n- **Arms of government:**",
+  "finding_severity": "typo",
+  "source": "findings_guide.json"
+ },
+ {
+  "id": "T4.md Lesson 4.5 (new bullet \"Hire purchase at common law\")",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "duplicate bullet removed; its extra points folded into the live \"Common law\" bullet below (live wording kept)",
+  "old": "- **Hire purchase at common law:** before the Act, the agreement's own terms decided the owner's remedies. The owner could **repossess without going to court** on any breach, even after the hirer had paid almost everything (e.g. ₦49,000 of ₦50,000) and keep what was paid. This harsh rule was **mitigated by the Hire Purchase Act 1965**.\n",
+  "new": "",
+  "finding_severity": "duplicate",
+  "source": "findings_guide.json; LIVE_CONTENT_RULE (keep live wording, do not leave both)"
+ },
+ {
+  "id": "T4.md Lesson 4.5 (live \"Common law\" bullet)",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "live bullet kept; points from the removed duplicate added (agreement terms decided remedies; ₦49,000 of ₦50,000 example, now a car so it fits the Act's scope; mitigated by the 1965 Act)",
+  "old": "- **Common law:** the owner could repossess on any default, even of the **last instalment**, without court action and keep all payments (*Atere v Amao*); harsh standard terms were common. Common law still governs agreements outside the Act.",
+  "new": "- **Common law:** before the Act, the agreement's own terms decided the owner's remedies. The owner could repossess on any default, even of the **last instalment**, without court action and keep all payments (*Atere v Amao*); for example, even after the hirer of a car had paid ₦49,000 of ₦50,000. Harsh standard terms were common. This harsh rule was **mitigated by the Hire Purchase Act 1965**. Common law still governs agreements outside the Act.",
+  "finding_severity": "duplicate",
+  "source": "findings_guide.json; findings_bank01 (TAX313-337); Hire Purchase Act s.1"
+ },
+ {
+  "id": "T2.md Lesson 2.3",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "coverage: composition with creditors added (theory T027)",
+  "old": "by a **third party**, or **promissory estoppel** applies.",
+  "new": "by a **third party**, under a **composition with creditors**, or **promissory estoppel** applies.",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide.json; Good v Cheetham (composition as exception to Pinnel)"
+ },
+ {
+  "id": "T2.md Lesson 2.4",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "coverage: Labinjoh v Abake added (theory T029)",
+  "old": "**loans** and **non-necessary goods** are **void** (Infants Relief Act 1874).",
+  "new": "**loans** and **non-necessary goods** are **void** (Infants Relief Act 1874; *Labinjoh v Abake*: goods supplied on credit to a girl under 21 for trading; the claim failed because the contract was void).",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide.json; Labinjoh v Abake (1924) 5 NLR 33"
+ },
+ {
+  "id": "T2.md Lesson 2.2",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "coverage: certainty of offer (Scammell v Ouston) added (theory T026)",
+  "old": "- **Counter-offer** rejects",
+  "new": "- The terms of an offer must be **certain**: an agreement too vague to enforce is no contract (*Scammell v Ouston*: goods bought \"on hire-purchase terms\" with no terms agreed).\n- **Counter-offer** rejects",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide.json; Scammell and Nephew v Ouston [1941] AC 251"
+ },
+ {
+  "id": "T2.md Lesson 2.8 remedies table",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "coverage: quantum meruit needs a request (theory T026)",
+  "old": "| **Quantum meruit** | \"**As much as he has earned**\": reasonable pay for work done |",
+  "new": "| **Quantum meruit** | \"**As much as he has earned**\": reasonable pay for work done; it needs a **request** for the work (express or implied) or acceptance of its benefit |",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide.json"
+ },
+ {
+  "id": "T4.md Lesson 4.4",
+  "file": "TAX-CM313_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "coverage: effect of acceptance, s. 11(1)(c) (theory T034)",
+  "old": "or by keeping the goods beyond a reasonable time.",
+  "new": "or by keeping the goods beyond a reasonable time. Once the buyer has accepted, he can no longer reject for breach of a condition; he may only claim **damages** (s. 11(1)(c)).",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide.json; Sale of Goods Act 1893 s.11(1)(c)"
+ },
+ {
+  "id": "lead note: 'the course notes' / 'the notes' / 'the guide' / 'as taught in class' phrases",
+  "file": "all",
+  "what_changed": "searched bank (357), theory (34) and guide T0-T8. Found 10 (the label line of T025-T034, reworded above). None in the bank; none in the guide apart from the home page's own 'this guide' wording, which is not a reference to class notes.",
+  "old": "10",
+  "new": "0",
+  "finding_severity": "rule",
+  "source": "Python/grep search"
+ },
+ {
+  "id": "lead note: published authors who are or were UNILAG staff",
+  "file": "all",
+  "what_changed": "none found. Searched bank, theory and guide for Nigerian law textbook authors (Sagay, Obilade, Elias, Orojo, Olawoyin, Kodilinye, Nwabueze, Fajana, Akanki, Uvieghara, Emiola, Okany, Oluyede, Ezejiofor, Sasegbon, Aguda, Osipitan, Oyewo, Ajomo, Malemi and others). The items cite cases and statutes; the only scholars named are Dicey and Austin (not UNILAG). No lecturer named anywhere.",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "Python/grep search"
+ },
+ {
+  "id": "live_loss check",
+  "file": "TAX-CM313_Study_Guide_Platform_Files",
+  "what_changed": "python3 -I scripts/live_loss.py TAX-CM313 after all edits: 44/1016 live lines not found, all noise (page footers, a split table row whose text is in T8) except the old Lesson 7.4 'members may become personally liable' lines, which were deliberately replaced (wrong in law, see T7.md Lesson 7.4 above). No live lesson is dropped by the new guide.",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "live_loss.py"
+ },
+ {
+  "id": "guide_platform.html and all PDFs",
+  "file": "not in package",
+  "what_changed": "not included: the update's guide_platform.html and the five PDFs (study guide, practice questions, answers, theory questions, theory model answers) carry the pre-audit text. To be rebuilt from these files.",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "task rule: do not rebuild PDFs"
+ },
+ {
+  "held": []
+ },
+ {
+  "kept_as_class_material": []
+ },
+ {
+  "rejected": [
+   {
+    "id": "T0.md How you are assessed: '65% lecture attendance'",
+    "why": "Not changed. The line is unchanged from the live guide and is not an exam-format or marks claim; the 75% figure the checker cites comes from an unopened news headline, so it cannot be settled. Listed in QUESTIONS.json."
+   },
+   {
+    "id": "T7.md Lesson 7.4 recap 'statute (membership below minimum, fraudulent trading)'",
+    "why": "Not wrong: it names the trigger, not who is liable. Left as is."
+   },
+   {
+    "id": "README finding 'rebuild the package on the audited files'",
+    "why": "Agreed in substance: done by using the audited text for TAX313-001 to 200 and T001 to T024 and re-applying every guide fix; the README is rewritten to match."
+   },
+   {
+    "id": "TAX313-263 / 255 / 321: checker's option of keeping them as they are",
+    "why": "Not taken: the keys were the union of the other options, which gives the answer away. Reworded with the same answer letters (A, C, A) so the answer split is unchanged."
+   },
+   {
+    "id": "TAX313-255: checker's proposed key D",
+    "why": "Improved: the NOT-question uses key C (same letter as before) so the answer balance stays 90/89/89/89."
+   }
+  ]
+ }
+]

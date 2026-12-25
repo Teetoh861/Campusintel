@@ -162,7 +162,7 @@ function calculationPins(outputs, plan, layers) {
 // ${layer.name}, whose bank gains her calculation questions in the calculations update of 20 Dec 2026: 40 minutes.
 const CALC_20DEC = fs.readFileSync(path.join(MIGRATIONS, '${layer.migration}'), 'utf8')\n`, where)
     source = pin(source, 'NEW_COURSES_13DEC, UPDATE_13DEC_A, LAG_PRM109]', 'NEW_COURSES_13DEC, UPDATE_13DEC_A, LAG_PRM109, CALC_20DEC]', where)
-    source = pin(source, '  assert.equal(expected.length, 72)', '  assert.equal(expected.length, 73)', where)
+    source = pin(source, '  assert.equal(expected.length, 72', '  assert.equal(expected.length, 73', where)
     const codes = /assert\.deepEqual\(codes, \[([^\]]*)\]\)/.exec(source)
     assert.ok(codes, `${where}: the list by course code`)
     const listed = [...codes[1].matchAll(/'([^']+)'/g)].map(match => match[1])
@@ -253,8 +253,8 @@ function finalStatePins(outputs) {
     `  // After every layer: the 8 Dec handoff, then part A of the rest of the 13 Dec update (update-13dec-a.cjs).
   assert.equal(module, publishedStudyModule(require('./update-13dec-a.cjs').publishedAfterAll(layers)))\n`,
     `  // After every layer: the 8 Dec handoff, part A of the rest of the 13 Dec update (update-13dec-a.cjs), then
-  // the calculations update of 20 Dec 2026 (calc-20dec.cjs).
-  assert.equal(module, publishedStudyModule(require('./calc-20dec.cjs').publishedAfterAll(layers)))\n`, 'owner-rule.test'))
+  // the calculations update of 20 Dec 2026 (calc-20dec.cjs) and the owner's package of 24 Dec 2026 (package-24dec.cjs).
+  assert.equal(module, publishedStudyModule(require('./package-24dec.cjs').publishedAfterAll(layers)))\n`, 'owner-rule.test'))
   const copies = code => Object.entries(config.COURSE_COPIES).filter(([, source]) => source === code).map(([copy]) => copy)
   const named = Object.entries(config.ADDED_TOPICS).map(([code, files]) => {
     const numbers = files.map(file => Number(/^T(\d+)\.md$/.exec(file)[1]))
@@ -287,7 +287,8 @@ function finalStatePins(outputs) {
     const block = `  // The owner's calculations update of 20 Dec 2026: the topics, home pages and theory it adds or revises.
   const calc20 = require(path.join(root, 'scripts/managed-content/calc-20dec.cjs'))
   const after13A = batch12.publishedAfterAll(layers)
-  for (const layer of calc20.layersOf(calc20.updatePlan(layers, after13A, handoffPlan))) {
+  const update20 = calc20.updatePlan(layers, after13A, handoffPlan)
+  for (const layer of calc20.layersOf(update20)) {
     for (const row of layer.items) published.set(row.itemId, { course: layer.contentKey, kind: row.kind, sourceKey: row.sourceKey, payload: row.after })
   }
 `

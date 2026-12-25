@@ -1,0 +1,2602 @@
+[
+ {
+  "id": "EHR311-001",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "According to Tannenbaum (1990), an HRIS is a system that helps an organisation to:",
+  "options": {
+   "A": "Compute, deduct, approve and pay only the monthly salaries of employees",
+   "B": "Acquire, store, manipulate, analyse, retrieve and distribute HR information",
+   "C": "Record, approve, sign and file the letters of appointment issued to new employees",
+   "D": "Plan, advertise, interview and appoint new employees without the help of managers"
+  },
+  "answer": "B",
+  "explanation": "An HRIS acquires, stores, manipulates, analyses, retrieves and distributes information about an organisation's human resources (Tannenbaum, 1990). It supports HR decisions; it does not replace managers or the HR department, and it does much more than payroll."
+ },
+ {
+  "id": "EHR311-002",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "In simple terms, an HRIS is best described as:",
+  "options": {
+   "A": "A manual filing system kept in locked cabinets in the HR office",
+   "B": "Accounting information merged with the payroll of a single department",
+   "C": "Human resource management merged with information technology",
+   "D": "Marketing information merged with records of customers' complaints"
+  },
+  "answer": "C",
+  "explanation": "An HRIS is human resource management merged with information technology: HR work carried out through computers, software and databases. Filing cabinets are manual records, while accounting/payroll information and marketing/customer-complaint information are not what an HRIS merges with IT."
+ },
+ {
+  "id": "EHR311-003",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "An HRIS is designed to monitor, control and influence the movement of people:",
+  "options": {
+   "A": "From the time they join until the time they leave",
+   "B": "Only after they have retired and begun to draw a pension",
+   "C": "Only while they are being considered for promotion or transfer",
+   "D": "Only during their probation period, before they are confirmed"
+  },
+  "answer": "A",
+  "explanation": "An HRIS follows employees from the time they join the organisation until the time they leave. It is not limited to probation, promotion or retirement."
+ },
+ {
+  "id": "EHR311-004",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "The first use of computers in personnel work is usually traced to which company and decade?",
+  "options": {
+   "A": "Microsoft in the 1980s, for sending e-mail to all staff",
+   "B": "Oracle in the 2000s, for cloud-based employee self-service",
+   "C": "General Electric (GE) in the 1950s, for payroll processing",
+   "D": "IBM in the 1990s, for online e-recruitment of graduates"
+  },
+  "answer": "C",
+  "explanation": "The first computer use in personnel work is usually traced to General Electric (GE) in the USA in the 1950s, when computers were used for payroll processing. E-recruitment, e-mail and cloud HR came much later."
+ },
+ {
+  "id": "EHR311-005",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "The first generation of HRIS was based on:",
+  "options": {
+   "A": "Personal laptops connected to the internet",
+   "B": "Cloud-based self-service portals",
+   "C": "Smartphones with mobile apps",
+   "D": "Large, stationary mainframe computers"
+  },
+  "answer": "D",
+  "explanation": "First-generation HRIS used large, stationary mainframe computers to input and process data such as payroll. They were costly and could only be used in one place. Laptops, smartphones and cloud systems belong to later generations."
+ },
+ {
+  "id": "EHR311-006",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "In the HRIS model, turning raw employee data into meaningful information for decisions is called:",
+  "options": {
+   "A": "Output (reporting)",
+   "B": "Transformation (processing)",
+   "C": "Input (data capture)",
+   "D": "Dissemination (distribution)"
+  },
+  "answer": "B",
+  "explanation": "Transformation (processing) turns raw data into meaningful information by sorting, calculating and summarising. Input is the data entered, output is the result (such as pay slips) and dissemination is giving information to users."
+ },
+ {
+  "id": "EHR311-007",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which of these is an OUTPUT of an HRIS?",
+  "options": {
+   "A": "Pay slips and the nominal roll",
+   "B": "The skills data collected from application forms",
+   "C": "Employees' qualifications entered on joining",
+   "D": "An employee's date of birth typed into the system"
+  },
+  "answer": "A",
+  "explanation": "Pay slips and the nominal roll are outputs: results produced by the system. Qualifications, dates of birth and skills data are inputs entered into the system."
+ },
+ {
+  "id": "EHR311-008",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which element of HRIS includes user access permissions and disaster recovery?",
+  "options": {
+   "A": "Data",
+   "B": "Peripherals",
+   "C": "Hardware",
+   "D": "Procedures"
+  },
+  "answer": "D",
+  "explanation": "Procedures are the instructions users must follow to operate the system, including user access permissions, normal day-to-day operation and disaster recovery. Hardware is the physical equipment, software the programs and data the raw facts."
+ },
+ {
+  "id": "EHR311-009",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which element of HRIS is said to hold the key to the system's success?",
+  "options": {
+   "A": "Hardware",
+   "B": "Data",
+   "C": "People (the human factor)",
+   "D": "Software"
+  },
+  "answer": "C",
+  "explanation": "People hold the key to the system's success, because they create, enter and manipulate the data; human mistakes can damage the whole system. Hardware, software and data depend on people to be useful."
+ },
+ {
+  "id": "EHR311-010",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Computers, servers, printers and biometric readers belong to which element of HRIS?",
+  "options": {
+   "A": "People",
+   "B": "Software",
+   "C": "Procedures",
+   "D": "Hardware"
+  },
+  "answer": "D",
+  "explanation": "Hardware is the physical part of the system that you can see and touch, such as computers, servers, printers and biometric readers. Software is the programs, procedures are the rules, and people are the users."
+ },
+ {
+  "id": "EHR311-011",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "An employee's performance grade recorded as A, B or C is an example of:",
+  "options": {
+   "A": "Quantitative continuous data",
+   "B": "Qualitative nominal data",
+   "C": "Qualitative ordinal data",
+   "D": "Quantitative discrete data"
+  },
+  "answer": "C",
+  "explanation": "A grade of A, B or C is qualitative ordinal data: categories that can be ranked. Nominal data are unranked labels such as department, while quantitative data are numbers (discrete counts or continuous measurements)."
+ },
+ {
+  "id": "EHR311-012",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "The number of staff in a department is an example of:",
+  "options": {
+   "A": "Qualitative nominal data",
+   "B": "Qualitative ordinal data",
+   "C": "Quantitative continuous data",
+   "D": "Quantitative discrete data"
+  },
+  "answer": "D",
+  "explanation": "The number of staff is quantitative discrete data, a count of whole units. Hours worked would be continuous, while grades (ordinal) and departments (nominal) are qualitative."
+ },
+ {
+  "id": "EHR311-013",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which of these is listed as an HRIS subsystem?",
+  "options": {
+   "A": "Inventory control subsystem",
+   "B": "Customer complaints subsystem",
+   "C": "Personnel research subsystem",
+   "D": "Marketing research subsystem"
+  },
+  "answer": "C",
+  "explanation": "The personnel research subsystem is one of the HRIS subsystems, alongside recruitment, manpower, administrative, training and development, maintenance, appraisal, payroll and job analysis and design. Marketing, inventory and customer complaints are not HR subsystems."
+ },
+ {
+  "id": "EHR311-014",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which is an objective of an HRIS?",
+  "options": {
+   "A": "To make the right information available to the right people at the right time",
+   "B": "To increase the amount of paperwork kept in the HR department",
+   "C": "To keep information away from the managers who need it for decisions",
+   "D": "To replace all line managers with computer programs and machines"
+  },
+  "answer": "A",
+  "explanation": "An HRIS aims to make desired information available in the right form, to the right people, at the right time, at reasonable cost, up to date and secure. It reduces paperwork and supports people rather than replacing them."
+ },
+ {
+  "id": "EHR311-015",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "What is the correct order of the HRIS process?",
+  "options": {
+   "A": "Retrieval, dissemination, collection, data management, classification",
+   "B": "Dissemination, collection, retrieval, classification, data management",
+   "C": "Classification, dissemination, collection, retrieval, data management",
+   "D": "Collection, classification, data management, retrieval, dissemination"
+  },
+  "answer": "D",
+  "explanation": "The HRIS process runs: collection of data, classification of the data, data management (editing, analysing, summarising), retrieval, and dissemination (output to users)."
+ },
+ {
+  "id": "EHR311-016",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "Which of these is one of the CIPD's reasons for introducing an HRIS?",
+  "options": {
+   "A": "To increase the number of clerks in the HR department",
+   "B": "To avoid producing HR metrics that managers can question",
+   "C": "To slow down the flow of information to line managers",
+   "D": "To reduce the administrative burden on the HR department"
+  },
+  "answer": "D",
+  "explanation": "Reducing the administrative burden on the HR department is one of the CIPD's ten reasons. Others include better quality and speed of information, HR metrics and lower operational costs, so slowing information or avoiding metrics is the opposite."
+ },
+ {
+  "id": "EHR311-017",
+  "topic": "HRIS: Concepts, Features, Functions and Rationale",
+  "question": "'To aid human capital reporting' and 'to manage people's working time' are reasons for introducing HRIS given by:",
+  "options": {
+   "A": "The Office of the Accountant-General of the Federation (OAGF)",
+   "B": "The Nigeria Data Protection Commission",
+   "C": "The International Labour Organisation",
+   "D": "The CIPD (Chartered Institute of Personnel and Development)"
+  },
+  "answer": "D",
+  "explanation": "These are among the CIPD's ten reasons for introducing an HRIS. The ILO, the NDPC and the OAGF are not the source of this list."
+ },
+ {
+  "id": "EHR311-018",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "An employee who is at work but spends the day on private business is said to be:",
+  "options": {
+   "A": "Fully present at work, so there is no absenteeism at all",
+   "B": "On approved annual leave that was granted by the manager",
+   "C": "Taking involuntary absence that he or she has no control over",
+   "D": "Physically present but mentally absent, a form of absenteeism"
+  },
+  "answer": "D",
+  "explanation": "Being physically present but mentally absent is treated as a form of absenteeism, because the employee is not where expected. It is not approved leave, and it is not involuntary, because the employee chooses it."
+ },
+ {
+  "id": "EHR311-019",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Absence caused by sickness or injury that the employee cannot control is:",
+  "options": {
+   "A": "Mental absenteeism",
+   "B": "Involuntary absenteeism",
+   "C": "Unnecessary voluntary absenteeism",
+   "D": "Non-voluntary separation"
+  },
+  "answer": "B",
+  "explanation": "Involuntary (unavoidable) absenteeism is absence the employee cannot control, such as sickness or injury. Unnecessary voluntary absence is chosen without good reason, and non-voluntary separation is a turnover term."
+ },
+ {
+  "id": "EHR311-020",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Staying away from work without a good reason is an example of:",
+  "options": {
+   "A": "Necessary voluntary absenteeism",
+   "B": "Permitted leave",
+   "C": "Involuntary (unavoidable) absenteeism",
+   "D": "Unnecessary voluntary absenteeism"
+  },
+  "answer": "D",
+  "explanation": "Unnecessary voluntary absenteeism is avoidable absence chosen without good reason. Necessary voluntary absence prevents a condition getting worse, involuntary absence cannot be controlled, and permitted leave is approved."
+ },
+ {
+  "id": "EHR311-021",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Which of these is a DIRECT cost of absenteeism?",
+  "options": {
+   "A": "Lower morale among the remaining members of staff",
+   "B": "Overtime paid to staff covering for the absent worker",
+   "C": "Damage to the company's reputation and goodwill",
+   "D": "Lower customer satisfaction and possible loss of customers"
+  },
+  "answer": "B",
+  "explanation": "Overtime paid to covering staff is a direct cost, along with sick pay and replacement cost. Lower morale, damaged reputation and customer dissatisfaction are indirect costs."
+ },
+ {
+  "id": "EHR311-022",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "A unit of 25 employees had 20 working days in a month and lost 30 days to absence. What is its absenteeism rate?",
+  "options": {
+   "A": "6%",
+   "B": "1.2%",
+   "C": "12%",
+   "D": "15%"
+  },
+  "answer": "A",
+  "explanation": "The absenteeism rate is 6%. Possible working days = 25 × 20 = 500; rate = 30 ÷ 500 × 100 = 6%."
+ },
+ {
+  "id": "EHR311-023",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "An attendance management system (AMS) controls attendance mainly by:",
+  "options": {
+   "A": "Deducting pay without any records",
+   "B": "Automating time keeping and attendance tracking",
+   "C": "Interviewing employees every morning",
+   "D": "Asking supervisors to sign paper attendance registers daily"
+  },
+  "answer": "B",
+  "explanation": "An AMS controls attendance by automating time keeping and attendance tracking, capturing data from time and attendance terminals. It replaces paper registers rather than relying on them."
+ },
+ {
+  "id": "EHR311-024",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Which of these is one of the four types of time and attendance terminals?",
+  "options": {
+   "A": "Face readers",
+   "B": "Projectors",
+   "C": "Photocopiers",
+   "D": "Barcode printers"
+  },
+  "answer": "A",
+  "explanation": "Face readers are one of the four terminals, with badge readers, fingerprint readers and biometric hand readers. Printers, photocopiers and projectors do not record attendance."
+ },
+ {
+  "id": "EHR311-025",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "An AMS analyses employees' punches (clock-ins) mainly to give information about:",
+  "options": {
+   "A": "Tardiness (lateness)",
+   "B": "Tax liability (PAYE)",
+   "C": "Product quality",
+   "D": "Market share"
+  },
+  "answer": "A",
+  "explanation": "Analysing punches shows tardiness (lateness). An AMS deals with attendance, not market share, tax or product quality."
+ },
+ {
+  "id": "EHR311-026",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Which is a benefit of an attendance management system?",
+  "options": {
+   "A": "It eliminates mistakes made during manual calculation of hours and wages",
+   "B": "It increases the time needed to verify employees' attendance data",
+   "C": "It makes reporting attendance figures to management much slower",
+   "D": "It removes the need for any attendance policy or overtime rules"
+  },
+  "answer": "A",
+  "explanation": "An AMS eliminates mistakes made in manual calculation and reduces the time needed to verify attendance and prepare reports. It still applies policies, such as overtime rules, which it configures."
+ },
+ {
+  "id": "EHR311-027",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Which function allows an AMS to apply holiday payment and overtime payment rules?",
+  "options": {
+   "A": "Recruiting staff",
+   "B": "Creating badges",
+   "C": "Configuring policies",
+   "D": "Analysing market data"
+  },
+  "answer": "C",
+  "explanation": "An AMS configures policies, such as holiday payment rules and overtime payment rules. Creating badges, market analysis and recruitment are not AMS functions."
+ },
+ {
+  "id": "EHR311-028",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Employee monitoring is best described as:",
+  "options": {
+   "A": "A trade union's inspection of the workplace to check conditions of service for members",
+   "B": "Employees choosing their own supervisors and rating them at the end of each year",
+   "C": "Training employees to use computers, e-mail and the internet at work",
+   "D": "Employer surveillance of staff through CCTV, e-mail and internet checks"
+  },
+  "answer": "D",
+  "explanation": "Employee monitoring is the employer's surveillance of employees through methods such as software monitoring, telephone tapping, CCTV, e-mail monitoring, GPS and internet monitoring. It is not a union inspection or computer training."
+ },
+ {
+  "id": "EHR311-029",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Employers install CCTV cameras at work mainly to:",
+  "options": {
+   "A": "Reduce the number of holidays",
+   "B": "Thwart theft and vandalism",
+   "C": "Increase employees' salaries",
+   "D": "Replace appraisal interviews"
+  },
+  "answer": "B",
+  "explanation": "CCTV is used to thwart theft and vandalism and to track movement. It does not set pay, replace appraisals or change holidays."
+ },
+ {
+  "id": "EHR311-030",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Monitoring which websites employees visit mainly helps the employer to:",
+  "options": {
+   "A": "Avoid legal liability or public embarrassment",
+   "B": "Grant employees more annual leave days",
+   "C": "Promote employees automatically at the end of each year",
+   "D": "Pay employees overtime for extra hours"
+  },
+  "answer": "A",
+  "explanation": "Monitoring website visits helps the organisation avoid legal liability or public embarrassment caused by staff visiting illegal or unpopular sites. It is not a pay, leave or promotion tool."
+ },
+ {
+  "id": "EHR311-031",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "'Active badges' are used in employee monitoring to:",
+  "options": {
+   "A": "Record employees' examination scores",
+   "B": "Send job adverts to applicants",
+   "C": "Track the movement of employees",
+   "D": "Print employees' pay slips"
+  },
+  "answer": "C",
+  "explanation": "Active badges track the movement of workers within the workplace. They do not print pay slips, record exam scores or advertise jobs."
+ },
+ {
+  "id": "EHR311-032",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "One effect of heavy monitoring of narrow output measures is that employees may:",
+  "options": {
+   "A": "Help colleagues less",
+   "B": "Demand fewer pay rises from their employer",
+   "C": "Stop taking any leave for the rest of the year",
+   "D": "Always become more loyal to the organisation"
+  },
+  "answer": "A",
+  "explanation": "The more managers monitor narrow output measures, the less employees may do helpful 'good citizenship' activities such as assisting colleagues. Monitoring can also create stress and distrust; it does not guarantee loyalty."
+ },
+ {
+  "id": "EHR311-033",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Which is a reason employers give for monitoring employees?",
+  "options": {
+   "A": "To avoid collecting information about employees' performance",
+   "B": "To increase the number of strikes in the organisation",
+   "C": "To protect sensitive information and stem losses of company assets",
+   "D": "To reduce employees' basic salary without any explanation"
+  },
+  "answer": "C",
+  "explanation": "Employers monitor to reduce liability exposure, monitor the release of sensitive information and stem losses of company assets, and to collect performance information. Cutting pay or causing strikes are not reasons."
+ },
+ {
+  "id": "EHR311-034",
+  "topic": "Attendance Management and Employee Monitoring Using HRIS",
+  "question": "Monitoring can affect employees' feelings about work mainly by:",
+  "options": {
+   "A": "Creating stress and distrust that lower morale",
+   "B": "Always raising their pay and their allowances",
+   "C": "Removing the need for any supervisors at work",
+   "D": "Reducing their working hours to four days a week"
+  },
+  "answer": "A",
+  "explanation": "Monitoring affects attitudes, emotions, beliefs and morale; it can create stress and distrust. It does not change pay or hours, and it does not remove supervision."
+ },
+ {
+  "id": "EHR311-035",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Human resource planning (HRP) mainly ensures that an organisation has:",
+  "options": {
+   "A": "The highest possible number of employees at all times, whatever the cost",
+   "B": "Employees drawn only from the state where the head office is located",
+   "C": "The right number of people with the right skills when needed",
+   "D": "No need ever to recruit from outside the organisation again"
+  },
+  "answer": "C",
+  "explanation": "HRP ensures the right number of people with the right skills at the right time and cost to meet organisational goals. It does not aim for maximum headcount or rule out external recruitment."
+ },
+ {
+  "id": "EHR311-036",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRP is described as a proactive process because it:",
+  "options": {
+   "A": "Anticipates and influences the organisation's future staffing needs",
+   "B": "Reacts only after employees have already resigned from the organisation",
+   "C": "Is carried out only once in the whole life of the company",
+   "D": "Deals only with past records and not with the future"
+  },
+  "answer": "A",
+  "explanation": "HRP is proactive: it anticipates and influences the future by forecasting the demand for and supply of employees under changing conditions. It is continuous, not a one-off reaction."
+ },
+ {
+  "id": "EHR311-037",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRIS is expected to move the HR function from:",
+  "options": {
+   "A": "A computer-based role back to a manual role",
+   "B": "An administrative role to a strategic role",
+   "C": "A strategic role to a purely clerical role",
+   "D": "A planning role to a simple filing role"
+  },
+  "answer": "B",
+  "explanation": "HRIS is expected to move HR from an administrative and operational role to a strategic role, because routine work is automated and managers get data for planning."
+ },
+ {
+  "id": "EHR311-038",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Which of these is the first step in HRP?",
+  "options": {
+   "A": "Conducting exit interviews for leavers",
+   "B": "Forecasting the demand for labour",
+   "C": "Paying salaries and allowances",
+   "D": "Dismissing surplus staff in all units"
+  },
+  "answer": "B",
+  "explanation": "HRP starts by forecasting the demand for labour, considering strategic plans, economic conditions, competition, social concerns and technology. Dismissal, pay and exit interviews are later or separate activities."
+ },
+ {
+  "id": "EHR311-039",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Resource specification, long-range plans, cost analysis and contract types are part of:",
+  "options": {
+   "A": "Planning labour requirements",
+   "B": "Collective bargaining",
+   "C": "Separation management",
+   "D": "Performance appraisal"
+  },
+  "answer": "A",
+  "explanation": "Planning labour requirements includes resource specification, long-range plans, cost analysis, contract types and forecasting demand and supply. These are HRP activities, not separation, bargaining or appraisal."
+ },
+ {
+  "id": "EHR311-040",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "A firm needs 80 officers next year. It has 75 now, expects 10 to leave and 3 to be transferred out. How many must it fill?",
+  "options": {
+   "A": "13",
+   "B": "5",
+   "C": "18",
+   "D": "8"
+  },
+  "answer": "C",
+  "explanation": "The firm must fill 18 positions. Expected supply = 75 − 10 − 3 = 62; gap = 80 − 62 = 18."
+ },
+ {
+  "id": "EHR311-041",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Which role of HRIS in HRP helps to fill vacancies internally?",
+  "options": {
+   "A": "Hiding staff data from the people who plan the workforce",
+   "B": "Identifying skilled internal staff through skills inventories",
+   "C": "Slowing down transactions so that decisions are delayed",
+   "D": "Increasing the cost of processing information about existing staff"
+  },
+  "answer": "B",
+  "explanation": "HRIS helps recognise experienced, qualified and skilful employees to fill vacant positions, for example through a skills inventory. It reduces costs and speeds up transactions rather than the reverse."
+ },
+ {
+  "id": "EHR311-042",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRIS provides a statistical overview of the whole organisation mainly to:",
+  "options": {
+   "A": "Choose the suppliers from whom the company buys materials",
+   "B": "Select and develop potential employees for positions",
+   "C": "Decide the company's share price on the stock exchange",
+   "D": "Set the tax rates that the government charges companies"
+  },
+  "answer": "B",
+  "explanation": "The statistical overview helps improve productivity by selecting and developing potential employees for positions. Share prices, tax rates and suppliers are outside HRP."
+ },
+ {
+  "id": "EHR311-043",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Which statement about HRIS in HRP is correct?",
+  "options": {
+   "A": "It reduces errors and improves control of HR actions",
+   "B": "It prevents managers from setting HR objectives or evaluating programmes",
+   "C": "It can only be used by the finance department for budgeting",
+   "D": "It increases processing and administrative costs of the HR department"
+  },
+  "answer": "A",
+  "explanation": "HRIS reduces information errors, improves tracking and control, reduces processing costs and helps managers set and evaluate HR objectives."
+ },
+ {
+  "id": "EHR311-044",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRP is said to precede other HRM functions because:",
+  "options": {
+   "A": "Recruitment, training and pay depend on knowing future staff needs",
+   "B": "It is done only by the managing director, without HR staff",
+   "C": "It does not need any information about the workforce at all",
+   "D": "It is the cheapest of all the HR functions to carry out"
+  },
+  "answer": "A",
+  "explanation": "HRP comes first because recruitment, training, pay and succession all depend on knowing future staffing needs: how many people and with what skills."
+ },
+ {
+  "id": "EHR311-045",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRIS can be seen as a device designed to fulfil which needs of an organisation?",
+  "options": {
+   "A": "Advertising needs",
+   "B": "Legal and contract drafting needs",
+   "C": "Manpower planning needs",
+   "D": "Raw material needs"
+  },
+  "answer": "C",
+  "explanation": "HRIS is a computerised system that aids HR information processing and can be seen as a device to fulfil the organisation's manpower planning needs."
+ },
+ {
+  "id": "EHR311-046",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Forecasting the demand for labour considers which of these?",
+  "options": {
+   "A": "Only the age and qualifications of the managing director",
+   "B": "Economy, competition and technology",
+   "C": "Only the cost of last year's office furniture and fittings",
+   "D": "Only the colour and design of the company logo"
+  },
+  "answer": "B",
+  "explanation": "Forecasting demand considers strategic and tactical plans, economic conditions, market and competitive threats, social concerns and technological change."
+ },
+ {
+  "id": "EHR311-047",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "After comparing labour demand with supply, a surplus of staff may lead to:",
+  "options": {
+   "A": "More external recruitment and job advertising",
+   "B": "Higher overtime for all existing staff",
+   "C": "Opening a new branch immediately",
+   "D": "Redeployment, retirement or redundancy plans"
+  },
+  "answer": "D",
+  "explanation": "A surplus calls for action plans such as redeployment, retirement or redundancy. External recruitment and overtime are responses to a shortage."
+ },
+ {
+  "id": "EHR311-048",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Which phrase sums up HRP?",
+  "options": {
+   "A": "Right talent, right skills, right time, right cost",
+   "B": "Any staff with any skills at any time they are free",
+   "C": "The cheapest available workers at any time of the year",
+   "D": "The oldest workers placed in the highest posts available"
+  },
+  "answer": "A",
+  "explanation": "HRP is about having the right talent with the right skills at the right time and cost to support organisational strategy."
+ },
+ {
+  "id": "EHR311-049",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "HRP aligns the organisation's objectives with its HR concerns through:",
+  "options": {
+   "A": "Short- and long-term HR plans checked by regular feedback",
+   "B": "Ignoring the corporate plan and working only from experience",
+   "C": "Annual staff parties and end-of-year bonuses",
+   "D": "Random recruitment whenever a vacancy happens to arise"
+  },
+  "answer": "A",
+  "explanation": "HRP aligns objectives with HR concerns through short-term and long-term strategic HR plans, evaluated by regular feedback, built into the corporate plan."
+ },
+ {
+  "id": "EHR311-050",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "An HRIS shows that 12 engineers will reach retirement age next year. This information is most directly useful for:",
+  "options": {
+   "A": "Calculating VAT",
+   "B": "Designing the company logo",
+   "C": "Setting product prices",
+   "D": "Forecasting labour supply in HRP"
+  },
+  "answer": "D",
+  "explanation": "Knowing expected retirements helps forecast labour supply, a key part of HRP. It has nothing to do with VAT, logos or pricing."
+ },
+ {
+  "id": "EHR311-051",
+  "topic": "The Role of HRIS in Human Resource Planning",
+  "question": "Which of these is a role of HRIS in HRP?",
+  "options": {
+   "A": "Negotiating prices and delivery dates with suppliers",
+   "B": "Approving bank loans requested by the organisation",
+   "C": "Writing the company's annual accounts for the auditors",
+   "D": "Providing tools to set and evaluate HR objectives"
+  },
+  "answer": "D",
+  "explanation": "HRIS provides analytical tools to set objectives and evaluate HR programmes, serving as the main management tool for aligning HR and departmental programmes."
+ },
+ {
+  "id": "EHR311-052",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Learning and development (L&D) focuses on:",
+  "options": {
+   "A": "Upskilling and reskilling employees",
+   "B": "Recruiting only from outside",
+   "C": "Monitoring internet use",
+   "D": "Reducing employees' pay"
+  },
+  "answer": "A",
+  "explanation": "L&D focuses on upskilling (improving current skills) and reskilling (learning new skills), so employees can take new roles or perform better."
+ },
+ {
+  "id": "EHR311-053",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Learning a completely new skill to take on a different role is called:",
+  "options": {
+   "A": "Upskilling",
+   "B": "Outsourcing",
+   "C": "Reskilling",
+   "D": "Downsizing"
+  },
+  "answer": "C",
+  "explanation": "Reskilling is learning new skills for a new role; upskilling improves current skills. Downsizing and outsourcing are not training."
+ },
+ {
+  "id": "EHR311-054",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Implementing L&D initiatives at all levels of the company is usually the responsibility of:",
+  "options": {
+   "A": "The HR manager",
+   "B": "The company secretary",
+   "C": "The external auditor",
+   "D": "The trade union"
+  },
+  "answer": "A",
+  "explanation": "The HR manager is usually responsible for implementing L&D initiatives, though larger firms may have a designated L&D position and some involve the COO or operations manager."
+ },
+ {
+  "id": "EHR311-055",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Using technology for learning requires collaboration among:",
+  "options": {
+   "A": "Training, IT and top management",
+   "B": "Shareholders, external auditors and regulators",
+   "C": "Trade unions, the courts and the police",
+   "D": "Customers, suppliers and the company's bankers"
+  },
+  "answer": "A",
+  "explanation": "Using technology for learning requires collaboration among training, IT and top management."
+ },
+ {
+  "id": "EHR311-056",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Digital collaboration is the use of technology to help employees work together:",
+  "options": {
+   "A": "Only in face-to-face meetings with trainers",
+   "B": "Only when they sit in the same office",
+   "C": "Only during public holidays and weekends",
+   "D": "Regardless of their geographical proximity"
+  },
+  "answer": "D",
+  "explanation": "Digital collaboration enhances employees' ability to work together regardless of geographical proximity, through electronic messaging, electronic meetings and online learning communities."
+ },
+ {
+  "id": "EHR311-057",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Which is one of the three characteristics of e-learning?",
+  "options": {
+   "A": "It cannot be updated once it has been delivered to trainees",
+   "B": "It must take place in a classroom with a trainer present",
+   "C": "It uses only printed handouts and textbooks for instruction",
+   "D": "It is delivered by computers using internet technology"
+  },
+  "answer": "D",
+  "explanation": "E-learning is delivered by computers with internet technology, uses networks that allow instant updating and sharing, and goes beyond traditional training."
+ },
+ {
+  "id": "EHR311-058",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "In computer-based training (CBT), the sequence is:",
+  "options": {
+   "A": "The trainee reads a textbook and the trainer marks the answers one month later",
+   "B": "Computer gives a stimulus, trainee responds, computer analyses and gives feedback",
+   "C": "The trainee watches a training film from start to end with no interaction",
+   "D": "The trainer gives a lecture while the trainee only listens and takes notes"
+  },
+  "answer": "B",
+  "explanation": "In CBT the computer provides the learning stimulus, the trainee responds, and the computer analyses the response and gives feedback. That interaction is what makes it CBT."
+ },
+ {
+  "id": "EHR311-059",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Multimedia training combines:",
+  "options": {
+   "A": "Only on-the-job observation by a supervisor",
+   "B": "Audio-visual training methods with computer-based training",
+   "C": "Only lectures given with chalk and a chalkboard",
+   "D": "Only written examinations at the end of the course"
+  },
+  "answer": "B",
+  "explanation": "Multimedia training combines audio-visual methods with computer-based training, integrating text, graphics, animation, audio and video that the trainee can interact with."
+ },
+ {
+  "id": "EHR311-060",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "A project management simulation after which trainees handle priorities with more confidence is an example of:",
+  "options": {
+   "A": "Job rotation across departments",
+   "B": "Computer-based training using simulation",
+   "C": "Collective bargaining with unions",
+   "D": "Exit interviewing of leavers"
+  },
+  "answer": "B",
+  "explanation": "CBT can involve simulations, such as a project management simulation that builds confidence in handling priorities and team issues."
+ },
+ {
+  "id": "EHR311-061",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Which is a benefit of technology in L&D?",
+  "options": {
+   "A": "Employees cannot choose the media used in their training",
+   "B": "Trainees must always travel to one central training location to learn",
+   "C": "Employees gain control over when and where they receive training",
+   "D": "Training records must be kept only in paper files"
+  },
+  "answer": "C",
+  "explanation": "Technology gives employees control over when and where they train, lets them choose the media, handles records electronically and brings training to trainees rather than requiring travel."
+ },
+ {
+  "id": "EHR311-062",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "With technology, course enrolment, testing and training records can be:",
+  "options": {
+   "A": "Updated only once at the end of each year",
+   "B": "Handled electronically, reducing paperwork",
+   "C": "Lost more easily than the old paper files",
+   "D": "Kept only by trainers in their homes"
+  },
+  "answer": "B",
+  "explanation": "Course enrolment, testing and training records can be handled electronically, reducing paperwork and administrative time."
+ },
+ {
+  "id": "EHR311-063",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Why is there no 'one size fits all' L&D strategy?",
+  "options": {
+   "A": "Needs differ by industry, roles and size of business",
+   "B": "Every company has exactly the same training needs, so one strategy is chosen at random",
+   "C": "Training is forbidden by law in small companies, so they cannot have a strategy",
+   "D": "The law fixes one strategy that every company in Nigeria must follow"
+  },
+  "answer": "A",
+  "explanation": "What works for one company may not work for another, because the strategy depends on the industry's needs, the roles and the size of the business."
+ },
+ {
+  "id": "EHR311-064",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "In smaller companies with limited budgets, training is often:",
+  "options": {
+   "A": "Informal and unstructured",
+   "B": "Highly formal and structured",
+   "C": "Not needed at all",
+   "D": "Run by a large L&D department"
+  },
+  "answer": "A",
+  "explanation": "Smaller companies are less likely to have an L&D department, so training is often informal and unstructured; larger companies are usually more structured and formal."
+ },
+ {
+  "id": "EHR311-065",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "L&D helps an organisation to acquire, nurture, maximise and retain talent, and so it:",
+  "options": {
+   "A": "Increases absenteeism",
+   "B": "Raises recruitment costs",
+   "C": "Decreases turnover",
+   "D": "Reduces employee satisfaction"
+  },
+  "answer": "C",
+  "explanation": "By developing talent, L&D increases satisfaction, improves the employee experience and decreases turnover."
+ },
+ {
+  "id": "EHR311-066",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Web-based training, virtual classrooms and learning portals are forms of:",
+  "options": {
+   "A": "Exit interviews",
+   "B": "Manual record keeping",
+   "C": "Collective agreements",
+   "D": "E-learning"
+  },
+  "answer": "D",
+  "explanation": "E-learning can include web-based training, distance learning, virtual classrooms, simulation-based training and learning portals."
+ },
+ {
+  "id": "EHR311-067",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Which modern tool inside an HRIS records courses, tests and certificates automatically?",
+  "options": {
+   "A": "A paper attendance register kept by HR",
+   "B": "A staff suggestion box",
+   "C": "A learning management system (LMS)",
+   "D": "A notice board in the canteen"
+  },
+  "answer": "C",
+  "explanation": "A learning management system (LMS) inside the HRIS records courses, tests and certificates automatically."
+ },
+ {
+  "id": "EHR311-068",
+  "topic": "The Role of HRIS in Learning and Development",
+  "question": "Modern training technologies have made it possible to:",
+  "options": {
+   "A": "Stop monitoring the progress made by trainees",
+   "B": "Cut training costs and raise effectiveness",
+   "C": "Increase the cost of training without any added benefit",
+   "D": "Remove the link between training and the business goals"
+  },
+  "answer": "B",
+  "explanation": "Technology reduces the cost of delivering training, increases the effectiveness of the learning environment and helps training contribute to business goals; trainees' progress can also be monitored."
+ },
+ {
+  "id": "EHR311-069",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Records are best described as:",
+  "options": {
+   "A": "Information destroyed at the end of each payday",
+   "B": "Information kept to fall back on when the need arises",
+   "C": "Adverts placed in national newspapers to attract applicants",
+   "D": "Rumours passed among employees on the grapevine"
+  },
+  "answer": "B",
+  "explanation": "Records are information kept to fall back on when the need arises, for historical reference, planning and decision making."
+ },
+ {
+  "id": "EHR311-070",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Which is a reason organisations keep personnel records?",
+  "options": {
+   "A": "To increase paperwork in the HR office for its own sake",
+   "B": "To avoid answering court cases that employees bring against it",
+   "C": "To make information harder to find when it is needed",
+   "D": "To use the information to forecast and plan for the future"
+  },
+  "answer": "D",
+  "explanation": "Records help forecast and plan for the future, support decisions, keep accurate data and make information available when needed, for example in a court case or pension claim."
+ },
+ {
+  "id": "EHR311-071",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Job application and test scores are kept in the HRIS partly so that they can be:",
+  "options": {
+   "A": "Compared with later performance to see which tests predict success",
+   "B": "Used to calculate the company's VAT returns",
+   "C": "Sold to other companies looking for staff",
+   "D": "Deleted as soon as the interview is over"
+  },
+  "answer": "A",
+  "explanation": "Keeping application and test scores lets HR correlate them with later performance to see which tests predict success."
+ },
+ {
+  "id": "EHR311-072",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "An official request asking an employee to explain misconduct is recorded as a:",
+  "options": {
+   "A": "Training record (evaluation)",
+   "B": "Disciplinary record (query)",
+   "C": "Medical report (fitness)",
+   "D": "Collective agreement (union)"
+  },
+  "answer": "B",
+  "explanation": "A query is an official request for explanation and is kept as a disciplinary record."
+ },
+ {
+  "id": "EHR311-073",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Records of the number of strikes, such as ASUU strikes in public universities, are:",
+  "options": {
+   "A": "Grievance and dispute records",
+   "B": "Medical and sickness records",
+   "C": "Interview and test score records",
+   "D": "Payroll and labour cost records"
+  },
+  "answer": "A",
+  "explanation": "Strikes are recorded as grievance and dispute records, which show the industrial relations climate."
+ },
+ {
+  "id": "EHR311-074",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Industrial accident and sickness records are especially important in:",
+  "options": {
+   "A": "Law firms only, to know how many cases were won in court",
+   "B": "Banking halls only, to know how many customers were served",
+   "C": "Advertising agencies only, to know how many adverts staff produced",
+   "D": "Construction and manufacturing, to count deaths and disabilities"
+  },
+  "answer": "D",
+  "explanation": "Accident and sickness records are especially important in construction and manufacturing, to know the number of fatalities and partial or permanent disabilities."
+ },
+ {
+  "id": "EHR311-075",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Training records in an HRIS typically show:",
+  "options": {
+   "A": "Only employees' bank passwords and PIN numbers",
+   "B": "Numbers trained, training costs and evaluation",
+   "C": "Only the prices of the company's products and services",
+   "D": "Only the trainer's date of birth and home address"
+  },
+  "answer": "B",
+  "explanation": "Training records show how many people were sent on training, what it cost and how it was evaluated."
+ },
+ {
+  "id": "EHR311-076",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Attendance records matter for pay because:",
+  "options": {
+   "A": "Attendance has no link at all to pay",
+   "B": "Pay is decided only by the trade union",
+   "C": "Absent staff are paid double for the days missed",
+   "D": "An employee is not paid for days not worked"
+  },
+  "answer": "D",
+  "explanation": "Attendance records matter because an employee is not paid for days not worked (unless on paid leave)."
+ },
+ {
+  "id": "EHR311-077",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "The employment contract record in an HRIS helps HR know:",
+  "options": {
+   "A": "The employee's favourite food and hobbies",
+   "B": "The company's share price on the stock exchange",
+   "C": "When the employee started and is due to retire",
+   "D": "The number of customers served each day"
+  },
+  "answer": "C",
+  "explanation": "The contract record shows the date of employment and, with the date of birth, the expected date of retirement."
+ },
+ {
+  "id": "EHR311-078",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Which is an advantage of computerised (HRIS) records over manual files?",
+  "options": {
+   "A": "They need far more storage space than paper files",
+   "B": "Access is controlled by passwords, keeping information confidential",
+   "C": "Anyone, even cleaners, can read the files at any time",
+   "D": "They are harder to retrieve when a manager needs them"
+  },
+  "answer": "B",
+  "explanation": "Computerised records keep information safe and confidential through password control; in the past even cleaners could see a file. They also save space and are easy to retrieve."
+ },
+ {
+  "id": "EHR311-079",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "A risk of computerised records that needs backups and a disaster recovery plan is:",
+  "options": {
+   "A": "Loss of data through system failure or viruses",
+   "B": "Faster retrieval of employee records",
+   "C": "Too little paperwork in the office",
+   "D": "Lower storage costs for the organisation"
+  },
+  "answer": "A",
+  "explanation": "System failure or viruses can destroy data, so backups and a disaster recovery plan are needed. Less paperwork, faster retrieval and lower costs are advantages."
+ },
+ {
+  "id": "EHR311-080",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Employment history records help an organisation to know:",
+  "options": {
+   "A": "The weather on the day the employee was employed",
+   "B": "The price of raw materials bought by the company",
+   "C": "The tax rate the company pays to the government",
+   "D": "An employee's previous jobs, loyalty and honesty"
+  },
+  "answer": "D",
+  "explanation": "Employment history shows previous jobs and whether the person was loyal and honest."
+ },
+ {
+  "id": "EHR311-081",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Records of salaries and wages paid belong to:",
+  "options": {
+   "A": "Grievance and dispute records",
+   "B": "Medical and sickness reports",
+   "C": "Interview and selection records",
+   "D": "Payroll and labour cost records"
+  },
+  "answer": "D",
+  "explanation": "Salaries and wages are kept in payroll administration and labour cost records."
+ },
+ {
+  "id": "EHR311-082",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Agreements reached between management and unions are kept as:",
+  "options": {
+   "A": "Daily attendance records",
+   "B": "Medical reports",
+   "C": "Test scores",
+   "D": "Collective agreements"
+  },
+  "answer": "D",
+  "explanation": "Agreements between management and unions are kept as collective agreements."
+ },
+ {
+  "id": "EHR311-083",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Records help an organisation in disputes mainly because they:",
+  "options": {
+   "A": "Hide what was agreed so that the employee cannot prove it",
+   "B": "Replace the need for any court or tribunal to hear the case",
+   "C": "Show what was agreed, what warnings were given and what was paid",
+   "D": "Make every dispute impossible because records are perfect"
+  },
+  "answer": "C",
+  "explanation": "Records protect the organisation in disputes by showing what was agreed, what warnings were given and what was paid."
+ },
+ {
+  "id": "EHR311-084",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Employment letters such as appointment, confirmation and promotion letters are kept so that:",
+  "options": {
+   "A": "They can be destroyed one month after they are issued",
+   "B": "They replace the payroll and the pay slips of staff",
+   "C": "The organisation can supply information when an employee needs it",
+   "D": "Employees are prevented from ever seeing them again"
+  },
+  "answer": "C",
+  "explanation": "Keeping employment letters means the organisation can supply information when an employee needs it, for example for a reference."
+ },
+ {
+  "id": "EHR311-085",
+  "topic": "The Role of HRIS in Human Resource (Personnel) Records",
+  "question": "Which is NOT listed as a personnel record kept by an HRIS?",
+  "options": {
+   "A": "Medical reports of employees",
+   "B": "Interview results of candidates",
+   "C": "Performance appraisal ratings",
+   "D": "Customers' complaints about products"
+  },
+  "answer": "D",
+  "explanation": "Customer complaints about products are not personnel records. Medical reports, appraisal ratings and interview results are all personnel records an HRIS keeps."
+ },
+ {
+  "id": "EHR311-086",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "In employee resourcing, the HRIS is the most efficient method of:",
+  "options": {
+   "A": "Negotiating salaries and allowances with the trade unions",
+   "B": "Processing applicants' data, such as screening CVs",
+   "C": "Paying the organisation's suppliers for goods delivered",
+   "D": "Designing office buildings and choosing their furniture"
+  },
+  "answer": "B",
+  "explanation": "HRIS is the most efficient way to process applicants' data, for example through an applicant tracking system that receives, sorts and screens CVs."
+ },
+ {
+  "id": "EHR311-087",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Which is the first step in using HRIS in employee resourcing?",
+  "options": {
+   "A": "Planning the system by identifying its objectives",
+   "B": "Giving feedback on how the system has performed",
+   "C": "Implementing the system in the organisation's structure",
+   "D": "Dismissing staff who cannot use computers"
+  },
+  "answer": "A",
+  "explanation": "The steps are: plan the system by identifying objectives, organise the flow of information, implement, and give regular feedback."
+ },
+ {
+  "id": "EHR311-088",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "According to Edwin Flippo, recruitment is:",
+  "options": {
+   "A": "The process of dismissing poor performers and replacing them with new employees in the organisation",
+   "B": "The process of fixing the pay for each job by comparing it with jobs in other organisations",
+   "C": "The process of searching the candidates for employment and stimulating them to apply for jobs in the organisation",
+   "D": "The process of evaluating the performance of employees at the end of every year in the organisation"
+  },
+  "answer": "C",
+  "explanation": "Flippo defined recruitment as the process of searching the candidates for employment and stimulating them to apply for jobs in the organisation."
+ },
+ {
+  "id": "EHR311-089",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Announcing vacancies to all current employees through the intranet or notice boards is:",
+  "options": {
+   "A": "Outsourcing",
+   "B": "Walk-in recruitment",
+   "C": "Head-hunting",
+   "D": "Job posting"
+  },
+  "answer": "D",
+  "explanation": "Job posting announces vacancies to existing employees through newsletters, bulletin boards or the intranet; it is an internal source."
+ },
+ {
+  "id": "EHR311-090",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Which is an advantage of internal recruitment?",
+  "options": {
+   "A": "The position vacated by the promoted person never needs filling",
+   "B": "It always brings fresh ideas from outside the organisation",
+   "C": "Appraisal records show the candidate's skills",
+   "D": "It removes all office politics and personal bias from selection"
+  },
+  "answer": "C",
+  "explanation": "Internal recruitment is cheaper and the organisation knows candidates' skills better from appraisal records. It can propagate old ways of doing things, and the vacated post must still be filled."
+ },
+ {
+  "id": "EHR311-091",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "'Inbreeding' or a lack of new ideas is a disadvantage of:",
+  "options": {
+   "A": "Campus recruitment",
+   "B": "Internal recruitment",
+   "C": "External recruitment",
+   "D": "Executive search"
+  },
+  "answer": "B",
+  "explanation": "Internal recruitment can propagate the old way of doing things, leading to a lack of new ideas ('inbreeding')."
+ },
+ {
+  "id": "EHR311-092",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Executive search firms that look for senior managers are also called:",
+  "options": {
+   "A": "Contingent workers",
+   "B": "Head-hunters",
+   "C": "Walk-ins",
+   "D": "Job posters"
+  },
+  "answer": "B",
+  "explanation": "Executive search firms are called head-hunters; they are an external recruitment source."
+ },
+ {
+  "id": "EHR311-093",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Which is an alternative to recruitment?",
+  "options": {
+   "A": "Job posting on the intranet",
+   "B": "Overtime or temporary (contingent) labour",
+   "C": "Advertising in national newspapers",
+   "D": "Recruiting graduates on campus"
+  },
+  "answer": "B",
+  "explanation": "Alternatives to recruitment include outsourcing, contingent labour, part-time staff and overtime. Job posting, campus recruitment and adverts are recruitment sources."
+ },
+ {
+  "id": "EHR311-094",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Selection is best described as:",
+  "options": {
+   "A": "Training employees after their appointment is confirmed",
+   "B": "Paying new employees their first month's salary",
+   "C": "Choosing the best candidate from the pool of applicants",
+   "D": "Developing a pool of interested and qualified applicants"
+  },
+  "answer": "C",
+  "explanation": "Selection chooses the best candidate from the pool by using tests, interviews and checks; recruitment develops the pool."
+ },
+ {
+  "id": "EHR311-095",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Which Big Five trait describes a tendency to anger, anxiety and emotional instability?",
+  "options": {
+   "A": "Extraversion",
+   "B": "Neuroticism",
+   "C": "Conscientiousness",
+   "D": "Agreeableness"
+  },
+  "answer": "B",
+  "explanation": "Neuroticism is the tendency to negative emotions such as anger, anxiety, irritability and emotional instability."
+ },
+ {
+  "id": "EHR311-096",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "A candidate who does her work thoroughly and carefully is high in which Big Five trait?",
+  "options": {
+   "A": "Extraversion",
+   "B": "Openness to experience",
+   "C": "Conscientiousness",
+   "D": "Neuroticism"
+  },
+  "answer": "C",
+  "explanation": "Conscientiousness means doing one's work or duty well and thoroughly."
+ },
+ {
+  "id": "EHR311-097",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "In the selection process, which step comes immediately before the permanent job offer?",
+  "options": {
+   "A": "Initial screening",
+   "B": "Employment test",
+   "C": "Medical check (if needed)",
+   "D": "Completed application form"
+  },
+  "answer": "C",
+  "explanation": "The order is initial screening, application form, employment test, comprehensive interview, conditional job offer, background check, medical check, then the permanent job offer."
+ },
+ {
+  "id": "EHR311-098",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "A test measuring strength, endurance and eye-hand coordination is a:",
+  "options": {
+   "A": "Psychomotor or physical ability test",
+   "B": "Cognitive ability test",
+   "C": "Integrity (honesty) test",
+   "D": "Personality inventory test"
+  },
+  "answer": "A",
+  "explanation": "Psychomotor or physical ability tests measure strength, endurance, eye-hand coordination and dexterity."
+ },
+ {
+  "id": "EHR311-099",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "A test that asks candidates to perform actual parts of the job is a:",
+  "options": {
+   "A": "Work sample test",
+   "B": "Personality test",
+   "C": "Integrity test",
+   "D": "Drug test"
+  },
+  "answer": "A",
+  "explanation": "A work sample test measures performance on actual parts of the job."
+ },
+ {
+  "id": "EHR311-100",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "An interview in which every candidate is asked the same standard questions is:",
+  "options": {
+   "A": "Situational",
+   "B": "Unstructured",
+   "C": "Semi-structured",
+   "D": "Structured"
+  },
+  "answer": "D",
+  "explanation": "A structured interview uses a list of standard questions asked of every candidate, for consistency."
+ },
+ {
+  "id": "EHR311-101",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "An interviewer who rates a candidate poorly because the previous candidate was excellent commits:",
+  "options": {
+   "A": "Non-relevancy",
+   "B": "First impression error",
+   "C": "Similarity error",
+   "D": "Contrast error"
+  },
+  "answer": "D",
+  "explanation": "Contrast error is being influenced by the other interviewees. Similarity error favours candidates like the interviewer; first impression error is deciding too early."
+ },
+ {
+  "id": "EHR311-102",
+  "topic": "The Role of HRIS in Employee Resourcing (Recruitment and Selection)",
+  "question": "Validity of a selection tool means that it:",
+  "options": {
+   "A": "Is cheap to use",
+   "B": "Gives the same result every time",
+   "C": "Measures what it is supposed to measure",
+   "D": "Is short"
+  },
+  "answer": "C",
+  "explanation": "Validity is whether a tool measures what it is supposed to measure. Consistency of results is reliability."
+ },
+ {
+  "id": "EHR311-103",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Reward is best described as:",
+  "options": {
+   "A": "Only the basic salary paid at the end of the month",
+   "B": "The sum total of remuneration, financial and non-financial",
+   "C": "Only the bonuses paid to staff at the end of the year",
+   "D": "Only the pension paid to employees after retirement"
+  },
+  "answer": "B",
+  "explanation": "Reward is the sum total of remuneration, both financial and non-financial benefits. Pay is only the financial part."
+ },
+ {
+  "id": "EHR311-104",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Non-financial reward is also known as:",
+  "options": {
+   "A": "Relational or intangible reward",
+   "B": "Transactional or tangible reward",
+   "C": "Pecuniary or monetary reward",
+   "D": "Extrinsic or cash reward"
+  },
+  "answer": "A",
+  "explanation": "Non-financial reward is also called non-monetary, intangible or relational reward. Transactional, pecuniary and extrinsic describe financial reward."
+ },
+ {
+  "id": "EHR311-105",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Wages, as distinct from salaries, are usually paid to:",
+  "options": {
+   "A": "Blue-collar workers on an hourly, daily or weekly basis",
+   "B": "Shareholders of the company as dividends",
+   "C": "Directors of the company as sitting allowances",
+   "D": "White-collar workers on a monthly or annual basis"
+  },
+  "answer": "A",
+  "explanation": "Wages go to blue-collar (manual) workers hourly, daily or weekly; salaries go to white-collar workers monthly or annually."
+ },
+ {
+  "id": "EHR311-106",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "According to Flippo (1984), the purposes of compensation are to:",
+  "options": {
+   "A": "Train, test and appraise employees",
+   "B": "Attract, motivate and retain capable employees",
+   "C": "Punish, transfer and dismiss employees",
+   "D": "Advertise, interview and select employees"
+  },
+  "answer": "B",
+  "explanation": "Flippo gave three purposes: attract capable employees, motivate them to superior performance and retain them. Cole (1997) added rewarding effort, loyalty, experience and achievement."
+ },
+ {
+  "id": "EHR311-107",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Which fourth purpose of compensation did Cole (1997) add?",
+  "options": {
+   "A": "To replace performance appraisal with a fixed annual increase",
+   "B": "To reduce the number of employees on the payroll every year",
+   "C": "To help the organisation avoid paying tax on its profits",
+   "D": "To reward employees for effort, loyalty, experience and achievement"
+  },
+  "answer": "D",
+  "explanation": "Cole (1997) added a fourth purpose: rewarding employees for effort, loyalty, experience and achievement."
+ },
+ {
+  "id": "EHR311-108",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Job security, pride in the job and delegation of responsibility are examples of:",
+  "options": {
+   "A": "Overtime payments",
+   "B": "Direct cash payments",
+   "C": "Non-financial compensation",
+   "D": "Statutory deductions"
+  },
+  "answer": "C",
+  "explanation": "Job security, pride in the job and delegation of responsibility are non-financial rewards that HRIS can help track and support."
+ },
+ {
+  "id": "EHR311-109",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Which is a consequence of pay dissatisfaction?",
+  "options": {
+   "A": "Lower labour turnover and resignations",
+   "B": "Increased absenteeism and resignations",
+   "C": "Higher productivity across all units",
+   "D": "Fewer grievances and fewer strikes"
+  },
+  "answer": "B",
+  "explanation": "Pay dissatisfaction leads to reduced productivity, grievances and strikes, absenteeism, job search and resignation, sabotage and pilfering."
+ },
+ {
+  "id": "EHR311-110",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "The pay system objective requiring pay to be affordable in a sustainable way is:",
+  "options": {
+   "A": "Motivating",
+   "B": "Cost-benefit effective",
+   "C": "Equitable",
+   "D": "Legal"
+  },
+  "answer": "B",
+  "explanation": "Pay should be cost-benefit effective: affordable in a sustainable way. The other objectives are legal, adequate, motivating, equitable and providing security."
+ },
+ {
+  "id": "EHR311-111",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "The principle of wage and salary administration that relies on salary surveys of market rates is:",
+  "options": {
+   "A": "External equity",
+   "B": "Internal equity",
+   "C": "Job security",
+   "D": "Individual worth"
+  },
+  "answer": "A",
+  "explanation": "External equity considers outside factors such as labour supply and demand and market rates, determined through salary surveys."
+ },
+ {
+  "id": "EHR311-112",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Paying individuals according to their performance follows the principle of:",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "External equity",
+   "C": "Internal equity",
+   "D": "Individual worth"
+  },
+  "answer": "D",
+  "explanation": "Individual worth means individuals are paid according to their performance. Internal equity concerns the relative worth of jobs inside the organisation."
+ },
+ {
+  "id": "EHR311-113",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "A pay slip differs from a payroll because the pay slip is:",
+  "options": {
+   "A": "Not used in computerised systems",
+   "B": "Prepared only for directors",
+   "C": "Specific to one worker; the payroll covers all workers",
+   "D": "Generic to all workers, while the payroll is for one worker"
+  },
+  "answer": "C",
+  "explanation": "The payroll is generic, covering all workers; the pay slip (pay advice) is specific to one worker."
+ },
+ {
+  "id": "EHR311-114",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Another name for a pay slip is:",
+  "options": {
+   "A": "Pay advice",
+   "B": "Query",
+   "C": "Collective agreement",
+   "D": "Nominal roll"
+  },
+  "answer": "A",
+  "explanation": "A pay slip is also called a pay advice."
+ },
+ {
+  "id": "EHR311-115",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Gross pay is:",
+  "options": {
+   "A": "Total pay, including allowances and overtime, before deductions",
+   "B": "The amount the employee receives after all deductions have been made",
+   "C": "Only the basic salary, without any allowances or overtime",
+   "D": "Only the amount of tax deducted under the PAYE system"
+  },
+  "answer": "A",
+  "explanation": "Gross pay is total remuneration before deductions; net pay is what the employee receives after deductions."
+ },
+ {
+  "id": "EHR311-116",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Basic ₦200,000, housing ₦100,000 and transport ₦50,000. Pension is 8% of these three. What is the pension deduction?",
+  "options": {
+   "A": "₦16,000",
+   "B": "₦24,000",
+   "C": "₦35,000",
+   "D": "₦28,000"
+  },
+  "answer": "D",
+  "explanation": "The pension deduction is ₦28,000. The base is 200,000 + 100,000 + 50,000 = ₦350,000, and 8% × 350,000 = ₦28,000."
+ },
+ {
+  "id": "EHR311-117",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "Gross pay is ₦420,000 and total deductions are ₦73,500. What is net pay?",
+  "options": {
+   "A": "₦356,500",
+   "B": "₦346,500",
+   "C": "₦493,500",
+   "D": "₦73,500"
+  },
+  "answer": "B",
+  "explanation": "Net pay is ₦346,500: gross pay minus total deductions, 420,000 − 73,500 = ₦346,500."
+ },
+ {
+  "id": "EHR311-118",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "IPPIS, the federal government's central payroll and personnel database, is managed by:",
+  "options": {
+   "A": "The Central Bank of Nigeria (CBN)",
+   "B": "The Office of the Accountant-General of the Federation",
+   "C": "The Federal Inland Revenue Service (FIRS)",
+   "D": "The Nigeria Data Protection Commission (NDPC)"
+  },
+  "answer": "B",
+  "explanation": "IPPIS is managed by the Office of the Accountant-General of the Federation (OAGF)."
+ },
+ {
+  "id": "EHR311-119",
+  "topic": "HRIS and Compensation (Payroll) Administration",
+  "question": "The major advantage credited to IPPIS is that it has helped to:",
+  "options": {
+   "A": "Eliminate thousands of ghost workers from the federal payroll",
+   "B": "Replace the federal civil service with private contracting firms",
+   "C": "Abolish all deductions from public servants' salaries",
+   "D": "Increase the number of names on the federal payroll"
+  },
+  "answer": "A",
+  "explanation": "IPPIS has helped eliminate thousands of ghost workers (names that do not belong to real, active staff), saving billions of naira."
+ },
+ {
+  "id": "EHR311-120",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Labour turnover is best described as:",
+  "options": {
+   "A": "The total amount of salaries paid",
+   "B": "The rate at which employees are promoted",
+   "C": "The number of applicants for a job",
+   "D": "The rate at which employees leave an organisation"
+  },
+  "answer": "D",
+  "explanation": "Labour turnover is the rate at which employees leave an organisation, for example for a better offer."
+ },
+ {
+  "id": "EHR311-121",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "An employee who resigns to take a better job elsewhere is an example of:",
+  "options": {
+   "A": "Suspension",
+   "B": "Involuntary separation",
+   "C": "Voluntary separation",
+   "D": "Non-voluntary separation"
+  },
+  "answer": "C",
+  "explanation": "Voluntary separation is when the employee decides to leave for personal reasons, such as a better job."
+ },
+ {
+  "id": "EHR311-122",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Retrenchment because of an economic recession is an example of:",
+  "options": {
+   "A": "Non-voluntary separation",
+   "B": "Involuntary separation",
+   "C": "Voluntary separation",
+   "D": "Resignation"
+  },
+  "answer": "B",
+  "explanation": "Involuntary separation is when the employer ends the relationship for reasons the employee cannot control, such as recession or restructuring."
+ },
+ {
+  "id": "EHR311-123",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "An employee dismissed for misuse of company resources experiences:",
+  "options": {
+   "A": "Non-voluntary separation",
+   "B": "Involuntary early retirement",
+   "C": "Voluntary retirement",
+   "D": "Voluntary separation"
+  },
+  "answer": "A",
+  "explanation": "Non-voluntary separation is removal because of the employee's own fault, such as negligence or misuse of resources; it covers dismissal and suspension."
+ },
+ {
+  "id": "EHR311-124",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a cost of employee separation?",
+  "options": {
+   "A": "Advertising the vacancy and re-hiring",
+   "B": "Higher morale among the remaining staff",
+   "C": "Lower recruitment costs for the next year",
+   "D": "More knowledge retained within the organisation"
+  },
+  "answer": "A",
+  "explanation": "Separation costs include benefits, insurance, advertising the vacancy, outplacement and re-hiring and training a replacement."
+ },
+ {
+  "id": "EHR311-125",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a 'pro' (advantage) of separation?",
+  "options": {
+   "A": "It de-motivates the employees who remain",
+   "B": "It allows new ideas, innovation and creativity",
+   "C": "It always increases the organisation's labour cost",
+   "D": "It causes loss of talent and experienced staff"
+  },
+  "answer": "B",
+  "explanation": "Separation can reduce labour cost, bring new ideas and create advancement opportunities. Loss of talent and de-motivation are cons."
+ },
+ {
+  "id": "EHR311-126",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a reason HR managers strive to retain employees?",
+  "options": {
+   "A": "It reduces the cost of recruitment",
+   "B": "It increases labour turnover",
+   "C": "It lowers morale",
+   "D": "It prevents career planning"
+  },
+  "answer": "A",
+  "explanation": "Retention reduces recruitment costs, increases profit through consistency, helps career planning, builds commitment and boosts morale."
+ },
+ {
+  "id": "EHR311-127",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "The average number of workers in a period is calculated as:",
+  "options": {
+   "A": "Number who left ÷ 2",
+   "B": "Number at start × number at end",
+   "C": "(Number at start + number at end) ÷ 2",
+   "D": "Number at end − number at start"
+  },
+  "answer": "C",
+  "explanation": "Average number of workers = (number at start + number at end) ÷ 2."
+ },
+ {
+  "id": "EHR311-128",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "A firm had 120 staff at the start and 100 at the end of the year; 22 left. What is the separation (turnover) rate?",
+  "options": {
+   "A": "18.3%",
+   "B": "20%",
+   "C": "22%",
+   "D": "11%"
+  },
+  "answer": "B",
+  "explanation": "The separation rate is 20%. Average = (120 + 100) ÷ 2 = 110; rate = 22 ÷ 110 × 100 = 20%."
+ },
+ {
+  "id": "EHR311-129",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Of 160 employees at the start of the year, 136 were still employed at year end. What is the retention (stability) rate?",
+  "options": {
+   "A": "85%",
+   "B": "24%",
+   "C": "117.6%",
+   "D": "15%"
+  },
+  "answer": "A",
+  "explanation": "The retention rate is 85%: stayers ÷ employees at the start × 100 = 136 ÷ 160 × 100 = 85%."
+ },
+ {
+  "id": "EHR311-130",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "The flux rate is calculated as:",
+  "options": {
+   "A": "Number replaced ÷ number at the end of the period × 100",
+   "B": "Number who left ÷ number at the start of the period × 100",
+   "C": "Number added ÷ number who left during the period × 100",
+   "D": "(Number who left + number added) ÷ average number of workers × 100"
+  },
+  "answer": "D",
+  "explanation": "Flux rate = (number who left + number added) ÷ average number of workers × 100."
+ },
+ {
+  "id": "EHR311-131",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Average workforce 250; 30 left and 20 were added. What is the flux rate?",
+  "options": {
+   "A": "4%",
+   "B": "12%",
+   "C": "8%",
+   "D": "20%"
+  },
+  "answer": "D",
+  "explanation": "The flux rate is 20%: (30 + 20) ÷ 250 × 100 = 20%."
+ },
+ {
+  "id": "EHR311-132",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Average workforce 400; 24 people were replaced during the year. What is the replacement rate?",
+  "options": {
+   "A": "6%",
+   "B": "4%",
+   "C": "16.7%",
+   "D": "24%"
+  },
+  "answer": "A",
+  "explanation": "The replacement rate is 6%: number replaced ÷ average workforce × 100 = 24 ÷ 400 × 100 = 6%."
+ },
+ {
+  "id": "EHR311-133",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a role of HRIS in managing separation and turnover?",
+  "options": {
+   "A": "Increasing the number of grievances raised by employees",
+   "B": "Hiding performance information from managers who need it",
+   "C": "Removing all penalties for offences from the disciplinary code",
+   "D": "Helping to keep pay competitive within the industry"
+  },
+  "answer": "D",
+  "explanation": "HRIS helps manage competitive pay, review jobs and performance, plan careers, manage grievances and conflict, and support discipline by stating penalties."
+ },
+ {
+  "id": "EHR311-134",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "HRIS supports employee discipline mainly by:",
+  "options": {
+   "A": "Approving every offence committed",
+   "B": "Removing the disciplinary code entirely",
+   "C": "Stating the penalties for each offence",
+   "D": "Hiding the record of past offences"
+  },
+  "answer": "C",
+  "explanation": "HRIS helps discipline by stating the penalties for each offence, so rules are applied consistently."
+ },
+ {
+  "id": "EHR311-135",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a benefit of using HRIS in separation and retention?",
+  "options": {
+   "A": "It lowers morale and makes staff much less committed",
+   "B": "It helps managers maintain a good database for jobs",
+   "C": "It increases anger and conflict among employees",
+   "D": "It reduces employees' level of job satisfaction"
+  },
+  "answer": "B",
+  "explanation": "HRIS helps managers maintain a good job database, raises morale and retention, diffuses anger and increases job satisfaction and commitment."
+ },
+ {
+  "id": "EHR311-136",
+  "topic": "HRIS and Employee Separation and Turnover",
+  "question": "Which is a common cause of labour turnover?",
+  "options": {
+   "A": "Good relations with managers and co-workers",
+   "B": "Competitive pay and good working conditions",
+   "C": "Strong career development and regular training",
+   "D": "Little or no career growth and a better offer elsewhere"
+  },
+  "answer": "D",
+  "explanation": "Turnover is caused by dissatisfaction with pay, conditions, policies or the job, poor manager attitudes, stress, little career growth and better offers elsewhere."
+ },
+ {
+  "id": "EHR311-137",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "In the communication process, the person who interprets the message is the:",
+  "options": {
+   "A": "Receiver (decoder)",
+   "B": "Noise",
+   "C": "Channel",
+   "D": "Sender (encoder) of the message"
+  },
+  "answer": "A",
+  "explanation": "The receiver (decoder) interprets the message; the sender (encoder) forms it, the channel carries it and noise distorts it."
+ },
+ {
+  "id": "EHR311-138",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Anything that distorts a message at any stage of communication is called:",
+  "options": {
+   "A": "Channel",
+   "B": "Noise",
+   "C": "Feedback",
+   "D": "Encoding"
+  },
+  "answer": "B",
+  "explanation": "Noise is anything that distorts the message. Feedback returns from the receiver to the sender."
+ },
+ {
+  "id": "EHR311-139",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Communication between people at the same level is:",
+  "options": {
+   "A": "Diagonal",
+   "B": "Vertical",
+   "C": "Horizontal (lateral)",
+   "D": "Downward"
+  },
+  "answer": "C",
+  "explanation": "Horizontal (lateral) communication is among people at the same level. Vertical runs up and down, diagonal crosses departments and levels."
+ },
+ {
+  "id": "EHR311-140",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Communication across different departments and different levels at the same time is:",
+  "options": {
+   "A": "Diagonal",
+   "B": "Downward",
+   "C": "Upward",
+   "D": "Horizontal"
+  },
+  "answer": "A",
+  "explanation": "Diagonal communication crosses departments and levels at the same time."
+ },
+ {
+  "id": "EHR311-141",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "The informal communication network among employees is known as the:",
+  "options": {
+   "A": "Grapevine",
+   "B": "Extranet",
+   "C": "Organisation chart",
+   "D": "Intranet"
+  },
+  "answer": "A",
+  "explanation": "The grapevine is the informal network; the formal network follows the organisation chart."
+ },
+ {
+  "id": "EHR311-142",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Which statement about rumour and the grapevine is correct?",
+  "options": {
+   "A": "Managers can never learn anything from the grapevine about employees' views",
+   "B": "A rumour is always accurate, while the grapevine is always false and useless",
+   "C": "Rumour and the grapevine are part of formal, official communication",
+   "D": "A rumour has no clear source; the grapevine is fairly accurate"
+  },
+  "answer": "D",
+  "explanation": "A rumour is unofficial, unconfirmed information with no clear source and is usually negative. The grapevine may be incomplete but is fairly accurate, and managers sometimes use it to test reactions to proposed policies."
+ },
+ {
+  "id": "EHR311-143",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "The common 'language' that allows computers across the internet to communicate is:",
+  "options": {
+   "A": "Microsoft Word",
+   "B": "URL",
+   "C": "CCTV",
+   "D": "TCP/IP"
+  },
+  "answer": "D",
+  "explanation": "Internet computers communicate using the TCP/IP protocols (Transmission Control Protocol / Internet Protocol). A URL is a web address."
+ },
+ {
+  "id": "EHR311-144",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "URL stands for:",
+  "options": {
+   "A": "Uniform Resource Locator",
+   "B": "Unified Remote Link",
+   "C": "User Registration List",
+   "D": "Universal Records Ledger"
+  },
+  "answer": "A",
+  "explanation": "URL stands for Uniform Resource Locator, the address of a web page or resource."
+ },
+ {
+  "id": "EHR311-145",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "A private network for communication within an organisation, protected by a firewall, is an:",
+  "options": {
+   "A": "Internet",
+   "B": "Extranet",
+   "C": "Intranet",
+   "D": "Blog"
+  },
+  "answer": "C",
+  "explanation": "An intranet is a private internal network protected by a firewall. The internet is global, and an extranet extends access to suppliers and customers."
+ },
+ {
+  "id": "EHR311-146",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "An extranet differs from an intranet because it:",
+  "options": {
+   "A": "Is open to everyone in the world without any password",
+   "B": "Has no security or firewall of any kind",
+   "C": "Is used only for printing documents in the office",
+   "D": "Also lets in authorised suppliers and customers"
+  },
+  "answer": "D",
+  "explanation": "An extranet is an extended intranet that also includes authorised suppliers and customers."
+ },
+ {
+  "id": "EHR311-147",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Working from home and interacting with the office through the internet or phone is:",
+  "options": {
+   "A": "Job posting",
+   "B": "Video conferencing",
+   "C": "Teleworking (telecommuting)",
+   "D": "Blogging online"
+  },
+  "answer": "C",
+  "explanation": "Teleworking (telecommuting) is working from home or while travelling and connecting to the office by internet or phone."
+ },
+ {
+  "id": "EHR311-148",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Holding a meeting where people in different locations see and talk to each other through video and audio links is:",
+  "options": {
+   "A": "Telecommuting",
+   "B": "E-mail",
+   "C": "Video conferencing",
+   "D": "Blogging"
+  },
+  "answer": "C",
+  "explanation": "Video conferencing (teleconferencing) uses video and audio links so people in different places can meet without being physically present."
+ },
+ {
+  "id": "EHR311-149",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "An online journal where people air their opinions and comment on issues is a:",
+  "options": {
+   "A": "Firewall",
+   "B": "Payroll",
+   "C": "URL",
+   "D": "Blog"
+  },
+  "answer": "D",
+  "explanation": "A blog is an online journal where people write or comment on issues; organisations can use blogs for employee feedback."
+ },
+ {
+  "id": "EHR311-150",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "Which is a barrier to effective communication in an organisation?",
+  "options": {
+   "A": "Effective active listening",
+   "B": "Simplified language",
+   "C": "Information overload",
+   "D": "Feedback"
+  },
+  "answer": "C",
+  "explanation": "Information overload is a barrier. Feedback, effective listening and simple language are strategies for improving communication."
+ },
+ {
+  "id": "EHR311-151",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "A sender manipulating information so that it looks more favourable to the receiver is:",
+  "options": {
+   "A": "Feedback",
+   "B": "Decoding",
+   "C": "Filtering",
+   "D": "Reinforcement"
+  },
+  "answer": "C",
+  "explanation": "Filtering is the sender manipulating information, a barrier to effective communication."
+ },
+ {
+  "id": "EHR311-152",
+  "topic": "Organisational Communication: Intranet and Internet",
+  "question": "A neutral person appointed to handle employees' complaints, as a strategy to improve communication, is an:",
+  "options": {
+   "A": "Ombudsman",
+   "B": "Head-hunter",
+   "C": "Encoder",
+   "D": "Auditor"
+  },
+  "answer": "A",
+  "explanation": "An ombudsman is a neutral person who handles complaints, one of the strategies for improving communication."
+ },
+ {
+  "id": "EHR311-153",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Health at work is best described as:",
+  "options": {
+   "A": "Only the absence of accidents",
+   "B": "Protecting company buildings from burglary",
+   "C": "Physical, mental and emotional well-being",
+   "D": "The cost of medical bills"
+  },
+  "answer": "C",
+  "explanation": "Health is the general state of physical, mental and emotional well-being. Safety protects physical well-being and security protects people and facilities."
+ },
+ {
+  "id": "EHR311-154",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "The difference between a hazard and a risk is that:",
+  "options": {
+   "A": "A hazard can cause harm; risk is the chance that it will",
+   "B": "They mean the same thing",
+   "C": "Risk applies only to money",
+   "D": "A hazard is the chance of harm, while risk is the thing that causes harm"
+  },
+  "answer": "A",
+  "explanation": "A hazard is anything that can cause harm; risk is the chance, large or small, that the hazard will cause harm."
+ },
+ {
+  "id": "EHR311-155",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Workplace stress is an example of which type of hazard?",
+  "options": {
+   "A": "Biological",
+   "B": "Psychological",
+   "C": "Environmental",
+   "D": "Chemical"
+  },
+  "answer": "B",
+  "explanation": "Stress is a psychological hazard. The four types are chemical, environmental, psychological and biological."
+ },
+ {
+  "id": "EHR311-156",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Which is a security concern at the workplace?",
+  "options": {
+   "A": "Negligent hiring",
+   "B": "Employee counselling services",
+   "C": "Wellness programmes for staff",
+   "D": "Health talks and seminars"
+  },
+  "answer": "A",
+  "explanation": "Security concerns include workplace violence, internet security, fraud, poor selection (negligent hiring), theft, burglary and terrorism."
+ },
+ {
+  "id": "EHR311-157",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Health management at work should focus on:",
+  "options": {
+   "A": "Drug-abuse control, counselling and wellness",
+   "B": "Only installing more printers in offices",
+   "C": "Only increasing production targets every month",
+   "D": "Only firing employees who fall sick"
+  },
+  "answer": "A",
+  "explanation": "Health management focuses on control of illicit drug use, employee counselling and wellness programmes."
+ },
+ {
+  "id": "EHR311-158",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Why should terminated employees be removed from the HRIS immediately?",
+  "options": {
+   "A": "To make the system run faster",
+   "B": "Bitter ex-employees could do great damage in a few clicks",
+   "C": "To increase their final pay",
+   "D": "Because the law bans keeping any records of leavers"
+  },
+  "answer": "B",
+  "explanation": "Terminated staff should lose access immediately because a bitter ex-employee could do great damage in a few clicks."
+ },
+ {
+  "id": "EHR311-159",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Creating a few fake employees in the HRIS before it goes live is done to:",
+  "options": {
+   "A": "Hide ghost workers from the auditors",
+   "B": "Test what can be accessed and find weak points",
+   "C": "Avoid paying tax on employees' salaries",
+   "D": "Increase the payroll of the organisation"
+  },
+  "answer": "B",
+  "explanation": "Testing with fake employees before going live shows what can be accessed and exposes weak points in security."
+ },
+ {
+  "id": "EHR311-160",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Most successful cyber hacks of HR systems exploit:",
+  "options": {
+   "A": "Regular updates of the HR software",
+   "B": "Strong and frequently changed passwords",
+   "C": "Human error, such as staff falling for phishing",
+   "D": "Too many backups of the HR data"
+  },
+  "answer": "C",
+  "explanation": "Most hacks succeed through people, for example phishing that tricks staff into giving up usernames and passwords."
+ },
+ {
+  "id": "EHR311-161",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Which is a role of HRIS in health, safety and security?",
+  "options": {
+   "A": "Hiding accident records from management and the regulator",
+   "B": "Removing the need for pre-employment medical examinations",
+   "C": "Stopping CCTV monitoring of movements around the premises",
+   "D": "Documenting and retrieving occupational accident records"
+  },
+  "answer": "D",
+  "explanation": "HRIS keeps medical examination and training records, documents accidents, supports CCTV and computer security, and records medical claims, absenteeism and turnover."
+ },
+ {
+  "id": "EHR311-162",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "The Nigeria Data Protection Act 2023 established which regulator?",
+  "options": {
+   "A": "The National Pension Commission",
+   "B": "The Industrial Training Fund",
+   "C": "The Nigeria Data Protection Commission (NDPC)",
+   "D": "The Office of the Accountant-General of the Federation"
+  },
+  "answer": "C",
+  "explanation": "The NDPA 2023 established the Nigeria Data Protection Commission (NDPC) as the data protection regulator."
+ },
+ {
+  "id": "EHR311-163",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Under the NDPA 2023, collecting only the employee data that is necessary for the purpose follows the principle of:",
+  "options": {
+   "A": "Portability",
+   "B": "Storage limitation",
+   "C": "Accuracy",
+   "D": "Data minimisation"
+  },
+  "answer": "D",
+  "explanation": "Data minimisation requires data to be adequate, relevant and limited to what is necessary. Storage limitation is about how long data is kept."
+ },
+ {
+  "id": "EHR311-164",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Under the NDPA 2023, which of these is sensitive personal data?",
+  "options": {
+   "A": "An employee's trade union membership",
+   "B": "An employee's job title",
+   "C": "An employee's office extension number",
+   "D": "An employee's staff number"
+  },
+  "answer": "A",
+  "explanation": "Sensitive personal data includes health, genetic and biometric data, race or ethnic origin, religious beliefs, political opinions, sex life and trade union membership."
+ },
+ {
+  "id": "EHR311-165",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Under section 40 of the NDPA 2023, a data breach likely to risk individuals' rights must be reported to the NDPC within:",
+  "options": {
+   "A": "7 days",
+   "B": "72 hours",
+   "C": "24 hours",
+   "D": "30 days"
+  },
+  "answer": "B",
+  "explanation": "The data controller must notify the NDPC within 72 hours of becoming aware of such a breach, and inform data subjects immediately where the risk is high."
+ },
+ {
+  "id": "EHR311-166",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "For a data controller of major importance, the maximum NDPA penalty is the higher of:",
+  "options": {
+   "A": "₦50 million or 10% of the preceding financial year's revenue",
+   "B": "₦1 million or 5% of the company's total assets",
+   "C": "₦10 million or 2% of the previous year's gross revenue",
+   "D": "₦2 million or 1% of the preceding year's profit"
+  },
+  "answer": "C",
+  "explanation": "Under section 48, a controller of major importance faces the higher of ₦10 million or 2% of annual gross revenue of the preceding year; for others it is the higher of ₦2 million or 2%."
+ },
+ {
+  "id": "EHR311-167",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Under the NDPA 2023, processing employees' data because it is needed to perform their employment contract relies on which lawful basis?",
+  "options": {
+   "A": "Consent of a third party",
+   "B": "Vital interests",
+   "C": "Public interest",
+   "D": "Contract"
+  },
+  "answer": "D",
+  "explanation": "Section 25 lists lawful bases including consent, contract, legal obligation, vital interests, public interest and legitimate interests; processing needed for the employment contract relies on contract."
+ },
+ {
+  "id": "EHR311-168",
+  "topic": "The Role of HRIS in Health, Safety and Security at Work",
+  "question": "Security management at work should include:",
+  "options": {
+   "A": "Switching off CCTV cameras at night",
+   "B": "Security audits and controlled access",
+   "C": "Hiring staff without any background checks",
+   "D": "Removing all passwords from computers"
+  },
+  "answer": "B",
+  "explanation": "Security management includes a security audit, controlled access, computer security, screening, trained security staff, video surveillance and training."
+ },
+ {
+  "id": "EHR311-169",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "The relationship between performance management (PM) and performance appraisal (PA) is that:",
+  "options": {
+   "A": "PA replaces PM",
+   "B": "PA is a component of PM",
+   "C": "They are unrelated",
+   "D": "PM is a component of PA"
+  },
+  "answer": "B",
+  "explanation": "PM is the ongoing process of setting goals, monitoring, developing, appraising and rewarding; PA, the periodic evaluation, is one component of it."
+ },
+ {
+  "id": "EHR311-170",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Performance appraisal is:",
+  "options": {
+   "A": "The design of office layouts and work stations",
+   "B": "The process of recruiting and selecting new employees",
+   "C": "A systematic evaluation of performance and potential",
+   "D": "The calculation of each employee's tax and pension"
+  },
+  "answer": "C",
+  "explanation": "PA is the systematic evaluation of an employee's performance and potential for future growth and development."
+ },
+ {
+  "id": "EHR311-171",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "What is the correct order of the stages of performance management?",
+  "options": {
+   "A": "Assessing, rewarding, planning, developing, monitoring",
+   "B": "Rewarding, planning, assessing, monitoring, developing",
+   "C": "Planning, monitoring, developing, assessing, rewarding",
+   "D": "Developing, rewarding, monitoring, planning, assessing"
+  },
+  "answer": "C",
+  "explanation": "The stages run: planning (set goals), monitoring, developing (train to close gaps), assessing (appraise) and rewarding."
+ },
+ {
+  "id": "EHR311-172",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Setting standards and goals so that employees channel their efforts towards objectives is the:",
+  "options": {
+   "A": "Rewarding stage",
+   "B": "Developing stage",
+   "C": "Assessing stage",
+   "D": "Planning stage"
+  },
+  "answer": "D",
+  "explanation": "Planning sets the standards and goals that guide employees' efforts."
+ },
+ {
+  "id": "EHR311-173",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Training employees after monitoring reveals gaps is the:",
+  "options": {
+   "A": "Rewarding stage",
+   "B": "Planning stage",
+   "C": "Monitoring stage",
+   "D": "Developing stage"
+  },
+  "answer": "D",
+  "explanation": "The developing stage trains employees to close gaps or lapses found during monitoring."
+ },
+ {
+  "id": "EHR311-174",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Identifying who should become the next managing director is linked to which objective of PA?",
+  "options": {
+   "A": "Career planning and succession",
+   "B": "Tracking absence and lateness",
+   "C": "Data minimisation under the NDPA",
+   "D": "Calculating overtime pay"
+  },
+  "answer": "A",
+  "explanation": "Career planning and succession, such as deciding the next MD, is an objective of appraisal."
+ },
+ {
+  "id": "EHR311-175",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "A supervisor rating a subordinate poorly because of personal dislike illustrates which challenge of appraisal?",
+  "options": {
+   "A": "Lack of computers to record the ratings",
+   "B": "Difficulty designing the appraisal instrument",
+   "C": "Unrealistic targets set by the industry",
+   "D": "Lack of trust and bias between superior and subordinate"
+  },
+  "answer": "D",
+  "explanation": "Bias from personal dislike or relationships reflects the problem of confidence and trust between superior and subordinate."
+ },
+ {
+  "id": "EHR311-176",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Asking a bank officer to bring in an impossible deposit target illustrates:",
+  "options": {
+   "A": "The grapevine spreading rumours about targets",
+   "B": "External equity in setting pay with salary surveys",
+   "C": "Data minimisation in collecting customer data",
+   "D": "Unrealistic targets that do not fit the industry"
+  },
+  "answer": "D",
+  "explanation": "Unrealistic targets, such as an impossible deposit target, show the difficulty of aligning PM and PA with industry requirements."
+ },
+ {
+  "id": "EHR311-177",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Choosing between 360-degree appraisal and appraisal only by the CEO relates to the challenge of:",
+  "options": {
+   "A": "Data breach notification to the NDPC",
+   "B": "Payroll deductions for pension",
+   "C": "Designing the appraisal instrument and method",
+   "D": "Absenteeism and lateness at work"
+  },
+  "answer": "C",
+  "explanation": "Designing an instrument that measures all competencies, and choosing the method (360-degree or CEO only), is a challenge of appraisal."
+ },
+ {
+  "id": "EHR311-178",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Which of these is a method of performance management and appraisal?",
+  "options": {
+   "A": "Collective bargaining",
+   "B": "Project assignment",
+   "C": "Outsourcing",
+   "D": "Job posting"
+  },
+  "answer": "B",
+  "explanation": "Methods include observation, project assignment, written or oral examination, and case study or presentation."
+ },
+ {
+  "id": "EHR311-179",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "How does an HRIS help with promotion decisions?",
+  "options": {
+   "A": "It stops all promotions until the managing director approves them",
+   "B": "It shows who is due for promotion under the set rules",
+   "C": "It promotes every employee automatically at the end of each year",
+   "D": "It promotes only the oldest members of staff in each department"
+  },
+  "answer": "B",
+  "explanation": "Once rules are set (for example promotion every five years after an exam), the HRIS shows who is due, so managers do not count years manually."
+ },
+ {
+  "id": "EHR311-180",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Before computerisation, a weakness of manual appraisal files was that:",
+  "options": {
+   "A": "Files could never be lost or damaged",
+   "B": "Access to the files always needed a password",
+   "C": "Even cleaners could see employee files",
+   "D": "Files were encrypted with passwords"
+  },
+  "answer": "C",
+  "explanation": "Before computerisation, even cleaners could see employee files; the HRIS keeps them confidential through access control."
+ },
+ {
+  "id": "EHR311-181",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Which is a benefit of PM and PA?",
+  "options": {
+   "A": "Reducing the feedback given to employees",
+   "B": "Increasing the number of ghost workers",
+   "C": "Determining whether an employee is on the right job",
+   "D": "Avoiding any training of employees"
+  },
+  "answer": "C",
+  "explanation": "PM and PA measure performance against standards, show whether the employee fits the job, indicate training needs and support career advancement."
+ },
+ {
+  "id": "EHR311-182",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Giving employees information on how well they are performing is the objective of:",
+  "options": {
+   "A": "Job posting",
+   "B": "External equity",
+   "C": "Providing feedback",
+   "D": "Data minimisation reviews"
+  },
+  "answer": "C",
+  "explanation": "Providing feedback on performance is one of the objectives of appraisal."
+ },
+ {
+  "id": "EHR311-183",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Performance appraisal may be carried out:",
+  "options": {
+   "A": "Only during recruitment, before employment",
+   "B": "Annually, bi-annually or quarterly",
+   "C": "Only on the day the employee retires",
+   "D": "Only once in an employee's whole career"
+  },
+  "answer": "B",
+  "explanation": "Appraisal frequency differs by organisation: annually, bi-annually or quarterly."
+ },
+ {
+  "id": "EHR311-184",
+  "topic": "The Role of HRIS in Performance Management and Appraisal",
+  "question": "Recording who can fill key positions in future is the HRIS role of:",
+  "options": {
+   "A": "Succession planning",
+   "B": "Absence tracking",
+   "C": "Phishing prevention",
+   "D": "Payroll processing"
+  },
+  "answer": "A",
+  "explanation": "Succession planning uses HRIS records to show who should occupy key positions in future."
+ },
+ {
+  "id": "EHR311-185",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which HRIS package was designed for small and medium-sized enterprises and handles payroll and workforce analysis?",
+  "options": {
+   "A": "PeopleSoft",
+   "B": "Cort-HRMS",
+   "C": "Sage Abra Suite",
+   "D": "HR-Soft"
+  },
+  "answer": "C",
+  "explanation": "Sage Abra Suite was designed for SMEs, handling payroll, critical workforce analysis, return on employee investment and work-life balance."
+ },
+ {
+  "id": "EHR311-186",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package is described mainly as a tracking package for applicants, attendance, job costs, wages and transfers?",
+  "options": {
+   "A": "SAP HR",
+   "B": "Atlas Business Solutions",
+   "C": "Cort-HRMS",
+   "D": "Vintage software"
+  },
+  "answer": "C",
+  "explanation": "Cort-HRMS tracks applicants, attendance, job costs, wages and transfers."
+ },
+ {
+  "id": "EHR311-187",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package identifies and tracks senior managers, successors, skills and hidden talents?",
+  "options": {
+   "A": "HR-Micro System",
+   "B": "Cort-HRMS",
+   "C": "HR-Soft",
+   "D": "Sage Abra Suite"
+  },
+  "answer": "C",
+  "explanation": "HR-Soft identifies and tracks senior managers: CVs, promotions, successors, skills, career development and hidden talents."
+ },
+ {
+  "id": "EHR311-188",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package collects and reports data on spending, compensation, training costs and succession planning costs?",
+  "options": {
+   "A": "Atlas Business Solutions",
+   "B": "HR-Soft",
+   "C": "HR-Micro System",
+   "D": "Vintage software"
+  },
+  "answer": "C",
+  "explanation": "HR-Micro System reports spending data such as compensation, training costs and succession planning costs, and supports performance management."
+ },
+ {
+  "id": "EHR311-189",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package works as an HR reminder or diary of duties?",
+  "options": {
+   "A": "Oracle HRMS",
+   "B": "Vintage software",
+   "C": "SAP HR",
+   "D": "Cort-HRMS"
+  },
+  "answer": "B",
+  "explanation": "Vintage software acts as an HR reminder or diary for compensation, discipline, events, leave, training, promotion and leavers."
+ },
+ {
+  "id": "EHR311-190",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package keeps general employee information, emergency details and photographs, and helps schedule work hours?",
+  "options": {
+   "A": "Atlas Business Solutions (ABS)",
+   "B": "HR-Micro System",
+   "C": "PeopleSoft",
+   "D": "HR-Soft"
+  },
+  "answer": "A",
+  "explanation": "Atlas Business Solutions keeps general information (wages, health and safety, emergency details, documents and photographs) and schedules work hours."
+ },
+ {
+  "id": "EHR311-191",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which package is described as supporting all HR processes, recording employee data from hiring to separation?",
+  "options": {
+   "A": "Atlas Business Solutions",
+   "B": "Vintage software",
+   "C": "Cort-HRMS",
+   "D": "SAP HR"
+  },
+  "answer": "D",
+  "explanation": "SAP HR supports all HR processes, recording employee data from hiring to separation."
+ },
+ {
+  "id": "EHR311-192",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "As an HRIS package, PeopleSoft supports:",
+  "options": {
+   "A": "Only CCTV monitoring of company premises",
+   "B": "E-recruitment and selection, including processing CVs",
+   "C": "Only tax filing with the revenue service",
+   "D": "Only video conferencing between branches"
+  },
+  "answer": "B",
+  "explanation": "PeopleSoft supports e-recruitment and selection (processing CVs), services, procurement, employee planning and warehouse documentation."
+ },
+ {
+  "id": "EHR311-193",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which company acquired PeopleSoft in 2005?",
+  "options": {
+   "A": "Sage",
+   "B": "Workday",
+   "C": "SAP",
+   "D": "Oracle"
+  },
+  "answer": "D",
+  "explanation": "Oracle acquired PeopleSoft in 2005 and still supports PeopleSoft HCM alongside Oracle Fusion Cloud HCM."
+ },
+ {
+  "id": "EHR311-194",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "SuccessFactors, a cloud HR suite for core HR, recruiting, learning and performance, is now owned by:",
+  "options": {
+   "A": "Sage",
+   "B": "Oracle",
+   "C": "Zoho",
+   "D": "SAP"
+  },
+  "answer": "D",
+  "explanation": "SAP acquired SuccessFactors in 2012; SAP SuccessFactors is its cloud HR suite."
+ },
+ {
+  "id": "EHR311-195",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "What is the current status of Sage Abra Suite?",
+  "options": {
+   "A": "It was bought by Oracle in 2005 together with PeopleSoft",
+   "B": "Sage has retired it in favour of products such as Sage HRMS",
+   "C": "It is the newest cloud HR product launched for large companies",
+   "D": "It is the Federal Government of Nigeria's central payroll system"
+  },
+  "answer": "B",
+  "explanation": "Sage retired Sage Abra Suite and moved users to products such as Sage HRMS. IPPIS is the government payroll, and Oracle bought PeopleSoft, not Abra."
+ },
+ {
+  "id": "EHR311-196",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which of these is a Lagos-based cloud HR and payroll platform used by many Nigerian companies?",
+  "options": {
+   "A": "BambooHR",
+   "B": "SuccessFactors",
+   "C": "Workday",
+   "D": "SeamlessHR"
+  },
+  "answer": "D",
+  "explanation": "SeamlessHR is a Nigerian (Lagos-based) cloud HR and payroll platform. BambooHR, Workday and SuccessFactors are foreign packages."
+ },
+ {
+  "id": "EHR311-197",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Oracle HRMS (Oracle Self-Service HR) covers:",
+  "options": {
+   "A": "Only customer complaints received by the call centre",
+   "B": "Only pricing of the company's products and services",
+   "C": "Recruitment, payroll, learning, and time and labour",
+   "D": "Only CCTV cameras, burglar alarms and gate passes"
+  },
+  "answer": "C",
+  "explanation": "Oracle HRMS covers recruitment information, payroll, intelligence gathering, learning management, and time and labour."
+ },
+ {
+  "id": "EHR311-198",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "Which is a reason organisations implement HRIS software?",
+  "options": {
+   "A": "It makes employee data harder to sort and analyse",
+   "B": "It reduces paperwork and keeps data safe and retrievable",
+   "C": "It increases administrative costs year after year",
+   "D": "It reduces the credibility of the HR manager"
+  },
+  "answer": "B",
+  "explanation": "HRIS software keeps information safe and retrievable, manages confidential data, reduces paperwork, organises data, is cost-effective and maintains the HR manager's credibility."
+ },
+ {
+  "id": "EHR311-199",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "The general trend in HRIS software today is a move towards:",
+  "options": {
+   "A": "Paper files kept in locked cabinets in the HR office",
+   "B": "Cloud (software as a service) with employee self-service",
+   "C": "Single stationary mainframes used in one office location only",
+   "D": "Typewriters and carbon copies for all HR documents"
+  },
+  "answer": "B",
+  "explanation": "Most packages have moved from on-premise installation to cloud (software as a service), with employee and manager self-service on mobile devices."
+ },
+ {
+  "id": "EHR311-200",
+  "topic": "Software Application Packages Used for HRIS",
+  "question": "'Streamlining bottom-line processes' as a reason for implementing HRIS software means:",
+  "options": {
+   "A": "Cutting all employees' salaries to raise the company's profit",
+   "B": "Ignoring routine HR work so that managers can focus on sales",
+   "C": "Closing the HR department and outsourcing every HR task",
+   "D": "Speeding up routine work like payroll and leave so HR can focus on strategy"
+  },
+  "answer": "D",
+  "explanation": "Streamlining bottom-line processes means making routine work like payroll, leave and attendance efficient, freeing HR for strategic work."
+ }
+]

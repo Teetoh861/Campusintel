@@ -238,8 +238,8 @@ test('the build-time study module lists what every course publishes after every 
   const afterBatch8 = batch8.publishedWithReplacement(baseline, batch8.replacementPlan(layers, baseline))
   const afterBatch9 = batch9.publishedWithCorrection(afterBatch8, batch9.correctionPlan(layers, afterBatch8))
   // After every layer: the 8 Dec handoff, part A of the rest of the 13 Dec update (update-13dec-a.cjs), then
-  // the calculations update of 20 Dec 2026 (calc-20dec.cjs).
-  assert.equal(module, publishedStudyModule(require('./calc-20dec.cjs').publishedAfterAll(layers)))
+  // the calculations update of 20 Dec 2026 (calc-20dec.cjs) and the owner's package of 24 Dec 2026 (package-24dec.cjs).
+  assert.equal(module, publishedStudyModule(require('./package-24dec.cjs').publishedAfterAll(layers)))
   const guideCopies = guideCopyPlans(layers.allGuides, [...copies, ...later.filter(plan => plan.copyOf && !plan.revises)], manifest)
     .filter(plan => !plan.newCourse)
   assert.deepEqual(publishedWithCopies(after, copies, guideCopies).courses.map(course => course.slug),
@@ -267,6 +267,6 @@ test('the build-time study module lists what every course publishes after every 
   assert.match(module, /"philosophy-logic-science": \{ notes: 7, cbt: 55, theory: 0 \},/)
   // The theory of the 30 courses her checklist marks, BUA303, BUA310 and BUA319 (owner, 1 Dec 2026), and the three copies;
   // her pack of 1 Dec's 18 more courses and ACS-CM207's copy.
-  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 68)
-  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 66)
+  assert.equal((module.match(/theory: [1-9]/g) ?? []).length, 74)
+  assert.equal((module.match(/^ {2}"/gm) ?? []).length, after.registry.length + 66 + require('../../scripts/managed-content/package-24dec-config.cjs').COURSES.filter(course => course.catalogue).length)
 })

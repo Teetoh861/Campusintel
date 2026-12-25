@@ -1,0 +1,2836 @@
+[
+ {
+  "id": "EHR301-001",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Who coined the term \"collective bargaining\"?",
+  "options": {
+   "A": "Sidney and Beatrice Webb",
+   "B": "Hugh Clegg",
+   "C": "Allan Flanders and Hugh Clegg",
+   "D": "John T. Dunlop"
+  },
+  "answer": "A",
+  "explanation": "Sidney and Beatrice Webb, a British couple, coined the term in their work on the co-operative movement and popularised it in Industrial Democracy (1897). Dunlop, Flanders and Clegg later developed theories of collective bargaining."
+ },
+ {
+  "id": "EHR301-002",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "In which book did the Webbs make the term collective bargaining well known?",
+  "options": {
+   "A": "Getting to Yes (1981)",
+   "B": "Industrial Democracy (1897)",
+   "C": "A Behavioral Theory of Labor Negotiations (1965)",
+   "D": "Industrial Relations Systems (1958)"
+  },
+  "answer": "B",
+  "explanation": "The Webbs' book Industrial Democracy (1897) made the term well known. Getting to Yes is by Fisher and Ury, Industrial Relations Systems by Dunlop, and A Behavioral Theory of Labor Negotiations by Walton and McKersie."
+ },
+ {
+  "id": "EHR301-003",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which ILO Convention defines collective bargaining as all negotiations between employers or their organisations and workers' organisations for determining working conditions and regulating relations?",
+  "options": {
+   "A": "ILO Convention No. 87",
+   "B": "ILO Convention No. 98 (1949)",
+   "C": "ILO Convention No. 154",
+   "D": "ILO Convention No. 1"
+  },
+  "answer": "C",
+  "explanation": "ILO Convention No. 154 (1981) gives the definition of collective bargaining. Convention 87 deals with freedom of association and Convention 98 with the right to organise and collective bargaining generally."
+ },
+ {
+  "id": "EHR301-004",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Under the ILO Convention No. 154 definition, which of these is NOT a purpose of collective bargaining?",
+  "options": {
+   "A": "Regulating relations between employers' organisations and workers' organisations",
+   "B": "Determining working conditions and terms of employment",
+   "C": "Regulating relations between employers and workers",
+   "D": "Fixing the selling price of the employer's products"
+  },
+  "answer": "D",
+  "explanation": "The ILO definition lists three purposes: determining working conditions and terms of employment, regulating relations between employers and workers, and regulating relations between employers' organisations and workers' organisations. Fixing product prices is not one of them."
+ },
+ {
+  "id": "EHR301-005",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which writer defined collective bargaining as \"a process in which the representatives of a labour organisation and the representatives of business organisation meet and attempt to negotiate a contract or agreement\"?",
+  "options": {
+   "A": "Flippo",
+   "B": "Dunlop",
+   "C": "Clegg",
+   "D": "Chamberlain"
+  },
+  "answer": "A",
+  "explanation": "This definition is Flippo's. Clegg saw collective bargaining as industrial democracy, Dunlop as rule-making within a system, and Chamberlain is known for his measure of bargaining power."
+ },
+ {
+  "id": "EHR301-006",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "What is the outcome (product) of collective bargaining?",
+  "options": {
+   "A": "An arbitration award",
+   "B": "An individual contract of employment",
+   "C": "A collective agreement",
+   "D": "A court judgment"
+  },
+  "answer": "C",
+  "explanation": "Collective bargaining produces a collective agreement. An individual contract comes from individual bargaining, while arbitration awards and judgments come from third parties when bargaining fails."
+ },
+ {
+  "id": "EHR301-007",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "How often are collective agreements in Nigeria commonly reviewed?",
+  "options": {
+   "A": "Every month",
+   "B": "Only when the government changes",
+   "C": "About every two years",
+   "D": "Every ten years"
+  },
+  "answer": "C",
+  "explanation": "Collective agreements in Nigeria are commonly reviewed about every two years, after which the parties renegotiate."
+ },
+ {
+  "id": "EHR301-008",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which statement correctly compares collective bargaining with individual bargaining?",
+  "options": {
+   "A": "A collective agreement covers present employees and those employed later during the life of the agreement",
+   "B": "A collective agreement covers only the employees who signed it",
+   "C": "Collective bargaining is carried out between one employer and one employee",
+   "D": "Individual bargaining gives workers more bargaining power than collective bargaining"
+  },
+  "answer": "A",
+  "explanation": "A collective agreement covers both current employees and those employed later during its life. Individual bargaining is between one employer and one employee and usually leaves the worker with weak bargaining power."
+ },
+ {
+  "id": "EHR301-009",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which of these is an example of an employers' association that takes part in collective bargaining in Nigeria?",
+  "options": {
+   "A": "Nigeria Labour Congress (NLC) and its affiliates",
+   "B": "Trade Union Congress (TUC)",
+   "C": "Nigeria Employers' Consultative Association (NECA)",
+   "D": "National Industrial Court (NIC)"
+  },
+  "answer": "C",
+  "explanation": "NECA represents employers in collective bargaining and labour relations. The NLC and TUC are workers' labour centres, and the NIC is a court."
+ },
+ {
+  "id": "EHR301-010",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which section of the 1999 Constitution guarantees freedom of association, the foundation of collective bargaining?",
+  "options": {
+   "A": "Section 40",
+   "B": "Section 14",
+   "C": "Section 33",
+   "D": "Section 254C"
+  },
+  "answer": "A",
+  "explanation": "Section 40 of the 1999 Constitution guarantees the right to assemble freely and to form or belong to a trade union. Section 254C deals with the jurisdiction of the National Industrial Court."
+ },
+ {
+  "id": "EHR301-011",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which ILO Convention, ratified by Nigeria, deals with the right to organise and collective bargaining?",
+  "options": {
+   "A": "Convention No. 87 (1948)",
+   "B": "Convention No. 154 (1981)",
+   "C": "Convention No. 98 (1949)",
+   "D": "Convention No. 100 (1951)"
+  },
+  "answer": "C",
+  "explanation": "Convention No. 98 (1949) covers the right to organise and collective bargaining and commits states to encourage voluntary negotiation. Convention No. 87 covers freedom of association and protection of the right to organise."
+ },
+ {
+  "id": "EHR301-012",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which Nigerian law requires collective agreements to be deposited with the Minister of Labour, who may make an agreement binding by order?",
+  "options": {
+   "A": "Trade Disputes Act",
+   "B": "Trade Unions Act",
+   "C": "Labour Act",
+   "D": "National Minimum Wage Act"
+  },
+  "answer": "A",
+  "explanation": "The Trade Disputes Act requires the deposit of collective agreements with the Minister and allows the Minister to make an agreement binding by order. The Labour Act governs contracts and wages; the Trade Unions Act governs registration of unions."
+ },
+ {
+  "id": "EHR301-013",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "What change did the Trade Union (Amendment) Act 2005 make to union membership in Nigeria?",
+  "options": {
+   "A": "It abolished all trade unions",
+   "B": "It made union membership voluntary",
+   "C": "It made union membership compulsory for all workers",
+   "D": "It transferred unions to the National Industrial Court"
+  },
+  "answer": "B",
+  "explanation": "The 2005 amendment made union membership voluntary and regulated strikes."
+ },
+ {
+  "id": "EHR301-014",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "Which amendment made the National Industrial Court a superior court of record with jurisdiction over collective agreements?",
+  "options": {
+   "A": "The Trade Union (Amendment) Act 2005",
+   "B": "The Labour Act 2004",
+   "C": "The National Minimum Wage (Amendment) Act 2024",
+   "D": "The Constitution (Third Alteration) Act 2010"
+  },
+  "answer": "D",
+  "explanation": "The Constitution (Third Alteration) Act 2010 (section 254C) made the National Industrial Court a superior court of record with jurisdiction over labour matters, including collective agreements."
+ },
+ {
+  "id": "EHR301-015",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "When does a collective agreement become enforceable by an individual worker under Nigerian law?",
+  "options": {
+   "A": "Never, under any circumstances",
+   "B": "As soon as the union signs it, without anything more being needed from anyone",
+   "C": "When its terms are incorporated into the worker's contract of employment",
+   "D": "Only after it is published in a newspaper"
+  },
+  "answer": "C",
+  "explanation": "A collective agreement is mainly binding between the parties as a gentleman's agreement; an individual worker can enforce its terms when they are incorporated into the contract of employment, or when the Minister makes it binding by order."
+ },
+ {
+  "id": "EHR301-016",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "What is the national minimum wage under the 2024 amendment to the National Minimum Wage Act?",
+  "options": {
+   "A": "₦70,000",
+   "B": "₦18,000",
+   "C": "₦7,500",
+   "D": "₦30,000"
+  },
+  "answer": "A",
+  "explanation": "The 2024 amendment raised the national minimum wage to ₦70,000 from the ₦30,000 set by the 2019 Act."
+ },
+ {
+  "id": "EHR301-017",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What are the four phases of collective bargaining identified by Flanders?",
+  "options": {
+   "A": "Mobilisation, strike, arbitration and judgment",
+   "B": "Pre-negotiation, negotiation, agreement and implementation",
+   "C": "Recognition, registration, deposit and review",
+   "D": "Preparation, adjudication, appeal and enforcement of awards"
+  },
+  "answer": "B",
+  "explanation": "Flanders identified four stages: pre-negotiation, negotiation, agreement and implementation."
+ },
+ {
+  "id": "EHR301-018",
+  "topic": "Phases of Collective Bargaining",
+  "question": "According to Clegg, what is the first stage of collective bargaining?",
+  "options": {
+   "A": "Mobilisation of workers by the union",
+   "B": "Implementation of the agreement",
+   "C": "Signing of the final collective agreement",
+   "D": "Arbitration by the IAP"
+  },
+  "answer": "A",
+  "explanation": "Clegg begins with mobilisation: the union mobilises workers to build a strong bargaining position, then negotiation, agreement and implementation follow."
+ },
+ {
+  "id": "EHR301-019",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What is a charter of demands?",
+  "options": {
+   "A": "The signed collective agreement",
+   "B": "The court's order to resume work",
+   "C": "A written list of the union's demands prepared before negotiation",
+   "D": "Management's final offer"
+  },
+  "answer": "C",
+  "explanation": "The charter of demands is the written list of demands the union prepares in the pre-negotiation phase, such as wage increases and allowances."
+ },
+ {
+  "id": "EHR301-020",
+  "topic": "Phases of Collective Bargaining",
+  "question": "In the pre-negotiation phase, what does management prepare in response to the union's demands?",
+  "options": {
+   "A": "A fresh charter of demands of its own",
+   "B": "Arbitration award",
+   "C": "Strike notice",
+   "D": "Counter-offer (counter-proposals)"
+  },
+  "answer": "D",
+  "explanation": "Management studies the union's demands and prepares counter-proposals. The charter of demands is the union's document."
+ },
+ {
+  "id": "EHR301-021",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What is a negotiating team's mandate?",
+  "options": {
+   "A": "The court's ruling on the dispute",
+   "B": "The venue of the negotiation",
+   "C": "The limits within which the team is authorised to agree",
+   "D": "The minutes of the last meeting"
+  },
+  "answer": "C",
+  "explanation": "A mandate sets the limits (for example, lower and upper limits) within which the negotiating team can agree on behalf of its side."
+ },
+ {
+  "id": "EHR301-022",
+  "topic": "Phases of Collective Bargaining",
+  "question": "Which of these is part of agreeing the ground rules before negotiation?",
+  "options": {
+   "A": "Monitoring compliance with the agreement after it is signed",
+   "B": "Signing the collective agreement",
+   "C": "Fixing the venue, date, agenda and number of team members",
+   "D": "Implementing the new wage rates"
+  },
+  "answer": "C",
+  "explanation": "Ground rules cover practical arrangements such as venue, date, agenda, team size and how minutes are kept. Signing, implementing and monitoring come later."
+ },
+ {
+  "id": "EHR301-023",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What happens in the negotiation phase?",
+  "options": {
+   "A": "The union prepares its charter of demands",
+   "B": "The board approves the signed agreement",
+   "C": "The agreement is put into effect in the workplace and monitored closely",
+   "D": "The parties exchange offers and counter-offers and make concessions"
+  },
+  "answer": "D",
+  "explanation": "In the negotiation phase the parties bargain at the table: offers, counter-offers and concessions until they reach an acceptable point."
+ },
+ {
+  "id": "EHR301-024",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What is a deadlock (impasse) in collective bargaining?",
+  "options": {
+   "A": "A situation where the parties cannot reach agreement",
+   "B": "A union's list of demands",
+   "C": "A signed and ratified agreement",
+   "D": "The phase in which negotiating teams are selected by each side"
+  },
+  "answer": "A",
+  "explanation": "A deadlock or impasse occurs when the parties cannot agree. They may then use mediation, conciliation, arbitration or industrial action."
+ },
+ {
+  "id": "EHR301-025",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What does ratification of a collective agreement mean?",
+  "options": {
+   "A": "Rejection of the agreement by the court",
+   "B": "Approval of the agreed terms by the union members and the employer's board",
+   "C": "The Minister's refusal to register the agreement",
+   "D": "The union's first demand"
+  },
+  "answer": "B",
+  "explanation": "Ratification means the union team reports back to members, and management to its board, for approval before the agreement is signed."
+ },
+ {
+  "id": "EHR301-026",
+  "topic": "Phases of Collective Bargaining",
+  "question": "Rules in a collective agreement on wages, allowances and hours of work are called:",
+  "options": {
+   "A": "Ground rules",
+   "B": "Procedural rules only",
+   "C": "Substantive rules",
+   "D": "Mandates"
+  },
+  "answer": "C",
+  "explanation": "Substantive rules set out the actual terms and conditions such as wages, allowances, hours and leave. Procedural rules deal with how disputes and grievances are handled."
+ },
+ {
+  "id": "EHR301-027",
+  "topic": "Phases of Collective Bargaining",
+  "question": "Rules in a collective agreement on how grievances and disputes will be handled are called:",
+  "options": {
+   "A": "Wage awards",
+   "B": "Substantive rules",
+   "C": "Charters of demands",
+   "D": "Procedural rules"
+  },
+  "answer": "D",
+  "explanation": "Procedural rules set out methods: grievance and disputes procedures and how the agreement will be reviewed."
+ },
+ {
+  "id": "EHR301-028",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What happens in the implementation (administration) phase?",
+  "options": {
+   "A": "The parties first agree on the venue",
+   "B": "The teams exchange opening offers",
+   "C": "The agreement is put into effect and both parties monitor compliance",
+   "D": "The union prepares its charter of demands"
+  },
+  "answer": "C",
+  "explanation": "In the implementation phase the agreement is applied in the workplace, compliance is monitored and disputes over its meaning are handled through the grievance procedure."
+ },
+ {
+  "id": "EHR301-029",
+  "topic": "Phases of Collective Bargaining",
+  "question": "Bargaining within each side to settle internal differences before or during negotiation is called:",
+  "options": {
+   "A": "Distributive bargaining",
+   "B": "Intra-organisational bargaining",
+   "C": "Concessionary (give-back) bargaining",
+   "D": "Composite bargaining"
+  },
+  "answer": "B",
+  "explanation": "Intra-organisational bargaining takes place within the union or within management to reach an internal consensus."
+ },
+ {
+  "id": "EHR301-030",
+  "topic": "Phases of Collective Bargaining",
+  "question": "Which of these is a major cause of strikes in Nigeria linked to the implementation phase?",
+  "options": {
+   "A": "Agreeing the agenda for negotiation",
+   "B": "Selecting a negotiating team",
+   "C": "Preparing a detailed charter of demands for management",
+   "D": "Failure to implement agreements already reached"
+  },
+  "answer": "D",
+  "explanation": "Failure to implement signed agreements is one of the main causes of strikes, as seen in the ASUU–Federal Government dispute over the 2009 agreement."
+ },
+ {
+  "id": "EHR301-031",
+  "topic": "Phases of Collective Bargaining",
+  "question": "What starts the collective bargaining cycle again when an agreement expires?",
+  "options": {
+   "A": "Dissolution of the bargaining unit",
+   "B": "Proscription of the union",
+   "C": "Ratification of the old agreement",
+   "D": "Renegotiation"
+  },
+  "answer": "D",
+  "explanation": "When an agreement expires, the parties renegotiate and the cycle starts again with pre-negotiation."
+ },
+ {
+  "id": "EHR301-032",
+  "topic": "Elements of Collective Bargaining",
+  "question": "What are the elements of collective bargaining?",
+  "options": {
+   "A": "The penalties for breaking an agreement",
+   "B": "The stages of a strike",
+   "C": "The pre-requisite conditions for healthy and effective collective bargaining",
+   "D": "The clauses of a signed collective agreement"
+  },
+  "answer": "C",
+  "explanation": "The elements are the pre-requisite conditions that must be present for collective bargaining to be healthy and effective."
+ },
+ {
+  "id": "EHR301-033",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which international body, in 1960, listed the conditions necessary for effective collective bargaining?",
+  "options": {
+   "A": "World Trade Organisation (WTO)",
+   "B": "Nigeria Labour Congress (NLC)",
+   "C": "International Monetary Fund (IMF) board",
+   "D": "International Labour Organisation (ILO)"
+  },
+  "answer": "D",
+  "explanation": "The ILO (1960) listed the conditions imperative for effective collective bargaining."
+ },
+ {
+  "id": "EHR301-034",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which ILO (1960) element requires that workers be free to form and join trade unions without interference?",
+  "options": {
+   "A": "Joint authorship of rules",
+   "B": "Willingness to strike a bargain",
+   "C": "Avoidance of unfair labour practices",
+   "D": "Freedom of association"
+  },
+  "answer": "D",
+  "explanation": "Freedom of association means workers can form and join unions and employers can form associations without interference. Without it there is no organised party to bargain with."
+ },
+ {
+  "id": "EHR301-035",
+  "topic": "Elements of Collective Bargaining",
+  "question": "\"Rules must be made jointly by both parties, not imposed by one\" describes which element?",
+  "options": {
+   "A": "Recognition of trade unions",
+   "B": "Freedom of association",
+   "C": "Joint authorship of rules",
+   "D": "Stability of workers' organisations"
+  },
+  "answer": "C",
+  "explanation": "Joint authorship of rules means the terms are made by both parties together, so both feel ownership and obey them."
+ },
+ {
+  "id": "EHR301-036",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Why is joint authorship of rules important for collective bargaining?",
+  "options": {
+   "A": "It removes the need for negotiation",
+   "B": "It allows management to impose terms quickly",
+   "C": "People are more likely to obey and implement rules they helped to make",
+   "D": "It means the court writes the agreement"
+  },
+  "answer": "C",
+  "explanation": "When both sides contribute to the rules, both feel ownership and are more likely to implement them. Flanders saw joint authorship as what makes the process a success."
+ },
+ {
+  "id": "EHR301-037",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which element is missing where a union is split into factions with unstable leadership?",
+  "options": {
+   "A": "Avoidance of unfair labour practices",
+   "B": "Favourable economic conditions",
+   "C": "Stability of workers' organisations",
+   "D": "Recognition of trade unions"
+  },
+  "answer": "C",
+  "explanation": "Stability of workers' organisations requires a strong, united union with stable leadership; factions and intra-union conflict weaken it."
+ },
+ {
+  "id": "EHR301-038",
+  "topic": "Elements of Collective Bargaining",
+  "question": "An employer refuses to accept a registered union as the representative of its workers. Which element is lacking?",
+  "options": {
+   "A": "Recognition of trade unions",
+   "B": "Ability to negotiate skilfully",
+   "C": "Joint authorship of rules",
+   "D": "Favourable political environment"
+  },
+  "answer": "A",
+  "explanation": "Recognition means the employer accepts the union as the legitimate representative of the workers and is willing to bargain with it."
+ },
+ {
+  "id": "EHR301-039",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which element requires that the parties be roughly equal in strength?",
+  "options": {
+   "A": "Willingness of both sides to strike a bargain",
+   "B": "Power relationship (balance of power)",
+   "C": "Joint authorship of rules",
+   "D": "Freedom of association"
+  },
+  "answer": "B",
+  "explanation": "A balanced power relationship is needed; where one side is far stronger, it dictates rather than bargains."
+ },
+ {
+  "id": "EHR301-040",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Victimising union leaders or sacking workers for union activity violates which element?",
+  "options": {
+   "A": "Favourable economic conditions",
+   "B": "Avoidance of unfair labour practices",
+   "C": "Stability of the workers' organisations",
+   "D": "Willingness to strike a bargain"
+  },
+  "answer": "B",
+  "explanation": "Victimisation and dismissal for union activity are unfair labour practices, which must be avoided for effective bargaining."
+ },
+ {
+  "id": "EHR301-041",
+  "topic": "Elements of Collective Bargaining",
+  "question": "\"Both sides must be ready to make concessions and genuinely seek agreement\" describes which element?",
+  "options": {
+   "A": "Recognition of trade unions",
+   "B": "Freedom of association",
+   "C": "Willingness to give and take (negotiate in good faith)",
+   "D": "Power relationship"
+  },
+  "answer": "C",
+  "explanation": "Willingness to give and take in good faith means both sides are ready to concede and genuinely seek agreement, not merely pretend to negotiate."
+ },
+ {
+  "id": "EHR301-042",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which element is weakened when unions are proscribed and wages fixed by decree under military rule?",
+  "options": {
+   "A": "Joint authorship of rules",
+   "B": "Stability and strength of the workers' organisations",
+   "C": "Favourable political and economic environment",
+   "D": "Ability to negotiate skilfully"
+  },
+  "answer": "C",
+  "explanation": "A favourable political climate allows unions to organise and bargain; under military regimes in Nigeria unions were sometimes proscribed and wages fixed by decree."
+ },
+ {
+  "id": "EHR301-043",
+  "topic": "Elements of Collective Bargaining",
+  "question": "\"The parties must come to the table actually wanting to reach an agreement and ready to commit to it\" describes:",
+  "options": {
+   "A": "Willingness to strike a bargain",
+   "B": "Avoidance of unfair labour practices",
+   "C": "Recognition of trade unions",
+   "D": "Freedom of association"
+  },
+  "answer": "A",
+  "explanation": "Willingness to strike a bargain means both parties genuinely intend to reach and commit to an agreement; otherwise a deadlock follows."
+ },
+ {
+  "id": "EHR301-044",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Why does the ILO list 'ability to reach agreement and honour it' as an element?",
+  "options": {
+   "A": "Because it removes the need for negotiators",
+   "B": "Because agreements are never implemented",
+   "C": "Because only courts can honour agreements",
+   "D": "An agreement is only useful if the parties keep their word and implement it"
+  },
+  "answer": "D",
+  "explanation": "An agreement only helps if it is implemented, so the parties must be able and willing to honour it."
+ },
+ {
+  "id": "EHR301-045",
+  "topic": "Elements of Collective Bargaining",
+  "question": "Which element calls for trained negotiators who understand the issues and the process?",
+  "options": {
+   "A": "Recognition of trade unions",
+   "B": "Freedom of association",
+   "C": "Favourable economic and political conditions",
+   "D": "Ability of the parties to negotiate skilfully"
+  },
+  "answer": "D",
+  "explanation": "The ability to negotiate skilfully requires trained negotiators on both sides."
+ },
+ {
+  "id": "EHR301-046",
+  "topic": "Elements of Collective Bargaining",
+  "question": "When the elements of collective bargaining are absent, they become:",
+  "options": {
+   "A": "Constraints to effective collective bargaining",
+   "B": "Theories that explain how collective bargaining works",
+   "C": "Substantive rules",
+   "D": "Bargaining units"
+  },
+  "answer": "A",
+  "explanation": "The absence of the elements hinders bargaining, so they become constraints to effective collective bargaining."
+ },
+ {
+  "id": "EHR301-047",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "In a negotiation, the union's lower limit (the least it will accept) is called its:",
+  "options": {
+   "A": "Opening demand",
+   "B": "Charter of demands",
+   "C": "Resistance point",
+   "D": "Bargaining unit"
+  },
+  "answer": "C",
+  "explanation": "The resistance point is the point beyond which a party will break off negotiation. For the union it is its minimum."
+ },
+ {
+  "id": "EHR301-048",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Management's initial offer and its maximum represent, respectively:",
+  "options": {
+   "A": "Its resistance point and then its target point",
+   "B": "Its opening position and its resistance point",
+   "C": "Its bargaining unit and its bargaining scope",
+   "D": "Its charter of demands and its mandate"
+  },
+  "answer": "B",
+  "explanation": "Management starts with its initial (opening) offer and will go no higher than its maximum, which is its resistance point."
+ },
+ {
+  "id": "EHR301-049",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "What is the range of practical bargaining (settlement range)?",
+  "options": {
+   "A": "The period between two collective agreements",
+   "B": "The difference between the union's demand and management's opening offer",
+   "C": "The number of workers in the bargaining unit",
+   "D": "The overlap between the union's minimum and management's maximum"
+  },
+  "answer": "D",
+  "explanation": "The range of practical bargaining is the area where the parties' acceptable ranges overlap: between the union's lower limit and management's upper limit."
+ },
+ {
+  "id": "EHR301-050",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "A settlement range is positive when:",
+  "options": {
+   "A": "Management's maximum is higher than the union's minimum",
+   "B": "The union has no resistance point",
+   "C": "The union's demand equals management's opening offer",
+   "D": "Management's maximum is lower than the union's own minimum"
+  },
+  "answer": "A",
+  "explanation": "When management's maximum exceeds the union's minimum, the ranges overlap and agreement is possible anywhere in the overlap."
+ },
+ {
+  "id": "EHR301-051",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Management's mandate is ₦20,000 to ₦60,000; the union's mandate is ₦40,000 to ₦80,000. What is the range of practical bargaining?",
+  "options": {
+   "A": "₦40,000 to ₦60,000",
+   "B": "₦60,000 to ₦80,000",
+   "C": "₦20,000 to ₦80,000",
+   "D": "₦20,000 to ₦40,000"
+  },
+  "answer": "A",
+  "explanation": "The overlap runs from the union's minimum (₦40,000) to management's maximum (₦60,000), so the range of practical bargaining is ₦40,000 to ₦60,000."
+ },
+ {
+  "id": "EHR301-052",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "In the same case (management ₦20,000–₦60,000; union ₦40,000–₦80,000), when will the union register disagreement (impasse)?",
+  "options": {
+   "A": "If management's offer remains below ₦40,000",
+   "B": "If management offers ₦50,000",
+   "C": "If management offers anything more than ₦60,000",
+   "D": "If the union receives ₦80,000"
+  },
+  "answer": "A",
+  "explanation": "The union's resistance point is ₦40,000; it will declare an impasse if management's offer stays below that figure."
+ },
+ {
+  "id": "EHR301-053",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Management will pay up to ₦400 per hour for overtime; the union will accept no less than ₦600. What is the outcome?",
+  "options": {
+   "A": "No range of practical bargaining, so a deadlock is likely",
+   "B": "Settlement at ₦600",
+   "C": "Settlement at ₦400",
+   "D": "Settlement at ₦500"
+  },
+  "answer": "A",
+  "explanation": "Management's maximum (₦400) is below the union's minimum (₦600), so there is no overlap (a gap of ₦200). A deadlock is likely unless mandates change or a third party intervenes."
+ },
+ {
+  "id": "EHR301-054",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "In the case where management's maximum is ₦400 and the union's minimum is ₦600, what is the size of the gap between the parties?",
+  "options": {
+   "A": "₦600",
+   "B": "₦400",
+   "C": "₦1,000",
+   "D": "₦200"
+  },
+  "answer": "D",
+  "explanation": "The gap is the union's minimum minus management's maximum: ₦600 − ₦400 = ₦200."
+ },
+ {
+  "id": "EHR301-055",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "The union demands ₦800 but will accept not less than ₦500; management offers ₦300 but can pay up to ₦500. What is the settlement range?",
+  "options": {
+   "A": "There is no settlement range",
+   "B": "A single point at ₦500",
+   "C": "₦500 to ₦800",
+   "D": "₦300 to ₦800"
+  },
+  "answer": "B",
+  "explanation": "Management's maximum equals the union's minimum (₦500), so agreement is possible only at exactly ₦500."
+ },
+ {
+  "id": "EHR301-056",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "In a graph of the range of practical bargaining, what is usually placed on the vertical axis?",
+  "options": {
+   "A": "The issue being bargained, such as the wage rate in naira",
+   "B": "The years of service of workers",
+   "C": "The number of union members",
+   "D": "The names of the negotiators"
+  },
+  "answer": "A",
+  "explanation": "The vertical axis shows the issue (wage rate or allowance in ₦); the horizontal axis shows the course of the negotiation."
+ },
+ {
+  "id": "EHR301-057",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "On the graph, how does the union's line move during negotiation?",
+  "options": {
+   "A": "It starts at management's offer",
+   "B": "It stays flat at its initial demand",
+   "C": "It slopes up from its minimum towards its initial demand",
+   "D": "It slopes down from its initial demand towards its minimum"
+  },
+  "answer": "D",
+  "explanation": "The union concedes from its initial demand downwards towards its resistance point (minimum), so its line slopes down."
+ },
+ {
+  "id": "EHR301-058",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Which method of settling a deadlock involves a neutral third party who helps the parties to talk and suggests solutions while the parties decide?",
+  "options": {
+   "A": "Lock-out",
+   "B": "Adjudication",
+   "C": "Mediation",
+   "D": "Arbitration"
+  },
+  "answer": "C",
+  "explanation": "In mediation a neutral person helps the parties communicate and suggests solutions, but the parties make the decision. In arbitration the third party makes an award."
+ },
+ {
+  "id": "EHR301-059",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Which body hears a trade dispute and makes an award as an arbitrator under the Trade Disputes Act?",
+  "options": {
+   "A": "Industrial Arbitration Panel (IAP)",
+   "B": "Trade Union Congress",
+   "C": "Nigeria Employers' Consultative Association",
+   "D": "National Public Service Negotiating Council"
+  },
+  "answer": "A",
+  "explanation": "The Industrial Arbitration Panel arbitrates trade disputes referred to it and makes awards."
+ },
+ {
+  "id": "EHR301-060",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Under the Trade Disputes Act, what must the parties use first when a dispute arises?",
+  "options": {
+   "A": "A strike",
+   "B": "Any existing internal (agreed) machinery for settling disputes",
+   "C": "The Industrial Arbitration Panel",
+   "D": "The National Industrial Court"
+  },
+  "answer": "B",
+  "explanation": "The parties must first use any internal or agreed machinery, then mediation; only if that fails is the dispute reported to the Minister for conciliation and onward referral."
+ },
+ {
+  "id": "EHR301-061",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "What does a collective agreement's \"substantive\" part contain?",
+  "options": {
+   "A": "The method of reviewing the agreement",
+   "B": "The actual terms and conditions such as wages, allowances and leave",
+   "C": "The rules for recognising the union",
+   "D": "The disputes and grievance procedure"
+  },
+  "answer": "B",
+  "explanation": "Substantive rules cover actual terms and conditions; procedural rules cover recognition, grievance and disputes procedures and review."
+ },
+ {
+  "id": "EHR301-062",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "Who deposits copies of a collective agreement with the Minister of Labour under the Trade Disputes Act?",
+  "options": {
+   "A": "The Industrial Arbitration Panel",
+   "B": "The union's lawyer only",
+   "C": "The employer",
+   "D": "The National Industrial Court"
+  },
+  "answer": "C",
+  "explanation": "Under the Trade Disputes Act, the employer deposits copies of the collective agreement with the Minister."
+ },
+ {
+  "id": "EHR301-063",
+  "topic": "Structure of Collective Bargaining",
+  "question": "What is bargaining structure?",
+  "options": {
+   "A": "The list of the union's demands",
+   "B": "The building where negotiation takes place",
+   "C": "The penalty for breaking an agreement",
+   "D": "The framework or regular pattern of union–management negotiation"
+  },
+  "answer": "D",
+  "explanation": "Bargaining structure refers to the regularised patterns of union–management interaction, the framework that guides negotiation."
+ },
+ {
+  "id": "EHR301-064",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Which of these is NOT one of the features of bargaining structure?",
+  "options": {
+   "A": "Bargaining unit",
+   "B": "Bargaining level",
+   "C": "Bargaining scope (agenda)",
+   "D": "Bargaining penalty"
+  },
+  "answer": "D",
+  "explanation": "The features are bargaining level, unit, form, scope and agents. 'Bargaining penalty' is not one of them."
+ },
+ {
+  "id": "EHR301-065",
+  "topic": "Structure of Collective Bargaining",
+  "question": "The region or level at which bargaining takes place (national, state, industry or enterprise) is called the:",
+  "options": {
+   "A": "Bargaining scope",
+   "B": "Bargaining form",
+   "C": "Bargaining unit",
+   "D": "Bargaining level"
+  },
+  "answer": "D",
+  "explanation": "Bargaining level describes where bargaining takes place: national, state, industry or enterprise."
+ },
+ {
+  "id": "EHR301-066",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Negotiation of the national minimum wage is an example of bargaining at which level?",
+  "options": {
+   "A": "Plant level",
+   "B": "Enterprise level",
+   "C": "Department level",
+   "D": "National level"
+  },
+  "answer": "D",
+  "explanation": "Minimum wage negotiation involves the labour centres, government and employers nationwide, so it is national-level bargaining."
+ },
+ {
+  "id": "EHR301-067",
+  "topic": "Structure of Collective Bargaining",
+  "question": "The specific group of employees covered by a particular bargaining arrangement and collective agreement is the:",
+  "options": {
+   "A": "Bargaining level",
+   "B": "Bargaining scope",
+   "C": "Bargaining unit",
+   "D": "Bargaining agent"
+  },
+  "answer": "C",
+  "explanation": "The bargaining unit is the group of employees covered, for example junior staff in one agreement and senior staff in another."
+ },
+ {
+  "id": "EHR301-068",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Whether agreements are written and formal or unwritten and informal describes the:",
+  "options": {
+   "A": "Bargaining form",
+   "B": "Bargaining unit",
+   "C": "Bargaining level",
+   "D": "Bargaining scope"
+  },
+  "answer": "A",
+  "explanation": "Bargaining form describes whether agreements are formal and written or informal and unwritten."
+ },
+ {
+  "id": "EHR301-069",
+  "topic": "Structure of Collective Bargaining",
+  "question": "What is the usual role of informal bargaining?",
+  "options": {
+   "A": "It replaces the signed collective agreement",
+   "B": "It takes place before formal bargaining to prepare and narrow disagreements",
+   "C": "It is the final stage after implementation",
+   "D": "It is used only by courts"
+  },
+  "answer": "B",
+  "explanation": "Informal bargaining usually comes before formal bargaining, to prepare the ground and narrow the areas of disagreement."
+ },
+ {
+  "id": "EHR301-070",
+  "topic": "Structure of Collective Bargaining",
+  "question": "The range of subjects or issues covered in a bargaining unit is the:",
+  "options": {
+   "A": "Bargaining level",
+   "B": "Bargaining scope",
+   "C": "Bargaining agent",
+   "D": "Bargaining form"
+  },
+  "answer": "B",
+  "explanation": "Bargaining scope is the range of issues covered, from wages and allowances to job security, safety and pensions."
+ },
+ {
+  "id": "EHR301-071",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Who are the bargaining agents in a bargaining structure?",
+  "options": {
+   "A": "The issues on the agenda",
+   "B": "The courts that enforce agreements",
+   "C": "The employees whose pay and conditions the agreement covers",
+   "D": "The representatives who negotiate on each side"
+  },
+  "answer": "D",
+  "explanation": "Bargaining agents are the people or bodies who negotiate for each side: the union's team and the employer's team or association."
+ },
+ {
+  "id": "EHR301-072",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Bargaining between an industrial union and an employers' association across an industry in Nigeria's private sector is done through the:",
+  "options": {
+   "A": "National Public Service Negotiating Council",
+   "B": "National Joint Industrial Council (NJIC) or Joint Negotiating Council (JNC)",
+   "C": "Industrial Arbitration Panel",
+   "D": "National Industrial Court"
+  },
+  "answer": "B",
+  "explanation": "Industry-level bargaining in the private sector takes place through the NJIC or JNC. The NPSNC is for the public sector."
+ },
+ {
+  "id": "EHR301-073",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Bargaining at national or industry level is described as:",
+  "options": {
+   "A": "Informal bargaining",
+   "B": "Concessionary bargaining",
+   "C": "Centralised bargaining",
+   "D": "Decentralised bargaining"
+  },
+  "answer": "C",
+  "explanation": "Centralised bargaining takes place at national or industry level; decentralised bargaining at enterprise or plant level."
+ },
+ {
+  "id": "EHR301-074",
+  "topic": "Structure of Collective Bargaining",
+  "question": "In Nigeria's private sector, which items tend to be negotiated at plant (company) level rather than centrally?",
+  "options": {
+   "A": "The national minimum wage",
+   "B": "Wages and the main fringe benefits",
+   "C": "Hours of work for the whole industry",
+   "D": "Items peculiar to each company, such as canteen facilities and shift arrangements"
+  },
+  "answer": "D",
+  "explanation": "Major items such as wages, main fringe benefits and hours tend to be negotiated centrally, while company-specific items like canteen and shift arrangements are discussed at plant level."
+ },
+ {
+  "id": "EHR301-075",
+  "topic": "Structure of Collective Bargaining",
+  "question": "A union that fears its branches are too weak to get a good deal from their employers is likely to insist on:",
+  "options": {
+   "A": "Central (industry-level) negotiation of the matter",
+   "B": "Abolishing the collective agreement",
+   "C": "Informal bargaining only",
+   "D": "Plant-level negotiation by each branch on its own"
+  },
+  "answer": "A",
+  "explanation": "Where branches are weak, the union prefers to have the matter negotiated at the central level, where it is stronger."
+ },
+ {
+  "id": "EHR301-076",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Separate agreements for junior staff and senior staff in the same organisation show differences in:",
+  "options": {
+   "A": "Bargaining levels",
+   "B": "Bargaining agents only",
+   "C": "Bargaining units",
+   "D": "Bargaining form only"
+  },
+  "answer": "C",
+  "explanation": "Different groups of employees covered by separate agreements are different bargaining units."
+ },
+ {
+  "id": "EHR301-077",
+  "topic": "Structure of Collective Bargaining",
+  "question": "Which of these is a factor that shapes bargaining structure?",
+  "options": {
+   "A": "The weather on the day of negotiation",
+   "B": "The number of chairs and tables in the meeting room on the day",
+   "C": "The colour of the union's logo",
+   "D": "The structure of unions and employers' associations"
+  },
+  "answer": "D",
+  "explanation": "Bargaining structure is shaped by law and policy, the structure of unions and employers' associations, firm size, bargaining power and the nature of the issues."
+ },
+ {
+  "id": "EHR301-078",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Chamberlain and Kuhn grouped theories of collective bargaining into three categories. Which set is correct?",
+  "options": {
+   "A": "Mutual insurance, legal enactment and collective bargaining",
+   "B": "Marketing, governmental and managerial theories",
+   "C": "Actors, contexts and ideology",
+   "D": "Distributive, integrative and attitudinal theories"
+  },
+  "answer": "B",
+  "explanation": "Chamberlain and Kuhn's trichotomy groups the theories into marketing, governmental (industrial governance) and managerial (industrial management) theories."
+ },
+ {
+  "id": "EHR301-079",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which theory sees collective bargaining as a process by which labour is bought and sold in the market place?",
+  "options": {
+   "A": "Governmental theory",
+   "B": "Managerial theory",
+   "C": "Clegg's theory",
+   "D": "Marketing theory"
+  },
+  "answer": "D",
+  "explanation": "The marketing theory views collective bargaining as an exchange relationship in which labour is bought and sold."
+ },
+ {
+  "id": "EHR301-080",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which theory sees collective bargaining as a political relationship in which the union shares sovereignty with management in making rules, like a legislature for industry?",
+  "options": {
+   "A": "Managerial theory",
+   "B": "Marketing theory",
+   "C": "Webbs' theory",
+   "D": "Governmental (industrial governance) theory"
+  },
+  "answer": "D",
+  "explanation": "The governmental theory treats collective bargaining as a constitutional system in industry: union and management jointly make the rules, as a legislature does for a nation."
+ },
+ {
+  "id": "EHR301-081",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which theory sees collective bargaining as a means by which the union shares managerial functions with management?",
+  "options": {
+   "A": "Marketing theory",
+   "B": "Managerial (industrial management) theory",
+   "C": "Governmental theory",
+   "D": "Dunlop's theory"
+  },
+  "answer": "B",
+  "explanation": "The managerial theory holds that the union shares in managerial decisions on matters of vital interest to both sides, leading towards industrial democracy."
+ },
+ {
+  "id": "EHR301-082",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Under the managerial theory, matters that remain under management's exclusive control are called:",
+  "options": {
+   "A": "Management prerogative",
+   "B": "Bargaining units",
+   "C": "Negotiable items",
+   "D": "Substantive rules of employment"
+  },
+  "answer": "A",
+  "explanation": "Some issues remain under management prerogative, while others become negotiable items discussed jointly."
+ },
+ {
+  "id": "EHR301-083",
+  "topic": "Theories of Collective Bargaining",
+  "question": "According to the Webbs, which three methods do trade unions use to improve their members' working lives?",
+  "options": {
+   "A": "Mediation, conciliation and arbitration of all disputes",
+   "B": "Recognition, registration and deposit",
+   "C": "Strikes, lock-outs and picketing",
+   "D": "Mutual insurance, collective bargaining and legal enactment"
+  },
+  "answer": "D",
+  "explanation": "The Webbs identified mutual insurance (cash benefits to members), collective bargaining and legal enactment (lobbying for favourable laws)."
+ },
+ {
+  "id": "EHR301-084",
+  "topic": "Theories of Collective Bargaining",
+  "question": "In the Webbs' theory, 'mutual insurance' refers to:",
+  "options": {
+   "A": "Cash benefits paid by the union to members for sickness, injury, retirement or death",
+   "B": "Joint determination of wages by three parties",
+   "C": "Lobbying for laws that favour union members",
+   "D": "Insurance policies bought by the employer"
+  },
+  "answer": "A",
+  "explanation": "Mutual insurance means the union pays members cash benefits for events such as sickness, injury, retirement or death."
+ },
+ {
+  "id": "EHR301-085",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which method of determining terms of employment did the Webbs regard as the most satisfying?",
+  "options": {
+   "A": "Unilateral determination of all terms by the employer alone",
+   "B": "Unilateral determination by the state",
+   "C": "Joint determination by the state, employer and union",
+   "D": "Unilateral determination by the workers"
+  },
+  "answer": "C",
+  "explanation": "The Webbs saw the three unilateral methods as conflict-prone and joint determination by the three social partners as the most satisfying and peaceful."
+ },
+ {
+  "id": "EHR301-086",
+  "topic": "Theories of Collective Bargaining",
+  "question": "The Webbs viewed the trade union, in collective bargaining, as acting like a:",
+  "options": {
+   "A": "Government ministry",
+   "B": "Labour cartel controlling the supply of labour",
+   "C": "Employers' association",
+   "D": "Court of law"
+  },
+  "answer": "B",
+  "explanation": "The Webbs saw collective bargaining as an economic institution in which the union acts like a labour cartel controlling entry into the trade."
+ },
+ {
+  "id": "EHR301-087",
+  "topic": "Theories of Collective Bargaining",
+  "question": "In Dunlop's systems theory, what are the three components that interact to produce rules?",
+  "options": {
+   "A": "Level, unit and scope",
+   "B": "Actors, contexts and ideology",
+   "C": "Wages, hours and leave",
+   "D": "Preparation, negotiation and agreement"
+  },
+  "answer": "B",
+  "explanation": "Dunlop's industrial relations system has actors, contexts (environment) and an ideology that binds the system together."
+ },
+ {
+  "id": "EHR301-088",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which of these is NOT one of Dunlop's contexts?",
+  "options": {
+   "A": "Market or budgetary constraints",
+   "B": "Technological characteristics",
+   "C": "Distribution of power in the larger society",
+   "D": "The personality of the union president"
+  },
+  "answer": "D",
+  "explanation": "Dunlop's contexts are technology, market or budgetary constraints, and the locus and distribution of power in society."
+ },
+ {
+  "id": "EHR301-089",
+  "topic": "Theories of Collective Bargaining",
+  "question": "According to Dunlop, collective bargaining can only be effective:",
+  "options": {
+   "A": "To the extent that the environment allows",
+   "B": "When there is no trade union",
+   "C": "Only in the public sector",
+   "D": "When the state fixes all wages and conditions of service"
+  },
+  "answer": "A",
+  "explanation": "Dunlop held that collective bargaining is effective only as far as its environment (context) allows."
+ },
+ {
+  "id": "EHR301-090",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Who defined collective bargaining as a social process that continually turns disagreements into agreements in an orderly fashion?",
+  "options": {
+   "A": "Sidney Webb",
+   "B": "John T. Dunlop",
+   "C": "Hugh Clegg",
+   "D": "Allan Flanders"
+  },
+  "answer": "D",
+  "explanation": "Flanders (1970) gave this definition and saw collective bargaining as a political process of rule-making and power relationships."
+ },
+ {
+  "id": "EHR301-091",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Flanders regarded collective bargaining as an institution for:",
+  "options": {
+   "A": "Job regulation",
+   "B": "Price control",
+   "C": "Tax collection",
+   "D": "Criminal punishment"
+  },
+  "answer": "A",
+  "explanation": "Flanders' basic assumption is that collective bargaining is an institution for job regulation."
+ },
+ {
+  "id": "EHR301-092",
+  "topic": "Theories of Collective Bargaining",
+  "question": "According to Flanders, what is the key to collective bargaining?",
+  "options": {
+   "A": "Individual contracts for all workers",
+   "B": "Government fixing of all wages",
+   "C": "Acceptance of freedom of association",
+   "D": "Abolition of trade unions"
+  },
+  "answer": "C",
+  "explanation": "Flanders said the key to collective bargaining is acceptance of freedom of association, entrenched in laws and policies."
+ },
+ {
+  "id": "EHR301-093",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Which scholar viewed collective bargaining as industrial democracy, similar to parliamentary democracy with the union as an opposition that can never become government?",
+  "options": {
+   "A": "Chamberlain and Kuhn",
+   "B": "Allan Flanders",
+   "C": "Hugh Clegg",
+   "D": "John Dunlop"
+  },
+  "answer": "C",
+  "explanation": "Clegg (1960) likened collective bargaining to parliamentary democracy, with the union as a permanent opposition."
+ },
+ {
+  "id": "EHR301-094",
+  "topic": "Theories of Collective Bargaining",
+  "question": "Who criticised Clegg by arguing that one should not liken collective bargaining to parliamentary democracy if the opposition can never become government?",
+  "options": {
+   "A": "Walton",
+   "B": "Flippo",
+   "C": "Yesufu",
+   "D": "Otobo"
+  },
+  "answer": "D",
+  "explanation": "Otobo argued that there cannot be parliamentary democracy if the opposition can never become government."
+ },
+ {
+  "id": "EHR301-095",
+  "topic": "Types of Collective Bargaining",
+  "question": "Who first identified distributive bargaining in A Behavioral Theory of Labor Negotiations (1965)?",
+  "options": {
+   "A": "Sidney and Beatrice Webb",
+   "B": "Fisher and Ury",
+   "C": "Chamberlain and Kuhn",
+   "D": "Walton and McKersie"
+  },
+  "answer": "D",
+  "explanation": "R. E. Walton and R. B. McKersie identified distributive bargaining in their 1965 book."
+ },
+ {
+  "id": "EHR301-096",
+  "topic": "Types of Collective Bargaining",
+  "question": "Distributive bargaining is described as a zero-sum game because:",
+  "options": {
+   "A": "Neither party loses anything",
+   "B": "Resources can always be expanded for both sides",
+   "C": "Both parties gain equally",
+   "D": "What one party gains, the other loses"
+  },
+  "answer": "D",
+  "explanation": "In distributive bargaining the resource is fixed, so one side's gain equals the other side's loss; the sum is zero."
+ },
+ {
+  "id": "EHR301-097",
+  "topic": "Types of Collective Bargaining",
+  "question": "Which of these is a component of distributive bargaining?",
+  "options": {
+   "A": "The parties share all information openly",
+   "B": "The parties focus on a long-term relationship",
+   "C": "The parties see each other as adversaries",
+   "D": "The parties try to expand the pie"
+  },
+  "answer": "C",
+  "explanation": "Distributive bargaining has three components: the parties are adversaries, each maximises its own share, and they focus only on the current negotiation."
+ },
+ {
+  "id": "EHR301-098",
+  "topic": "Types of Collective Bargaining",
+  "question": "Which step comes first in a distributive bargaining strategy?",
+  "options": {
+   "A": "Make an opening offer",
+   "B": "Define your limits (target and resistance points)",
+   "C": "Close the deal",
+   "D": "Make concessions"
+  },
+  "answer": "B",
+  "explanation": "The steps are: define your limits, obtain information, make an opening offer, make concessions, and close the deal."
+ },
+ {
+  "id": "EHR301-099",
+  "topic": "Types of Collective Bargaining",
+  "question": "In distributive bargaining, why is the opening offer important?",
+  "options": {
+   "A": "It anchors the negotiation and sets its tone",
+   "B": "It is always the final settlement",
+   "C": "It is kept secret until the end",
+   "D": "It replaces the need for any concessions later on"
+  },
+  "answer": "A",
+  "explanation": "An opening offer anchors the negotiation and signals the stance of the party making it."
+ },
+ {
+  "id": "EHR301-100",
+  "topic": "Types of Collective Bargaining",
+  "question": "Integrative bargaining aims at:",
+  "options": {
+   "A": "A win-lose outcome",
+   "B": "A mutually beneficial, win-win outcome",
+   "C": "Avoiding all information exchange",
+   "D": "Maximising one party's share of the outcome only"
+  },
+  "answer": "B",
+  "explanation": "Integrative bargaining is problem-solving bargaining that seeks a win-win outcome for both sides."
+ },
+ {
+  "id": "EHR301-101",
+  "topic": "Types of Collective Bargaining",
+  "question": "Which of these is a characteristic of integrative negotiation?",
+  "options": {
+   "A": "It addresses needs and interests, not positions",
+   "B": "It treats the resources at stake as strictly fixed",
+   "C": "It hides information from the other side",
+   "D": "It focuses only on the current deal"
+  },
+  "answer": "A",
+  "explanation": "Integrative negotiation focuses on interests and commonalities, shares information and invents options for mutual gain."
+ },
+ {
+  "id": "EHR301-102",
+  "topic": "Types of Collective Bargaining",
+  "question": "What is the first step in the integrative negotiation process?",
+  "options": {
+   "A": "Make an exaggerated opening offer",
+   "B": "Evaluate alternatives and select",
+   "C": "Generate alternative solutions",
+   "D": "Identify and define the problem"
+  },
+  "answer": "D",
+  "explanation": "The four steps are: identify and define the problem; understand it and surface interests; generate alternative solutions; evaluate and select."
+ },
+ {
+  "id": "EHR301-103",
+  "topic": "Types of Collective Bargaining",
+  "question": "\"Expanding the pie\" in integrative bargaining means:",
+  "options": {
+   "A": "Adding resources so both parties can satisfy their interests",
+   "B": "Taking a bigger share of fixed resources than the other side does",
+   "C": "Reducing the number of issues",
+   "D": "Refusing to negotiate"
+  },
+  "answer": "A",
+  "explanation": "Expanding the pie means adding resources when there is a shortage, so that both sides can achieve their objectives."
+ },
+ {
+  "id": "EHR301-104",
+  "topic": "Types of Collective Bargaining",
+  "question": "When is distributive bargaining most appropriate?",
+  "options": {
+   "A": "When there is a long-term relationship to protect",
+   "B": "When resources can easily be expanded",
+   "C": "When your position is weak",
+   "D": "When you have a strong bargaining position, the resource is limited and the deal is one-off"
+  },
+  "answer": "D",
+  "explanation": "Distributive negotiation suits a strong position, a fixed resource and a one-off deal where no continuing relationship is needed."
+ },
+ {
+  "id": "EHR301-105",
+  "topic": "Types of Collective Bargaining",
+  "question": "When is integrative bargaining most appropriate?",
+  "options": {
+   "A": "When the parties see each other as enemies",
+   "B": "When there is a long-term relationship and shared problems",
+   "C": "When you want to grab the biggest share of a fixed, limited pie",
+   "D": "When the deal is one-off"
+  },
+  "answer": "B",
+  "explanation": "Integrative bargaining is safest where long-term dependability matters and the parties face shared problems such as productivity or survival."
+ },
+ {
+  "id": "EHR301-106",
+  "topic": "Types of Collective Bargaining",
+  "question": "Shaping the attitudes, trust and relationship between the parties before and during negotiation is called:",
+  "options": {
+   "A": "Concessionary bargaining",
+   "B": "Attitudinal structuring",
+   "C": "Productivity bargaining",
+   "D": "Intra-organisational bargaining"
+  },
+  "answer": "B",
+  "explanation": "Attitudinal structuring influences the parties' relationship; 'you get what you give'."
+ },
+ {
+  "id": "EHR301-107",
+  "topic": "Types of Collective Bargaining",
+  "question": "Failure of intra-organisational bargaining within a union may lead to:",
+  "options": {
+   "A": "Automatic recognition of the union by the employer",
+   "B": "Factionalisation (balkanisation) of the union",
+   "C": "A positive settlement range",
+   "D": "Higher productivity"
+  },
+  "answer": "B",
+  "explanation": "If the union's demands do not reflect all interest groups, the union may split into factions (balkanisation)."
+ },
+ {
+  "id": "EHR301-108",
+  "topic": "Types of Collective Bargaining",
+  "question": "Bargaining that links workers' wages and benefits to productivity is called:",
+  "options": {
+   "A": "Productivity bargaining",
+   "B": "Distributive bargaining",
+   "C": "Composite bargaining",
+   "D": "Concessionary bargaining"
+  },
+  "answer": "A",
+  "explanation": "Productivity bargaining ties pay to output, so wages rise or fall with a productivity index."
+ },
+ {
+  "id": "EHR301-109",
+  "topic": "Types of Collective Bargaining",
+  "question": "Workers bargaining not only for wages but also over recruitment, training, environmental issues and mergers is an example of:",
+  "options": {
+   "A": "Concessionary bargaining",
+   "B": "Individual bargaining",
+   "C": "Productivity bargaining",
+   "D": "Composite bargaining"
+  },
+  "answer": "D",
+  "explanation": "Composite bargaining covers wider issues beyond wages to protect workers' interests."
+ },
+ {
+  "id": "EHR301-110",
+  "topic": "Types of Collective Bargaining",
+  "question": "A union accepts a pay cut in exchange for job security during a recession. This is:",
+  "options": {
+   "A": "Productivity bargaining deal",
+   "B": "Attitudinal structuring",
+   "C": "Composite bargaining",
+   "D": "Concessionary bargaining"
+  },
+  "answer": "D",
+  "explanation": "In concessionary bargaining the union gives back some earlier gains, such as accepting a pay cut for job security."
+ },
+ {
+  "id": "EHR301-111",
+  "topic": "Types of Collective Bargaining",
+  "question": "Which statement about distributive and integrative bargaining is correct?",
+  "options": {
+   "A": "Both always produce win-win outcomes",
+   "B": "Integrative bargaining works as a conflict-management tool, while distributive bargaining tends to intensify conflict",
+   "C": "Distributive bargaining shares information openly",
+   "D": "Integrative bargaining treats the other party as an enemy"
+  },
+  "answer": "B",
+  "explanation": "Integrative negotiation manages conflict through collaboration; distributive negotiation is competitive and tends to intensify conflict."
+ },
+ {
+  "id": "EHR301-112",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Which body has expressed a preference for collective agreements over individual employment contracts?",
+  "options": {
+   "A": "The ILO Committee on Freedom of Association",
+   "B": "The National Industrial Court",
+   "C": "The Nigeria Employers' Consultative Association",
+   "D": "The Federal Ministry of Finance"
+  },
+  "answer": "A",
+  "explanation": "The ILO Committee on Freedom of Association has expressed a preference for collective agreements over individual contracts."
+ },
+ {
+  "id": "EHR301-113",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Why has collective bargaining become more important today?",
+  "options": {
+   "A": "Because trade unions have been abolished",
+   "B": "Because individual contracts give workers more bargaining power than unions do",
+   "C": "Because wages are now fixed by courts",
+   "D": "Because of the growth of contract and atypical (non-standard) employment"
+  },
+  "answer": "D",
+  "explanation": "The spread of contract and atypical employment leaves workers without protection, so collective bargaining has become more important."
+ },
+ {
+  "id": "EHR301-114",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "How does collective bargaining help the state's economy grow?",
+  "options": {
+   "A": "It increases strikes",
+   "B": "It reduces workers' purchasing power",
+   "C": "It stops all government spending",
+   "D": "Workers with fair wages spend more, stimulating demand and jobs"
+  },
+  "answer": "D",
+  "explanation": "Fair wages raise purchasing power; workers spend more, which stimulates demand, production and jobs."
+ },
+ {
+  "id": "EHR301-115",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Which is an importance of collective bargaining to the state?",
+  "options": {
+   "A": "It promotes industrial peace and social and economic stability",
+   "B": "It eliminates the need for laws",
+   "C": "It makes wages unpredictable",
+   "D": "It allows the state to avoid responding to all of workers' demands"
+  },
+  "answer": "A",
+  "explanation": "Collective bargaining reduces strikes and unrest, promoting social and economic stability for the state."
+ },
+ {
+  "id": "EHR301-116",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "How does collective bargaining strengthen democracy in the state?",
+  "options": {
+   "A": "It replaces elections",
+   "B": "It gives workers a say in policies and decisions that affect them",
+   "C": "It bans political activity by workers",
+   "D": "It concentrates power in management"
+  },
+  "answer": "B",
+  "explanation": "Collective bargaining gives workers a voice and spreads power more evenly, strengthening democracy and civic engagement."
+ },
+ {
+  "id": "EHR301-117",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Rules created through collective bargaining are described as more flexible than state regulation because:",
+  "options": {
+   "A": "They are co-created with the input of the stakeholders who must live with them",
+   "B": "They apply to every country",
+   "C": "They can never be changed",
+   "D": "They are written only by the government"
+  },
+  "answer": "A",
+  "explanation": "Collectively agreed rules are co-created by the stakeholders and are more flexible than state regulations."
+ },
+ {
+  "id": "EHR301-118",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Which of these is an importance of collective bargaining to employers?",
+  "options": {
+   "A": "More frequent strikes",
+   "B": "Reduced labour turnover",
+   "C": "Higher cost of negotiating with each worker separately",
+   "D": "Loss of control over the business"
+  },
+  "answer": "B",
+  "explanation": "Satisfied workers are less likely to leave, so collective bargaining reduces turnover; it also saves the cost of bargaining with each worker."
+ },
+ {
+  "id": "EHR301-119",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Collective bargaining saves employers cost and time because:",
+  "options": {
+   "A": "The employer never negotiates",
+   "B": "The employer negotiates once with the union rather than with each worker",
+   "C": "Wages are fixed by the court",
+   "D": "Workers pay for the negotiation"
+  },
+  "answer": "B",
+  "explanation": "Negotiating once with the union is cheaper and faster than bargaining with every worker individually."
+ },
+ {
+  "id": "EHR301-120",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Why are jointly authored rules easier for employers to implement?",
+  "options": {
+   "A": "They are written in a foreign language",
+   "B": "They are enforced by the police",
+   "C": "Workers helped to make them, so they are more willing to obey them",
+   "D": "They do not need to be followed"
+  },
+  "answer": "C",
+  "explanation": "When workers took part in making the rules, they feel ownership and are more willing to follow them."
+ },
+ {
+  "id": "EHR301-121",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "'Timely problem detection' as a benefit to employers means:",
+  "options": {
+   "A": "Issues raised at the bargaining table can be spotted and solved early",
+   "B": "Only management can raise problems",
+   "C": "Problems are hidden until a strike",
+   "D": "Problems are referred straight to court"
+  },
+  "answer": "A",
+  "explanation": "At the bargaining table workers can flag problems early, so they can be solved before they grow."
+ },
+ {
+  "id": "EHR301-122",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Which of these is an importance of collective bargaining to employees?",
+  "options": {
+   "A": "Higher income inequality",
+   "B": "Lower wages than workers would get from individual bargaining",
+   "C": "Job security and protection against unfair dismissal",
+   "D": "Loss of voice in the workplace"
+  },
+  "answer": "C",
+  "explanation": "Collective bargaining helps workers negotiate job security, better pay, safety and legal protection."
+ },
+ {
+  "id": "EHR301-123",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "In a financial crisis, how can collective bargaining protect workers' jobs?",
+  "options": {
+   "A": "By banning all redundancy",
+   "B": "Workers can negotiate alternatives such as pay cuts instead of layoffs",
+   "C": "By forcing the firm to close",
+   "D": "By transferring workers to the government"
+  },
+  "answer": "B",
+  "explanation": "Through collective bargaining, workers can agree alternatives like pay cuts across the board instead of job losses."
+ },
+ {
+  "id": "EHR301-124",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "How does collective bargaining reduce inequality among employees?",
+  "options": {
+   "A": "It allows each worker to negotiate alone with the employer",
+   "B": "It removes all allowances",
+   "C": "It pays men more than women",
+   "D": "Groups often paid less benefit from standard agreed rates"
+  },
+  "answer": "D",
+  "explanation": "Agreed standard rates mean groups often paid less, such as women or minorities, benefit; individual bargaining favours those with rare talents."
+ },
+ {
+  "id": "EHR301-125",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Which of these benefits of collective bargaining belongs to employees rather than the state?",
+  "options": {
+   "A": "Improved wages and benefits for union members",
+   "B": "Reduced need for government intervention in disputes",
+   "C": "Strengthened institutions of democracy",
+   "D": "Higher tax revenue from economic growth"
+  },
+  "answer": "A",
+  "explanation": "Improved wages and benefits go directly to employees; the other options are benefits to the state."
+ },
+ {
+  "id": "EHR301-126",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "Workplace guidance as a benefit of collective bargaining means that:",
+  "options": {
+   "A": "New rules are created midway without discussion",
+   "B": "Management can change rules at will",
+   "C": "No grievance procedure exists",
+   "D": "Everyone knows their rights, obligations and procedures, reducing arbitrariness"
+  },
+  "answer": "D",
+  "explanation": "The collective agreement sets out rights, obligations and procedures, so arbitrariness is reduced; new issues wait for the next review."
+ },
+ {
+  "id": "EHR301-127",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "In Nigeria, collective bargaining first took root in which sector?",
+  "options": {
+   "A": "The private sector",
+   "B": "The public sector",
+   "C": "The banking sector",
+   "D": "The informal sector"
+  },
+  "answer": "B",
+  "explanation": "Unlike most countries, collective bargaining in Nigeria took root in the public sector because there was hardly any private sector at the start of the 20th century."
+ },
+ {
+  "id": "EHR301-128",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "According to Damachi and Fashoyin (1986), trade unionism and labour relations in Nigeria originated in the civil service in:",
+  "options": {
+   "A": "1912",
+   "B": "1960",
+   "C": "1978",
+   "D": "1945"
+  },
+  "answer": "A",
+  "explanation": "Damachi and Fashoyin (1986) trace trade unionism and labour relations in Nigeria to the civil service in 1912."
+ },
+ {
+  "id": "EHR301-129",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which of these describes wage determination in Nigeria's public sector?",
+  "options": {
+   "A": "Fixed by the private sector",
+   "B": "Always by free and voluntary collective bargaining",
+   "C": "Decided only by the courts",
+   "D": "Often by fiat and ad hoc wage commissions"
+  },
+  "answer": "D",
+  "explanation": "Governments have often set aside collective bargaining and used wage commissions or awards, so wage determination is largely by fiat and commissions."
+ },
+ {
+  "id": "EHR301-130",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which of these is an example of a wage commission in Nigeria?",
+  "options": {
+   "A": "National Joint Industrial Council",
+   "B": "Udoji Commission (1974)",
+   "C": "Nigeria Employers' Consultative Association",
+   "D": "Industrial Arbitration Panel"
+  },
+  "answer": "B",
+  "explanation": "The Udoji Commission (1974), like the Adebo, Morgan and Harragin commissions, was used to determine public sector wages."
+ },
+ {
+  "id": "EHR301-131",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Critics describe the use of ad hoc commissions to determine public sector wages as:",
+  "options": {
+   "A": "Unilateral and undemocratic",
+   "B": "Fully tripartite and democratic",
+   "C": "A private sector practice",
+   "D": "The best form of collective bargaining"
+  },
+  "answer": "A",
+  "explanation": "Unilateral and undemocratic: ad hoc commissions fix public sector wages without negotiating with the unions, so critics argue they negate industrial democracy and the spirit of ILO Convention 98."
+ },
+ {
+  "id": "EHR301-132",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "The machinery for collective bargaining in Nigeria's public service is the:",
+  "options": {
+   "A": "National Joint Industrial Council",
+   "B": "Nigeria Employers' Consultative Association (NECA) council",
+   "C": "Industrial Arbitration Panel",
+   "D": "National Public Service Negotiating Councils (NPSNC)"
+  },
+  "answer": "D",
+  "explanation": "Public sector bargaining is carried out through the National Public Service Negotiating Councils, at three levels (Councils I, II and III)."
+ },
+ {
+  "id": "EHR301-133",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which union represents the staff side in Council I of the National Public Service Negotiating Councils?",
+  "options": {
+   "A": "National Union of Banks, Insurance and Financial Institutions Employees",
+   "B": "Academic Staff Union of Universities",
+   "C": "Association of Senior Civil Servants of Nigeria (ASCSN)",
+   "D": "Nigeria Civil Service Union (NCSU)"
+  },
+  "answer": "C",
+  "explanation": "Council I covers senior civil servants on grade levels 07–14, represented by the ASCSN."
+ },
+ {
+  "id": "EHR301-134",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Council II of the public service negotiating councils covers employees mainly on which grade levels?",
+  "options": {
+   "A": "Grade levels 15–17",
+   "B": "Directors only",
+   "C": "Grade levels 07–14",
+   "D": "Grade levels 01–06"
+  },
+  "answer": "D",
+  "explanation": "Council II covers clerical, secretarial, executive and non-industrial cadres usually on grade levels 01–06, represented by the NCSU and the typists' union."
+ },
+ {
+  "id": "EHR301-135",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "The Presidential Committee on the Consolidation of Emoluments in the Public Sector (2006) addressed which issue?",
+  "options": {
+   "A": "The privatisation of all banks",
+   "B": "The dual role of the state as regulator and employer in collective bargaining",
+   "C": "The registration of private companies",
+   "D": "The abolition of trade unions"
+  },
+  "answer": "B",
+  "explanation": "The committee addressed the constitution and mandate of the management side, the dichotomy between the state as regulator and employer, and fiscal federalism."
+ },
+ {
+  "id": "EHR301-136",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "In Nigeria's private sector, at which two levels does collective bargaining take place?",
+  "options": {
+   "A": "Organisational (enterprise) level and the National Joint Industrial Council (or JNC)",
+   "B": "Council I and Council II",
+   "C": "The IAP and the NIC",
+   "D": "The Senate and the House of Representatives"
+  },
+  "answer": "A",
+  "explanation": "Private sector bargaining is done at enterprise level and at industry level through the NJIC or JNC."
+ },
+ {
+  "id": "EHR301-137",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "What determines which items are for negotiation and which are only for discussion in private sector bargaining?",
+  "options": {
+   "A": "The decision of the Minister of Labour and Employment alone",
+   "B": "The number of public holidays",
+   "C": "The relative bargaining strength of the parties",
+   "D": "The weather"
+  },
+  "answer": "C",
+  "explanation": "The relative bargaining strength of the parties determines the items for negotiation and those for discussion."
+ },
+ {
+  "id": "EHR301-138",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which statement correctly contrasts public and private sector bargaining?",
+  "options": {
+   "A": "Private sector wages are always fixed by commissions",
+   "B": "The public sector has no unions",
+   "C": "Both are driven only by profit",
+   "D": "Public sector bargaining is influenced by politics and budgets; private sector bargaining by market forces and profitability"
+  },
+  "answer": "D",
+  "explanation": "Public sector negotiations are shaped by political, budgetary and public-interest considerations, while private sector negotiations are shaped by market forces and profitability."
+ },
+ {
+  "id": "EHR301-139",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which is a characteristic of the public sector?",
+  "options": {
+   "A": "It is owned by private shareholders",
+   "B": "Its main aim is to provide service, not to make profit",
+   "C": "It has little exposure to government",
+   "D": "It obtains most of its capital from private shareholders"
+  },
+  "answer": "B",
+  "explanation": "Public sector entities aim to provide services and implement policy, not to generate profit."
+ },
+ {
+  "id": "EHR301-140",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which is a challenge of collective bargaining in Nigeria's private sector?",
+  "options": {
+   "A": "Employer resistance to unionisation and casualisation of labour",
+   "B": "Wage determination by commissions",
+   "C": "Fiscal federalism",
+   "D": "Government acting as employer and regulator"
+  },
+  "answer": "A",
+  "explanation": "Private sector challenges include economic instability, global competition, employer resistance to unionisation and casualisation. The other options relate to the public sector."
+ },
+ {
+  "id": "EHR301-141",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "Which minimum wages followed tripartite committees of government, employers and labour?",
+  "options": {
+   "A": "Wages fixed by military decree",
+   "B": "Only the wages fixed by the colonial Hunt Commission",
+   "C": "The 2019 (₦30,000) and 2024 (₦70,000) minimum wages",
+   "D": "None; minimum wages are never discussed with labour"
+  },
+  "answer": "C",
+  "explanation": "The 2019 and 2024 national minimum wages followed tripartite committees of government, employers and labour."
+ },
+ {
+  "id": "EHR301-142",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "What are constraints to effective collective bargaining?",
+  "options": {
+   "A": "The main theories that explain collective bargaining in practice",
+   "B": "Factors or variables that hinder its effectiveness",
+   "C": "The clauses of a collective agreement",
+   "D": "The stages of negotiation"
+  },
+  "answer": "B",
+  "explanation": "Constraints are the factors that pose hindrances to the effectiveness of collective bargaining."
+ },
+ {
+  "id": "EHR301-143",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Which of these is a constraint to effective collective bargaining?",
+  "options": {
+   "A": "Freedom of association",
+   "B": "Reluctance to implement agreements already reached",
+   "C": "Joint authorship of rules",
+   "D": "Negotiating in good faith"
+  },
+  "answer": "B",
+  "explanation": "Reluctance to implement agreements is a constraint; the other options are elements that promote effective bargaining."
+ },
+ {
+  "id": "EHR301-144",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Domination of a union by an active minority usually arises from:",
+  "options": {
+   "A": "Recognition by the employer",
+   "B": "Apathy among the majority of members",
+   "C": "Too much active participation by members",
+   "D": "Good training of negotiators"
+  },
+  "answer": "B",
+  "explanation": "When most members are apathetic, an active minority dominates the union, which weakens collective bargaining."
+ },
+ {
+  "id": "EHR301-145",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Parties who negotiate without any real intention of reaching agreement are said to be:",
+  "options": {
+   "A": "Engaging in integrative bargaining",
+   "B": "Negotiating in bad faith",
+   "C": "Exercising freedom of association",
+   "D": "Practising joint authorship"
+  },
+  "answer": "B",
+  "explanation": "Bad-faith negotiation, including refusing to shift ground or create room for face-saving, is a key constraint."
+ },
+ {
+  "id": "EHR301-146",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Banning of unions by the state for unjust or unfair reasons is called:",
+  "options": {
+   "A": "Ratification",
+   "B": "Derecognition of the unions",
+   "C": "Logrolling",
+   "D": "Proscription of unions"
+  },
+  "answer": "D",
+  "explanation": "Proscription means banning a union; when done for unfair reasons it is a constraint to collective bargaining."
+ },
+ {
+  "id": "EHR301-147",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Which constraint is peculiar to Nigeria's public sector?",
+  "options": {
+   "A": "Lack of profit motive in private companies",
+   "B": "Government being both employer and regulator (law-maker)",
+   "C": "Global competition among private firms",
+   "D": "Employer resistance to unionisation in small private firms"
+  },
+  "answer": "B",
+  "explanation": "In the public sector, government is both employer and regulator, so it can change rules or use the law against unions."
+ },
+ {
+  "id": "EHR301-148",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "In 2022, ASUU embarked on a strike of about how long over the non-implementation of the 2009 FGN/ASUU Agreement?",
+  "options": {
+   "A": "About eight years",
+   "B": "About eight months",
+   "C": "About eight weeks in total",
+   "D": "About eight days"
+  },
+  "answer": "B",
+  "explanation": "ASUU's 2022 strike lasted about eight months over the Federal Government's failure to implement the 2009 Agreement."
+ },
+ {
+  "id": "EHR301-149",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "The ASUU–FGN dispute illustrates government insincerity mainly through:",
+  "options": {
+   "A": "Funding the universities adequately and on time",
+   "B": "Recognising ASUU as a union",
+   "C": "Negotiating in good faith",
+   "D": "Failure to honour signed agreements"
+  },
+  "answer": "D",
+  "explanation": "The dispute arose from the Federal Government's non-implementation of the 2009 Agreement and later memoranda, showing insincerity in honouring agreements."
+ },
+ {
+  "id": "EHR301-150",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Which domestic factor was part of the ASUU–FGN conflict?",
+  "options": {
+   "A": "Excess funding of universities",
+   "B": "Too few students",
+   "C": "Strong institutional autonomy of each university",
+   "D": "Poor and erratic funding of universities"
+  },
+  "answer": "D",
+  "explanation": "The conflict involved low wages, poor and erratic funding, rising student population and weak institutional autonomy."
+ },
+ {
+  "id": "EHR301-151",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Why is 'lack of joint authorship' a constraint in the ASUU–FGN case?",
+  "options": {
+   "A": "There was no disagreement at all",
+   "B": "The court wrote the agreement",
+   "C": "ASUU wrote all the rules alone",
+   "D": "The government sought to impose its own salary and payment platform instead of jointly agreeing"
+  },
+  "answer": "D",
+  "explanation": "Imposing a payment system rather than jointly agreeing on it is a lack of joint authorship, which reduces acceptance."
+ },
+ {
+  "id": "EHR301-152",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Which of these would help reduce constraints to collective bargaining?",
+  "options": {
+   "A": "Implementing agreements on time and setting up monitoring committees",
+   "B": "Negotiating in bad faith",
+   "C": "Proscribing unions",
+   "D": "Refusing to recognise unions"
+  },
+  "answer": "A",
+  "explanation": "Timely implementation and monitoring, along with recognition, good faith and training, reduce the constraints."
+ },
+ {
+  "id": "EHR301-153",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Lack of adequate training in the art of collective bargaining is a constraint especially on the side of:",
+  "options": {
+   "A": "Shareholders",
+   "B": "The National Industrial Court",
+   "C": "Workers",
+   "D": "Customers"
+  },
+  "answer": "C",
+  "explanation": "Workers are the side most affected by a lack of adequate training in the art of collective bargaining, which weakens their negotiators against management's trained teams."
+ },
+ {
+  "id": "EHR301-154",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Display of suspicion, prejudice and bias between the parties is a constraint because it:",
+  "options": {
+   "A": "Is required by law",
+   "B": "Improves trust and openness between the two parties",
+   "C": "Spoils the cordial relationship needed for bargaining",
+   "D": "Speeds up agreement"
+  },
+  "answer": "C",
+  "explanation": "Suspicion and prejudice mar the cordial relationship needed for effective bargaining."
+ },
+ {
+  "id": "EHR301-155",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Unwillingness of parties to shift ground is a constraint because collective bargaining requires:",
+  "options": {
+   "A": "The court to decide all issues",
+   "B": "A give-and-take attitude",
+   "C": "One party to dictate terms",
+   "D": "The union to accept every offer"
+  },
+  "answer": "B",
+  "explanation": "Collective bargaining depends on give and take; refusing to shift ground blocks agreement."
+ },
+ {
+  "id": "EHR301-156",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "Intra-union conflict is a constraint because it:",
+  "options": {
+   "A": "Improves the employer's recognition of the union",
+   "B": "Leads to unstable relationships among the rank and file and weakens the union",
+   "C": "Increases union solidarity",
+   "D": "Guarantees agreement"
+  },
+  "answer": "B",
+  "explanation": "Intra-union conflict creates instability among members and weakens the union's bargaining position."
+ },
+ {
+  "id": "EHR301-157",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Negotiation is best described as a process in which parties:",
+  "options": {
+   "A": "Refer every dispute straight to a court",
+   "B": "With identical interests sign a contract without any discussion or exchange at all",
+   "C": "With common and conflicting interests exchange offers to reach agreement",
+   "D": "Impose terms on each other by force"
+  },
+  "answer": "C",
+  "explanation": "Negotiation involves two or more parties with both common and conflicting interests who communicate and exchange offers to reach agreement."
+ },
+ {
+  "id": "EHR301-158",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Which statement about negotiation and collective bargaining is correct?",
+  "options": {
+   "A": "All collective bargaining involves negotiation, but not all negotiation is collective bargaining",
+   "B": "Negotiation and collective bargaining mean exactly the same thing",
+   "C": "Negotiation only happens between unions and employers",
+   "D": "Collective bargaining never involves negotiation"
+  },
+  "answer": "A",
+  "explanation": "Collective bargaining is a form of negotiation between organised groups; a manager negotiating with a supplier is negotiation but not collective bargaining."
+ },
+ {
+  "id": "EHR301-159",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Which of these is a feature of negotiation?",
+  "options": {
+   "A": "Interdependence: each party needs the other to reach a deal",
+   "B": "Participation is always compulsory",
+   "C": "Only one party is involved",
+   "D": "There is no conflict of interest"
+  },
+  "answer": "A",
+  "explanation": "Interdependence is a feature of negotiation: each party needs the other to reach a deal. Other features include at least two parties, a conflict of interest, voluntary participation, give and take and a search for agreement."
+ },
+ {
+  "id": "EHR301-160",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "What is the first stage of the negotiation process?",
+  "options": {
+   "A": "Preparation and planning",
+   "B": "Clarification and justification",
+   "C": "Bargaining and problem solving",
+   "D": "Closure and implementation"
+  },
+  "answer": "A",
+  "explanation": "The stages are preparation and planning, ground rules, clarification and justification, bargaining and problem solving, and closure and implementation."
+ },
+ {
+  "id": "EHR301-161",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Agreeing who will negotiate, where, when, the agenda and time limits takes place at which stage?",
+  "options": {
+   "A": "Bargaining and problem solving",
+   "B": "Closure and implementation",
+   "C": "Preparation and planning",
+   "D": "Definition of ground rules"
+  },
+  "answer": "D",
+  "explanation": "The ground rules stage settles the participants, venue, timing, agenda, time limits and what happens if talks stall."
+ },
+ {
+  "id": "EHR301-162",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "At which stage does each party present its position and support it with facts?",
+  "options": {
+   "A": "Preparation and planning",
+   "B": "Definition of ground rules",
+   "C": "Clarification and justification",
+   "D": "Closure and implementation of the deal"
+  },
+  "answer": "C",
+  "explanation": "In clarification and justification (the opening), each side presents, explains and supports its position."
+ },
+ {
+  "id": "EHR301-163",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Formalising the agreement in writing, ratifying it and setting up procedures to monitor it happens at which stage?",
+  "options": {
+   "A": "Definition of ground rules",
+   "B": "Preparation and planning",
+   "C": "Clarification and justification",
+   "D": "Closure and implementation"
+  },
+  "answer": "D",
+  "explanation": "Closure and implementation formalises the agreement and puts implementation and monitoring procedures in place."
+ },
+ {
+  "id": "EHR301-164",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "The least favourable deal a negotiator will accept before walking away is the:",
+  "options": {
+   "A": "Zone of possible agreement (ZOPA)",
+   "B": "Target point",
+   "C": "Opening offer (anchor point)",
+   "D": "Resistance (reservation) point"
+  },
+  "answer": "D",
+  "explanation": "The resistance or reservation point is the minimum acceptable outcome; below it, the negotiator walks away."
+ },
+ {
+  "id": "EHR301-165",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "The outcome a negotiator realistically hopes to achieve is the:",
+  "options": {
+   "A": "Target (aspiration) point",
+   "B": "WATNA",
+   "C": "Resistance (walk-away) point",
+   "D": "Impasse point"
+  },
+  "answer": "A",
+  "explanation": "The target or aspiration point is the realistic outcome the negotiator aims for."
+ },
+ {
+  "id": "EHR301-166",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "BATNA stands for:",
+  "options": {
+   "A": "Basic Agreement Towards National Arbitration",
+   "B": "Best Approach To Negotiating Agreements",
+   "C": "Best Alternative To a Negotiated Agreement",
+   "D": "Bargaining Agreement To Negotiate Again"
+  },
+  "answer": "C",
+  "explanation": "BATNA means Best Alternative To a Negotiated Agreement: the best course of action if the negotiation fails."
+ },
+ {
+  "id": "EHR301-167",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "The term BATNA comes from which book?",
+  "options": {
+   "A": "Collective Bargaining by Chamberlain and Kuhn",
+   "B": "Industrial Democracy by Sidney and Beatrice Webb",
+   "C": "A Behavioral Theory of Labor Negotiations by Walton and McKersie",
+   "D": "Getting to Yes by Roger Fisher and William Ury (1981)"
+  },
+  "answer": "D",
+  "explanation": "Fisher and Ury introduced BATNA in Getting to Yes (1981)."
+ },
+ {
+  "id": "EHR301-168",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Why does a strong BATNA give a negotiator power?",
+  "options": {
+   "A": "Because it forces the other side to accept any offer",
+   "B": "Because it is binding in law",
+   "C": "Because the negotiator needs the deal less",
+   "D": "Because it removes the need to prepare"
+  },
+  "answer": "C",
+  "explanation": "With a good alternative, the negotiator depends less on this deal and can bargain more confidently."
+ },
+ {
+  "id": "EHR301-169",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "The overlap between the two parties' resistance points is called the zone of possible agreement (ZOPA). Which Topic 4 concept is the same idea?",
+  "options": {
+   "A": "Scope of bargaining (the agenda covered)",
+   "B": "Range of practical bargaining",
+   "C": "Impasse point",
+   "D": "Bargaining unit"
+  },
+  "answer": "B",
+  "explanation": "ZOPA is the same idea as the range of practical bargaining: the overlap between the parties' limits."
+ },
+ {
+  "id": "EHR301-170",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "A firm will pay a new officer up to ₦320,000 a month. The candidate will accept no less than ₦300,000. What is the ZOPA?",
+  "options": {
+   "A": "There is no ZOPA",
+   "B": "₦290,000 to ₦300,000",
+   "C": "₦300,000 to ₦320,000",
+   "D": "₦250,000 to ₦350,000"
+  },
+  "answer": "C",
+  "explanation": "The ZOPA is the overlap between the candidate's minimum (₦300,000) and the firm's maximum (₦320,000)."
+ },
+ {
+  "id": "EHR301-171",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "WATNA refers to:",
+  "options": {
+   "A": "The opening offer",
+   "B": "The worst outcome if talks fail",
+   "C": "The best possible deal inside the ZOPA",
+   "D": "The target point"
+  },
+  "answer": "B",
+  "explanation": "WATNA, the Worst Alternative To a Negotiated Agreement, shows the risk of walking away."
+ },
+ {
+  "id": "EHR301-172",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "Consulting members to get a mandate before collective negotiation is an example of:",
+  "options": {
+   "A": "Attitudinal structuring",
+   "B": "Intra-organisational bargaining",
+   "C": "Distributive bargaining",
+   "D": "Concessionary (give-back) bargaining"
+  },
+  "answer": "B",
+  "explanation": "Getting a mandate from members or the board is part of intra-organisational bargaining."
+ },
+ {
+  "id": "EHR301-173",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "The five negotiation styles of Thomas and Kilmann are based on which two concerns?",
+  "options": {
+   "A": "Concern for profit and concern for tax",
+   "B": "Concern for law and concern for politics",
+   "C": "Concern for own outcome (assertiveness) and concern for the other party's outcome (co-operativeness)",
+   "D": "Concern for time and concern for cost"
+  },
+  "answer": "C",
+  "explanation": "The styles combine assertiveness (concern for self) and co-operativeness (concern for the other party)."
+ },
+ {
+  "id": "EHR301-174",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Which style shows high concern for self and low concern for the other party?",
+  "options": {
+   "A": "Avoiding",
+   "B": "Collaborating (problem-solving)",
+   "C": "Competing (forcing)",
+   "D": "Accommodating"
+  },
+  "answer": "C",
+  "explanation": "Competing is high on assertiveness and low on co-operativeness, producing a win-lose outcome."
+ },
+ {
+  "id": "EHR301-175",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Which style shows high concern for both parties and seeks a win-win outcome?",
+  "options": {
+   "A": "Competing",
+   "B": "Avoiding",
+   "C": "Compromising (splitting the difference)",
+   "D": "Collaborating (problem solving)"
+  },
+  "answer": "D",
+  "explanation": "Collaborating is high on both concerns and suits integrative bargaining and long-term relationships."
+ },
+ {
+  "id": "EHR301-176",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "\"Splitting the difference\", where each side gives up something, describes which style?",
+  "options": {
+   "A": "Compromising",
+   "B": "Competing",
+   "C": "Avoiding",
+   "D": "Collaborating"
+  },
+  "answer": "A",
+  "explanation": "Compromising involves moderate concern for both sides, with each giving up something."
+ },
+ {
+  "id": "EHR301-177",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "A negotiator gives in to preserve the relationship because the issue matters more to the other side. This is:",
+  "options": {
+   "A": "Accommodating (yielding)",
+   "B": "Competing",
+   "C": "Collaborating (problem-solving)",
+   "D": "Avoiding"
+  },
+  "answer": "A",
+  "explanation": "Accommodating shows low concern for self and high concern for the other party."
+ },
+ {
+  "id": "EHR301-178",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Postponing or sidestepping an issue when emotions are high or the issue is trivial is the:",
+  "options": {
+   "A": "Collaborating style",
+   "B": "Avoiding (withdrawing) style",
+   "C": "Competing style",
+   "D": "Compromising (splitting) style"
+  },
+  "answer": "B",
+  "explanation": "Avoiding shows low concern for both sides and postpones or sidesteps the issue."
+ },
+ {
+  "id": "EHR301-179",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Which of these is one of the four principles of principled negotiation?",
+  "options": {
+   "A": "Never make concessions",
+   "B": "Hide information from the other side",
+   "C": "Always make an extreme opening offer",
+   "D": "Focus on interests, not positions"
+  },
+  "answer": "D",
+  "explanation": "The four principles are: separate the people from the problem; focus on interests, not positions; invent options for mutual gain; insist on objective criteria."
+ },
+ {
+  "id": "EHR301-180",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "A union demands a 30% pay rise because members want to cope with inflation. In principled negotiation, 'coping with inflation' is the union's:",
+  "options": {
+   "A": "Position",
+   "B": "Interest",
+   "C": "Resistance point",
+   "D": "BATNA"
+  },
+  "answer": "B",
+  "explanation": "A position is what a party says it wants (30%); an interest is why it wants it (coping with inflation)."
+ },
+ {
+  "id": "EHR301-181",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Judging proposals by market rates, inflation figures, the law or precedent applies which principle?",
+  "options": {
+   "A": "Insist on objective criteria",
+   "B": "Invent options for mutual gain",
+   "C": "Focus on positions",
+   "D": "Separate the people from the problem"
+  },
+  "answer": "A",
+  "explanation": "Objective criteria mean using fair standards rather than pressure to judge proposals."
+ },
+ {
+  "id": "EHR301-182",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "\"Be soft on people, hard on the problem\" expresses which principle?",
+  "options": {
+   "A": "Focus on interests, not on positions",
+   "B": "Separate the people from the problem",
+   "C": "Insist on objective criteria",
+   "D": "Invent options for mutual gain"
+  },
+  "answer": "B",
+  "explanation": "Separating the people from the problem means dealing with emotions and relationships separately from the substance."
+ },
+ {
+  "id": "EHR301-183",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Asking for small extra concessions after the deal seems settled is called:",
+  "options": {
+   "A": "Caucusing",
+   "B": "Anchoring",
+   "C": "Nibbling",
+   "D": "Logrolling"
+  },
+  "answer": "C",
+  "explanation": "Nibbling is asking for small extras at the end; the counter is to ask for something in return."
+ },
+ {
+  "id": "EHR301-184",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Making one 'final' offer and refusing to bargain further is known as:",
+  "options": {
+   "A": "Take it or leave it (Boulwarism)",
+   "B": "Salami tactics",
+   "C": "Package deal",
+   "D": "Good cop / bad cop routine played by two negotiators"
+  },
+  "answer": "A",
+  "explanation": "Take-it-or-leave-it, also called Boulwarism, is a single final offer with a refusal to bargain."
+ },
+ {
+  "id": "EHR301-185",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Trading low-priority items for high-priority ones by linking issues is called:",
+  "options": {
+   "A": "Package deal and logrolling",
+   "B": "Anchoring with an extreme offer",
+   "C": "Nibbling",
+   "D": "Silence"
+  },
+  "answer": "A",
+  "explanation": "Package deals and logrolling link issues so each side trades what matters less to it for what matters more."
+ },
+ {
+  "id": "EHR301-186",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Breaking off talks to consult privately within your own team is a:",
+  "options": {
+   "A": "Caucus (adjournment)",
+   "B": "Nibble",
+   "C": "Bluff",
+   "D": "Lock-out of the workers"
+  },
+  "answer": "A",
+  "explanation": "A caucus is a private break to consult and regroup within your team."
+ },
+ {
+  "id": "EHR301-187",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Which is a sound concession-making rule?",
+  "options": {
+   "A": "Never signal when you are close to your final position",
+   "B": "Give concessions without asking for anything in return",
+   "C": "Make concessions smaller as you approach your limit",
+   "D": "Make the biggest concession first"
+  },
+  "answer": "C",
+  "explanation": "Good practice is to start small, make concessions smaller near your limit, always get something in return and signal when you are close to your final position."
+ },
+ {
+  "id": "EHR301-188",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "Which of these is an unethical negotiation tactic?",
+  "options": {
+   "A": "Lying about material facts",
+   "B": "Using objective criteria in talks",
+   "C": "Taking a caucus",
+   "D": "Asking open questions"
+  },
+  "answer": "A",
+  "explanation": "Unethical tactics include lying about facts, misrepresentation, false promises, bribery and bad-faith bargaining."
+ },
+ {
+  "id": "EHR301-189",
+  "topic": "Bargaining Power",
+  "question": "Bargaining power is the:",
+  "options": {
+   "A": "Ability of one party to obtain an agreement on its own terms from the other party",
+   "B": "Number of workers in a company",
+   "C": "Legal right to register a union",
+   "D": "Final wage in a collective agreement"
+  },
+  "answer": "A",
+  "explanation": "Bargaining power is the ability to get the other party to agree on one's own terms."
+ },
+ {
+  "id": "EHR301-190",
+  "topic": "Bargaining Power",
+  "question": "Under Chamberlain's measure, the union's bargaining power equals:",
+  "options": {
+   "A": "The union's cost of disagreeing divided by its cost of agreeing",
+   "B": "Management's cost of disagreeing divided by management's cost of agreeing",
+   "C": "Management's cost of agreeing divided by management's cost of disagreeing",
+   "D": "The union's membership divided by total employees"
+  },
+  "answer": "B",
+  "explanation": "Union bargaining power = management's cost of disagreeing with the union's terms ÷ management's cost of agreeing to them."
+ },
+ {
+  "id": "EHR301-191",
+  "topic": "Bargaining Power",
+  "question": "If a party's bargaining power ratio under Chamberlain is greater than 1, the other party is:",
+  "options": {
+   "A": "Unaffected by costs",
+   "B": "Likely to resist, because disagreeing costs it less than agreeing would",
+   "C": "Likely to agree, because agreeing costs it less than disagreeing",
+   "D": "Certain to go to court"
+  },
+  "answer": "C",
+  "explanation": "A ratio above 1 means the other side finds it cheaper to agree than to disagree, so it is likely to agree."
+ },
+ {
+  "id": "EHR301-192",
+  "topic": "Bargaining Power",
+  "question": "A union's demand would cost a firm ₦12 million; a strike would cost the firm ₦30 million. The union's bargaining power is:",
+  "options": {
+   "A": "0.4",
+   "B": "2.5",
+   "C": "18",
+   "D": "42"
+  },
+  "answer": "B",
+  "explanation": "The union's bargaining power is 2.5: ₦30 million (management's cost of disagreeing) ÷ ₦12 million (management's cost of agreeing) = 2.5. Because it is above 1, management is likely to agree."
+ },
+ {
+  "id": "EHR301-193",
+  "topic": "Bargaining Power",
+  "question": "Accepting management's offer costs workers ₦12 million; a strike would cost them ₦8 million. Management's bargaining power is about:",
+  "options": {
+   "A": "0.67",
+   "B": "4",
+   "C": "1.50",
+   "D": "20"
+  },
+  "answer": "A",
+  "explanation": "Management's bargaining power is about 0.67: union's cost of disagreeing ÷ union's cost of agreeing = ₦8m ÷ ₦12m ≈ 0.67. Because it is below 1, the union is likely to resist."
+ },
+ {
+  "id": "EHR301-194",
+  "topic": "Bargaining Power",
+  "question": "According to Chamberlain, a union can raise its bargaining power by:",
+  "options": {
+   "A": "Revealing its resistance point early",
+   "B": "Reducing its own membership",
+   "C": "Raising management's cost of disagreeing, for example with a credible strike threat",
+   "D": "Raising management's cost of agreeing"
+  },
+  "answer": "C",
+  "explanation": "Power rises when the other side's cost of disagreeing rises or its cost of agreeing falls."
+ },
+ {
+  "id": "EHR301-195",
+  "topic": "Bargaining Power",
+  "question": "Phasing a wage increase or linking it to productivity raises a union's bargaining power because it:",
+  "options": {
+   "A": "Raises management's cost of agreeing",
+   "B": "Lowers management's cost of disagreeing",
+   "C": "Lowers management's cost of agreeing",
+   "D": "Reduces the union's membership"
+  },
+  "answer": "C",
+  "explanation": "Making the demand cheaper to accept lowers the denominator of Chamberlain's ratio, raising the union's power."
+ },
+ {
+  "id": "EHR301-196",
+  "topic": "Bargaining Power",
+  "question": "Which is a source of union bargaining power?",
+  "options": {
+   "A": "High unemployment",
+   "B": "The employer's large stockpiles",
+   "C": "High union density and unity",
+   "D": "Availability of replacement labour"
+  },
+  "answer": "C",
+  "explanation": "High membership and solidarity strengthen the union; the other options strengthen management."
+ },
+ {
+  "id": "EHR301-197",
+  "topic": "Bargaining Power",
+  "question": "Why do workers in sectors like oil and gas or power often have strong bargaining power?",
+  "options": {
+   "A": "Their work is essential or skilled and hard to replace",
+   "B": "They are not allowed to join unions",
+   "C": "They have no strike fund",
+   "D": "Their employers hold unlimited stockpiles of finished products"
+  },
+  "answer": "A",
+  "explanation": "Essential or skilled workers who are hard to replace have more bargaining power."
+ },
+ {
+  "id": "EHR301-198",
+  "topic": "Bargaining Power",
+  "question": "Which is a source of management bargaining power?",
+  "options": {
+   "A": "A large union strike fund",
+   "B": "Support of the NLC and TUC",
+   "C": "Favourable public opinion and media support for the union",
+   "D": "Ability to relocate, automate or outsource work"
+  },
+  "answer": "D",
+  "explanation": "The ability to relocate, automate or outsource work is a source of management bargaining power, because it reduces management's dependence on the striking workers. Other sources include reserves, replacement labour, lock-outs and government support."
+ },
+ {
+  "id": "EHR301-199",
+  "topic": "Bargaining Power",
+  "question": "How does high unemployment affect bargaining power?",
+  "options": {
+   "A": "It strengthens unions",
+   "B": "It weakens unions because replacement labour is available",
+   "C": "It has no effect on bargaining",
+   "D": "It abolishes the right to strike"
+  },
+  "answer": "B",
+  "explanation": "High unemployment means replacement labour is available, weakening the union and strengthening management."
+ },
+ {
+  "id": "EHR301-200",
+  "topic": "Bargaining Power",
+  "question": "Timing a strike for peak season or when stocks are low increases union power because:",
+  "options": {
+   "A": "Workers then earn more overtime",
+   "B": "The strike then hurts the employer more",
+   "C": "The law then forbids lock-outs",
+   "D": "The employer then has more stock and cash reserves"
+  },
+  "answer": "B",
+  "explanation": "A strike at peak season or when stocks are low hurts the employer more, because it raises the employer's cost of disagreeing and so increases the union's bargaining power."
+ },
+ {
+  "id": "EHR301-201",
+  "topic": "Bargaining Power",
+  "question": "A very unbalanced power relationship in collective bargaining tends to lead to:",
+  "options": {
+   "A": "Genuine bargaining and trust",
+   "B": "Dictation by the strong party or unrest by the weak party",
+   "C": "The abolition of unions",
+   "D": "Automatic agreement on all issues"
+  },
+  "answer": "B",
+  "explanation": "Balanced power encourages genuine bargaining; serious imbalance leads to dictation or unrest."
+ },
+ {
+  "id": "EHR301-202",
+  "topic": "Bargaining Power",
+  "question": "Which is a way a weaker party can increase its bargaining power?",
+  "options": {
+   "A": "Reduce its membership",
+   "B": "Reveal its resistance point early in the talks",
+   "C": "Improve its BATNA and form coalitions",
+   "D": "Avoid gathering information"
+  },
+  "answer": "C",
+  "explanation": "Improving its BATNA and forming coalitions increases a weaker party's bargaining power, because it becomes less dependent on the other side's offer. It can also build membership and unity, improve information, use third parties and time its actions well."
+ },
+ {
+  "id": "EHR301-203",
+  "topic": "Bargaining Power",
+  "question": "The state helps to balance bargaining power mainly through:",
+  "options": {
+   "A": "Laws on freedom of association, recognition and minimum wages",
+   "B": "Banning all trade unions",
+   "C": "Supporting only employers",
+   "D": "Fixing every wage by decree"
+  },
+  "answer": "A",
+  "explanation": "Laws on freedom of association, recognition and minimum wages help balance power between the parties."
+ },
+ {
+  "id": "EHR301-204",
+  "topic": "Negotiation Skills",
+  "question": "Giving full attention, not interrupting and checking understanding describes:",
+  "options": {
+   "A": "Avoiding",
+   "B": "Active listening",
+   "C": "Nibbling",
+   "D": "Anchoring the offer"
+  },
+  "answer": "B",
+  "explanation": "Active listening reveals the other side's real interests and builds trust."
+ },
+ {
+  "id": "EHR301-205",
+  "topic": "Negotiation Skills",
+  "question": "\"Why is this issue important to your members?\" is an example of:",
+  "options": {
+   "A": "A closed question",
+   "B": "An open question",
+   "C": "A summary",
+   "D": "A threat"
+  },
+  "answer": "B",
+  "explanation": "Open questions draw out information and interests."
+ },
+ {
+  "id": "EHR301-206",
+  "topic": "Negotiation Skills",
+  "question": "\"Can you pay the increase from January?\" is an example of:",
+  "options": {
+   "A": "A probing question",
+   "B": "Paraphrasing",
+   "C": "A closed question",
+   "D": "An open question"
+  },
+  "answer": "C",
+  "explanation": "Closed questions confirm facts and commitments, usually with a short answer."
+ },
+ {
+  "id": "EHR301-207",
+  "topic": "Negotiation Skills",
+  "question": "Restating what has been said, for example \"So you are saying...\", is called:",
+  "options": {
+   "A": "Nibbling",
+   "B": "Caucusing with your own team",
+   "C": "Summarising and paraphrasing",
+   "D": "Anchoring"
+  },
+  "answer": "C",
+  "explanation": "Summarising and paraphrasing confirm agreement and avoid misunderstanding."
+ },
+ {
+  "id": "EHR301-208",
+  "topic": "Negotiation Skills",
+  "question": "Questions that dig deeper into an answer already given are:",
+  "options": {
+   "A": "Leading threats",
+   "B": "Probing questions",
+   "C": "Closed questions",
+   "D": "Rhetorical questions"
+  },
+  "answer": "B",
+  "explanation": "Probing questions follow up an answer to get more detail."
+ },
+ {
+  "id": "EHR301-209",
+  "topic": "Negotiation Skills",
+  "question": "Body language, eye contact, tone of voice and facial expressions are part of:",
+  "options": {
+   "A": "The bargaining unit",
+   "B": "Objective criteria",
+   "C": "The scope of the bargaining",
+   "D": "Non-verbal communication"
+  },
+  "answer": "D",
+  "explanation": "Good negotiators control their own non-verbal signals and read the other side's."
+ },
+ {
+  "id": "EHR301-210",
+  "topic": "Negotiation Skills",
+  "question": "Persuasion in negotiation relies on logic, credibility and:",
+  "options": {
+   "A": "Threats of violence",
+   "B": "Personal insults",
+   "C": "Hiding all the relevant facts",
+   "D": "Appeal to shared interests"
+  },
+  "answer": "D",
+  "explanation": "Persuasion works through logic (facts and data), credibility and appeal to shared interests such as company survival."
+ },
+ {
+  "id": "EHR301-211",
+  "topic": "Negotiation Skills",
+  "question": "Being aware of and managing your own emotions and recognising the other party's is:",
+  "options": {
+   "A": "Emotional intelligence",
+   "B": "Boulwarism",
+   "C": "Salami tactics",
+   "D": "Concessionary bargaining"
+  },
+  "answer": "A",
+  "explanation": "Emotional intelligence prevents anger or panic from leading to poor concessions or broken talks."
+ },
+ {
+  "id": "EHR301-212",
+  "topic": "Negotiation Skills",
+  "question": "Stating and defending your position firmly without being aggressive is:",
+  "options": {
+   "A": "Avoiding",
+   "B": "Nibbling",
+   "C": "Assertiveness",
+   "D": "Accommodating"
+  },
+  "answer": "C",
+  "explanation": "Assertiveness is firm but not aggressive."
+ },
+ {
+  "id": "EHR301-213",
+  "topic": "Negotiation Skills",
+  "question": "Which is a quality of an effective negotiator?",
+  "options": {
+   "A": "Speaking with many different voices at the table",
+   "B": "Flexibility: willingness to give and take",
+   "C": "Negotiating without preparation",
+   "D": "Refusing every concession"
+  },
+  "answer": "B",
+  "explanation": "Effective negotiators are prepared, analytical, honest, flexible, decisive, good team players and culturally aware."
+ },
+ {
+  "id": "EHR301-214",
+  "topic": "Negotiation Skills",
+  "question": "In a negotiating team, 'one voice at the table' means:",
+  "options": {
+   "A": "Every member speaks at once",
+   "B": "The team never consults",
+   "C": "The team speaks through its spokesperson and keeps discipline",
+   "D": "Only the other side may speak"
+  },
+  "answer": "C",
+  "explanation": "Team skills include clear roles and presenting one voice through the spokesperson."
+ },
+ {
+  "id": "EHR301-215",
+  "topic": "Negotiation Skills",
+  "question": "Which is a common negotiation mistake?",
+  "options": {
+   "A": "Writing down what has been agreed",
+   "B": "Preparing thoroughly",
+   "C": "Revealing your resistance point too early",
+   "D": "Asking for something in return for each concession"
+  },
+  "answer": "C",
+  "explanation": "Revealing your limit early weakens your position; the other options are good practice."
+ },
+ {
+  "id": "EHR301-216",
+  "topic": "Negotiation Skills",
+  "question": "Giving concessions without getting anything in return is called:",
+  "options": {
+   "A": "One-way concessions",
+   "B": "Package deal",
+   "C": "Objective criteria use",
+   "D": "Logrolling"
+  },
+  "answer": "A",
+  "explanation": "One-way concessions are a common mistake; every concession should be traded."
+ },
+ {
+  "id": "EHR301-217",
+  "topic": "Negotiation Skills",
+  "question": "Why is ignoring the other side's need to save face a mistake?",
+  "options": {
+   "A": "It pushes the other side into a corner and makes agreement harder",
+   "B": "It increases trust",
+   "C": "It is required by law",
+   "D": "It speeds up agreement"
+  },
+  "answer": "A",
+  "explanation": "Ignoring face-saving pushes the other side into a corner, hardening resistance."
+ },
+ {
+  "id": "EHR301-218",
+  "topic": "Negotiation Skills",
+  "question": "Signing an agreement that is beyond the employer's means is a mistake because it:",
+  "options": {
+   "A": "Is exactly what integrative bargaining aims to achieve",
+   "B": "Increases the employer's profits",
+   "C": "Cannot be implemented and leads to future disputes",
+   "D": "Guarantees industrial peace"
+  },
+  "answer": "C",
+  "explanation": "Agreements that cannot be implemented lead to future disputes, as the constraints topic shows."
+ }
+]

@@ -520,7 +520,7 @@ const LAG_PRM109 = fs.readFileSync(path.join(MIGRATIONS, '${config.CALCULATION_L
       accGuide.notes.length} and GST102's ${gst102.notes.length},\n  // and the ${copyTopics} of LAG-PRM109's copy of LAG-BUA111's guide.\n`, where)
     // The calculations update of 20 Dec 2026, the latest layer, adds its own (calc-20dec-tests.cjs names them).
     const calc20Topics = require('./calc-20dec-config.cjs').addedTopicCount()
-    assert.equal(source.split(`  assert.equal(report.topics, ${942 + 30 - 1 + firstTopics + copyTopics + calc20Topics})`).length - 1, 2,
+    assert.equal(source.split(`  assert.equal(report.topics, ${942 + 30 - 1 + firstTopics + copyTopics + calc20Topics}`).length - 1, 2,
       `${where}: every guide topic after both updates (${source.match(/report\.topics, \d+/g)})`)
     return source
   })

@@ -1,0 +1,427 @@
+[
+ {
+  "id": "EHR305-006",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Compensation management is described in the course notes as:",
+  "new": "Compensation management is described as:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-010",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Which of these is listed in the course notes as a function of compensation management?",
+  "new": "Which of these is a function of compensation management?",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-016",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Which of these is NOT one of the objectives of compensation management listed in the guide?",
+  "new": "Which of these is NOT an objective of compensation management?",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-031",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Which of these is among the twelve factors in the course notes affecting compensation administration?",
+  "new": "Which of these is one of the factors affecting compensation administration?",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-037",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "In the five-group (1997) classification of benefits in the course notes, paid sick leave, call-back pay and vacation pay are:",
+  "new": "In the five-group (1997) classification of benefits, paid sick leave, call-back pay and vacation pay are:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-101",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "In the course notes' list of ways of fixing salaries, wage comparisons are also called:",
+  "new": "As a way of fixing salaries, wage comparisons are also called:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording (also noted in findings_bank01 not_checked)"
+ },
+ {
+  "id": "EHR305-144",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Which is one of the ways and means of fixing workers' salaries in the course notes?",
+  "new": "Which is one of the ways and means of fixing workers' salaries?",
+  "finding_severity": "rule",
+  "source": "findings_bank02 (EHR305-144); lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "EHR305-180",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "According to the course notes, Smith and Burack (1977) said that the existing pay structure should:",
+  "new": "Smith and Burack (1977) said that the existing pay structure should:",
+  "finding_severity": "rule",
+  "source": "findings_bank02 (EHR305-180); lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "EHR305-181",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "question (source reference removed; options and answer unchanged)",
+  "old": "Which is one of the aims of a positive wage and salary policy in the course notes?",
+  "new": "Which is one of the aims of a positive wage and salary policy?",
+  "finding_severity": "rule",
+  "source": "findings_bank02 (EHR305-181); lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "EHR305-125",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "option C (was partly a textbook advantage of the going-rate approach, so arguably correct); answer B unchanged",
+  "old": "Equal pay for expatriates of every nationality wherever posted",
+  "new": "The same pay for the expatriate wherever he or she is posted",
+  "finding_severity": "unclear",
+  "source": "findings_bank01; Dowling, Festing & Engle (going-rate advantages include equity among nationalities in the same location); guide Lesson 8.2"
+ },
+ {
+  "id": "EHR305-171",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "option C and explanation (rounding slip: 216,897.09 × 1.10 = 238,586.799); answer C unchanged",
+  "old": "C: ₦238,586.79 | The answer is ₦238,586.79. Grade 2 Step 1 = 216,897.09 × 1.10 = ₦238,586.79.",
+  "new": "C: ₦238,586.80 | The answer is ₦238,586.80. Grade 2 Step 1 = 216,897.09 × 1.10 = ₦238,586.80 (₦238,586.79 if the unrounded Step 10 is carried).",
+  "finding_severity": "typo",
+  "source": "findings_bank02; Python Decimal 216897.09*1.10 = 238586.799"
+ },
+ {
+  "id": "EHR305-173",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "explanation (rounding slip: 8,604,723.55 × 1.21 = 10,411,715.4955); answer B unchanged",
+  "old": "The answer is about ₦10,411,715. Allowances total 10% + 5% + 6% = 21%, so gross = 8,604,723.55 × 1.21 = ₦10,411,715.49.",
+  "new": "The answer is about ₦10,411,715. Allowances total 10% + 5% + 6% = 21%, so gross = 8,604,723.55 × 1.21 = ₦10,411,715.50.",
+  "finding_severity": "typo",
+  "source": "findings_bank02; Python Decimal 8604723.55*1.21 = 10411715.4955"
+ },
+ {
+  "id": "EHR305-208",
+  "file": "EHR305_Question_Bank.json",
+  "what_changed": "explanation (now explains the answer instead of pointing to a list)",
+  "old": "Executive pay controversy is a listed challenge.",
+  "new": "Executive pay controversy is public and shareholder concern over excessive executive pay and wide pay gaps between executives and other staff, one of the main challenges in compensation management.",
+  "finding_severity": "unclear",
+  "source": "findings_bank02; guide Lesson 12.1 item 9"
+ },
+ {
+  "id": "EHR305-T007",
+  "file": "EHR305_Theory_Questions.json",
+  "what_changed": "question (author name misprint)",
+  "old": "R.D. Smith and Ekmer Burack (1977)",
+  "new": "R.D. Smith and Elmer H. Burack (1977)",
+  "finding_severity": "typo",
+  "source": "findings_guide; library catalogue https://libcat.library.tamu.edu/Record/in00000582164 (Burack, Elmer H. and Robert D. Smith, 1977)"
+ },
+ {
+  "id": "EHR305-T007",
+  "file": "EHR305_Theory_Questions.json",
+  "what_changed": "model answer (author name misprint; source references removed)",
+  "old": "As reported in the course text, R.D. Smith and Ekmer Burack (1977) identified ... (the available copy of the notes is incomplete beyond these points; these follow from the rest of the course)",
+  "new": "R.D. Smith and Elmer H. Burack (1977) identified ... (these follow from the principles of pay-structure design)",
+  "finding_severity": "typo",
+  "source": "findings_guide (Elmer H. Burack); lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "EHR305-T009",
+  "file": "EHR305_Theory_Questions.json",
+  "what_changed": "model answer and marking point 2 (source references removed; marks unchanged)",
+  "old": "According to the course notes, the main ways and means are: | Six ways from the course notes, 2 marks each (12 marks)",
+  "new": "The main ways and means are: | Six ways, 2 marks each (12 marks)",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T1.md Lesson 1.3, functions heading",
+  "file": "EHR305_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "- **Functions of compensation management (course notes):**",
+  "new": "- **Functions of compensation management:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T2.md Lesson 2.3, factors heading",
+  "file": "EHR305_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- **Factors affecting compensation administration (course notes):**",
+  "new": "- **Factors affecting compensation administration:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T2.md One-minute recap",
+  "file": "EHR305_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- Twelve factors (course notes):",
+  "new": "- Twelve factors:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T3.md What you must know",
+  "file": "EHR305_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "the classifications of benefits by Armstrong and in the course notes;",
+  "new": "the classifications of benefits by Armstrong and the five-group (1997) classification;",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T3.md Lesson 3.1, second classification",
+  "file": "EHR305_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "- **A second classification of benefits (1997), in the course notes:**",
+  "new": "- **A second, five-group classification of benefits (1997):**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T4.md Lesson 4.2, Trends bullet",
+  "file": "EHR305_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "(about 61% in the source cited)",
+  "new": "",
+  "finding_severity": "unclear",
+  "source": "findings_guide (bracket pointed to an uncited source; dropped)"
+ },
+ {
+  "id": "Guide T6.md Lesson 6.2, pay survey bullet",
+  "file": "EHR305_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "The course notes call wage comparison one of the ways of fixing salaries (\"also called wage and salary survey\").",
+  "new": "Wage comparison, one of the ways of fixing salaries (Lesson 9.2), is also called a wage and salary survey.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T9.md Lesson 9.5, expectancy theory",
+  "file": "EHR305_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "guide text",
+  "old": "In the course notes, effort E = f(expectancy, instrumentality, valence)",
+  "new": "Written as a function, effort E = f(expectancy, instrumentality, valence)",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T10.md Lesson 10.2, Smith and Burack heading",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "rates** (as given in the course notes):",
+  "new": "rates**:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T10.md Lesson 10.2, Smith and Burack note",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "The available copy of the notes is incomplete after these points. In an answer, also discuss",
+  "new": "In an answer, also discuss",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T10.md Worked example 10.2B title",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "**Worked example 10.2B: Graded structure** (course notes Example 1)",
+  "new": "**Worked example 10.2B: Graded structure**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T10.md Worked example 10.2C title",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "**Worked example 10.2C: Director's net pay** (course notes Example 2)",
+  "new": "**Worked example 10.2C: Director's net pay**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T10.md Worked example 10.2C workings",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "G2 S1 = 216,897.09 × 1.10 = 238,586.79.",
+  "new": "G2 S1 = 216,897.09 × 1.10 = 238,586.80 (the table carries unrounded values, which give 238,586.79).",
+  "finding_severity": "typo",
+  "source": "lead note (same rounding slip as EHR305-171); Python Decimal 216897.09*1.10 = 238586.799"
+ },
+ {
+  "id": "Guide T10.md Worked example 10.2C gross",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "- Gross = 8,604,723.55 × 1.21 = **₦10,411,715.49**.",
+  "new": "- Gross = 8,604,723.55 + 860,472.35 + 430,236.18 + 516,283.41 = **₦10,411,715.49** (8,604,723.55 × 1.21 gives ₦10,411,715.50; the 1 kobo difference is rounding).",
+  "finding_severity": "typo",
+  "source": "lead note (same rounding slip as EHR305-173); Python: 8604723.55*1.21 = 10411715.4955; sum of the four amounts shown = 10411715.49"
+ },
+ {
+  "id": "Guide T10.md Worked example 10.2C answer",
+  "file": "EHR305_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "The class notes show ₦9,560,314.21 because they rounded some intermediate steps; either answer, with clear workings, should be acceptable.",
+  "new": "Rounding intermediate steps to a basic of ₦8,604,723.746 gives ₦9,560,314.21; either answer, with clear workings, should be acceptable.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording; Python: 8,604,723.746 × 1.125 − 120,000 = 9,560,314.21"
+ },
+ {
+  "id": "Guide T11.md Lesson 11.2, aims heading",
+  "file": "EHR305_Study_Guide_Platform_Files/T11.md",
+  "what_changed": "guide text",
+  "old": "- **Aims of a positive wage and salary policy (course notes):**",
+  "new": "- **Aims of a positive wage and salary policy:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the course notes\" / \"the guide\" wording"
+ },
+ {
+  "id": "Guide T9.md Lesson 9.1, types of wages (added 5 and 6)",
+  "file": "EHR305_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "guide text",
+  "old": "4. **Piece wage:** pay in exact proportion to output (Pigou).",
+  "new": "4. **Piece wage:** pay in exact proportion to output (Pigou).\n    5. **Prevailing wage:** the rate generally paid for similar work in the area or industry.\n    6. **Tipped wage:** a (lower) base wage paid in jobs where tips from customers make up part of earnings.",
+  "finding_severity": "class material (coverage)",
+  "source": "findings_guide; Drive class slides \"Job Analysis.pdf\" (Wages and Salary slide lists minimum, living, prevailing, tipped and fair wage); owner decision 9"
+ },
+ {
+  "id": "Guide T7.md Lesson 7.3, production-based plans (added 4)",
+  "file": "EHR305_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "3. **Straight piece rate:** pay in exact proportion to output (Pigou's piece wage).",
+  "new": "3. **Straight piece rate:** pay in exact proportion to output (Pigou's piece wage).\n    4. **Balance and debit system:** the worker is guaranteed a time wage; where piece-rate earnings exceed it, the balance is paid, and where they fall short, the deficit is debited and recovered from later surplus earnings.",
+  "finding_severity": "class material (coverage)",
+  "source": "findings_guide; Drive handwritten Note 1 and IRP 321 handout s.9.5 (methods of wage payment: time rate, piece rate, balance and debit); owner decision 9"
+ },
+ {
+  "id": "Guide T9.md What you must know and One-minute recap",
+  "file": "EHR305_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "guide text (lists the two added types of wages, to match Lesson 9.1)",
+  "old": "the types of wages (minimum, fair, living and piece wages); | - Types of wages: minimum (floor; ₦70,000 a month in Nigeria), fair (between), living (highest), piece.",
+  "new": "the types of wages (minimum, fair, living, piece, prevailing and tipped wages); | - Types of wages: minimum (floor; ₦70,000 a month in Nigeria), fair (between), living (highest), piece, prevailing (the going rate for similar work) and tipped (a base wage plus customers' tips).",
+  "finding_severity": "class material (coverage)",
+  "source": "follows the Lesson 9.1 addition (findings_guide; Drive \"Job Analysis.pdf\")"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": []
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide T10.md Worked example 10.2C (Director's net pay)",
+    "class_version": "G6 S3 = 8,604,723.746; net pay ₦9,560,314.21 (class notes, 'Wages and Salary Structure.pdf')",
+    "guide_version": "exact chain: G6 S3 = 8,604,723.55; net pay ₦9,560,313.99",
+    "decision": "Both figures stay in the guide and both are accepted; no change beyond the source wording and the 1 kobo rounding note (findings_guide)."
+   }
+  ]
+ },
+ {
+  "agreed_findings": {
+   "total_findings": 13,
+   "agreed": 8,
+   "agreed_with_better_fix": 4,
+   "rejected": 0,
+   "kept_as_class_material": 1,
+   "detail": {
+    "EHR305-125": "agreed",
+    "EHR305-171": "agreed (option C now ₦238,586.80; same slip also fixed in guide 10.2C workings)",
+    "EHR305-173": "agreed (same slip also noted in guide 10.2C)",
+    "EHR305-144": "agreed",
+    "EHR305-180": "agreed",
+    "EHR305-181": "agreed",
+    "EHR305-208": "agreed",
+    "EHR305-T007": "agreed (verified: Burack, Elmer H. and Robert D. Smith, 1977); also removed 'as reported in the course text'",
+    "T4 Lesson 4.2 '61% in the source cited'": "agreed with better fix: bracket dropped (the suggested 'course notes' wording would break the lead note)",
+    "T9 Lesson 9.1 types of wages": "agreed with better fix: prevailing and tipped wage added to Lesson 9.1, and also to the topic's 'What you must know' and recap",
+    "T7 Lesson 7.3 balance and debit": "agreed with better fix: added as item 4 under production-based plans in Lesson 7.3",
+    "README bullet 3 (classical theories)": "agreed with better fix: rewritten without claiming the theories are not in the class material",
+    "T10 Worked example 10.2C": "kept as class material (no change needed)"
+   }
+  }
+ },
+ {
+  "topic_labels": {
+   "bank_questions_relabelled": 209,
+   "theory_questions_relabelled": 21,
+   "formulas_relabelled": 26,
+   "what": "number prefix removed (e.g. '9. Wages, Wage Differentials and Theories of Compensation' -> 'Wages, Wage Differentials and Theories of Compensation'); every label equals a guide topic name; no item moved topic"
+  }
+ },
+ {
+  "lead_note_phrase_count": {
+   "found_and_cleared": 27,
+   "bank": [
+    "EHR305-006",
+    "EHR305-010",
+    "EHR305-016 ('listed in the guide')",
+    "EHR305-031",
+    "EHR305-037",
+    "EHR305-101",
+    "EHR305-144",
+    "EHR305-180",
+    "EHR305-181"
+   ],
+   "theory": [
+    "EHR305-T007 ('as reported in the course text'; 'the available copy of the notes')",
+    "EHR305-T009 ('According to the course notes'; marking point 'from the course notes')"
+   ],
+   "guide": [
+    "T1 Lesson 1.3",
+    "T2 Lesson 2.3",
+    "T2 recap",
+    "T3 What you must know",
+    "T3 Lesson 3.1",
+    "T4 Lesson 4.2 ('the source cited')",
+    "T6 Lesson 6.2",
+    "T9 Lesson 9.5",
+    "T10 Lesson 10.2 heading",
+    "T10 Lesson 10.2 note",
+    "T10 example 10.2B title",
+    "T10 example 10.2C title",
+    "T10 example 10.2C answer ('the class notes show')",
+    "T11 Lesson 11.2"
+   ],
+   "counts": {
+    "bank": 9,
+    "theory": 4,
+    "guide": 14
+   },
+   "searched": "'course notes', 'the notes', 'your notes', 'class note(s)', 'lecture notes', 'the guide', 'this guide', 'as taught', 'in class', 'slides', 'handout', 'course text', 'source cited' in all 209 bank items (question, options, explanation), 21 theory items (question, model answer, marking points), T0-T12 and the formulas. Left as is: the standard T0 lines ('the lecturer has the final say', 'Compare this guide with your lecturer's notes', 'please tell us so we can update this guide') and T10 'If your lecturer measures the 50% inter-grade...' (generic, names nobody); 'write short notes' (an exam instruction)."
+  }
+ },
+ {
+  "backup_changes_json": "None exists for EHR305 (new course; no earlier audit package or backup). Nothing to carry over."
+ },
+ {
+  "live_lessons_dropped": "None. EHR305 is not on the platform, so there is no live guide to compare."
+ },
+ {
+  "past_theory_added": "None. The Drive check found the IRP 321 2021/22 and 2023/24 papers; all their questions are already in the theory set (T001-T008), solved. The 2018/19 paper (T009-T015) was not found in Drive (see QUESTIONS.json)."
+ },
+ {
+  "to_be_rebuilt": [
+   "guide_platform.html (from the corrected T0-T12)",
+   "EHR305_Study_Guide_by_CampusIntell.pdf",
+   "EHR 305 Questions by CampusIntell.pdf",
+   "EHR 305 Answers and Explanations by CampusIntell.pdf",
+   "EHR 305 Theory Questions by CampusIntell.pdf",
+   "EHR 305 Theory Model Answers by CampusIntell.pdf",
+   "EHR 305 Formula Sheet by CampusIntell.pdf (topic labels only; formulas unchanged)"
+  ]
+ }
+]

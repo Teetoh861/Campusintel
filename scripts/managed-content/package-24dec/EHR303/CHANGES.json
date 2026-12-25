@@ -1,0 +1,225 @@
+[
+ {
+  "id": "LIVE-ROW-28",
+  "file": "EHR303_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The new union that grew during the Marikana strike was the:",
+  "new": "The rival union that grew during the Marikana strike was the:",
+  "finding_severity": "wrong fact",
+  "source": "Same fact as the guide lesson 1.3 finding; https://en.wikipedia.org/wiki/Association_of_Mineworkers_and_Construction_Union (founded 1998, registered 2001)"
+ },
+ {
+  "id": "LIVE-ROW-48",
+  "file": "EHR303_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The dividing line between disputes of right and interest is sometimes:",
+  "new": "The dividing line between disputes of right and disputes of interest is:",
+  "finding_severity": "unclear",
+  "source": "Reading of the item; guide lesson 2.4"
+ },
+ {
+  "id": "LIVE-ROW-48",
+  "file": "EHR303_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Grey, as one side may claim a right while the other says it is a new matter of interest",
+  "new": "Sometimes grey, as one side may claim a right while the other says it is a new matter of interest",
+  "finding_severity": "unclear",
+  "source": "Reading of the item; guide lesson 2.4"
+ },
+ {
+  "id": "LIVE-ROW-84",
+  "file": "EHR303_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Kornhauser, Dubin and Ross wrote Industrial Conflict (1954), which classified the manifestations of conflict.",
+  "new": "Kornhauser, Dubin and Ross edited Industrial Conflict (1954), which classified the manifestations of conflict.",
+  "finding_severity": "wrong fact",
+  "source": "Library catalogue record, https://ci.nii.ac.jp/ncid/BA08767168 (\"edited by\")"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "1. Style of management (e.g. autocratic supervisors).",
+  "new": "1. Style of management: autocratic supervisors who do not listen to workers provoke complaints and resistance.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "2. Nature of the physical environment of the workplace.",
+  "new": "2. Nature of the physical environment of the workplace: heat, noise or unsafe conditions cause grievances.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "3. Orientation or social consciousness of workers.",
+  "new": "3. Orientation or social consciousness of workers: workers who are aware of their rights are more ready to challenge management.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "4. Efficacy or otherwise of the promotion system.",
+  "new": "4. Efficacy or otherwise of the promotion system: delayed or unfair promotion causes resentment.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "5. Cumbersomeness of the grievance and dispute procedure.",
+  "new": "5. Cumbersomeness of the grievance and dispute procedure: long, slow steps push workers towards strikes or absenteeism.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "6. Other conditions of service.",
+  "new": "6. Other conditions of service: poor pay, long hours or poor welfare lead to demands and disputes.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "1. Government's industrial and economic policies (e.g. policies that raise the cost of living).",
+  "new": "1. Government's industrial and economic policies: policies that raise the cost of living lead workers to demand higher wages.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "2. Nature of labour legislation.",
+  "new": "2. Nature of labour legislation: laws that workers see as restrictive or unfair cause protest.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "3. Unpatriotic and unethical behaviour of the political class.",
+  "new": "3. Unpatriotic and unethical behaviour of the political class: waste and corruption make workers less willing to accept low pay.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "4. National economic mismanagement.",
+  "new": "4. National economic mismanagement: it can bring inflation and unpaid wages, which lead to disputes.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "5. General distribution of wealth and power in society.",
+  "new": "5. General distribution of wealth and power in society: wide inequality fuels demands for a fairer share.",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "A good answer links examples to Nigeria, such as wage demands after sharp rises in prices or strikes over delayed implementation of agreements.",
+  "new": "Nigerian examples:\n\n- When prices rise sharply after a change in government economic policy, workers demand higher wages and unions may call strikes even in well-run firms (external).\n- Delay in carrying out an agreement already signed with a union leads to strikes (internal).\n- A long, slow grievance procedure makes workers give up on it and turn to strikes or absenteeism (internal).\n- A promotion system that workers see as unfair causes resentment and complaints (internal).",
+  "finding_severity": "unclear",
+  "source": "Question 7 key points compared with its model answer; guide lesson 5.3"
+ },
+ {
+  "id": "LIVE-Q09",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "Functions (benefits): according to Kari Boyle (2017): early problem identification; better problem-solving; healthier relationships, morale and commitment when conflict is worked through; improved productivity; personal growth and insight. Others: discourages hasty decisions; encourages sharing and respecting opinions; improves future communication; creates change; inspires creativity; teaches flexibility.",
+  "new": "Functions (benefits), according to Kari Boyle (2017) and others:\n\n1. Early problem identification: complaints reveal a problem before it becomes a crisis.\n2. Better problem-solving: different views are put forward and tested.\n3. Healthier relationships, morale and commitment: people feel heard when conflict is worked through.\n4. Improved productivity: once issues are settled, people are free to concentrate on their work.\n5. Personal growth and insight: people learn how they and others react to disagreement.\n6. Creates change and inspires creativity: challenging the existing way of doing things produces new ideas.\n\nOther functions: it discourages hasty decisions, encourages sharing and respecting opinions, improves future communication and teaches flexibility.",
+  "finding_severity": "unclear",
+  "source": "Question 9 key points compared with its model answer; guide lessons 6.2 and 6.3"
+ },
+ {
+  "id": "LIVE-Q09",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "Dysfunctions (costs): mental health concerns; decrease in productivity; employee turnover; violence; distraction from organisational goals; psychological problems; poor customer service; decrease in profit; wastage of time and resources, including legal fees.",
+  "new": "Dysfunctions (costs):\n\n1. Mental health concerns: stress and frustration build up, and some people may not even want to come to work.\n2. Decrease in productivity: time and energy go into the quarrel instead of the work.\n3. Employee turnover: staff leave a hostile workplace.\n4. Poor customer service: service suffers and customers may lose faith in management.\n5. Wastage of time and resources: this includes legal fees when disputes go to court.\n\nOther dysfunctions: violence, distraction from organisational goals, psychological problems and decrease in profit.",
+  "finding_severity": "unclear",
+  "source": "Question 9 key points compared with its model answer; guide lessons 6.2 and 6.3"
+ },
+ {
+  "id": "LIVE-Q14",
+  "file": "EHR303_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "(s.82)",
+  "new": "(section 82, Arbitration and Mediation Act 2023)",
+  "finding_severity": "unclear",
+  "source": "https://lawpavilion.com/blog/overview-and-analysis-of-part-ii-of-the-arbitration-and-mediation-act-2023"
+ },
+ {
+  "id": "guide home page",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "new note after \"How you're assessed\"",
+  "old": "(nothing there now)",
+  "new": "The law in this guide: Topics 9 to 11 follow the Trade Disputes Act (Cap. T8, LFN 2004), the National Industrial Court Act 2006, the Constitution (Third Alteration) Act 2010 and the Arbitration and Mediation Act 2023.",
+  "finding_severity": "rule",
+  "source": "Guide Topics 9 to 11"
+ },
+ {
+  "id": "guide lesson 1.3",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Marikana row of the table",
+  "old": "Workers rejected the recognised union (the NUM) and formal institutions; the new AMCU (Association of Mineworkers and Construction Union) grew in its place.",
+  "new": "Workers rejected the recognised union (the NUM) and formal institutions; a rival union, AMCU (Association of Mineworkers and Construction Union), grew in its place.",
+  "finding_severity": "wrong fact",
+  "source": "https://en.wikipedia.org/wiki/Association_of_Mineworkers_and_Construction_Union (founded 1998, registered 2001)"
+ },
+ {
+  "id": "guide (all files)",
+  "file": "EHR303_Study_Guide_Platform_Files/T0.md to T12.md",
+  "what_changed": "Guide provided as full platform files (T0 home page + T1-T12, 12 topics, 43 lessons), transcribed word for word from the live guide (22 Dec 2026 export), with the 2 GUIDE_FIX_LIST.md edits already applied (T0 law note; T1 Lesson 1.3 Marikana row). Each topic opens with \"What you must know\" and ends with its practice nudge [[NUDGE:n]].",
+  "old": "Guide only on the platform; edits listed in GUIDE_FIX_LIST.md",
+  "new": "Replace the live guide with EHR303_Study_Guide_Platform_Files (T0-T12)",
+  "finding_severity": "unclear",
+  "source": "Live platform export: EHR303 Study guide.pdf (22 Dec 2026); GUIDE_FIX_LIST.md"
+ },
+ {
+  "held": [
+   {
+    "id": "LIVE-ROW-207; guide lessons 11.2 and 11.4; LIVE-Q14 last paragraph",
+    "why": "Not settled. Answer C stands. Nigerian case law as reported by LawPavilion says terms of settlement do not bind until the court makes them its judgment (Ras Pal Gazi Construction v FCDA), which supports the question; the same page calls signed but unfiled terms a private contract, so the phrase \"offer to settle\" could not be confirmed. It may be class wording and no class note is available. Bank, guide and theory agree with each other except the 11.2 table, so nothing was changed.",
+    "source": "https://lawpavilion.com/blog/spotlight-on-the-effects-of-an-unfiled-terms-of-settlement"
+   },
+   {
+    "id": "guide lesson 3.2; LIVE-Q05 stage 1 (latent conflict)",
+    "why": "\"The parties may even realise it\" overlaps with the perceived stage, but it may be class wording and no class note is available. No bank answer depends on it.",
+    "source": "Pondy (1967), as cited in the finding; no EHR303 note in Drive"
+   },
+   {
+    "id": "guide lesson 9.2; LIVE-Q12(a); LIVE-ROW-155 and 156 (deputation)",
+    "why": "The definition credited to Fajana (2006) could be neither confirmed nor disproved.",
+    "source": "Web search and Drive search found no confirming text"
+   }
+  ]
+ },
+ {
+  "rejected": []
+ },
+ {
+  "kept_as_class_material": []
+ }
+]

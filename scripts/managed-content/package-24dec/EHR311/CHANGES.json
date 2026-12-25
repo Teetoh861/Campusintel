@@ -1,0 +1,207 @@
+[
+ {
+  "id": "guide T0.md",
+  "file": "EHR311_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "How you are assessed: standard owner wording for the exam-format line",
+  "old": "- The exam can be multiple choice, theory or a mix of both; the lecturer has the final say.",
+  "new": "- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+  "finding_severity": "rule",
+  "source": "OWNER_DECISIONS 8 / BUILD_RULES guide home page wording"
+ },
+ {
+  "id": "guide T1.md Lesson 1.2",
+  "file": "EHR311_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "removed reference to the class notes; fact unchanged",
+  "old": "- A survey reported in the class notes found that **97–99%**",
+  "new": "- Surveys at the time found that **97–99%**",
+  "finding_severity": "rule",
+  "source": "findings_guide (rule); lead note: no \"the notes\""
+ },
+ {
+  "id": "guide T1.md Lesson 1.4",
+  "file": "EHR311_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "added a short description of the HR functions an HRIS supports (official outline item 1: \"brief description of HR functions\")",
+  "old": "- **HRIS subsystems** (each handles one area of HR information):",
+  "new": "- **HR functions an HRIS supports (brief description):** HR planning (forecasting staff needs); recruitment and selection (attracting and choosing staff); training and development; performance appraisal; compensation and payroll; health, safety and welfare; and employee relations and separation (discipline, grievances, exits). Each function has a matching HRIS subsystem below.\n- **HRIS subsystems** (each handles one area of HR information):",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide; IRP 322 course outline topic 1"
+ },
+ {
+  "id": "guide T7.md Lesson 7.4",
+  "file": "EHR311_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "IPPIS start: one clause added that reconciles the 2007 pilot with the class-note statement that IPPIS came in under the Jonathan administration and was fully applied under Buhari",
+  "old": "It was introduced in **2007** and extended across federal ministries, departments and agencies (MDAs) in later years.",
+  "new": "It was introduced in **2007** (piloted in seven MDAs) and extended across federal ministries, departments and agencies (MDAs) in stages, mainly during the Jonathan (2010–2015) and Buhari (2015–2023) administrations.",
+  "finding_severity": "class material differs",
+  "source": "findings_guide; icirnigeria.org (IPPIS piloted 2007 in seven MDAs, 359 MDAs by 2014, 490 by 2018)"
+ },
+ {
+  "id": "guide T8.md Lesson 8.4",
+  "file": "EHR311_Study_Guide_Platform_Files/T8.md",
+  "what_changed": "flux method: one line added so the class-note version (denominator = total number of workers) and the guide version (average) both work; worked answers unchanged (42.1%, 46.4%)",
+  "old": "- **Average number of workers** = (number at start + number at end) ÷ 2.",
+  "new": "- **Average number of workers** = (number at start + number at end) ÷ 2.\n- The flux denominator is also written simply as the **total number of workers**. Where a question gives only one workforce figure, use it; where it gives the numbers at the start and end of the period, use their average.",
+  "finding_severity": "class material differs",
+  "source": "findings_guide; class notes (HRIS notes 2) retention methods"
+ },
+ {
+  "id": "guide T12.md Lesson 12.1",
+  "file": "EHR311_Study_Guide_Platform_Files/T12.md",
+  "what_changed": "removed reference to the course notes",
+  "old": "These are the HRIS software packages in the course notes, with what each is used for.",
+  "new": "These are the ten classic HRIS software packages for this topic, with what each is used for.",
+  "finding_severity": "rule",
+  "source": "findings_guide (rule); lead note"
+ },
+ {
+  "id": "guide T12.md Lesson 12.1",
+  "file": "EHR311_Study_Guide_Platform_Files/T12.md",
+  "what_changed": "removed reference to the class notes",
+  "old": "10. **Spectrum:** listed in the class notes as another HRIS package (the notes give no further detail on it).",
+  "new": "10. **Spectrum:** another HRIS package on this list; learn the name for questions that ask you to list HRIS packages.",
+  "finding_severity": "rule",
+  "source": "findings_guide (rule); lead note"
+ },
+ {
+  "id": "guide T12.md Lesson 12.2",
+  "file": "EHR311_Study_Guide_Platform_Files/T12.md",
+  "what_changed": "removed \"as taught\"",
+  "old": "Answer exam questions about Abra as taught, but know",
+  "new": "Answer exam questions about Abra using the description in Lesson 12.1, but know",
+  "finding_severity": "rule",
+  "source": "lead note: no \"as taught in class\""
+ },
+ {
+  "id": "all 200 questions",
+  "file": "EHR311_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "short numbered labels, e.g. \"5. HRIS in Personnel Records\"",
+  "new": "exact guide topic names, e.g. \"The Role of HRIS in Human Resource (Personnel) Records\"",
+  "finding_severity": "rule",
+  "source": "task rule: topic labels with no number prefixes, equal to the guide topic names"
+ },
+ {
+  "id": "EHR311-002",
+  "file": "EHR311_Question_Bank.json",
+  "what_changed": "explanation: last sentence now addresses the real distractors (B, D); answer C unchanged",
+  "old": "Filing cabinets are manual records, and union or fixed-asset records are not HR information systems.",
+  "new": "Filing cabinets are manual records, while accounting/payroll information and marketing/customer-complaint information are not what an HRIS merges with IT.",
+  "finding_severity": "unclear",
+  "source": "findings_bank01"
+ },
+ {
+  "id": "EHR311-178",
+  "file": "EHR311_Question_Bank.json",
+  "what_changed": "stem stands on its own (no \"listed in the course\"); options and answer B unchanged",
+  "old": "Which is a method of performance management and appraisal listed in the course?",
+  "new": "Which of these is a method of performance management and appraisal?",
+  "finding_severity": "rule",
+  "source": "lead note; guide Lesson 11 methods list"
+ },
+ {
+  "id": "EHR311-185",
+  "file": "EHR311_Question_Bank.json",
+  "what_changed": "stem stands on its own (no \"in the course notes\"); answer C unchanged",
+  "old": "Which HRIS package in the course notes was designed",
+  "new": "Which HRIS package was designed",
+  "finding_severity": "rule",
+  "source": "lead note; guide Lesson 12.1"
+ },
+ {
+  "id": "EHR311-192",
+  "file": "EHR311_Question_Bank.json",
+  "what_changed": "stem stands on its own (no \"noted in the course\"); answer B unchanged",
+  "old": "PeopleSoft is noted in the course for supporting:",
+  "new": "As an HRIS package, PeopleSoft supports:",
+  "finding_severity": "rule",
+  "source": "lead note; guide Lesson 12.1"
+ },
+ {
+  "id": "all 17 theory questions",
+  "file": "EHR311_Theory_Questions.json",
+  "what_changed": "topic label",
+  "old": "numbered short labels",
+  "new": "exact guide topic names",
+  "finding_severity": "rule",
+  "source": "task rule"
+ },
+ {
+  "id": "EHR311-T005",
+  "file": "EHR311_Theory_Questions.json",
+  "what_changed": "question body replaced with the exact wording of the 2018/19 paper; model answer and marks unchanged",
+  "old": "Mr. Ojukwu is the Managing Director of ABCD Transport Company, an interstate transport company. Recently there has been an exodus of drivers from the company. As an HR expert:\n\n(i) Explain the possible things that may make employees leave.\n\n(ii) Examine the effect of this on the organisation.\n\n(iii) Discuss how HRIS can be used to reduce this exodus.",
+  "new": "Mr. Ojukwu's ABCD Transport Company is an interstate transport company with serious exodus of drivers. Mr. Ojukwu is seriously concerned about the way his employees are leaving his ABCD Transport Limited. He has approached you as HR student of the University of Lagos to assist his organisation in stopping his employees from leaving. You are to:\n\n(i) Explain to him possible things that are making his employees leave.\n\n(ii) Examine the effect it will have on the organisation.\n\n(iii) Discuss how to use HRIS to reduce the exodus of employees.",
+  "finding_severity": "unclear",
+  "source": "Drive: Past questions IRP 322 2018-19.pdf p.1 (read from the scan)"
+ },
+ {
+  "id": "EHR311-T006",
+  "file": "EHR311_Theory_Questions.json",
+  "what_changed": "question now uses the exact wording of the 2018/19 paper, with its lead-in sentence (\"soft wares\" spelt \"software packages\"); model answer unchanged",
+  "old": "(i) Discuss extensively at least SIX HRIS software packages that can help managers to access desired information.\n\n(ii) Why are these software packages important to the HR manager?",
+  "new": "Today's managers desire the supply of information that will aid them in the effective and efficient management of their organisation.\n\n(i) Discuss extensively at least six (6) Human Resource Information System software packages that can help managers have access to desired information.\n\n(ii) Why are the software packages very important for the HR manager?",
+  "finding_severity": "unclear",
+  "source": "Drive: Past questions IRP 322 2018-19.pdf p.1 (read from the scan)"
+ },
+ {
+  "id": "EHR311-T006",
+  "file": "EHR311_Theory_Questions.json",
+  "what_changed": "marking points: removed the 1 mark for \"currency\", which the paper does not ask for; part (ii) now 8.5 marks; total still 17.5",
+  "old": [
+   "(i) Six packages discussed with their uses, 1.5 marks each (9 marks)",
+   "(ii) Importance to the HR manager, any five, 1.5 marks each (7.5 marks)",
+   "Currency: noting a current product or status (1 mark)"
+  ],
+  "new": [
+   "(i) Six packages discussed with their uses, 1.5 marks each (9 marks)",
+   "(ii) Importance to the HR manager, any five, 1.7 marks each (8.5 marks)"
+  ],
+  "finding_severity": "unclear",
+  "source": "findings_guide; Python 9 + 8.5 = 17.5"
+ },
+ {
+  "id": "EHR311-T017",
+  "file": "EHR311_Theory_Questions.json",
+  "what_changed": "model answer stands on its own (no \"in the course notes\")",
+  "old": "Older packages in the course notes include",
+  "new": "Older HRIS packages include",
+  "finding_severity": "rule",
+  "source": "lead note"
+ },
+ {
+  "phrase_cleanup_count": {
+   "count": 8,
+   "items": [
+    "EHR311-178 stem",
+    "EHR311-185 stem",
+    "EHR311-192 stem",
+    "EHR311-T017 model answer",
+    "guide T1 Lesson 1.2",
+    "guide T12 Lesson 12.1 intro",
+    "guide T12 Lesson 12.1 item 10",
+    "guide T12 Lesson 12.2 ('as taught')"
+   ],
+   "note": "grep of bank, theory and guide for 'course notes', 'class notes', 'the notes', 'the guide', 'as taught', 'in class', 'listed/noted in the course': 0 left. The T0 law-note sentence 'Compare this guide with your lecturer's notes' is the standard home-page wording on every course and was kept."
+  }
+ },
+ {
+  "held": []
+ },
+ {
+  "kept_as_class_material": []
+ },
+ {
+  "rejected": [
+   {
+    "id": "src/READ ME FIRST - Notes for Eniola.txt (PDF lines)",
+    "why": "False alarm: all five PDFs (guide PDF of 29 pages, Questions, Answers and Explanations, Theory Questions, Theory Model Answers) are in the owner's 23 Dec zip; they were only missing from the checker's work pack. They are now out of date and are listed in the READ ME as to be rebuilt."
+   }
+  ]
+ },
+ {
+  "no_backup_changes": "EHR311 is a new course: there is no earlier audit package or backup CHANGES.json for it, so no earlier corrections had to be carried over."
+ },
+ {
+  "drive_theory": "Only one real HRIS past paper exists in Drive (IRP 322, 2018/19). Its six questions are already T001-T006, fully solved. No new theory questions to add."
+ }
+]

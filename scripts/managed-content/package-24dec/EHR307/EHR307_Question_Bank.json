@@ -1,0 +1,2602 @@
+[
+ {
+  "id": "EHR307-001",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Comparative human resource management is best described as:",
+  "options": {
+   "A": "The study of HR practices inside a single domestic organisation",
+   "B": "The management of expatriates posted by one multinational company",
+   "C": "The design of pay structures for government ministries",
+   "D": "The systematic comparison of HR policies and practices in two or more countries"
+  },
+  "answer": "D",
+  "explanation": "Comparative HRM systematically and descriptively compares HR policies and practices in two or more countries, explaining how and why they differ. Managing expatriates belongs to international HRM, and a single domestic organisation involves no cross-country comparison."
+ },
+ {
+  "id": "EHR307-002",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which of these is the focus of international HRM rather than comparative HRM?",
+  "options": {
+   "A": "Why recruitment practices in Japan differ from those in Nigeria",
+   "B": "How national culture shapes appraisal in several countries",
+   "C": "How one multinational firm staffs and pays people in its foreign subsidiaries",
+   "D": "The role of employment laws in different national business systems"
+  },
+  "answer": "C",
+  "explanation": "International HRM is about one organisation managing people across borders, such as staffing and paying staff in foreign subsidiaries. The other options compare countries, which is comparative HRM."
+ },
+ {
+  "id": "EHR307-003",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Comparative HRM places special emphasis on which influence when explaining why HR practices differ across countries?",
+  "options": {
+   "A": "The size of each company's head office",
+   "B": "Institutional influences such as laws, government and unions",
+   "C": "The personality and leadership style of individual chief executives",
+   "D": "Changes in the world price of crude oil"
+  },
+  "answer": "B",
+  "explanation": "Comparative HRM places special emphasis on institutional influences such as laws, government, unions and professional groups when explaining how and why HR practices differ across countries."
+ },
+ {
+  "id": "EHR307-004",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Comparative industrial relations differs from international industrial relations because comparative IR:",
+  "options": {
+   "A": "Is limited to industrial relations inside multinational corporations",
+   "B": "Analyses the industrial relations of two or more countries",
+   "C": "Studies only the International Labour Organisation",
+   "D": "Looks only at relations within one company's head office"
+  },
+  "answer": "B",
+  "explanation": "Comparative IR describes and analyses the IR of two or more countries. International IR is limited to IR in multinational or transnational corporations and institutions that cut across borders."
+ },
+ {
+  "id": "EHR307-005",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which writer defined industrial relations as the study of the complex interrelations among managers, workers and government agencies?",
+  "options": {
+   "A": "Dunlop (1958)",
+   "B": "Flanders (1965)",
+   "C": "Hyman (1975)",
+   "D": "Clegg (1979)"
+  },
+  "answer": "A",
+  "explanation": "Dunlop (1958) defined IR as the study of the complex interrelations among managers, workers and government agencies concerned with the workplace. Flanders stressed job regulation, Hyman control over work relations and Clegg the rules of employment."
+ },
+ {
+  "id": "EHR307-006",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Flanders (1965) defined industrial relations as the study of:",
+  "options": {
+   "A": "The institutions of job regulation",
+   "B": "The processes of control over work relations",
+   "C": "The class struggle between capital and labour",
+   "D": "Interactions among symbols at work"
+  },
+  "answer": "A",
+  "explanation": "Flanders defined IR as the study of the institutions of job regulation, including collective bargaining as the rule-making process. 'Control over work relations' is Hyman's definition."
+ },
+ {
+  "id": "EHR307-007",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Hyman (1975) defined industrial relations as the study of the processes of control over work relations. This definition mainly emphasises:",
+  "options": {
+   "A": "The role of culture in recruitment",
+   "B": "The stability of the industrial relations system",
+   "C": "The procedural rules in collective agreements",
+   "D": "The power struggle in the workplace"
+  },
+  "answer": "D",
+  "explanation": "Hyman's definition focuses on control, that is the power struggle between workers and management. Hyman is a neo-Marxist conflict writer, so his definition links IR with conflict."
+ },
+ {
+  "id": "EHR307-008",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "In Flanders' classification, rules that set the actual terms of employment, such as pay rates and working hours, are called:",
+  "options": {
+   "A": "Informal rules",
+   "B": "Procedural rules",
+   "C": "Substantive rules",
+   "D": "Ideological rules"
+  },
+  "answer": "C",
+  "explanation": "Substantive rules set the terms themselves (pay, hours, leave). Procedural rules set how things are done, such as grievance and negotiation procedures."
+ },
+ {
+  "id": "EHR307-009",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which of these is an example of collective, rather than individual, industrial relations?",
+  "options": {
+   "A": "Relations between a trade union and an employers' association",
+   "B": "Relations between a supervisor and an individual member of the team",
+   "C": "Relations between a managing director and a general manager",
+   "D": "Relations between two employees in a team"
+  },
+  "answer": "A",
+  "explanation": "Collective relations involve groups such as unions and employers' associations. Supervisor–team member, employee–employee and relations within the management hierarchy are individual relations."
+ },
+ {
+  "id": "EHR307-010",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Tripartite relations in industrial relations involve:",
+  "options": {
+   "A": "Three trade unions in one industry",
+   "B": "Three employers' associations",
+   "C": "Labour, management and government",
+   "D": "Three departments of one company"
+  },
+  "answer": "C",
+  "explanation": "Tripartite relations are interactions among labour, management (employers) and government, for example in minimum wage councils."
+ },
+ {
+  "id": "EHR307-011",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "According to Bamber and Lansbury (1998), one key reason for studying comparative industrial relations is to:",
+  "options": {
+   "A": "Prove that every country in the world has exactly the same IR system",
+   "B": "Rank countries only by the number of trade unions they have",
+   "C": "Understand the relative weight of factors such as technology, laws and culture",
+   "D": "Replace all national labour laws with a single global labour code"
+  },
+  "answer": "C",
+  "explanation": "Bamber and Lansbury argue that comparative study helps us understand the relative weight of technology, economic policy, laws and culture in determining a country's IR system."
+ },
+ {
+  "id": "EHR307-012",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which of these is a reason for studying comparative HRM and employment relations?",
+  "options": {
+   "A": "Other countries may provide models for reform and policy-making at home",
+   "B": "It removes the need for national labour laws",
+   "C": "It makes trade unions unnecessary",
+   "D": "It guarantees that foreign practices will work in every country"
+  },
+  "answer": "A",
+  "explanation": "Comparative study can provide the basis for reform: other countries' practices may serve as models for the State, managers and unions. It does not guarantee that foreign practices will work everywhere."
+ },
+ {
+  "id": "EHR307-013",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Linden (1998) used the term 'phenomenal equivalence' to mean:",
+  "options": {
+   "A": "Comparing only countries with the same income",
+   "B": "Using different measures for the same concept to reflect different contexts",
+   "C": "Translating questionnaires into several languages",
+   "D": "Using identical measures for the same concept regardless of context"
+  },
+  "answer": "D",
+  "explanation": "Phenomenal equivalence means identical measures for the same concept in every country. Conceptual equivalence means using different measures for the same concept to reflect different contexts."
+ },
+ {
+  "id": "EHR307-014",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "US unions resisted flexible work arrangements while German unions embraced them. This illustrates which difficulty of comparative study?",
+  "options": {
+   "A": "The same practice may not have the same meaning across countries",
+   "B": "The fact that Germany has no labour laws",
+   "C": "The complete absence of trade unions in the German economy",
+   "D": "The fact that no data at all exist on the USA"
+  },
+  "answer": "A",
+  "explanation": "The example shows that the same practice can carry different meanings in different countries, so comparisons that assume identical meaning can mislead."
+ },
+ {
+  "id": "EHR307-015",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which of these is a challenge of comparative employment relations studies?",
+  "options": {
+   "A": "Too few countries in the world to compare",
+   "B": "Identical cultures in all countries",
+   "C": "Absence of employment in developing countries",
+   "D": "Difficulty in collecting comparable data"
+  },
+  "answer": "D",
+  "explanation": "Collecting comparable data is a major challenge because statistics are defined and collected differently across countries. Other challenges include language, equivalence, culture and ideology."
+ },
+ {
+  "id": "EHR307-016",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Multinational HRM is mainly concerned with:",
+  "options": {
+   "A": "Setting the national minimum wage for each country",
+   "B": "Comparing HR practice in two countries without studying any firm at all",
+   "C": "Managing workers in one small local business",
+   "D": "Whether parent-company HR practice is diffused to subsidiaries or adapted locally"
+  },
+  "answer": "D",
+  "explanation": "Multinational HRM looks at how HR practice in multinational companies is diffused from the parent to subsidiaries (convergence) or adapted to host countries (divergence)."
+ },
+ {
+  "id": "EHR307-017",
+  "topic": "Introduction to Comparative HRM and Employment Relations",
+  "question": "Which of these is NOT listed among the things compared in comparative HRM?",
+  "options": {
+   "A": "The colour of company logos",
+   "B": "HR policies and practices",
+   "C": "National business systems",
+   "D": "Views and declarations of trade unions"
+  },
+  "answer": "A",
+  "explanation": "The colour of company logos is not an HR variable, so it is not compared. Comparative HRM compares HR policies and practices, national business systems, varieties of capitalism, government and its agencies, employment laws, union views and employers' associations."
+ },
+ {
+  "id": "EHR307-018",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "How does a theory differ from a model?",
+  "options": {
+   "A": "A model explains a phenomenon, while a theory only describes the numbers involved",
+   "B": "A theory explains a phenomenon, while a model represents or simulates it",
+   "C": "A theory is always mathematical, while a model is always verbal",
+   "D": "There is no difference between the two terms"
+  },
+  "answer": "B",
+  "explanation": "A theory's role is explanation, while a model's role is representation and simulation of reality (Cooper and Schindler). Models are simplified descriptions of real situations."
+ },
+ {
+  "id": "EHR307-019",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Alan Fox developed the frames of reference while working for which British body?",
+  "options": {
+   "A": "The Whitley Committee on joint industrial councils after the First World War",
+   "B": "The Advisory, Conciliation and Arbitration Service",
+   "C": "The Bullock Committee of Inquiry on industrial democracy",
+   "D": "The Donovan Royal Commission on Trade Unions and Employers' Associations"
+  },
+  "answer": "D",
+  "explanation": "Fox's frames of reference came out of his research paper for the Donovan Royal Commission (1965–1968), set up to examine Britain's strike problem."
+ },
+ {
+  "id": "EHR307-020",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Under the unitary frame of reference, conflict at work is seen as:",
+  "options": {
+   "A": "A product of class struggle under capitalism",
+   "B": "Inevitable, and best handled through formal collective bargaining",
+   "C": "A healthy sign of competing interest groups",
+   "D": "Abnormal, caused by troublemakers or poor communication"
+  },
+  "answer": "D",
+  "explanation": "The unitary view sees the organisation as one team with common interests, so conflict is abnormal and blamed on troublemakers or poor communication. Collective bargaining belongs to the pluralist view."
+ },
+ {
+  "id": "EHR307-021",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Which frame of reference recognises trade unions as legitimate and sees collective bargaining as the way to manage inevitable conflict?",
+  "options": {
+   "A": "Paternalist",
+   "B": "Radical",
+   "C": "Unitary",
+   "D": "Pluralist"
+  },
+  "answer": "D",
+  "explanation": "The pluralist frame sees the workplace as made up of groups with different interests, so conflict is inevitable but manageable through collective bargaining; unions are legitimate. The Oxford school popularised it."
+ },
+ {
+  "id": "EHR307-022",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "The radical frame of reference explains workplace conflict mainly as a result of:",
+  "options": {
+   "A": "Poor communication between supervisors and their teams",
+   "B": "Unequal power between capital and labour in capitalist society",
+   "C": "Personality clashes between individual workers",
+   "D": "Bad weather affecting production"
+  },
+  "answer": "B",
+  "explanation": "The radical (Marxist) frame sees conflict as rooted in the unequal power and exploitation of workers by capitalists; it argues that the structure of capitalism must change."
+ },
+ {
+  "id": "EHR307-023",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "John Dunlop set out his industrial relations systems theory in a book published in:",
+  "options": {
+   "A": "1987",
+   "B": "1938",
+   "C": "1966",
+   "D": "1958"
+  },
+  "answer": "D",
+  "explanation": "Dunlop's Industrial Relations Systems was published in 1958. Fox's frames date from 1966, and Krislov's three models from 1987."
+ },
+ {
+  "id": "EHR307-024",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Dunlop's systems theory was most directly influenced by the work of:",
+  "options": {
+   "A": "Karl Marx",
+   "B": "Geert Hofstede's work",
+   "C": "Talcott Parsons",
+   "D": "Elton Mayo"
+  },
+  "answer": "C",
+  "explanation": "Dunlop adopted Talcott Parsons' framework of the social system (The Social System, 1951). Parsons in turn was influenced by Bertalanffy's general systems theory."
+ },
+ {
+  "id": "EHR307-025",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Parsons' four functional requirements of a social system are known by the letters AGIL. What does the 'G' stand for?",
+  "options": {
+   "A": "Group cohesion",
+   "B": "Government control",
+   "C": "Goal attainment",
+   "D": "General welfare"
+  },
+  "answer": "C",
+  "explanation": "AGIL stands for Adaptation, Goal attainment, Integration and Latency (pattern maintenance)."
+ },
+ {
+  "id": "EHR307-026",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Which of these is NOT one of the elements of Dunlop's industrial relations system?",
+  "options": {
+   "A": "Actors in the system (the parties)",
+   "B": "Certain contexts",
+   "C": "A web of rules",
+   "D": "Shareholders' dividends"
+  },
+  "answer": "D",
+  "explanation": "Shareholders' dividends are not an element of Dunlop's system. The system comprises actors, contexts, an ideology that binds the system and a web of rules; leaving out shareholders is in fact one criticism of the theory."
+ },
+ {
+  "id": "EHR307-027",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "In Dunlop's theory, the three contexts of the industrial relations system are:",
+  "options": {
+   "A": "Recruitment, training and compensation",
+   "B": "Culture, religion, language and the level of education in society",
+   "C": "Technology, market or budget, and the distribution of power",
+   "D": "Unions, employers and courts"
+  },
+  "answer": "C",
+  "explanation": "Dunlop's contexts are the technological environment, the product market or budgetary constraints and the locus and distribution of power in the wider society."
+ },
+ {
+  "id": "EHR307-028",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "In Dunlop's system, the web of rules is treated as:",
+  "options": {
+   "A": "An independent variable that determines the technology of the workplace",
+   "B": "The ideology that binds the actors together",
+   "C": "An irrelevant by-product of collective bargaining",
+   "D": "The dependent variable shaped by actors, contexts and ideology"
+  },
+  "answer": "D",
+  "explanation": "The web of rules is the output or dependent variable. Actors, contexts and ideology are the independent variables that shape the rules."
+ },
+ {
+  "id": "EHR307-029",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Which is a common criticism of Dunlop's industrial relations systems theory?",
+  "options": {
+   "A": "It gives far too much weight to power relations between the parties",
+   "B": "It ignores the role of the State completely",
+   "C": "It emphasises stability and order and neglects conflict and change",
+   "D": "It focuses too much on informal rules"
+  },
+  "answer": "C",
+  "explanation": "Critics argue Dunlop's theory is static, stresses stability rather than conflict, focuses on formal rules and structure, and places power only in the context. The State is in fact one of his actors."
+ },
+ {
+  "id": "EHR307-030",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Alton Craig's open system theory of industrial relations was based on the experience of:",
+  "options": {
+   "A": "Canada",
+   "B": "Japan",
+   "C": "Nigeria",
+   "D": "Germany"
+  },
+  "answer": "A",
+  "explanation": "Alton Craig built his open system model of industrial relations on the experience of Canada."
+ },
+ {
+  "id": "EHR307-031",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "In Craig's open system model, collective bargaining and arbitration are examples of:",
+  "options": {
+   "A": "Conversion (transformation) mechanisms",
+   "B": "Outputs for employers",
+   "C": "Feedback from the market",
+   "D": "Inputs from the ecological environment"
+  },
+  "answer": "A",
+  "explanation": "Craig's model turns inputs (actors' goals, values and power and the environment) into outputs through conversion mechanisms such as collective bargaining, joint consultation, arbitration and unilateral decisions."
+ },
+ {
+  "id": "EHR307-032",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "An open system differs from a closed system because an open system:",
+  "options": {
+   "A": "Has no boundary at all",
+   "B": "Cannot turn inputs into outputs",
+   "C": "Exchanges information and resources with its environment",
+   "D": "Is self-contained and isolated from everything in its surroundings"
+  },
+  "answer": "C",
+  "explanation": "An open system allows a free exchange of information, energy and resources with its environment and transforms inputs into outputs. A closed system is self-contained and isolated."
+ },
+ {
+  "id": "EHR307-033",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "The strategic choice framework of industrial relations, which stresses employers' choices at three tiers, is associated with:",
+  "options": {
+   "A": "Kochan, Katz and McKersie",
+   "B": "Hall and Soskice",
+   "C": "Bamber and Lansbury",
+   "D": "Kerr, Dunlop, Harbison and Myers"
+  },
+  "answer": "A",
+  "explanation": "Kochan, Katz and McKersie (1986) argued that managers' strategic choices shape IR at the strategic, functional (collective bargaining) and workplace levels."
+ },
+ {
+  "id": "EHR307-034",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Which writers are associated with neo-Marxist conflict theory?",
+  "options": {
+   "A": "Talcott Parsons and Ludwig von Bertalanffy",
+   "B": "Karl Marx and Friedrich Engels",
+   "C": "Richard Hyman, Harry Braverman and Ralph Miliband",
+   "D": "George Homans and Herbert Blumer"
+  },
+  "answer": "C",
+  "explanation": "Richard Hyman, Harry Braverman and Ralph Miliband are associated with neo-Marxist conflict theory. Marx and Engels developed Marxist theory, and Hegel the non-Marxist conflict theory."
+ },
+ {
+  "id": "EHR307-035",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "The non-Marxist conflict theory of industrial relations is linked to:",
+  "options": {
+   "A": "Alan Fox",
+   "B": "Friedrich Hegel",
+   "C": "Max Weber",
+   "D": "Talcott Parsons"
+  },
+  "answer": "B",
+  "explanation": "Friedrich Hegel, the German philosopher, is linked to the non-Marxist conflict theory of industrial relations."
+ },
+ {
+  "id": "EHR307-036",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "The term 'symbolic interactionism' was coined in 1937 by:",
+  "options": {
+   "A": "Elton Mayo",
+   "B": "George C. Homans",
+   "C": "Herbert Blumer",
+   "D": "Max Weber"
+  },
+  "answer": "C",
+  "explanation": "Herbert Blumer coined the term symbolic interactionism in 1937. It holds that people attach meanings to symbols and act according to their interpretation of them."
+ },
+ {
+  "id": "EHR307-037",
+  "topic": "Theories and Frameworks of Industrial and Employment Relations",
+  "question": "Bakke's theory explains a worker's decision to join a trade union mainly in terms of:",
+  "options": {
+   "A": "Whether the union is seen as a means of attaining the worker's goals",
+   "B": "Government orders that force every worker in the industry to join a union",
+   "C": "The worker's national culture score",
+   "D": "The size of the employer's head office"
+  },
+  "answer": "A",
+  "explanation": "Bakke's social exchange view holds that workers join a union if they see it as a means of attaining their goals, that is when the benefits of membership exceed the costs."
+ },
+ {
+  "id": "EHR307-038",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "In comparative HRM, organisational culture is seen as:",
+  "options": {
+   "A": "Set only by the International Labour Organisation",
+   "B": "The same in every country",
+   "C": "Derived from national culture",
+   "D": "Completely independent of national culture"
+  },
+  "answer": "C",
+  "explanation": "Organisational culture is derived from national culture; for example, a multinational's Nigerian subsidiary operates within Nigerian national culture."
+ },
+ {
+  "id": "EHR307-039",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "The two perspectives used to explain differences in HR practices across countries are the:",
+  "options": {
+   "A": "Primary and secondary perspectives",
+   "B": "Unitary and radical perspectives",
+   "C": "Monist and dualist (legal) perspectives",
+   "D": "Cultural and institutional perspectives"
+  },
+  "answer": "D",
+  "explanation": "Differences are explained from the cultural perspective (national values, Hofstede) and the institutional perspective (laws, unions, type of capitalism)."
+ },
+ {
+  "id": "EHR307-040",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Hofstede's original 1980 study identified how many dimensions of national culture?",
+  "options": {
+   "A": "Six",
+   "B": "Nine",
+   "C": "Four",
+   "D": "Two"
+  },
+  "answer": "C",
+  "explanation": "Culture's Consequences (1980) had four dimensions: power distance, individualism–collectivism, uncertainty avoidance and masculinity–femininity. Two more were added later, making six."
+ },
+ {
+  "id": "EHR307-041",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Hofstede's original data came from employees of which company?",
+  "options": {
+   "A": "Shell",
+   "B": "Toyota",
+   "C": "General Motors",
+   "D": "IBM"
+  },
+  "answer": "D",
+  "explanation": "Hofstede surveyed IBM employees in many countries. Relying on one company is a key criticism of his work."
+ },
+ {
+  "id": "EHR307-042",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which dimension was added to Hofstede's model in 2010?",
+  "options": {
+   "A": "Power distance",
+   "B": "Individualism versus collectivism",
+   "C": "Indulgence versus restraint",
+   "D": "Uncertainty avoidance"
+  },
+  "answer": "C",
+  "explanation": "Indulgence versus restraint was added in 2010. Long-term orientation came from later work with Michael Bond; the other options were in the original 1980 model."
+ },
+ {
+  "id": "EHR307-043",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Power distance refers to the extent to which:",
+  "options": {
+   "A": "A society tolerates uncertainty and risk",
+   "B": "A society values quality of life over success",
+   "C": "Less powerful members accept that power is unequally distributed",
+   "D": "People prefer to work alone rather than in groups in their society"
+  },
+  "answer": "C",
+  "explanation": "Power distance is the extent to which less powerful members of a society or organisation accept unequal distribution of power. The other options describe individualism, uncertainty avoidance and femininity."
+ },
+ {
+  "id": "EHR307-044",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which is a feature of a high power distance culture?",
+  "options": {
+   "A": "Centralised decision-making and closed, top-down appraisal",
+   "B": "Open appraisal and participative management",
+   "C": "Decentralised decision-making through teams",
+   "D": "Supervisors and employees treated almost as equals"
+  },
+  "answer": "A",
+  "explanation": "High power distance cultures centralise decisions, have tall hierarchies and large pay gaps and use closed, top-down appraisal. The other options describe low power distance cultures."
+ },
+ {
+  "id": "EHR307-045",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "On Hofstede's classic scores, which country has the highest power distance of these three?",
+  "options": {
+   "A": "Their scores are identical",
+   "B": "Japan",
+   "C": "Nigeria",
+   "D": "USA"
+  },
+  "answer": "C",
+  "explanation": "Nigeria scores 80 on power distance, Japan 54 and the USA 40, so Nigeria has the highest power distance of the three."
+ },
+ {
+  "id": "EHR307-046",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which country scores 91 on individualism in Hofstede's classic data?",
+  "options": {
+   "A": "Nigeria",
+   "B": "USA",
+   "C": "Japan",
+   "D": "Malaysia"
+  },
+  "answer": "B",
+  "explanation": "The USA's classic individualism score is 91, among the highest in the world. Nigeria scores 30 and Japan 46."
+ },
+ {
+  "id": "EHR307-047",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Nigeria's individualism score of 30 shows that Nigeria is:",
+  "options": {
+   "A": "A highly individualist society",
+   "B": "A feminine society",
+   "C": "A collectivist society",
+   "D": "A risk-taking society"
+  },
+  "answer": "C",
+  "explanation": "A low individualism score means a collectivist culture: people value group membership, loyalty and harmony, which favours teamwork and group rewards."
+ },
+ {
+  "id": "EHR307-048",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which HR practice is typical of an individualist culture?",
+  "options": {
+   "A": "Recruitment from the internal labour market through family and personal networks",
+   "B": "Performance-related pay for individuals and promotion on merit",
+   "C": "Collective negotiation of all rewards",
+   "D": "Group incentive pay and respect for age"
+  },
+  "answer": "B",
+  "explanation": "Individualist cultures favour individual performance pay, selection and promotion on merit and competition. The other options are features of collectivism."
+ },
+ {
+  "id": "EHR307-049",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which is a feature of collectivism in HR practice?",
+  "options": {
+   "A": "Group incentive pay schemes and loyalty to the organisation",
+   "B": "Rivalry and competition between colleagues",
+   "C": "Preference for vocational training",
+   "D": "High value placed on personal time and on individual freedom"
+  },
+  "answer": "A",
+  "explanation": "Collectivist cultures use group incentive pay and stress loyalty, teamwork, respect for age, harmony and collective negotiation. The other options are listed as features of individualism."
+ },
+ {
+  "id": "EHR307-050",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "A society with high uncertainty avoidance is likely to have:",
+  "options": {
+   "A": "Few written policies and informal planning",
+   "B": "Comfort with unstructured and ambiguous situations at work",
+   "C": "Many formal rules and a preference for structure and predictability",
+   "D": "A strong taste for risk-taking and innovation in business"
+  },
+  "answer": "C",
+  "explanation": "High uncertainty avoidance societies are risk-averse and rely on rules, clear standards and early, regular planning. The other options describe low uncertainty avoidance."
+ },
+ {
+  "id": "EHR307-051",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which of these three countries has the highest uncertainty avoidance score?",
+  "options": {
+   "A": "USA",
+   "B": "Japan",
+   "C": "The scores are equal",
+   "D": "Nigeria"
+  },
+  "answer": "B",
+  "explanation": "Japan scores 92 on uncertainty avoidance, Nigeria 55 and the USA 46. Japan is strongly risk-averse."
+ },
+ {
+  "id": "EHR307-052",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Japan's score of 95 on Hofstede's masculinity dimension indicates:",
+  "options": {
+   "A": "A culture with no gender roles",
+   "B": "A very masculine culture that values assertiveness, success and competition",
+   "C": "A culture with very low power distance",
+   "D": "A very feminine culture that values caring and quality of life"
+  },
+  "answer": "B",
+  "explanation": "A masculinity score of 95 is among the highest in the world: Japanese culture values assertiveness, achievement and competition, with distinct gender roles."
+ },
+ {
+  "id": "EHR307-053",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which is a feature of a feminine culture in Hofstede's model?",
+  "options": {
+   "A": "Quality of life and caring are seen as signs of success",
+   "B": "Toughness and assertiveness are admired",
+   "C": "A sharp split between men's and women's jobs",
+   "D": "Quick, result-oriented action with short-term views of what success is"
+  },
+  "answer": "A",
+  "explanation": "Feminine cultures value caring, kindness, quality of life and gender equality. Toughness, sharp gender roles and quick results are masculine features."
+ },
+ {
+  "id": "EHR307-054",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which HR practice is associated with long-term orientation?",
+  "options": {
+   "A": "Profit maximisation in the current year only",
+   "B": "Strong social pressure for quick results",
+   "C": "Lack of incentives and little saving",
+   "D": "Investment in human capital and succession planning"
+  },
+  "answer": "D",
+  "explanation": "Long-term orientation values perseverance, saving and investment in people, including mentoring and succession planning. The other options are short-term features."
+ },
+ {
+  "id": "EHR307-055",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Of Nigeria, the USA and Japan, which is strongly long-term oriented?",
+  "options": {
+   "A": "Nigeria and the USA equally",
+   "B": "Japan",
+   "C": "Nigeria",
+   "D": "USA"
+  },
+  "answer": "B",
+  "explanation": "Japan scores 88 on long-term orientation; Nigeria and the USA score low, meaning they are short-term oriented."
+ },
+ {
+  "id": "EHR307-056",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "End-of-year parties, retreats and free gratification of desires are associated with which pole of Hofstede's model?",
+  "options": {
+   "A": "High power distance",
+   "B": "Collectivism",
+   "C": "Indulgence",
+   "D": "Restraint"
+  },
+  "answer": "C",
+  "explanation": "Indulgence means society allows free gratification of desires and having fun. Restraint suppresses gratification through strict social norms."
+ },
+ {
+  "id": "EHR307-057",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Which is a valid criticism of applying Hofstede's dimensions in comparative HRM?",
+  "options": {
+   "A": "It gives too much attention to labour laws and unions",
+   "B": "It was based on far too many companies drawn from every sector of the economy",
+   "C": "It uses only very recent data from the last two years",
+   "D": "It treats each nation as one culture and ignores diversity within countries"
+  },
+  "answer": "D",
+  "explanation": "Hofstede treats a nation as a single culture, ignoring within-country diversity such as Nigeria's many ethnic groups. His data came from one company (IBM), are old and ignore institutions."
+ },
+ {
+  "id": "EHR307-058",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Critics say Hofstede's model is 'static'. This means it:",
+  "options": {
+   "A": "Implies culture does not change over time",
+   "B": "Uses far too many cultural dimensions to be useful",
+   "C": "Studies only small firms",
+   "D": "Measures only economic growth"
+  },
+  "answer": "A",
+  "explanation": "Calling the model static means it treats national culture as fixed, although culture changes with time, education and globalisation. The data were collected decades ago."
+ },
+ {
+  "id": "EHR307-059",
+  "topic": "National Culture and Comparative HRM: Hofstede's Dimensions",
+  "question": "Country A has high power distance and Country B has low power distance. Performance appraisal in Country B is most likely to be:",
+  "options": {
+   "A": "Based only on loyalty to senior management",
+   "B": "Never discussed with the employee",
+   "C": "Open and two-way, with employees involved in setting targets",
+   "D": "Closed and written by the boss alone, without any discussion with the employee"
+  },
+  "answer": "C",
+  "explanation": "Low power distance favours open, participative appraisal with employee input. Closed, boss-only appraisal based on loyalty is typical of high power distance cultures like Country A."
+ },
+ {
+  "id": "EHR307-060",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "According to Scott, the three pillars of institutions are:",
+  "options": {
+   "A": "Primary, secondary and tertiary",
+   "B": "Regulative, normative and cultural-cognitive",
+   "C": "Coercive, mimetic and normative",
+   "D": "Actors, contexts, ideology and rules"
+  },
+  "answer": "B",
+  "explanation": "Scott's three pillars are regulative (enforced by law), normative (a shared sense of what is appropriate) and cultural-cognitive (mental pictures of how things should be done). Coercive, mimetic and normative are types of isomorphism."
+ },
+ {
+  "id": "EHR307-061",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "In institutional theory, the 'regulative' pillar refers to rules that are:",
+  "options": {
+   "A": "Enforced by a shared sense of what is appropriate",
+   "B": "Held as mental pictures of how things should be done",
+   "C": "Required or enforced by law",
+   "D": "Copied from successful competitors"
+  },
+  "answer": "C",
+  "explanation": "Regulative elements are rules required or enforced by law and sanctions. Normative elements rest on shared values, and cultural-cognitive elements on taken-for-granted mental pictures."
+ },
+ {
+  "id": "EHR307-062",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Institutional theory mainly seeks to explain:",
+  "options": {
+   "A": "Why organisations do what they do and why their practices become similar",
+   "B": "Why individual workers have different personalities and moods while at work",
+   "C": "Why some employees prefer night shifts",
+   "D": "How to calculate the cost of labour turnover"
+  },
+  "answer": "A",
+  "explanation": "Institutional theory explains why organisations act as they do and why there is homogeneity of designs and practices among them, emphasising isomorphism and legitimacy."
+ },
+ {
+  "id": "EHR307-063",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Isomorphism means:",
+  "options": {
+   "A": "The differences between national cultures and the values they hold",
+   "B": "The similarity of one organisation's structures to another's",
+   "C": "A conflict between management and labour over pay",
+   "D": "The movement of workers between countries"
+  },
+  "answer": "B",
+  "explanation": "Isomorphism is the similarity of processes or structures between organisations, whether through imitation or independent development under similar constraints."
+ },
+ {
+  "id": "EHR307-064",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "A Nigerian firm sets up a pension scheme because the law requires it. This is an example of:",
+  "options": {
+   "A": "Normative isomorphism",
+   "B": "Mimetic isomorphism",
+   "C": "Coercive isomorphism",
+   "D": "Cultural divergence"
+  },
+  "answer": "C",
+  "explanation": "Coercive isomorphism occurs when organisations are forced to adopt similar practices by laws or powerful bodies. Mimetic isomorphism is imitation; normative isomorphism spreads through professions."
+ },
+ {
+  "id": "EHR307-065",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "A small bank copies the appraisal system of the most successful bank in its market because it is unsure what works. This is:",
+  "options": {
+   "A": "Regulative divergence",
+   "B": "Coercive isomorphism",
+   "C": "Normative isomorphism",
+   "D": "Mimetic isomorphism"
+  },
+  "answer": "D",
+  "explanation": "Mimetic isomorphism is imitation of successful peers, especially under uncertainty. No law forces the change, and it does not come from professional norms."
+ },
+ {
+  "id": "EHR307-066",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Similar HR practices spread through professional bodies and training of HR practitioners are an example of:",
+  "options": {
+   "A": "Normative isomorphism",
+   "B": "Economic dualism",
+   "C": "Coercive isomorphism (law)",
+   "D": "Mimetic isomorphism"
+  },
+  "answer": "A",
+  "explanation": "Normative isomorphism comes from professionalisation: shared training, standards and norms spread by professions."
+ },
+ {
+  "id": "EHR307-067",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "In the varieties of capitalism approach, the USA and the UK are examples of:",
+  "options": {
+   "A": "Transitional market economies",
+   "B": "Coordinated market economies",
+   "C": "Communist economies",
+   "D": "Liberal market economies"
+  },
+  "answer": "D",
+  "explanation": "The USA and UK are liberal market economies (LMEs), relying on markets, open finance, weak unions and low labour market protection. Germany and Japan are coordinated market economies."
+ },
+ {
+  "id": "EHR307-068",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Which is a feature of a coordinated market economy such as Germany?",
+  "options": {
+   "A": "Strong collective systems and participative management",
+   "B": "Low labour-market protection and easy dismissal",
+   "C": "Open financial markets driving radical, disruptive innovation",
+   "D": "Avoidance of collective bargaining"
+  },
+  "answer": "A",
+  "explanation": "Coordinated market economies feature strong unions and collective systems, active institutional regulation, participative management and social welfare. The other options describe liberal market economies."
+ },
+ {
+  "id": "EHR307-069",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "In the classification of market economies used in comparative HRM, Nigeria is an example of a:",
+  "options": {
+   "A": "Communist planned economy",
+   "B": "Liberal market economy",
+   "C": "Transitional market economy",
+   "D": "Coordinated market economy (CME)"
+  },
+  "answer": "C",
+  "explanation": "Nigeria is an example of a transitional market economy: individual self-interest, government regulation alongside deregulation, trade liberalisation and weak unions."
+ },
+ {
+  "id": "EHR307-070",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "The national business systems approach to explaining differences in IR is associated with:",
+  "options": {
+   "A": "Fox (1966)",
+   "B": "Dunlop (1958)",
+   "C": "Whitley (1992)",
+   "D": "Hofstede (1980)"
+  },
+  "answer": "C",
+  "explanation": "Whitley (1992) argued that national institutions such as labour laws and bargaining systems shape distinctive national business systems and IR."
+ },
+ {
+  "id": "EHR307-071",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Business systems theory likens an organisation to:",
+  "options": {
+   "A": "A machine whose parts never change or adapt to anything",
+   "B": "A biological organism whose parts work together for survival",
+   "C": "A closed box with no environment",
+   "D": "A market with many sellers"
+  },
+  "answer": "B",
+  "explanation": "Business systems theory likens the organisation to a biological organism whose parts work together for the needs and survival of the whole and depend on the environment."
+ },
+ {
+  "id": "EHR307-072",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Which of these factors accounts for differences in HRM practices between countries?",
+  "options": {
+   "A": "The number of letters in each country's name",
+   "B": "Differences in employment laws and the power of trade unions",
+   "C": "The time zone of each capital city",
+   "D": "The colours used on each country's national flag"
+  },
+  "answer": "B",
+  "explanation": "Factors behind cross-country HR differences include size, national values and culture, level of economic development, labour markets, education systems, employment laws, union power, the role of the State and history."
+ },
+ {
+  "id": "EHR307-073",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "The 'three pillars' of the traditional Japanese HRM model are:",
+  "options": {
+   "A": "Works councils, co-determination and industry unions",
+   "B": "At-will employment, individual performance pay and craft-based unions",
+   "C": "Outsourced recruitment, contract staff and provident funds",
+   "D": "Lifetime employment, seniority-based pay and promotion, and enterprise unions"
+  },
+  "answer": "D",
+  "explanation": "Japan's three pillars are lifetime employment (shushin koyo), seniority-based pay and promotion (nenko joretsu) and enterprise unions."
+ },
+ {
+  "id": "EHR307-074",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "In a comparison of HR practices in Nigeria, the USA and Japan, employment in the USA is characterised by:",
+  "options": {
+   "A": "Lifetime employment for core staff and seniority promotion",
+   "B": "Flexible work arrangements and minimal job security",
+   "C": "Compulsory works councils in all firms",
+   "D": "Seniority-based promotion for all workers"
+  },
+  "answer": "B",
+  "explanation": "Employment in the USA is characterised by flexible work arrangements and minimal job security, reflecting at-will employment and selective hiring. Lifetime employment and seniority are Japanese features."
+ },
+ {
+  "id": "EHR307-075",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "In a comparison of HR practices in Nigeria, the USA and Japan, Japanese training relies on:",
+  "options": {
+   "A": "Training decentralised to each employee's own cost",
+   "B": "Job rotation and in-house training",
+   "C": "No training at all",
+   "D": "Outsourced training by foreign consultants only"
+  },
+  "answer": "B",
+  "explanation": "Japan uses job rotation and in-house training. US training is decentralised to the organisation, and Nigerian training is slow and expensive."
+ },
+ {
+  "id": "EHR307-076",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Kerr, Dunlop, Harbison and Myers (1960) argued that the 'logic of industrialism' would make industrial relations systems:",
+  "options": {
+   "A": "Diverge more and more over time as societies industrialise",
+   "B": "Become identical to the Japanese system only",
+   "C": "Disappear completely",
+   "D": "Converge (become more similar) across industrial societies"
+  },
+  "answer": "D",
+  "explanation": "In Industrialism and Industrial Man (1960) they argued that industrialisation pushes societies towards similar IR systems, the convergence thesis."
+ },
+ {
+  "id": "EHR307-077",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Divergence in comparative HRM means that national HR systems:",
+  "options": {
+   "A": "Follow only US practice",
+   "B": "Become identical through globalisation and multinational companies",
+   "C": "Are controlled by one world government",
+   "D": "Remain different because of each country's unique context"
+  },
+  "answer": "D",
+  "explanation": "Divergence holds that systems stay different or grow apart because of unique national culture, institutions, history and politics."
+ },
+ {
+  "id": "EHR307-078",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Which group of countries shows converging IR trends with centralised bargaining and strong welfare systems?",
+  "options": {
+   "A": "The USA and Canada, with decentralised bargaining",
+   "B": "China and Russia",
+   "C": "The Nordic countries such as Denmark, Norway and Sweden",
+   "D": "Nigeria and Ghana"
+  },
+  "answer": "C",
+  "explanation": "The Nordic countries such as Denmark, Norway and Sweden show converging IR trends: strong unions and employers' associations, centralised bargaining, comprehensive welfare and social dialogue."
+ },
+ {
+  "id": "EHR307-079",
+  "topic": "The Institutional Perspective, National HRM Models, Convergence and Divergence",
+  "question": "Which is an important source of convergence in labour law among European countries?",
+  "options": {
+   "A": "EU directives that harmonise labour laws",
+   "B": "The US at-will doctrine",
+   "C": "The Japanese enterprise union system of bargaining",
+   "D": "Krislov's communist model"
+  },
+  "answer": "A",
+  "explanation": "EU directives must be turned into national law by member states, harmonising labour regulation and pushing convergence."
+ },
+ {
+  "id": "EHR307-080",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Which of these is one of the six tools for comparing national industrial relations systems?",
+  "options": {
+   "A": "Workers' participation in management",
+   "B": "Population density",
+   "C": "Climate",
+   "D": "Exchange rates of national currencies"
+  },
+  "answer": "A",
+  "explanation": "The six comparative tools are trade unions, employers' associations, collective bargaining, industrial conflict and settlement, workers' participation in management and the role of the State."
+ },
+ {
+  "id": "EHR307-081",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "When comparing collective bargaining across countries, analysts look at its level, scope and:",
+  "options": {
+   "A": "Colour",
+   "B": "Weather",
+   "C": "Religion",
+   "D": "Form"
+  },
+  "answer": "D",
+  "explanation": "Form is the third aspect: the structure of collective bargaining in different countries is compared in terms of its level, scope and form."
+ },
+ {
+  "id": "EHR307-082",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Krislov (1987) divided the world's industrial relations systems into:",
+  "options": {
+   "A": "Craft, industrial and enterprise models",
+   "B": "Developed capitalist, communist and semi-developed capitalist models",
+   "C": "Liberal, coordinated and transitional models",
+   "D": "Unitary, pluralist and radical frames of reference"
+  },
+  "answer": "B",
+  "explanation": "Krislov's three models are the developed (advanced) capitalist, the communist and the semi-developed capitalist models. Unitary/pluralist/radical are Fox's frames."
+ },
+ {
+  "id": "EHR307-083",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "In Krislov's developed capitalist model, the dominant ideology is:",
+  "options": {
+   "A": "Mixed and changing",
+   "B": "Pluralism",
+   "C": "Unitarism",
+   "D": "Marxism"
+  },
+  "answer": "B",
+  "explanation": "The developed capitalist model has a pluralist ideology, advanced technology, independent actors and power widely shared among management, labour and government."
+ },
+ {
+  "id": "EHR307-084",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Under Krislov's model, the communist system has which ideology?",
+  "options": {
+   "A": "Unitarism",
+   "B": "Pluralism",
+   "C": "Mixed, tending towards pluralism",
+   "D": "Liberal individualism"
+  },
+  "answer": "A",
+  "explanation": "The communist model has a unitarist ideology, with party and government control of management and labour."
+ },
+ {
+  "id": "EHR307-085",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "In Krislov's semi-developed capitalist model, the locus of power is described as:",
+  "options": {
+   "A": "Widely distributed among management, labour and government",
+   "B": "Held entirely by trade unions",
+   "C": "Held entirely by foreign investors",
+   "D": "Mixed and changing, with considerable government control"
+  },
+  "answer": "D",
+  "explanation": "The semi-developed capitalist model has a mixed and changing locus of power with considerable government control, limited technology and an ideology tending towards pluralism."
+ },
+ {
+  "id": "EHR307-086",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Which of these is classified under Krislov's developed capitalist model?",
+  "options": {
+   "A": "China",
+   "B": "South Korea",
+   "C": "Japan",
+   "D": "Nigeria"
+  },
+  "answer": "C",
+  "explanation": "Krislov places Japan, Western Europe, North America, Australia and New Zealand in the developed capitalist model. China is communist; Nigeria and South Korea are semi-developed capitalist."
+ },
+ {
+  "id": "EHR307-087",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "According to the 1979 figures cited with Krislov's model, average income per head in developed capitalist countries was about:",
+  "options": {
+   "A": "$600",
+   "B": "$16,000",
+   "C": "$6,600",
+   "D": "$1,700"
+  },
+  "answer": "C",
+  "explanation": "About $6,600 was the average income per head in developed capitalist countries in 1979, compared with about $1,700 in communist countries."
+ },
+ {
+  "id": "EHR307-088",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Which statement about collective agreements in Britain's traditional voluntarist system is correct?",
+  "options": {
+   "A": "They are enforced by criminal courts",
+   "B": "They are not legally binding",
+   "C": "They must be approved by Parliament",
+   "D": "They apply only to government workers"
+  },
+  "answer": "B",
+  "explanation": "Under British voluntarism collective agreements are not legally binding contracts; they are binding in honour only. In countries such as Germany they are legally enforceable."
+ },
+ {
+  "id": "EHR307-089",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Rules in a collective agreement that set out grievance and negotiation procedures are called:",
+  "options": {
+   "A": "Substantive rules",
+   "B": "Ideological rules",
+   "C": "Informal rules",
+   "D": "Procedural rules"
+  },
+  "answer": "D",
+  "explanation": "Procedural rules set out how matters are handled (grievances, disputes, negotiation). Substantive rules set the terms such as pay and hours."
+ },
+ {
+  "id": "EHR307-090",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "The term 'juridification' in industrial relations means:",
+  "options": {
+   "A": "Increasing regulation of employment relations by law",
+   "B": "Abolishing trade unions",
+   "C": "Removing all labour laws from the statute book",
+   "D": "Settling every dispute by strike"
+  },
+  "answer": "A",
+  "explanation": "Juridification is the growing use of law to regulate employment relations. Germany is highly juridified, and Britain has moved from voluntarism towards juridification."
+ },
+ {
+  "id": "EHR307-091",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "The International Labour Organisation was founded in:",
+  "options": {
+   "A": "1919",
+   "B": "1978",
+   "C": "1945",
+   "D": "1957"
+  },
+  "answer": "A",
+  "explanation": "The ILO was founded in 1919; it is now a specialised UN agency based in Geneva and has a tripartite structure."
+ },
+ {
+  "id": "EHR307-092",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "The ILO is described as 'tripartite' because:",
+  "options": {
+   "A": "Governments, employers and workers are all represented",
+   "B": "It meets three times a year",
+   "C": "It has only three member countries in total",
+   "D": "It has three official languages only"
+  },
+  "answer": "A",
+  "explanation": "Tripartism means governments, employers' organisations and workers' organisations all take part in the ILO's work and decisions."
+ },
+ {
+  "id": "EHR307-093",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "ILO Conventions 87 and 98 deal with:",
+  "options": {
+   "A": "Freedom of association and collective bargaining",
+   "B": "Occupational safety in mines",
+   "C": "Equal remuneration for men and women",
+   "D": "Child labour and the minimum age for admission to employment"
+  },
+  "answer": "A",
+  "explanation": "Convention 87 covers freedom of association and protection of the right to organise; Convention 98 covers the right to organise and collective bargaining."
+ },
+ {
+  "id": "EHR307-094",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "In a monist legal system, a ratified ILO Convention:",
+  "options": {
+   "A": "Has no effect until Parliament passes a separate law adopting it",
+   "B": "Must be approved by every trade union first",
+   "C": "Applies only to foreign workers in the country",
+   "D": "Becomes part of national law without a separate enactment"
+  },
+  "answer": "D",
+  "explanation": "In monist systems, ratified treaties form part of domestic law automatically (if self-executing). In dualist systems they must first be domesticated by the legislature."
+ },
+ {
+  "id": "EHR307-095",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Nigeria's legal position on treaties such as ILO Conventions is that it is:",
+  "options": {
+   "A": "Dualist: a treaty has no force of law until enacted by the National Assembly",
+   "B": "Neither monist nor dualist because Nigeria has not joined the ILO",
+   "C": "Monist: every ratified treaty applies automatically",
+   "D": "Monist for private employers and dualist for public employers"
+  },
+  "answer": "A",
+  "explanation": "Nigeria is dualist. Section 12 of the 1999 Constitution says no treaty has the force of law unless the National Assembly has enacted it into law."
+ },
+ {
+  "id": "EHR307-096",
+  "topic": "Tools for Comparative Analysis, Krislov's Models and International Labour Standards",
+  "question": "Which section of the 1999 Constitution of Nigeria provides that a treaty has no force of law unless enacted by the National Assembly?",
+  "options": {
+   "A": "Section 40",
+   "B": "Section 17",
+   "C": "Section 254",
+   "D": "Section 12"
+  },
+  "answer": "D",
+  "explanation": "Section 12 of the 1999 Constitution sets the dualist rule. Section 254C(2), added in 2010, is a labour exception allowing the National Industrial Court to apply ratified conventions."
+ },
+ {
+  "id": "EHR307-097",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Trades Union Congress (TUC) in Britain was established in:",
+  "options": {
+   "A": "1975",
+   "B": "1868",
+   "C": "1906",
+   "D": "1965"
+  },
+  "answer": "B",
+  "explanation": "The British TUC was formed in 1868. The Labour Party dates from 1906, the CBI from 1965 and ACAS from 1975."
+ },
+ {
+  "id": "EHR307-098",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "What role does the British TUC play in collective bargaining?",
+  "options": {
+   "A": "It signs legally binding agreements for all employers",
+   "B": "It sets the national minimum wage alone",
+   "C": "It has no direct role in collective bargaining",
+   "D": "It negotiates all wages for every industry"
+  },
+  "answer": "C",
+  "explanation": "The TUC has no direct role in collective bargaining. It lobbies government, provides services to affiliates and settles disputes between affiliated unions."
+ },
+ {
+  "id": "EHR307-099",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "British trade unions were instrumental in founding which political party in 1906?",
+  "options": {
+   "A": "The Liberal Democrats",
+   "B": "The Labour Party",
+   "C": "The Scottish National Party",
+   "D": "The Conservative Party"
+  },
+  "answer": "B",
+  "explanation": "British unions founded the Labour Party in 1906 and contribute to it through a political levy, showing that British unions are political, unlike US business unions."
+ },
+ {
+  "id": "EHR307-100",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Confederation of British Industry (CBI), formed in 1965, is best described as:",
+  "options": {
+   "A": "The apex employers' body; it lobbies but does not bargain",
+   "B": "A trade union for managers and senior professionals",
+   "C": "A government labour court",
+   "D": "An arbitration service for strikes"
+  },
+  "answer": "A",
+  "explanation": "The CBI is Britain's apex employers' body and an important lobbyist of government; like the TUC, it does not take part in collective bargaining."
+ },
+ {
+  "id": "EHR307-101",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Which is one of the three principal features of British voluntarism?",
+  "options": {
+   "A": "Employee representatives must sit on company boards",
+   "B": "Collective agreements are enforced as legal contracts",
+   "C": "Union recognition by employers is voluntary",
+   "D": "The government can order strikers back to work"
+  },
+  "answer": "C",
+  "explanation": "Voluntarism features non-binding collective agreements, voluntary union recognition and a light state dispute framework with no power to suspend industrial action or impose cooling-off periods."
+ },
+ {
+  "id": "EHR307-102",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Donovan Commission (1965–1968) found that Britain had:",
+  "options": {
+   "A": "Legally binding collective agreements everywhere",
+   "B": "Two systems of industrial relations: a formal and an informal system",
+   "C": "No trade unions at all in the private sector of the economy",
+   "D": "Only one system run by the government"
+  },
+  "answer": "B",
+  "explanation": "Donovan identified a formal system (industry-level bargaining) and an informal system (workplace bargaining by shop stewards), and recommended voluntary reform rather than legal compulsion."
+ },
+ {
+  "id": "EHR307-103",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "What remedy did the Donovan Commission prefer for Britain's industrial relations problems?",
+  "options": {
+   "A": "Abolishing collective bargaining",
+   "B": "Nationalising every industry",
+   "C": "Reform of procedures by voluntary means rather than by law",
+   "D": "Banning all strikes by law and fining unions"
+  },
+  "answer": "C",
+  "explanation": "Donovan concluded that collective bargaining was the best method and that the role of law should be limited; it recommended voluntary reform and formalising workplace bargaining."
+ },
+ {
+  "id": "EHR307-104",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Which of these was a reform introduced by the Conservative governments in Britain from 1979?",
+  "options": {
+   "A": "Compulsory union membership for all workers",
+   "B": "Legally required works councils in every firm",
+   "C": "Doubling of union immunities",
+   "D": "A secret ballot before industrial action"
+  },
+  "answer": "D",
+  "explanation": "The Thatcher-era reforms required secret ballots before strikes, outlawed secondary action, banned the closed shop and reduced union immunities."
+ },
+ {
+  "id": "EHR307-105",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Advisory, Conciliation and Arbitration Service (ACAS) was established in:",
+  "options": {
+   "A": "1945",
+   "B": "1999",
+   "C": "1868",
+   "D": "1975"
+  },
+  "answer": "D",
+  "explanation": "ACAS was set up in 1975 as an independent body governed by a tripartite council, offering conciliation, advice and arbitration."
+ },
+ {
+  "id": "EHR307-106",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Arbitration offered by ACAS in Britain is:",
+  "options": {
+   "A": "Compulsory and legally binding on the parties",
+   "B": "Binding only on employers",
+   "C": "Neither compulsory nor legally binding",
+   "D": "Compulsory but not binding"
+  },
+  "answer": "C",
+  "explanation": "ACAS arbitration in Britain is neither compulsory nor legally binding, in keeping with the British tradition of voluntarism."
+ },
+ {
+  "id": "EHR307-107",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Joint consultation through Whitley councils is associated with workers' participation in:",
+  "options": {
+   "A": "China",
+   "B": "Japan",
+   "C": "Sweden only",
+   "D": "Britain"
+  },
+  "answer": "D",
+  "explanation": "Workers' participation in Britain has been through Whitley councils and joint consultative committees."
+ },
+ {
+  "id": "EHR307-108",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The ideology of US trade unions is best described as:",
+  "options": {
+   "A": "Christian unionism linked to the church",
+   "B": "Revolutionary unionism seeking to overthrow capitalism",
+   "C": "Party-controlled unionism acting as a transmission belt for the State",
+   "D": "Apolitical business unionism focused on members' benefits"
+  },
+  "answer": "D",
+  "explanation": "US unions practise business unionism: they are apolitical and focus on 'bread and butter' benefits for members, and have never formed a labour party."
+ },
+ {
+  "id": "EHR307-109",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The AFL and the CIO merged to form the AFL-CIO in:",
+  "options": {
+   "A": "1935",
+   "B": "1968",
+   "C": "1886",
+   "D": "1955"
+  },
+  "answer": "D",
+  "explanation": "The American Federation of Labor (1886) and the Congress of Industrial Organizations merged in 1955 to form the AFL-CIO."
+ },
+ {
+  "id": "EHR307-110",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Which US law of 1935 gave most private-sector workers a federal right to organise and strike?",
+  "options": {
+   "A": "Title VII of the Civil Rights Act",
+   "B": "The Wagner Act (National Labor Relations Act)",
+   "C": "The Age Discrimination in Employment Act",
+   "D": "The Industrial Relations Act"
+  },
+  "answer": "B",
+  "explanation": "The Wagner Act of 1935, the National Labor Relations Act, guaranteed most private-sector workers the right to organise and strike. Title VII (1964) deals with discrimination."
+ },
+ {
+  "id": "EHR307-111",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Collective bargaining in the USA mainly takes place at:",
+  "options": {
+   "A": "National level for all industries",
+   "B": "Company or plant level (single employer)",
+   "C": "Industry level through employers' associations",
+   "D": "International level through the ILO"
+  },
+  "answer": "B",
+  "explanation": "US bargaining is decentralised, mainly single-employer at company or plant level, and highly fragmented. Employers' associations play little role."
+ },
+ {
+  "id": "EHR307-112",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Employment 'at will' in the USA means that:",
+  "options": {
+   "A": "Workers cannot be dismissed for any reason whatsoever",
+   "B": "Employers may dismiss without cause, except for discrimination",
+   "C": "Workers are employed for life",
+   "D": "All dismissals must be approved by a works council"
+  },
+  "answer": "B",
+  "explanation": "At-will employment allows employers to hire and dismiss without giving a cause, subject to anti-discrimination and anti-retaliation laws."
+ },
+ {
+  "id": "EHR307-113",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "Which US law prohibits employment discrimination on grounds such as race and sex?",
+  "options": {
+   "A": "The Trade Union (Amendment) Act 2005",
+   "B": "The Wagner Act (National Labor Relations Act) 1935",
+   "C": "The Labour Act 2003",
+   "D": "Title VII of the Civil Rights Act 1964"
+  },
+  "answer": "D",
+  "explanation": "Title VII of the Civil Rights Act 1964 is the main US anti-discrimination law in employment; the Age Discrimination in Employment Act 1967 covers age."
+ },
+ {
+  "id": "EHR307-114",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Canadian Labour Congress (CLC) was formed in 1956 by merging:",
+  "options": {
+   "A": "The Trades and Labour Congress and the Canadian Congress of Labour",
+   "B": "The American Federation of Labor and the Congress of Industrial Organizations",
+   "C": "The NLC and the TUC",
+   "D": "Rengo and Sohyo"
+  },
+  "answer": "A",
+  "explanation": "The CLC was formed in 1956 from the merger of the Trades and Labour Congress (1886) and the Canadian Congress of Labour."
+ },
+ {
+  "id": "EHR307-115",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "In Canada, jurisdiction over labour relations for most of the workforce lies with:",
+  "options": {
+   "A": "The provincial governments",
+   "B": "The federal government only",
+   "C": "The courts of the USA",
+   "D": "The trade unions"
+  },
+  "answer": "A",
+  "explanation": "Canada is highly decentralised: the provinces have exclusive jurisdiction over labour relations for over 90% of the labour force."
+ },
+ {
+  "id": "EHR307-116",
+  "topic": "Anglo-American Systems: Britain, the USA, Canada and Australia",
+  "question": "The Australian Council of Trade Unions (ACTU) was formed in:",
+  "options": {
+   "A": "1977",
+   "B": "1927",
+   "C": "1868",
+   "D": "1956"
+  },
+  "answer": "B",
+  "explanation": "The ACTU, Australia's central labour body, was formed in 1927. The Confederation of Australian Industry, an employers' body, dates from 1977."
+ },
+ {
+  "id": "EHR307-117",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "The principle of 'industrial unionism' adopted in Germany after World War II means:",
+  "options": {
+   "A": "Unions must join a political party",
+   "B": "There should be only one union per industry",
+   "C": "Each craft has its own union",
+   "D": "Unions must be formed inside each company only"
+  },
+  "answer": "B",
+  "explanation": "Industrial unionism means one union per industry. The unitary principle adds that unions should not be affiliated to political parties."
+ },
+ {
+  "id": "EHR307-118",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "The peak trade union federation in Germany is the:",
+  "options": {
+   "A": "COSATU",
+   "B": "ACFTU",
+   "C": "CGT (General Confederation of Labour)",
+   "D": "DGB (German Trade Union Federation)"
+  },
+  "answer": "D",
+  "explanation": "The DGB (Deutscher Gewerkschaftsbund) is Germany's peak union body. CGT is French, ACFTU Chinese and COSATU South African."
+ },
+ {
+  "id": "EHR307-119",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "What is the role of the DGB in German collective bargaining?",
+  "options": {
+   "A": "It negotiates only with foreign multinationals",
+   "B": "It does not bargain; bargaining is done by its member unions",
+   "C": "It sets wages by government decree",
+   "D": "It conducts all collective bargaining for every industry in Germany directly"
+  },
+  "answer": "B",
+  "explanation": "The DGB handles political activities and lobbying; collective bargaining is the exclusive role of its member unions."
+ },
+ {
+  "id": "EHR307-120",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Under German co-determination, strategic decisions are taken by the:",
+  "options": {
+   "A": "Works council alone, without the shareholders",
+   "B": "Supervisory board, which includes employee representatives",
+   "C": "Management board without any employee input",
+   "D": "Federal Labour Court"
+  },
+  "answer": "B",
+  "explanation": "Co-determination creates a two-tier board: the supervisory board, with employee and union representatives, takes strategic decisions and appoints the management board."
+ },
+ {
+  "id": "EHR307-121",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "In German companies, the member of the management board who represents employees' interests is the:",
+  "options": {
+   "A": "Labour director",
+   "B": "Union president",
+   "C": "Shop steward",
+   "D": "Chief arbitrator"
+  },
+  "answer": "A",
+  "explanation": "One management board member, the labour director, is supposed to represent employees' interests and usually handles employment relations."
+ },
+ {
+  "id": "EHR307-122",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Employees covered by both works councils and board-level representation in Germany are said to enjoy:",
+  "options": {
+   "A": "Voluntary recognition",
+   "B": "Dual unionism",
+   "C": "Single-table bargaining",
+   "D": "Double co-determination"
+  },
+  "answer": "D",
+  "explanation": "Double co-determination means representation through works councils and on the supervisory board."
+ },
+ {
+  "id": "EHR307-123",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Compared with the voluntarist Anglo-Saxon countries, the German IR system is characterised by:",
+  "options": {
+   "A": "Non-binding collective agreements",
+   "B": "No labour laws at all",
+   "C": "Weak employers' associations",
+   "D": "A high degree of juridification"
+  },
+  "answer": "D",
+  "explanation": "Germany is highly juridified: the Works Constitution Act, Co-determination Act, Collective Bargaining Act and judge-made labour law regulate IR."
+ },
+ {
+  "id": "EHR307-124",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Germany's dual vocational training system combines:",
+  "options": {
+   "A": "Union education with political campaigning",
+   "B": "University degrees with military service",
+   "C": "Online courses with foreign travel",
+   "D": "Classroom learning with practical training in a firm"
+  },
+  "answer": "D",
+  "explanation": "The dual system combines theoretical classroom training with paid practical apprenticeship training in a company, producing a skilled workforce."
+ },
+ {
+  "id": "EHR307-125",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Which statement best describes French trade unions?",
+  "options": {
+   "A": "They are fragmented and rival, with low density",
+   "B": "They are all enterprise unions like Japan's",
+   "C": "There is only one union, controlled by the State",
+   "D": "They have the highest density in Europe"
+  },
+  "answer": "A",
+  "explanation": "French unionism is marked by pluralism, rivalry and fragmentation, few resources and low density, yet unions remain influential in policy and bargaining."
+ },
+ {
+  "id": "EHR307-126",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "The oldest French union confederation, the CGT, was established in:",
+  "options": {
+   "A": "1868",
+   "B": "1925",
+   "C": "1948",
+   "D": "1895"
+  },
+  "answer": "D",
+  "explanation": "The CGT (Confédération Générale du Travail), France's oldest confederation, was founded in 1895."
+ },
+ {
+  "id": "EHR307-127",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Which is a French employers' organisation?",
+  "options": {
+   "A": "Rengo",
+   "B": "MEDEF",
+   "C": "DGB",
+   "D": "NACCIMA"
+  },
+  "answer": "B",
+  "explanation": "MEDEF (Mouvement des Entreprises de France) is a French employers' body, alongside CGPME and UPA. DGB and Rengo are union centres; NACCIMA is Nigerian."
+ },
+ {
+  "id": "EHR307-128",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "Since 1963, French public-sector unions must give how many days' notice before a strike?",
+  "options": {
+   "A": "Fourteen days",
+   "B": "Five days",
+   "C": "Thirty days",
+   "D": "One day"
+  },
+  "answer": "B",
+  "explanation": "Since 1963 French public-sector unions have had to give five days' notice before striking. The right to strike is guaranteed by the Constitution but qualified."
+ },
+ {
+  "id": "EHR307-129",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "The comprehensive French labour code is called the:",
+  "options": {
+   "A": "Mitbestimmungsgesetz",
+   "B": "Betriebsrat",
+   "C": "Code du travail",
+   "D": "Shushin koyo"
+  },
+  "answer": "C",
+  "explanation": "The Code du travail governs French employment relationships. Mitbestimmung (co-determination) and Betriebsrat (works council) are German; shushin koyo is Japanese lifetime employment."
+ },
+ {
+  "id": "EHR307-130",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "In Sweden, forming a trade union:",
+  "options": {
+   "A": "Requires no registration or approval by any authority",
+   "B": "Is allowed only for public servants",
+   "C": "Requires approval by the employers' confederation",
+   "D": "Requires a bargaining certificate from the Chief Labour Officer"
+  },
+  "answer": "A",
+  "explanation": "Any group of Swedish employees may form a union without registration or acceptance by authorities and is automatically covered by IR law."
+ },
+ {
+  "id": "EHR307-131",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "The Confederation of Swedish Enterprise was formed in 2001 by the merger of:",
+  "options": {
+   "A": "The National Labour Court and the mediation office",
+   "B": "The Swedish Employers' Confederation and the Federation of Swedish Industries",
+   "C": "Three Swedish union confederations for blue- and white-collar staff",
+   "D": "The DGB and the CGT"
+  },
+  "answer": "B",
+  "explanation": "The Confederation of Swedish Enterprise emerged in 2001 from the merger of the Swedish Employers' Confederation and the Federation of Swedish Industries."
+ },
+ {
+  "id": "EHR307-132",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "In Sweden, a dispute over the interpretation of an existing collective agreement is:",
+  "options": {
+   "A": "A criminal matter for the police",
+   "B": "An interest dispute, which can lead to a strike after notice",
+   "C": "A political dispute settled by Parliament",
+   "D": "A rights dispute: no industrial action; it goes to the Labour Court"
+  },
+  "answer": "D",
+  "explanation": "Rights disputes concern the interpretation of laws or agreements: no industrial action is allowed and they go to the National Labour Court. Interest disputes over new terms may lead to action after notice."
+ },
+ {
+  "id": "EHR307-133",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "In Sweden, the role of the state mediator in interest disputes is:",
+  "options": {
+   "A": "To set wages by law",
+   "B": "Advisory only; the parties need not accept the proposal",
+   "C": "To ban strikes permanently",
+   "D": "To impose an award that binds the parties"
+  },
+  "answer": "B",
+  "explanation": "A small state agency provides mediation in interest disputes, but the mediator is only advisory and the parties are not obliged to accept the proposals."
+ },
+ {
+  "id": "EHR307-134",
+  "topic": "European Systems: Germany, France, Sweden and the European Union",
+  "question": "European social dialogue refers to:",
+  "options": {
+   "A": "Talks among EU heads of state about defence and foreign policy",
+   "B": "Negotiations between the EU and the ILO on trade",
+   "C": "Discussions and joint actions between EU-level unions and employers' bodies",
+   "D": "Debates among national parliaments on tax"
+  },
+  "answer": "C",
+  "explanation": "European social dialogue covers consultations, negotiations and joint actions between EU-level social partners (such as the ETUC and employers' bodies), and their agreements can become directives."
+ },
+ {
+  "id": "EHR307-135",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "The distinguishing feature of the Japanese system of industrial relations is:",
+  "options": {
+   "A": "Frequent national general strikes",
+   "B": "Cooperative employer–employee relations",
+   "C": "Party control of all unions",
+   "D": "Industry-wide bargaining by craft unions"
+  },
+  "answer": "B",
+  "explanation": "Cooperative employer–employee relations are the distinguishing feature of the Japanese system of industrial relations, and are credited with Japan's economic prosperity."
+ },
+ {
+  "id": "EHR307-136",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Collective bargaining in Japan mainly takes place between:",
+  "options": {
+   "A": "An enterprise union and its own employer",
+   "B": "Craft unions and employers' associations at national level",
+   "C": "National union federations and the government",
+   "D": "Works councils and labour courts"
+  },
+  "answer": "A",
+  "explanation": "The dominant Japanese pattern is enterprise-level negotiation between an enterprise union and its management; some industries also bargain at industry level."
+ },
+ {
+  "id": "EHR307-137",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Shushin koyo in Japanese HRM refers to:",
+  "options": {
+   "A": "Enterprise unions",
+   "B": "Death from overwork",
+   "C": "Seniority-based pay",
+   "D": "Lifetime employment"
+  },
+  "answer": "D",
+  "explanation": "Shushin koyo is lifetime employment. Nenko joretsu is the seniority system, and karoshi is death from overwork."
+ },
+ {
+  "id": "EHR307-138",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Nenko joretsu in the Japanese employment system refers to:",
+  "options": {
+   "A": "Quality circles",
+   "B": "Seniority-based pay and promotion",
+   "C": "Annual graduate recruitment",
+   "D": "Lifetime employment"
+  },
+  "answer": "B",
+  "explanation": "Nenko joretsu is the seniority-based system of pay and promotion that rewards loyalty and length of service."
+ },
+ {
+  "id": "EHR307-139",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Karoshi, mentioned as a feature of HR in Japan, means:",
+  "options": {
+   "A": "A union strike headband",
+   "B": "Consensus decision-making",
+   "C": "Death from overwork and stress",
+   "D": "A once-a-year recruitment season"
+  },
+  "answer": "C",
+  "explanation": "Karoshi is death caused by overwork and too much stress, the negative side of Japan's long working hours."
+ },
+ {
+  "id": "EHR307-140",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "The central labour organisation in Japan is:",
+  "options": {
+   "A": "KCTU",
+   "B": "Rengo (Japanese Trade Union Confederation)",
+   "C": "Nippon Keidanren (Japan Business Federation)",
+   "D": "ACFTU"
+  },
+  "answer": "B",
+  "explanation": "Rengo is Japan's central labour body, an umbrella for enterprise unions. Nippon Keidanren is an employers' body; ACFTU is Chinese and KCTU Korean."
+ },
+ {
+  "id": "EHR307-141",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Nippon Keidanren (Japan Business Federation) was formed in May 2002 by the merger of:",
+  "options": {
+   "A": "Rengo and Sohyo",
+   "B": "The ACFTU and the CEC (China)",
+   "C": "Keidanren and Nikkeiren",
+   "D": "KCCI and FKI"
+  },
+  "answer": "C",
+  "explanation": "In May 2002 the Japan Federation of Economic Organisations (Keidanren) and the Japan Federation of Employers' Associations (Nikkeiren, founded 1948) merged to form Nippon Keidanren."
+ },
+ {
+  "id": "EHR307-142",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Which method of workers' participation is closely associated with Japan?",
+  "options": {
+   "A": "Co-determination with a labour director",
+   "B": "Workers' assemblies controlled by the party",
+   "C": "Whitley councils",
+   "D": "Quality circles"
+  },
+  "answer": "D",
+  "explanation": "Japanese workers participate through joint consultation, collective bargaining and quality circles. Co-determination is German, Whitley councils British."
+ },
+ {
+  "id": "EHR307-143",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Japanese firms recruit new graduates:",
+  "options": {
+   "A": "Only from other companies' experienced staff",
+   "B": "Once a year, mainly on merit",
+   "C": "Only through outsourced foreign agencies",
+   "D": "Through political connections alone"
+  },
+  "answer": "B",
+  "explanation": "Japanese selection is a once-a-year, merit-based recruitment of graduates through a job-hunting practice called shukatsu."
+ },
+ {
+  "id": "EHR307-144",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "China belongs to which of Krislov's models of industrial relations?",
+  "options": {
+   "A": "The liberal market model",
+   "B": "The semi-developed capitalist model",
+   "C": "The communist model",
+   "D": "The developed capitalist model"
+  },
+  "answer": "C",
+  "explanation": "China belongs to Krislov's communist model, with a unitarist ideology and party and government control."
+ },
+ {
+  "id": "EHR307-145",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Collective bargaining was introduced into Chinese industrial relations after the Trade Union Law of:",
+  "options": {
+   "A": "1925",
+   "B": "1992",
+   "C": "1958",
+   "D": "2005"
+  },
+  "answer": "B",
+  "explanation": "The Trade Union Law of 1992 authorised enterprise-level unions to conclude collective contracts. The ACFTU itself was formed in 1925."
+ },
+ {
+  "id": "EHR307-146",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Why does the Chinese State prefer the term 'collective consultation' to 'collective bargaining'?",
+  "options": {
+   "A": "Bargaining is banned by the ILO for all communist countries worldwide",
+   "B": "Consultation gives unions the right to strike",
+   "C": "It fits a culture of non-confrontation and conflict avoidance",
+   "D": "Chinese unions are stronger than employers"
+  },
+  "answer": "C",
+  "explanation": "The State sees consultation as more constructive than bargaining because it conforms to the Chinese culture of non-confrontation and conflict avoidance."
+ },
+ {
+  "id": "EHR307-147",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "The only trade union organisation recognised by the Chinese government is the:",
+  "options": {
+   "A": "China Enterprise Confederation (CEC)",
+   "B": "Federation of Korean Trade Unions",
+   "C": "Japanese Trade Union Confederation",
+   "D": "All-China Federation of Trade Unions (ACFTU)"
+  },
+  "answer": "D",
+  "explanation": "The ACFTU, formed in 1925 and closely tied to the Communist Party, is the only recognised union organisation. The CEC is an employers' body."
+ },
+ {
+  "id": "EHR307-148",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "The labour dispute resolution system in China follows which order?",
+  "options": {
+   "A": "Mediation, then arbitration, then litigation",
+   "B": "Arbitration, then strike, then mediation",
+   "C": "Strike, then lockout, then mediation",
+   "D": "Litigation, then mediation, then arbitration"
+  },
+  "answer": "A",
+  "explanation": "China's three stages are mediation, arbitration and litigation. Mediation can be skipped, but a case cannot go to court until it has been through arbitration."
+ },
+ {
+  "id": "EHR307-149",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "In the former Soviet Union, trade unions acted as a 'transmission belt'. This means they:",
+  "options": {
+   "A": "Passed the Communist Party's policies down to workers",
+   "B": "Bargained independently against the State",
+   "C": "Organised general strikes against the Party",
+   "D": "Represented only foreign workers"
+  },
+  "answer": "A",
+  "explanation": "Soviet unions were subordinate to the Party, transmitting Party policy to workers, enforcing discipline and promoting productivity rather than representing workers' collective interests."
+ },
+ {
+  "id": "EHR307-150",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "South Korea belongs to which of Krislov's models?",
+  "options": {
+   "A": "Transitional socialist model",
+   "B": "Communist",
+   "C": "Semi-developed capitalist",
+   "D": "Developed capitalist"
+  },
+  "answer": "C",
+  "explanation": "Krislov places South Korea in the semi-developed capitalist model; it is an example of successful late industrialisation."
+ },
+ {
+  "id": "EHR307-151",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Which Korean employers' body deals exclusively with labour matters?",
+  "options": {
+   "A": "Federation of Korean Industries",
+   "B": "Korean Confederation of Trade Unions",
+   "C": "Korea Employers' Federation (KEF)",
+   "D": "Korea Chamber of Commerce and Industry"
+  },
+  "answer": "C",
+  "explanation": "The KEF deals exclusively with labour matters. The KCCI (1884) and FKI (1961) are broader business bodies; the KCTU is a union centre."
+ },
+ {
+  "id": "EHR307-152",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "The two central labour organisations in South Korea are:",
+  "options": {
+   "A": "KCTU and FKTU",
+   "B": "NLC and TUC",
+   "C": "Rengo and Nikkeiren",
+   "D": "CGT and CFDT"
+  },
+  "answer": "A",
+  "explanation": "South Korea's two union centres are the Korean Confederation of Trade Unions (KCTU) and the Federation of Korean Trade Unions (FKTU)."
+ },
+ {
+  "id": "EHR307-153",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "'Defective credentialism', listed as a feature of HRM in Malaysia, means that:",
+  "options": {
+   "A": "People are placed in jobs that do not match their qualifications",
+   "B": "Only foreign certificates are accepted",
+   "C": "Certificates are never required for any job in the country",
+   "D": "Credentials are checked by trade unions"
+  },
+  "answer": "A",
+  "explanation": "Defective credentialism means the right person is not placed in the right job (for example, any degree holder hired for any post), lowering contribution."
+ },
+ {
+  "id": "EHR307-154",
+  "topic": "Asian Systems: Japan, China, South Korea, Malaysia and India",
+  "question": "Which of these is a feature of HR practice in India?",
+  "options": {
+   "A": "Outsourced recruitment and gratuity and provident fund schemes",
+   "B": "Lifetime employment and seniority pay for all workers",
+   "C": "A single party-controlled union",
+   "D": "Compulsory works councils with a labour director"
+  },
+  "answer": "A",
+  "explanation": "Outsourced recruitment and gratuity and provident fund schemes are features of HR practice in India. Others include in-house training, contract staff, a diverse workforce, restrictive employment laws, hierarchical appraisal, maternity and paternity leave and telecommuting."
+ },
+ {
+  "id": "EHR307-155",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "According to Krislov (1987), Nigeria belongs to the:",
+  "options": {
+   "A": "Semi-developed capitalist model",
+   "B": "Coordinated market model",
+   "C": "Developed capitalist model",
+   "D": "Communist model"
+  },
+  "answer": "A",
+  "explanation": "Nigeria is classified in Krislov's semi-developed capitalist model, with limited technology, a mixed economy and considerable government control."
+ },
+ {
+  "id": "EHR307-156",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Since 1978, collective bargaining in Nigeria has mainly been conducted at:",
+  "options": {
+   "A": "International level",
+   "B": "Village level",
+   "C": "Enterprise level only",
+   "D": "Industry level"
+  },
+  "answer": "D",
+  "explanation": "Since 1978 Nigerian bargaining has been predominantly industry-wide, although a few organisations still bargain at company level."
+ },
+ {
+  "id": "EHR307-157",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "The first trade union in Nigeria, formed in 1912, was the:",
+  "options": {
+   "A": "Civil Service Union",
+   "B": "Trade Union Congress",
+   "C": "Nigeria Labour Congress",
+   "D": "Railway Workers Union"
+  },
+  "answer": "A",
+  "explanation": "Nigeria's first union was the Civil Service Union, formed in the public sector in 1912."
+ },
+ {
+  "id": "EHR307-158",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Which law created the Trade Union Congress (TUC) as a second labour centre in Nigeria?",
+  "options": {
+   "A": "The Trade Union (Amendment) Act 2005",
+   "B": "The Labour Act 2003",
+   "C": "Section 12 of the 1999 Constitution (as amended)",
+   "D": "The Trade Disputes Act 1976"
+  },
+  "answer": "A",
+  "explanation": "The Trade Union (Amendment) Act 2005 created a second labour federation, the TUC, so Nigeria now has two centres: the NLC and the TUC."
+ },
+ {
+  "id": "EHR307-159",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "In Nigeria, senior staff associations are affiliated to the:",
+  "options": {
+   "A": "Nigeria Labour Congress (NLC)",
+   "B": "NECA",
+   "C": "Trade Union Congress (TUC)",
+   "D": "MAN"
+  },
+  "answer": "C",
+  "explanation": "Industrial unions of junior workers are affiliated to the NLC, while senior staff associations are affiliated to the TUC."
+ },
+ {
+  "id": "EHR307-160",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Which Nigerian employers' body handles industrial relations matters and represents Nigerian employers at the ILO?",
+  "options": {
+   "A": "MAN",
+   "B": "The National Industrial Court",
+   "C": "NECA",
+   "D": "NACCIMA"
+  },
+  "answer": "C",
+  "explanation": "NECA (Nigeria Employers' Consultative Association), formed in 1957, handles industrial relations issues and represents Nigerian employers at the ILO."
+ },
+ {
+  "id": "EHR307-161",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "The Manufacturers Association of Nigeria (MAN) was formed in:",
+  "options": {
+   "A": "1957",
+   "B": "1960",
+   "C": "1971",
+   "D": "2005"
+  },
+  "answer": "C",
+  "explanation": "MAN was formed in 1971 to cater for manufacturers. NECA dates from 1957 and NACCIMA from 1960."
+ },
+ {
+  "id": "EHR307-162",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Which of these is an external mechanism for settling industrial disputes in Nigeria?",
+  "options": {
+   "A": "Union executive meetings",
+   "B": "A company's internal grievance procedure",
+   "C": "The National Industrial Court",
+   "D": "Joint consultation inside the firm"
+  },
+  "answer": "C",
+  "explanation": "External mechanisms include mediation, conciliation, arbitration and the National Industrial Court, plus boards of inquiry in serious cases. Internal mechanisms include collective bargaining and grievance procedures."
+ },
+ {
+  "id": "EHR307-163",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "In serious industrial disputes in Nigeria, the government may set up a:",
+  "options": {
+   "A": "Board of inquiry",
+   "B": "Quality circle",
+   "C": "Supervisory board",
+   "D": "Works council"
+  },
+  "answer": "A",
+  "explanation": "A board of inquiry may be set up by government in serious (dire) industrial disputes in Nigeria, in addition to mediation, conciliation, arbitration and the National Industrial Court."
+ },
+ {
+  "id": "EHR307-164",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Before trade unions emerged in the Gold Coast (Ghana), employer–employee relations were based on:",
+  "options": {
+   "A": "A master–servant concept",
+   "B": "Co-determination",
+   "C": "Collective consultation with chiefs",
+   "D": "Lifetime employment"
+  },
+  "answer": "A",
+  "explanation": "Early wage employment in Ghana followed a master–servant concept, with no labour laws, low wages, discrimination and forced labour."
+ },
+ {
+  "id": "EHR307-165",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "The colonial Trade Union Ordinance of 1941 (Cap 91) in the Gold Coast:",
+  "options": {
+   "A": "Let any five workers form a union but gave no bargaining right",
+   "B": "Banned all trade unions and all strikes in the colony",
+   "C": "Gave unions the right to bargain and strike freely",
+   "D": "Created the National Labour Commission"
+  },
+  "answer": "A",
+  "explanation": "Cap 91 allowed any five workers to form a union but did not grant the right to collective bargaining."
+ },
+ {
+  "id": "EHR307-166",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "The Ghana Trades Union Congress was formed in:",
+  "options": {
+   "A": "1959",
+   "B": "2003",
+   "C": "1945",
+   "D": "1912"
+  },
+  "answer": "C",
+  "explanation": "The Ghana TUC was formed in 1945. The Ghana Employers' Association dates from 1959 and the Labour Act from 2003."
+ },
+ {
+  "id": "EHR307-167",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "In Ghana, a union cannot bargain for a class of workers unless it holds a:",
+  "options": {
+   "A": "Licence from the Ghana Employers' Association and the TUC",
+   "B": "Court order from the Court of Appeal",
+   "C": "Collective bargaining certificate issued by the Chief Labour Officer",
+   "D": "Membership card of the ruling party"
+  },
+  "answer": "C",
+  "explanation": "Under the Labour Act 2003, the Chief Labour Officer issues a collective bargaining certificate to the most representative union for a class of workers."
+ },
+ {
+  "id": "EHR307-168",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "If two unions represent the same class of workers in Ghana, the bargaining certificate is issued to:",
+  "options": {
+   "A": "The union chosen by the employer",
+   "B": "The most representative union",
+   "C": "The oldest union",
+   "D": "The two unions jointly"
+  },
+  "answer": "B",
+  "explanation": "The law issues one certificate per class of workers to the most representative union; the other unions are encouraged to cooperate with it."
+ },
+ {
+  "id": "EHR307-169",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "In Ghana, the national minimum wage is fixed by the:",
+  "options": {
+   "A": "Chief Labour Officer alone",
+   "B": "Supreme Court",
+   "C": "National Tripartite Committee",
+   "D": "Ghana Employers' Association (GEA) alone"
+  },
+  "answer": "C",
+  "explanation": "The National Tripartite Committee of government, labour and employers fixes Ghana's national minimum wage, reflecting its tradition of social dialogue."
+ },
+ {
+  "id": "EHR307-170",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Ghana's independent body for resolving labour disputes, created under the Labour Act 2003, is the:",
+  "options": {
+   "A": "National Labour Commission",
+   "B": "National Labour Court of Sweden",
+   "C": "CCMA",
+   "D": "National Industrial Court"
+  },
+  "answer": "A",
+  "explanation": "The Labour Act 2003 (Act 651) set up the National Labour Commission to settle labour disputes in Ghana. The CCMA is South African."
+ },
+ {
+  "id": "EHR307-171",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "South Africa's Labour Relations Act, which gives workers the right to form unions and bargain collectively, was passed in:",
+  "options": {
+   "A": "2010",
+   "B": "2003",
+   "C": "1995",
+   "D": "1975"
+  },
+  "answer": "C",
+  "explanation": "The Labour Relations Act 1995 grants South African workers the rights to form and join unions and to bargain collectively, and created the CCMA."
+ },
+ {
+  "id": "EHR307-172",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "Which South African labour federation was formally allied to the African National Congress?",
+  "options": {
+   "A": "FEOSA",
+   "B": "FEDUSA",
+   "C": "NACTU",
+   "D": "COSATU"
+  },
+  "answer": "D",
+  "explanation": "COSATU, a leading opponent of apartheid, became formally allied to the ANC and the South African Communist Party in the early 1990s."
+ },
+ {
+  "id": "EHR307-173",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "In South Africa, the CCMA is a body for:",
+  "options": {
+   "A": "Collecting union dues",
+   "B": "Registering companies",
+   "C": "Collective bargaining by employers only, without any trade unions present",
+   "D": "Conciliation, mediation and arbitration of labour disputes"
+  },
+  "answer": "D",
+  "explanation": "The Commission for Conciliation, Mediation and Arbitration (CCMA) settles labour disputes; many of its cases concern unfair dismissal."
+ },
+ {
+  "id": "EHR307-174",
+  "topic": "African Systems: Nigeria, Ghana and South Africa",
+  "question": "NEDLAC in South Africa is best described as:",
+  "options": {
+   "A": "A trade union for miners and metal workers",
+   "B": "The highest labour appeal court",
+   "C": "The national social dialogue forum of government, employers and labour",
+   "D": "An employers' association for small firms"
+  },
+  "answer": "C",
+  "explanation": "The National Economic Development and Labour Council (NEDLAC) brings together government, employers, labour and community representatives to discuss economic and social policy."
+ },
+ {
+  "id": "EHR307-175",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Globalisation is best defined as:",
+  "options": {
+   "A": "International economic integration into a worldwide market",
+   "B": "The protection of local industries from all foreign trade",
+   "C": "The control of all trade by one country",
+   "D": "The study of the national culture of workers in a single company"
+  },
+  "answer": "A",
+  "explanation": "Globalisation is the process of international economic integration into a worldwide market, developing a single international market for goods and services."
+ },
+ {
+  "id": "EHR307-176",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "The driving force behind globalisation is the:",
+  "options": {
+   "A": "Village market and local trader",
+   "B": "National census board",
+   "C": "Local trade union branch",
+   "D": "Multinational (transnational) corporation"
+  },
+  "answer": "D",
+  "explanation": "The multinational (transnational) corporation is the driving force behind globalisation: such firms dominate international economies and can shift resources between countries."
+ },
+ {
+  "id": "EHR307-177",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "The main issue facing multinational companies is the need to balance:",
+  "options": {
+   "A": "Union density with population growth in each host country it works in",
+   "B": "Global efficiency with multinational (local) flexibility",
+   "C": "Exports with weather conditions",
+   "D": "Taxes with religious festivals"
+  },
+  "answer": "B",
+  "explanation": "MNCs must manage global efficiency while keeping the flexibility to respond to each country's conditions."
+ },
+ {
+  "id": "EHR307-178",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which of these is a characteristic of globalisation?",
+  "options": {
+   "A": "Free movement of capital and labour across borders",
+   "B": "Closing of national borders to all trade and travel",
+   "C": "Less competition among firms",
+   "D": "Reduced use of ICT"
+  },
+  "answer": "A",
+  "explanation": "Features of globalisation include increased competition, free movement of capital and labour, ICT development and internationalisation of markets."
+ },
+ {
+  "id": "EHR307-179",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "'Globalised HRM' is concerned with:",
+  "options": {
+   "A": "Managing only local staff in the head office of the parent",
+   "B": "Managing HR wherever it is, using global best practices",
+   "C": "Replacing HR managers with trade unions",
+   "D": "Ignoring cultural differences between subsidiaries"
+  },
+  "answer": "B",
+  "explanation": "Globalised HRM manages HR activities wherever they are located by applying global best practices, while considering environmental and cultural differences."
+ },
+ {
+  "id": "EHR307-180",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which of these is an area where globalised HR practices are widespread?",
+  "options": {
+   "A": "Banning of senior manager development",
+   "B": "Use of common performance management criteria",
+   "C": "Different pay currencies for every single worker in the firm",
+   "D": "Abolition of appraisal"
+  },
+  "answer": "B",
+  "explanation": "Globalised HR practices include global performance standards, common evaluation processes, common approaches to rewards, development of senior managers and common performance management criteria."
+ },
+ {
+  "id": "EHR307-181",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "A Nigerian subsidiary of a foreign firm must keep records of its efforts to recruit locally before hiring foreigners under the expatriate quota. This illustrates the challenge of:",
+  "options": {
+   "A": "Employing foreign workers in line with host-country rules",
+   "B": "Managing workforce diversity in the parent company",
+   "C": "Maintaining global performance standards",
+   "D": "Developing senior managers"
+  },
+  "answer": "A",
+  "explanation": "Employing foreign workers requires compliance with host-country immigration and labour rules, such as Nigeria's expatriate quota, and keeping records of recruitment efforts."
+ },
+ {
+  "id": "EHR307-182",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which problem is specifically linked to managing expatriates?",
+  "options": {
+   "A": "Paying local value added tax",
+   "B": "Re-entry to the parent company after the assignment",
+   "C": "Setting the host country's national minimum wage for local staff",
+   "D": "Registering a local trade union"
+  },
+  "answer": "B",
+  "explanation": "Managing expatriates involves helping them adapt, protecting their careers, managing their re-entry to the parent company and deciding their pay."
+ },
+ {
+  "id": "EHR307-183",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "A good international compensation policy should:",
+  "options": {
+   "A": "Ignore the cost of living abroad",
+   "B": "Be fair and consistent and balance home-based and host-based pay",
+   "C": "Pay expatriates less than local workers in every case",
+   "D": "Pay all staff in one currency regardless of location"
+  },
+  "answer": "B",
+  "explanation": "An international compensation policy must be fair and consistent, attract and retain staff where the firm most needs them and balance home-based and host-based pay."
+ },
+ {
+  "id": "EHR307-184",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which is an effect of globalisation on collective bargaining?",
+  "options": {
+   "A": "A shift to individualised agreements",
+   "B": "Higher union membership everywhere",
+   "C": "Stronger bargaining power for all unions",
+   "D": "Fewer temporary and contract workers"
+  },
+  "answer": "A",
+  "explanation": "Globalisation weakens bargaining power, pushes wages down, increases non-standard work and promotes individualised agreements."
+ },
+ {
+  "id": "EHR307-185",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Labour market institutions are best defined as:",
+  "options": {
+   "A": "Buildings where workers go to apply for jobs in person",
+   "B": "Rules, regulations and organisations that shape labour market behaviour",
+   "C": "Schools that train only managers",
+   "D": "Banks that lend money to workers"
+  },
+  "answer": "B",
+  "explanation": "Labour market institutions are the rules, regulations and organisations that shape labour market behaviour, such as collective bargaining agreements and minimum wage laws."
+ },
+ {
+  "id": "EHR307-186",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "In a segmented labour market, the secondary segment is characterised by:",
+  "options": {
+   "A": "Membership of works councils",
+   "B": "Low skills, low wages and poor benefits",
+   "C": "High skills, high wages and good benefits",
+   "D": "Lifetime employment and seniority pay"
+  },
+  "answer": "B",
+  "explanation": "The primary segment has high-skilled, well-paid jobs with good benefits; the secondary segment has low-skilled, low-paid jobs with poor benefits."
+ },
+ {
+  "id": "EHR307-187",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which is a mitigation strategy for the negative labour market effects of globalisation?",
+  "options": {
+   "A": "Upskilling and reskilling programmes",
+   "B": "Ending unemployment benefits",
+   "C": "Abolishing minimum wage laws",
+   "D": "Banning vocational training"
+  },
+  "answer": "A",
+  "explanation": "Mitigation strategies include education and training (upskilling, reskilling, apprenticeships, lifelong learning) and social protection (unemployment benefits, minimum wage, welfare)."
+ },
+ {
+  "id": "EHR307-188",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Which is a positive impact of globalisation on workers' rights?",
+  "options": {
+   "A": "Growth of precarious contract work",
+   "B": "Weakening of labour unions",
+   "C": "Wage stagnation in many industries across many different countries",
+   "D": "Global labour standards such as the ILO core standards"
+  },
+  "answer": "D",
+  "explanation": "Positive impacts include improved conditions through international labour standards, labour mobility, global standards like the ILO core standards and wider awareness of rights."
+ },
+ {
+  "id": "EHR307-189",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "The UN Global Compact helps to enforce workers' rights by:",
+  "options": {
+   "A": "Setting national minimum wages",
+   "B": "Collecting union dues worldwide",
+   "C": "Encouraging businesses to respect workers' rights",
+   "D": "Acting as a labour court for every member country"
+  },
+  "answer": "C",
+  "explanation": "The UN Global Compact encourages businesses to adopt sustainable and responsible practices, including respect for workers' rights."
+ },
+ {
+  "id": "EHR307-190",
+  "topic": "Globalisation, Multinational Companies and Workers' Rights",
+  "question": "Globalisation in the UK has raised concerns about job insecurity and:",
+  "options": {
+   "A": "Lifetime employment",
+   "B": "Zero-hours contracts",
+   "C": "Co-determination",
+   "D": "Party-controlled unions"
+  },
+  "answer": "B",
+  "explanation": "Zero-hours contracts are a key concern: globalisation brought more flexibility to the UK labour market, raising worries about job insecurity and zero-hours contracts despite strong laws on individual rights."
+ },
+ {
+  "id": "EHR307-191",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Digitisation is best defined as:",
+  "options": {
+   "A": "The banning of computers at work",
+   "B": "The printing and posting of paper payslips to workers",
+   "C": "The counting of workers by hand",
+   "D": "The use of digital technologies to transform business processes"
+  },
+  "answer": "D",
+  "explanation": "Digitisation is the use of digital technologies to transform business processes, including employment relationships and labour markets."
+ },
+ {
+  "id": "EHR307-192",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Platform capitalism is a business model that:",
+  "options": {
+   "A": "Relies on state ownership of all firms",
+   "B": "Uses digital platforms to connect buyers and sellers",
+   "C": "Bans the use of data in decisions",
+   "D": "Employs every worker on a lifetime contract"
+  },
+  "answer": "B",
+  "explanation": "Platform capitalism (Srnicek, 2016) uses digital platforms to connect buyers and sellers and facilitate the exchange of goods and services."
+ },
+ {
+  "id": "EHR307-193",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Which of these is a characteristic of platform capitalism?",
+  "options": {
+   "A": "Works councils",
+   "B": "Seniority-based pay",
+   "C": "Industry-wide bargaining",
+   "D": "Network effects"
+  },
+  "answer": "D",
+  "explanation": "Characteristics of platform capitalism include digital platforms, data-driven decision-making and network effects (more users make the platform more valuable)."
+ },
+ {
+  "id": "EHR307-194",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "A major effect of platform capitalism on employment relationships is:",
+  "options": {
+   "A": "More lifetime employment contracts",
+   "B": "Precarious work and decline of traditional jobs",
+   "C": "Stronger union density everywhere",
+   "D": "Removal of all short-term work"
+  },
+  "answer": "B",
+  "explanation": "Platform work tends to be precarious, without guaranteed hours or benefits, and erodes traditional employment relationships."
+ },
+ {
+  "id": "EHR307-195",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Friedman (2014) described the rise of the gig economy in terms of:",
+  "options": {
+   "A": "States without laws",
+   "B": "Employers without workers",
+   "C": "Unions without members",
+   "D": "Workers without employers"
+  },
+  "answer": "D",
+  "explanation": "Friedman wrote about 'workers without employers': shadow corporations and the rise of the gig economy."
+ },
+ {
+  "id": "EHR307-196",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Which is an implication of the future of work driven by AI and automation?",
+  "options": {
+   "A": "Less need for labour regulation",
+   "B": "The need for upskilling and reskilling",
+   "C": "The end of all formal learning after secondary school",
+   "D": "Guaranteed jobs for routine workers"
+  },
+  "answer": "B",
+  "explanation": "AI and automation require upskilling and reskilling and lifelong learning, cause job displacement and call for a proactive, adaptive approach by stakeholders."
+ },
+ {
+  "id": "EHR307-197",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "In negotiation, integrative bargaining is best described as:",
+  "options": {
+   "A": "A refusal to negotiate at all",
+   "B": "A win–lose contest over a fixed amount",
+   "C": "A strike called without notice",
+   "D": "A problem-solving, win–win approach"
+  },
+  "answer": "D",
+  "explanation": "Integrative bargaining is problem-solving and win–win, focusing on interests to enlarge the pie. Distributive bargaining is win–lose over a fixed amount."
+ },
+ {
+  "id": "EHR307-198",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "In which dispute settlement method does a neutral third party help the parties reach their own agreement without imposing a decision?",
+  "options": {
+   "A": "Mediation",
+   "B": "Arbitration",
+   "C": "A lockout",
+   "D": "Adjudication by a labour court"
+  },
+  "answer": "A",
+  "explanation": "In mediation (and conciliation) a neutral third party helps the parties agree; in arbitration and adjudication a third party makes the decision."
+ },
+ {
+  "id": "EHR307-199",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "Which is a good practice for communication during an employment relations crisis?",
+  "options": {
+   "A": "Saying nothing until the crisis is over",
+   "B": "Communicating only through rumours",
+   "C": "Timely, honest, two-way communication",
+   "D": "Giving different messages to different groups"
+  },
+  "answer": "C",
+  "explanation": "A crisis communication plan should be timely, honest, consistent and two-way, with named spokespersons and regular updates, to control rumours and build trust."
+ },
+ {
+  "id": "EHR307-200",
+  "topic": "Emerging Issues and Employment Relations in Crisis Situations",
+  "question": "The first stage of crisis management, before any crisis happens, is:",
+  "options": {
+   "A": "Recovery and review of lessons",
+   "B": "Calling a strike",
+   "C": "Dismissal of all union leaders",
+   "D": "Prevention and preparedness"
+  },
+  "answer": "D",
+  "explanation": "Crisis management moves from prevention and preparedness (early warning, procedures, contingency plans) to response and then recovery and learning."
+ }
+]

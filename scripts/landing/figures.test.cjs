@@ -32,6 +32,11 @@ test('the figures equal what the content pipeline publishes for courses on the c
   assert.equal(published.size, manifest.courses.length + [...plans, ...later].filter(plan => plan.shell).length
     + guides.filter(plan => plan.created).length)
 
+  // The owner's package of 24 Dec 2026: what its courses publish, as the generated build-time module counts it.
+  const { COURSES: PACKAGE_COURSES } = require('../managed-content/package-24dec-config.cjs')
+  const { PUBLISHED_STUDY } = require('../../lib/data/published-study.ts')
+  for (const { contentKey } of PACKAGE_COURSES) published.set(contentKey, PUBLISHED_STUDY[contentKey].cbt)
+
   const ready = readyCourses()
   for (const course of ready) assert.equal(course.questions, published.get(course.key), course.key)
   assert.equal(new Set(ready.map(course => course.key)).size, ready.length)
@@ -39,7 +44,7 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // Every course that publishes a bank is counted, but a copy, whose bank is counted under its source course. The one
   // seeded course no catalogue course links to (BUA 222) is not counted either way: no student can have it on their
   // list, and the owner content rule withdrew its questions.
-  const copied = new Set([...copies, ...later.filter(plan => plan.copyOf)].map(copy => copy.contentKey))
+  const copied = new Set([...copies, ...later.filter(plan => plan.copyOf), ...PACKAGE_COURSES.filter(course => course.copyOf)].map(copy => copy.contentKey))
   assert.deepEqual([...published].filter(([key, size]) => size > 0 && !counted.has(key) && !copied.has(key)).map(([key]) => key), [])
   assert.equal(counted.has('international-organisational-behaviour'), false)
   // A seeded bank the owner content rule withdrew counts as no bank; a copy published after it is its source's bank, and
@@ -58,7 +63,7 @@ test('the figures equal what the content pipeline publishes for courses on the c
   // 2026): INS305 (140 questions). The FIN-CM101 and ACS213 copies are counted under FIN101 and LAG-ACS213. Then the owner's
   // final pack (30 Nov 2026): BUA313 (119 questions) and LAG-EHR215 (147); her other banks reword questions they had. Then
   // her LAG-FIN343 update (10 Dec 2026): 20 new questions on a course already counted.
-  assert.deepEqual(figures, { courses: 90, questions: 32560, departments: 8 }, 'the figures after the 8 Dec handoff and part A of the rest of the 13 Dec update')
+  assert.deepEqual(figures, { courses: 95, questions: 33835, departments: 8 }, 'the figures after the 8 Dec handoff and part A of the rest of the 13 Dec update')
 })
 
 test('the catalogue is changed only by the migrations the figures were checked against', () => {

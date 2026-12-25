@@ -1,0 +1,624 @@
+[
+ {
+  "id": "Guide T0.md How you are assessed, bullets 1-2",
+  "file": "EHR307_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text (marks split from the old course removed; standard exam-format sentence)",
+  "old": "- Continuous assessment and a final exam make up the total score (in the old version of this course, 30% CA and 70% exam).\n- The exam can be multiple choice, theory or a mix of both; your lecturer has the final say.\n",
+  "new": "- Continuous assessment and a final exam make up the total score.\n- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.\n",
+  "finding_severity": "rule",
+  "source": "findings_guide; OWNER_DECISIONS rule 8; BUILD_RULES guide home page wording"
+ },
+ {
+  "id": "Guide T0.md How you are assessed, bullet 3",
+  "file": "EHR307_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text (exam-format claim from an old-course paper removed)",
+  "old": " A typical paper asks you to answer four questions, one from each section. Every topic",
+  "new": " Every topic",
+  "finding_severity": "rule",
+  "source": "findings_guide; OWNER_DECISIONS rule 8"
+ },
+ {
+  "id": "Guide T0.md How to use this guide, last bullet",
+  "file": "EHR307_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text (removed \"follows the course notes\")",
+  "old": "This guide follows the course notes and is current to December 2026.",
+  "new": "This guide is current to December 2026.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T1.md Lesson 1.1 Explain more",
+  "file": "EHR307_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide coverage: short paragraph on the historical development of IR added to Lesson 1.1 Explain more",
+  "old": "as well as unions and collective bargaining.\n\n### Lesson 1.2",
+  "new": "as well as unions and collective bargaining.\n\n**Historical development of industrial relations.** Industrial relations grew out of the **Industrial Revolution**, which began in **Britain in the late 18th century**. Factory work created a large class of wage earners. At first, relations followed the **master–servant** idea: long hours, low pay and few legal protections. Workers responded by forming **craft unions** of skilled workers and later **industrial and general unions**. Governments at first suppressed unions and later recognised them, and **collective bargaining** became established in Britain during the 19th century. In the 20th century the State took a larger role through labour laws, the **ILO (1919)** began setting international labour standards, and industrial relations became an academic field (Dunlop's systems theory, 1958). Since the 1980s, falling union membership and the rise of HRM have made **employment relations** the wider, modern term.\n\n### Lesson 1.2",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide (IRP 431 2024/25 workplan Week 1 \"Historical development\"); facts already used elsewhere in the guide (Britain first to industrialise, master–servant, ILO 1919, Dunlop 1958)"
+ },
+ {
+  "id": "Guide T2.md Lesson 2.4 Must know",
+  "file": "EHR307_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide coverage: Must-know bullet contrasting radical and conflict theories added to Lesson 2.4",
+  "old": "\n- **Interaction theories** focus on the everyday",
+  "new": "\n- **Radical versus conflict theories:** the **radical (Marxist) frame** is one kind of conflict theory. Both put conflict at the centre of work, but they differ on its cause and cure. The radical view traces conflict to the **unequal power of capital and labour** built into capitalism, so it cannot be resolved without **changing the system**. The wider family of conflict theories also includes the **non-Marxist** (Hegelian) view, which treats conflict as **normal and manageable within the system**, a driver of change rather than a sign that capitalism must end. In short: every radical theory is a conflict theory, but not every conflict theory is radical.\n- **Interaction theories** focus on the everyday",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide (IRP 431 workplan Week 3 \"differences between radical and conflict theories\"); built only from Lessons 2.1 and 2.4"
+ },
+ {
+  "id": "Guide T3.md Lesson (Indulgence versus restraint)",
+  "file": "EHR307_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text (removed \"The course notes\")",
+  "old": "The course notes link indulgence with Europe and America and restraint with many Asian countries.",
+  "new": "Indulgence is often linked with Europe and America, and restraint with many Asian countries.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T4.md varieties of capitalism, TMEs",
+  "file": "EHR307_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "**Transitional market economies (TMEs)**, the course notes' term for economies such as **Nigeria**:",
+  "new": "**Transitional market economies (TMEs)**, a term used for economies such as **Nigeria**:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T4.md Lesson 4.4 table heading",
+  "file": "EHR307_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "- **HR practices compared (from the course notes):**",
+  "new": "- **HR practices compared:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T4.md Lesson 4.4 table, Japan recruitment",
+  "file": "EHR307_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text (shukatsu is the job-hunting season, not the name of the hiring system)",
+  "old": "once-a-year, merit-based recruitment of new graduates (*shukatsu*) |",
+  "new": "once-a-year, merit-based recruitment of new graduates (during *shukatsu*, the annual graduate job-hunting season) |",
+  "finding_severity": "unclear",
+  "source": "findings_guide; matches guide T8 Lesson 8.2 item 7"
+ },
+ {
+  "id": "Guide T4.md Lesson 4.5",
+  "file": "EHR307_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "- **Groups the course notes treat as converging:**",
+  "new": "- **Groups often treated as converging:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T4.md One-minute recap",
+  "file": "EHR307_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "TMEs (Nigeria in the course notes)",
+  "new": "TMEs (for example, Nigeria)",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T5.md Lesson 5.1 (culture, legal systems and history)",
+  "file": "EHR307_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "The course notes contrast a culture of **individualism** (linked to unitarism) with a culture of **collectivism** (linked to pluralism).",
+  "new": "A culture of **individualism** (linked to unitarism) is often contrasted with a culture of **collectivism** (linked to pluralism).",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T5.md Krislov's models, Explain more",
+  "file": "EHR307_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "Note that some copies of the class notes print \"primarily market\" in the communist column of the table; the text of the same notes describes the communist economy as **planned or primarily budget**, which is the correct reading.",
+  "new": "Note that some printed versions of this table show \"primarily market\" in the communist column; the communist economy is **planned or primarily budget**, which is the correct reading.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T5.md ILO lesson, monist",
+  "file": "EHR307_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "The course notes list countries such as France, Germany, the Netherlands, Japan, the USA, Russia and China as monist.",
+  "new": "Countries often listed as monist include France, Germany, the Netherlands, Japan, the USA, Russia and China.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T6.md Lesson 6.3 Explain more",
+  "file": "EHR307_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide coverage: Explain more on strengths and weaknesses of the Anglo-American systems added to Lesson 6.3",
+  "old": "State control is visible through law and public policy.\n\n### One-minute recap",
+  "new": "State control is visible through law and public policy.\n\n**Explain more**\n\nStrengths and weaknesses of the Anglo-American systems:\n- **Strengths:** long-established, free collective bargaining with limited state interference; mature dispute services (ACAS in Britain, grievance arbitration in the USA, conciliation and mediation in Canada); flexible labour markets that let firms adjust quickly; strong laws on individual rights (for example, US anti-discrimination law).\n- **Weaknesses:** falling union density; decentralised, fragmented bargaining that leaves many workers outside collective agreements; low job security (US at-will employment); in Britain, collective agreements are not legally binding, and the reforms of 1979–1997 greatly reduced union power.\n\n### One-minute recap",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide (IRP 431 workplan Week 6 \"Characteristics, Strengths, Weaknesses\"); built only from facts already in Lessons 6.1-6.3"
+ },
+ {
+  "id": "Guide T7.md Lesson 7.2 France, employers",
+  "file": "EHR307_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "Update line added (class-note names kept)",
+  "old": "and **UPA** (craft businesses).\n",
+  "new": "and **UPA** (craft businesses).\n    - Update: CGPME renamed itself **CPME** in 2017, and UPA became **U2P** in 2016.\n",
+  "finding_severity": "class material differs",
+  "source": "findings_guide; centre-inffo.fr \"La CGPME devient la CPME\" (2017); capeb.fr \"L'UPA devient l'U2P\" (17 Nov 2016)"
+ },
+ {
+  "id": "Guide T7.md EU lesson",
+  "file": "EHR307_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- Common EU features (course notes):",
+  "new": "- Common EU features:",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T8.md Lesson 8.2",
+  "file": "EHR307_Study_Guide_Platform_Files/T8.md",
+  "what_changed": "guide text",
+  "old": "- **Features of HR practice in Japan (course notes):**",
+  "new": "- **Features of HR practice in Japan:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T8.md Lesson 8.4 Malaysia",
+  "file": "EHR307_Study_Guide_Platform_Files/T8.md",
+  "what_changed": "guide text",
+  "old": "- **Malaysia (features of HRM in the course notes):**",
+  "new": "- **Malaysia (features of HRM):**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T8.md Lesson 8.4 India",
+  "file": "EHR307_Study_Guide_Platform_Files/T8.md",
+  "what_changed": "guide text",
+  "old": "- **India (features of HRM in the course notes):**",
+  "new": "- **India (features of HRM):**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T8.md Lesson 8.4 Explain more",
+  "file": "EHR307_Study_Guide_Platform_Files/T8.md",
+  "what_changed": "guide coverage: Explain more on Asian IR as a region (characteristics, challenges, opportunities) added to Lesson 8.4",
+  "old": "    9. **Telecommuting** (working from home).\n\n### One-minute recap",
+  "new": "    9. **Telecommuting** (working from home).\n\n**Explain more**\n\nAsian employment relations as a region: common features are **enterprise-level bargaining and enterprise unions** (Japan, South Korea, China), a strong **State role** in economic development, and a cultural emphasis on **harmony and consensus**.\n- **Challenges:** globalisation pressure on lifetime employment and seniority pay, and more **non-regular** and contract workers (Japan, India); unions that are weak or controlled by the State, and rising disputes (China); underinvestment in HR and training (Malaysia); restrictive employment laws (India).\n- **Opportunities:** cooperative practices that other countries learn from (quality circles, in-house training, consensus decisions); fast-growing economies that attract multinationals and create jobs; new ways of working such as telecommuting.\n\n### One-minute recap",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide (IRP 431 workplan Week 8 \"Regional characteristics, Challenges, Opportunities\"); built only from facts already in Lessons 8.1-8.4"
+ },
+ {
+  "id": "Guide T9.md Lesson 9.1 Nigeria, conflict and settlement",
+  "file": "EHR307_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "guide text",
+  "old": "frequent strikes (more under military rule than under civilian rule, according to the notes).",
+  "new": "frequent strikes (one view is that they were more frequent under military rule than under civilian rule).",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T9.md Lesson 9.3 South Africa, trade unions",
+  "file": "EHR307_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "Update line added (class-note \"three federations\" kept)",
+  "old": "; **FEDUSA**; and **NACTU**.\n",
+  "new": "; **FEDUSA**; and **NACTU**.\n    - Update: a fourth federation, the **South African Federation of Trade Unions (SAFTU)**, was formed in 2017.\n",
+  "finding_severity": "class material differs",
+  "source": "findings_guide; Wikipedia \"South African Federation of Trade Unions\"; Daily Maverick 24 Apr 2017 (SAFTU launch)"
+ },
+ {
+  "id": "Guide T9.md One-minute recap",
+  "file": "EHR307_Study_Guide_Platform_Files/T9.md",
+  "what_changed": "Update in recap",
+  "old": "- South Africa: LRA 1995; COSATU (allied to ANC), FEDUSA, NACTU;",
+  "new": "- South Africa: LRA 1995; COSATU (allied to ANC), FEDUSA, NACTU (Update: SAFTU since 2017);",
+  "finding_severity": "class material differs",
+  "source": "as above"
+ },
+ {
+  "id": "Guide T10.md workers' rights lesson",
+  "file": "EHR307_Study_Guide_Platform_Files/T10.md",
+  "what_changed": "guide text",
+  "old": "- **Country comparison (course notes):**",
+  "new": "- **Country comparison:**",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-016",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Multinational HRM, as described in the course notes, is mainly concerned with:",
+  "new": "Multinational HRM is mainly concerned with:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-018",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "According to the course notes, how does a theory differ from a model?",
+  "new": "How does a theory differ from a model?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-034",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Which writers are associated with neo-Marxist conflict theory in the course notes?",
+  "new": "Which writers are associated with neo-Marxist conflict theory?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-035",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "The non-Marxist conflict theory of industrial relations is linked in the course notes to:",
+  "new": "The non-Marxist conflict theory of industrial relations is linked to:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-038",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Organisational culture, according to the course notes, is:",
+  "new": "In comparative HRM, organisational culture is seen as:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-049",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Which is a feature of collectivism in HR practice, according to the course notes?",
+  "new": "Which is a feature of collectivism in HR practice?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-069",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "In the course notes, Nigeria is given as an example of a:",
+  "new": "In the classification of market economies used in comparative HRM, Nigeria is an example of a:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-074",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "According to the course notes' comparison, employment in the USA is characterised by:",
+  "new": "In a comparison of HR practices in Nigeria, the USA and Japan, employment in the USA is characterised by:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-075",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "In the course notes' comparison of Nigeria, the USA and Japan, Japanese training is described as relying on:",
+  "new": "In a comparison of HR practices in Nigeria, the USA and Japan, Japanese training relies on:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-078",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Which group of countries does the course material present as showing converging IR trends with centralised bargaining and strong welfare systems?",
+  "new": "Which group of countries shows converging IR trends with centralised bargaining and strong welfare systems?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-135",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "The distinguishing feature of the Japanese system of industrial relations, according to the course notes, is:",
+  "new": "The distinguishing feature of the Japanese system of industrial relations is:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-143",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "According to the course notes, Japanese firms recruit new graduates:",
+  "new": "Japanese firms recruit new graduates:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-154",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Which of these is listed in the course notes as a feature of HR practice in India?",
+  "new": "Which of these is a feature of HR practice in India?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-175",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Globalisation is defined in the course notes as:",
+  "new": "Globalisation is best defined as:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-176",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "According to the course notes, the driving force behind globalisation is the:",
+  "new": "The driving force behind globalisation is the:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-177",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "The main issue facing multinational companies, according to the course notes, is the need to balance:",
+  "new": "The main issue facing multinational companies is the need to balance:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-180",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Which of these is listed in the course notes as an area where globalised HR practices are widespread?",
+  "new": "Which of these is an area where globalised HR practices are widespread?",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-183",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "A good international compensation policy, according to the course notes, should:",
+  "new": "A good international compensation policy should:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-190",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "According to the course notes, globalisation in the UK has raised concerns about job insecurity and:",
+  "new": "Globalisation in the UK has raised concerns about job insecurity and:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-191",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (removed \"course notes\"/\"course material\" wording; options and key unchanged)",
+  "old": "Digitisation is defined in the course notes as:",
+  "new": "Digitisation is best defined as:",
+  "finding_severity": "rule",
+  "source": "findings_bank01/02 observations; lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-075",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "explanation (removed \"The notes describe\")",
+  "old": "Japan uses job rotation and in-house training. The notes describe US training as decentralised to the organisation and Nigerian training as slow and expensive.",
+  "new": "Japan uses job rotation and in-house training. US training is decentralised to the organisation, and Nigerian training is slow and expensive.",
+  "finding_severity": "rule",
+  "source": "findings_bank01; guide Lesson 4.4 table"
+ },
+ {
+  "id": "EHR307-132",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "question (stem ended \"is a:\" before options that start with an article)",
+  "old": "In Sweden, a dispute over the interpretation of an existing collective agreement is a:",
+  "new": "In Sweden, a dispute over the interpretation of an existing collective agreement is:",
+  "finding_severity": "typo",
+  "source": "findings_bank02; guide Lesson 7.3"
+ },
+ {
+  "id": "EHR307-165",
+  "file": "EHR307_Question_Bank.json",
+  "what_changed": "explanation (unconfirmed clause \"wages were set by employers and strikes were illegal\" removed; not in the guide and it clashes with distractor B)",
+  "old": "Cap 91 allowed any five workers to form a union but did not grant the right to collective bargaining; wages were set by employers and strikes were illegal.",
+  "new": "Cap 91 allowed any five workers to form a union but did not grant the right to collective bargaining.",
+  "finding_severity": "doubtful",
+  "source": "findings_bank02; guide Lesson 9.2"
+ },
+ {
+  "id": "EHR307-T008",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "question (marks not on the real paper removed from the question text; 9/6 split kept in marking_points)",
+  "old": " (9 marks)",
+  "new": "",
+  "finding_severity": "unclear",
+  "source": "findings_guide; Drive \"Past questions IRP 322 2018-19.pdf\" p.2"
+ },
+ {
+  "id": "EHR307-T008",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "question (as above)",
+  "old": " (6 marks)",
+  "new": "",
+  "finding_severity": "unclear",
+  "source": "findings_guide"
+ },
+ {
+  "id": "EHR307-T008",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (shukatsu wording)",
+  "old": "Once-a-year recruitment of new graduates, based mainly on merit (*shukatsu*) |",
+  "new": "Once-a-year recruitment of new graduates, based mainly on merit (during *shukatsu*, the annual graduate job-hunting season) |",
+  "finding_severity": "unclear",
+  "source": "findings_guide; guide T8 Lesson 8.2 item 7"
+ },
+ {
+  "id": "EHR307-T013",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (shukatsu wording)",
+  "old": "**Once-a-year, merit-based recruitment** of new graduates (*shukatsu*).",
+  "new": "**Once-a-year, merit-based recruitment** of new graduates (during *shukatsu*, the annual graduate job-hunting season).",
+  "finding_severity": "unclear",
+  "source": "findings_guide; guide T8 Lesson 8.2 item 7"
+ },
+ {
+  "id": "EHR307-T009",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (removed \"The course notes\")",
+  "old": "The course notes add **transitional market economies** (for example, Nigeria),",
+  "new": "A third type is often added: **transitional market economies** (for example, Nigeria),",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-T010",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (removed \"The course notes\")",
+  "old": "The course notes list countries such as France, Germany, the Netherlands, Japan and the USA as monist.",
+  "new": "Countries often listed as monist include France, Germany, the Netherlands, Japan and the USA.",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "EHR307-T011",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (clause removed: US agreements are enforced under s.301 LMRA 1947, not the NLRA, and the point is not taught in the guide)",
+  "old": "highly fragmented; agreements legally enforceable under the NLRA framework. |",
+  "new": "highly fragmented. |",
+  "finding_severity": "unclear",
+  "source": "findings_guide; 29 U.S.C. 185; OWNER_DECISIONS rule 9"
+ },
+ {
+  "id": "EHR307-T014",
+  "file": "EHR307_Theory_Questions.json",
+  "what_changed": "model answer (Update line added; class-note text kept)",
+  "old": ", **FEDUSA** and **NACTU**.\n",
+  "new": ", **FEDUSA** and **NACTU**. (Update: a fourth federation, **SAFTU**, was formed in 2017.)\n",
+  "finding_severity": "class material differs",
+  "source": "findings_guide; Wikipedia \"South African Federation of Trade Unions\""
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": []
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide T9 Lesson 9.3 + recap; theory EHR307-T014 (a)",
+    "what": "'Three federations: COSATU, FEDUSA and NACTU' kept as in the IRP 410/431 2024/25 lecture note; one 'Update:' line added for SAFTU (2017)."
+   },
+   {
+    "id": "Guide T7 Lesson 7.2 (France employers)",
+    "what": "MEDEF, CGPME and UPA kept as in the lecture note; one 'Update:' line added (CGPME is now CPME, 2017; UPA is now U2P, 2016)."
+   }
+  ]
+ },
+ {
+  "findings_review": {
+   "total": 14,
+   "agreed": 8,
+   "agreed_with_better_fix": 4,
+   "rejected": 0,
+   "kept_as_class_material": 2,
+   "detail": {
+    "EHR307-075 explanation": "agreed (stem also cleared under the lead note)",
+    "EHR307-132 stem": "agreed",
+    "EHR307-165 explanation": "agreed: unconfirmed clause cut",
+    "T0 marks split and 'four questions'": "agreed; standard exam-format sentence used; owner question logged",
+    "SAFTU (T9, T014)": "kept as class material + Update line (SAFTU launch April 2017 confirmed)",
+    "France employers (T7)": "kept as class material + Update line (UPA->U2P Nov 2016, CGPME->CPME 2017 confirmed); the 'Les Entrepreneurs' rename claim was not added (not confirmed)",
+    "shukatsu wording (T4 table, T008, T013)": "agreed with a better fix: '(during shukatsu, the annual graduate job-hunting season)'",
+    "T011 NLRA clause": "agreed with a better fix: clause deleted rather than reworded, as the point is not taught in the guide (owner rule 9)",
+    "T008 marks in question text": "agreed",
+    "Workplan coverage gaps (T1, T2, T6, T8)": "agreed with a better fix: T2 contrast as a Must-know bullet; T1, T6, T8 as short Explain-more blocks built from facts already in the guide; owner question logged",
+    "Main pack README 'checked against outlines' wording": "agreed with a better fix: this course's README keeps 'No EHR307 course outline was available'; the main README wording is for the coordinator (owner question logged)",
+    "IRP 324 Note 2 unreadable": "agreed: README note kept; owner question logged",
+    "Bank stems with 'course notes' (findings_bank01/02 observations)": "agreed under the lead note: 20 stems reworded",
+    "Topic labels": "applied: number prefixes removed, every label equals the guide topic name"
+   }
+  }
+ },
+ {
+  "topic_labels": {
+   "bank_questions_relabelled": 200,
+   "theory_questions_relabelled": 17,
+   "what": "short numbered labels (e.g. '3. Culture and Hofstede') replaced with the guide topic names (e.g. \"National Culture and Comparative HRM: Hofstede's Dimensions\"); no question moved topic"
+  }
+ },
+ {
+  "lead_note_phrase_count": {
+   "found_and_cleared": 38,
+   "items": [
+    "EHR307-016 question",
+    "EHR307-018 question",
+    "EHR307-034 question",
+    "EHR307-035 question",
+    "EHR307-038 question",
+    "EHR307-049 question",
+    "EHR307-069 question",
+    "EHR307-074 question",
+    "EHR307-075 question",
+    "EHR307-078 question",
+    "EHR307-135 question",
+    "EHR307-143 question",
+    "EHR307-154 question",
+    "EHR307-175 question",
+    "EHR307-176 question",
+    "EHR307-177 question",
+    "EHR307-180 question",
+    "EHR307-183 question",
+    "EHR307-190 question",
+    "EHR307-191 question",
+    "EHR307-075 explanation",
+    "EHR307-T009 model answer",
+    "EHR307-T010 model answer",
+    "Guide T0.md How to use this guide, last bullet",
+    "Guide T3.md Lesson (Indulgence versus restraint)",
+    "Guide T4.md varieties of capitalism, TMEs",
+    "Guide T4.md Lesson 4.4 table heading",
+    "Guide T4.md Lesson 4.5",
+    "Guide T4.md One-minute recap",
+    "Guide T5.md Lesson 5.1 (culture, legal systems and history)",
+    "Guide T5.md Krislov's models, Explain more",
+    "Guide T5.md ILO lesson, monist",
+    "Guide T7.md EU lesson",
+    "Guide T8.md Lesson 8.2",
+    "Guide T8.md Lesson 8.4 Malaysia",
+    "Guide T8.md Lesson 8.4 India",
+    "Guide T9.md Lesson 9.1 Nigeria, conflict and settlement",
+    "Guide T10.md workers' rights lesson"
+   ],
+   "searched": "'course notes', 'the notes', 'your notes', 'class notes', 'the guide', 'this guide', 'as taught', 'in class', 'lecture', 'slides', 'course material', 'outline' in bank (200), theory (17) and guide T0-T11. Left as they are: T0 home-page lines that say 'this guide' / 'your lecturer has the final say' (name nobody), and T7 Lesson 7.2 'If your notes use \"works council\", that is fine' (advice to the student, not a source citation)."
+  }
+ },
+ {
+  "unilag_author_citations": "Searched bank, theory and guide for author citations. Authors cited: Dunlop, Flanders, Hyman, Clegg, Fox, Krislov, Craig, Kochan, Katz and McKersie, Hofstede, Whitley, Hall and Soskice, Harbison and Myers, Kerr et al., Bamber and Lansbury, Linden, Upali, Friedman, Srnicek, Cooper and Schindler, Parsons, Bertalanffy, Blumer, Homans, Bakke, Mayo, Weber. No Nigerian/UNILAG author (e.g. Fajana, Otobo, Fashoyin, Yesufu, Damachi) is cited anywhere; nothing to list."
+ },
+ {
+  "backup_changes_json": "None exists for EHR307 (new course, no earlier audit package); nothing to carry over."
+ },
+ {
+  "live_lessons_dropped": "None: EHR307 is a new course with no live guide."
+ },
+ {
+  "past_theory_added": "None. The Drive check found one real past paper (IRP 324, 2018/19, 7 questions); all 7 are already in the theory set, solved (T001, T004, T005, T007, T015, T008, T006). No IRP 431/410 papers were found."
+ },
+ {
+  "to_be_rebuilt": [
+   "guide_platform.html",
+   "EHR 307 Study Guide PDF",
+   "EHR 307 Questions by CampusIntell.pdf",
+   "EHR 307 Answers and Explanations by CampusIntell.pdf",
+   "EHR 307 Theory Questions by CampusIntell.pdf",
+   "EHR 307 Theory Model Answers by CampusIntell.pdf"
+  ]
+ }
+]

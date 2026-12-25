@@ -21,6 +21,7 @@ const batch12 = require('./update-13dec-a.cjs')
 const calc20 = require('./calc-20dec.cjs')
 const calc20Banks = require('./calc-20dec-banks.cjs')
 const gstAnswers = require('./gst-answers-24dec.cjs')
+const package24 = require('./package-24dec.cjs')
 const { GUIDE_UPDATES_ROLLED_BACK, guideUpdateOutputs } = require('./guide-updates.cjs')
 const { replacementOutputs, replacementsRolledBackForTest } = require('./guide-replacements.cjs')
 const { OFFICIAL_COURSES } = require('./official-banks/decisions.cjs')
@@ -604,6 +605,8 @@ const after13A = batch12.publishedWithUpdate(afterHandoff, update13A)
 // home pages with her formulas and law notes, the copies following them, and her theory; her bank revisions are among `later`.
 const update20 = calc20.updatePlan(layers, after13A, handoffPlan)
 const after = calc20.publishedWithUpdate(after13A, update20)
+// The owner's package of 24 Dec 2026, the last: what the site publishes after every migration.
+const packagePlan = package24.packagePlan(after)
 const nowGuides = calc20.guidesWithUpdate(batch12.guidesWithUpdate(handoff.guidesWithUpdate(batch10.guidesWithUpdate(batch9.guidesWithCorrection([...guidesNow, ...guideCopiesNow, ...laterGuideCopiesNow, ...laterGuidesNow].map(guide => {
   if (guide.courseId !== replacement.courseId) return guide
   const byId = new Map(replacement.guide.items.map(item => [item.itemId, item.after]))
@@ -665,7 +668,7 @@ const finalPackBanksRolledBack = finalPackBanks.length ? `select is(array[${Arra
   finalPackBanks[0].migration.slice(0, 14)}) rolled back for this test');` : null
 const beforeRule = [...finalPackRolledBack, replacementsRolledBack, revisionsRolledBack, laterRolledBack, copiesRolledBack].filter(Boolean)
 const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
-  ...parityTests(manifest, [...plans, ...later], revisions, after, rule),
+  ...parityTests(manifest, [...plans, ...later], revisions, packagePlan.after, rule),
   ...[...new Set(CORRECTIONS.map(correction => correction.migration))]
     .map(migration => [path.join(MIGRATIONS, migration), correctionSql(manifest, migration)]),
   // The bank test rolls the final pack's theory and guide changes and then the guide replacements back first: the one revised
@@ -704,7 +707,7 @@ const outputs = [[SEED_PATH, seedSql(seededManifest(manifest))],
   [path.join(MIGRATIONS, NOTE_ORDER_MIGRATION), noteOrderSql(manifest)],
   // The rule's test reads the overview the final pack publishes on a course the rule emptied (LAG-BUA221's) at that layer's
   // revision, which its rollback leaves as the current one.
-  ...ownerRuleOutputs(rule, after, overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR]), manifest.actor,
+  ...ownerRuleOutputs(rule, packagePlan.after, overviewFunctionsSql(manifest.actor, revisions, [GUIDE_ACTOR, OWNER_RULE_ACTOR]), manifest.actor,
     beforeRule, new Map([...finalPack.items.filter(item => item.withdrawn).map(item => [item.itemId, item.base + 1]), ...handoffOverviews,
       ...calc20Later(['course_overview'])])),
   // The guides that take the place of a whole guide on the site (30 Nov 2026), and their test, which rolls the final pack's
@@ -787,6 +790,9 @@ batch12.addOutputs(outputs, update13A, layers, { calculationOutputs, generated: 
 // then its formats, its layers, ACC-CM201's Campus Bot flag, its database tests and the snapshots it changes.
 require('./calc-20dec-tests.cjs').addOutputs(outputs, update20, layers, { calculationOutputs, handoffPlan, update13A, replacement, after })
 gstAnswers.addOutputs(outputs, layers)
+// The owner's package of 24 Dec 2026 is the latest: its engine, a migration a course, its tests, the app's lists with its courses, and
+// the undo every earlier-layer test runs first.
+require('./package-24dec-tests.cjs').addOutputs(outputs, packagePlan, [...plans, ...copies, ...later])
 // A parity test the pipeline no longer writes, the single file the department ones took the place of included.
 const strayParityTests = fs.readdirSync(TESTS).filter(isParityTest).map(name => path.join(TESTS, name))
   .filter(filename => !outputs.some(output => output[0] === filename))
