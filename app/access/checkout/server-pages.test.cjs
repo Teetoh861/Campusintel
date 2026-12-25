@@ -43,20 +43,22 @@ async function page(file, args, state = {}) {
     const original = Module._load
     const rpcCalls = []
     const readOptions = []
+    const promoReads = []
     function StudentAccessGate() { return null }
     function CheckoutForm(props) { return React.createElement('checkout-form', { 'data-plan': props.plan,
-      'data-price': String(props.priceKobo), 'data-revision': String(props.expectedRevision), 'data-request': props.requestId,
+      'data-total': String(props.totalKobo), 'data-revision': String(props.expectedRevision), 'data-request': props.requestId,
       'data-token': props.continuityToken, 'data-promo': props.promoCode ?? '' }) }
     function ReturnStatus(props) { return React.createElement('return-status', { 'data-order': props.orderId ?? '',
       'data-read': props.initial.kind === 'order' ? props.initial.order.state : props.initial.kind,
       'data-courses': String(props.courseCount),
-      'data-features': props.features === null ? 'null' : props.features.join('|') }) }
+      'data-features': props.features === null ? 'null' : props.features.join('|'),
+      'data-cancelled': String(props.cancelled), 'data-code': props.promoCode ?? '' }) }
     const client = { rpc: async (name, params) => { rpcCalls.push([name, params]); return state.rpc ?? { data: null, error: null } } }
     try {
       Module._load = function(name, ...args) {
         if (name === '@/components/auth/StudentAccessGate') return { StudentAccessGate }
         if (name === 'next/link') return { __esModule: true, default: props => React.createElement('a', { href: props.href, className: props.className }, props.children) }
-        if (name === 'next/navigation') return { redirect: to => { throw new Redirect(to) }, notFound: () => { throw new Redirect('404') } }
+        if (name === 'next/navigation') return { usePathname: () => '/access/checkout', redirect: to => { throw new Redirect(to) }, notFound: () => { throw new Redirect('404') } }
         if (name === '@/components/student/result-state') return { redirectForStudentState: (kind, here) => { throw new Redirect(`${kind}:${here}`) } }
         if (name === '@/lib/supabase/server') return { createClient: async () => client }
         if (name === '@/lib/auth/student-state') return { getStudentSessionContext: async () =>
@@ -77,6 +79,10 @@ async function page(file, args, state = {}) {
         if (name === '@/lib/profile/course-selection') return { readCourseSelection: async () =>
           state.selection === undefined ? { state: 'open', locked: false, lastDay: null } : state.selection,
           readProfileRevision: async () => state.revision === undefined ? 7 : state.revision }
+        // A signed-in student's way back, as the band draws it.
+        if (name === '@/components/auth/NavigationSession') return { useNavigationSession: () => ({ signedIn: true }) }
+        if (name === '@/lib/payments/server') return { readOrderPromoCode: async orderId => {
+          promoReads.push(orderId); return state.orderPromo ?? null } }
         if (name === './CheckoutForm') return { CheckoutForm }
         if (name === './ReturnStatus') return { ReturnStatus }
         if (name === './PrintReceipt') return { PrintReceipt: () => React.createElement('button', null, 'Save or print') }
@@ -90,7 +96,7 @@ async function page(file, args, state = {}) {
         try { tree = await child.type(child.props) } catch (error) {
           if (error instanceof Redirect) return { redirect: error.to, returnPath: tree.props.returnPath }; throw error }
       }
-      return { html: renderToStaticMarkup(tree), rpcCalls, readOptions }
+      return { html: renderToStaticMarkup(tree), rpcCalls, readOptions, promoReads }
     } finally { Module._load = original }
   })
 }
@@ -124,7 +130,7 @@ test('Confirm courses: the plan, its catalogue price, the study context, the cou
   assert.match(words, /You can’t change your department, level or semester until the semester ends\./)
   assert.doesNotMatch(words, /are set until|Department, Level and Semester/, 'the one courses sentence, in lower case')
   const form = html.match(/<checkout-form[^>]*>/)[0]
-  assert.match(form, /data-plan="standard_semester" data-price="400000" data-revision="7"/)
+  assert.match(form, /data-plan="standard_semester" data-total="406000" data-revision="7"/)
   assert.match(form, /data-request="[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"/)
   assert.match(form, /data-token="page-token"/)
   assert.doesNotMatch(words, /token|Campus Bot use|limit/i)
@@ -240,7 +246,7 @@ test('a valid promo code: the price struck through, the promo named above Pay, P
   assert.match(html, /<details id="promo"><summary [^>]*>₦500 off with the LEGACY500 promo\.<\/summary>/)
   assert.match(html, /name="code" value="LEGACY500"/)
   const form = html.match(/<checkout-form[^>]*>/)[0]
-  assert.match(form, /data-plan="standard_semester" data-price="350000" data-revision="7"[^>]*data-promo="LEGACY500"/)
+  assert.match(form, /data-plan="standard_semester" data-total="355250" data-revision="7"[^>]*data-promo="LEGACY500"/)
   assert.ok(html.indexOf('<details id="promo"') < html.indexOf('<checkout-form'), 'just above Pay')
   assert.match(html, /href="\/access\/checkout\?plan=standard_session&amp;code=LEGACY500" class="inline-flex min-h-11 items-center font-bold text-student-primary">Switch to Session<\/a>/)
   assert.match(html, /href="\/profile-selection\?return=%2Faccess%2Fcheckout%3Fplan%3Dstandard_semester%26code%3DLEGACY500"/,
@@ -259,7 +265,7 @@ test('a promo code that takes nothing off says why under the open field; the pri
     assert.ok(html.includes(`<p id="promo-code-message" class="text-sm font-semibold leading-5 text-student-error">${line}</p>`), state)
     assert.match(text(html), /Standard · Semester · ₦4,000/, state)
     assert.doesNotMatch(html, /<s>/, state)
-    assert.match(html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/, state)
+    assert.match(html.match(/<checkout-form[^>]*>/)[0], /data-total="406000"[^>]*data-promo=""/, state)
     assert.match(html, /href="\/access\/checkout\?plan=standard_session" /,
       `${state}: Switch to Session carries only a code that takes money off`)
   }
@@ -269,10 +275,10 @@ test('a promo code that takes nothing off says why under the open field; the pri
   assert.match(elsewhere.html, /<details id="promo" open=""><summary [^>]*>Have a promo code\?<\/summary>/)
   assert.ok(elsewhere.html.includes('>This code is for Accounting students.</p>'))
   assert.match(text(elsewhere.html), /Standard · Semester · ₦4,000/)
-  assert.match(elsewhere.html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/)
+  assert.match(elsewhere.html.match(/<checkout-form[^>]*>/)[0], /data-total="406000"[^>]*data-promo=""/)
   const down = await confirm('standard_semester', { rpc: { data: null, error: { message: 'down' } } }, undefined, 'LEGACY500')
   assert.ok(down.html.includes('>Couldn’t check. Try again.</p>'), 'a failed check says so, never that the code is wrong')
-  assert.match(down.html.match(/<checkout-form[^>]*>/)[0], /data-price="400000"[^>]*data-promo=""/)
+  assert.match(down.html.match(/<checkout-form[^>]*>/)[0], /data-total="406000"[^>]*data-promo=""/)
   const odd = await confirm('standard_semester', {}, undefined, 'LEGACY-500!')
   assert.deepEqual(odd.rpcCalls, [], 'not shaped like a code: no database call')
   assert.ok(odd.html.includes('>That code isn’t valid.</p>'))
@@ -284,7 +290,70 @@ test('a promo code that takes nothing off says why under the open field; the pri
   assert.doesNotMatch(none.html, /promo-code-message|<s>/)
 })
 
-const returned = (order, state) => page('./return/page.tsx', { searchParams: Promise.resolve({ order }) }, state)
+/** The totals block's rows: [label, amount]. */
+const totals = html => [...html.match(/<dl [^>]*data-checkout-totals=""[^>]*>[\s\S]*?<\/dl>/)[0]
+  .matchAll(/<dt[^>]*>([^<]*)<\/dt><dd[^>]*>([^<]*)<\/dd>/g)].map(match => [match[1], match[2]])
+const TRAIL = /<nav aria-label="Back to"[^>]*><a href="\/access"[^>]*><span aria-hidden="true">‹<\/span> Plan &amp; Access<\/a><a href="\/dashboard"[^>]*>Go to Dashboard<\/a><\/nav>/
+
+test('the plan, the fee and the exact total stand just above Pay, which charges that total', async () => {
+  for (const [plan, name, rows, total] of [
+    ['standard_semester', 'Standard · Semester', ['₦4,000', '₦60', '₦4,060'], 406000],
+    ['plus_session', 'Plus · Session', ['₦11,000', '₦165', '₦11,165'], 1116500]]) {
+    const { html } = await confirm(plan, {})
+    assert.deepEqual(totals(html), [[name, rows[0]], ['Processing fee (1.5%)', rows[1]], ['Total to pay', rows[2]]])
+    assert.match(html, new RegExp(`</dl><checkout-form data-plan="${plan}" data-total="${total}"`), 'nothing between the total and Pay')
+  }
+  // With LEGACY500: the price the order will be made at, then the fee on that.
+  const { html } = await confirm('standard_semester', { rpc: { data: QUOTE, error: null } }, undefined, 'LEGACY500')
+  assert.deepEqual(totals(html), [['Standard · Semester', '₦3,500'], ['Processing fee (1.5%)', '₦52.50'], ['Total to pay', '₦3,552.50']])
+  assert.match(html, /<\/details><dl [^>]*data-checkout-totals=""/, 'under the promo code, so Apply shows its effect')
+})
+
+test('a price whose fee is not exact is not sold, and is logged: no total, no Pay', async t => {
+  const logs = []
+  t.mock.method(console, 'error', (...args) => logs.push(args))
+  const plans = catalogue.map(plan => plan.plan === 'standard_semester' ? { ...plan, price_kobo: 400100 } : plan)
+  const { html } = await confirm('standard_semester', { entitlement: { plans } })
+  assert.match(text(html), /That plan isn’t available right now\. Back to Plan &amp; Access$/)
+  assert.doesNotMatch(html, /checkout-form|data-checkout-totals/)
+  assert.deepEqual(logs, [['payments: price refused, not a whole multiple of NGN 2', 'price_kobo=400100']])
+})
+
+test('Plan & Access is the way back from checkout, beside Go to Dashboard, in every state of the page', async () => {
+  for (const state of [{}, { entitlement: null }, { entitlement: { plans_on_sale: false, plans: [] } }, { courses: null }]) {
+    const { html } = await confirm('standard_semester', state)
+    assert.match(html, TRAIL, JSON.stringify(state))
+    assert.doesNotMatch(html, /Back to Dashboard/)
+  }
+})
+
+const returned = (order, state, extra = {}) => page('./return/page.tsx', { searchParams: Promise.resolve({ order, ...extra }) }, state)
+
+test('the return page has the same way back; the cancel address and the order\'s own promo code reach the screen', async () => {
+  const mine = state => ({ rpc: { data: { state, order_id: ORDER, plan: 'standard_semester', tier: 'standard', period: 'semester',
+    amount_kobo: 350000, created_at: NOW, paid_at: null, ends_at: null, second_starts_at: null, second_ends_at: null },
+  error: null }, orderPromo: 'LEGACY500' })
+  const back = await returned(ORDER, mine('confirming'))
+  assert.match(back.html, TRAIL)
+  assert.equal(back.html.match(/<h1\b/g).length, 1, 'one page heading, whatever the order says under it')
+  assert.match(back.html, /<h1 [^>]*>Your payment<\/h1>/)
+  assert.match(back.html, /data-read="confirming"[^>]*data-cancelled="false" data-code="LEGACY500"/)
+  const cancelled = await returned(ORDER, mine('confirming'), { cancelled: '1' })
+  assert.match(cancelled.html, /data-read="confirming"[^>]*data-cancelled="true" data-code="LEGACY500"/)
+  assert.deepEqual(cancelled.promoReads, [ORDER])
+  // Only our own mark counts, and a code in the address is never the order's.
+  for (const extra of [{ cancelled: 'true' }, { cancelled: '' }, { cancelled: ['1', '1'] }, { status: 'cancelled' }]) {
+    assert.match((await returned(ORDER, mine('confirming'), extra)).html, /data-cancelled="false"/, JSON.stringify(extra))
+  }
+  assert.match((await returned(ORDER, { ...mine('confirming'), orderPromo: null }, { cancelled: '1', code: 'FREE' })).html, /data-code=""/)
+  // Read only for an order that is this student's and can offer Try again.
+  assert.deepEqual((await returned(ORDER, mine('paid'), { cancelled: '1' })).promoReads, [])
+  assert.deepEqual((await returned(ORDER, { rpc: { data: { state: 'not-found' }, error: null } }, { cancelled: '1' })).promoReads, [])
+  // Sign-in keeps the order and drops the mark: it accepts no other address of this page.
+  const out = await returned(ORDER, { signedOut: true }, { cancelled: '1' })
+  assert.equal(out.returnPath, `/access/checkout/return?order=${ORDER}`)
+  assert.equal(out.redirect, `signed-out:/access/checkout/return?order=${ORDER}`)
+})
 
 test('the return page reads our own order only; another student\'s order and unknown ids read as not found', async () => {
   const mine = { state: 'paid', order_id: ORDER, plan: 'standard_semester', tier: 'standard', period: 'semester',

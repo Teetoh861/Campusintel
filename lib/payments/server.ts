@@ -8,7 +8,7 @@ import { getAuthOrigin, getAuthSecretKey, getSupabaseConfig, isStudentAuthEnable
 import { getStudentSessionContext } from '@/lib/auth/student-state'
 import { createClient } from '@/lib/supabase/server'
 import { readPaymentsConfig } from './config'
-import { PaymentStoreError, readOpayEnabled } from './rpc'
+import { PaymentStoreError, readOpayEnabled, readOrder } from './rpc'
 import { PAYMENT_DATABASE_TIMEOUT_MS, withPaymentTimeout } from './timeouts'
 import type { PaymentRpc } from './rpc'
 import type { RouteDeps, StudentSession } from './routes'
@@ -34,6 +34,17 @@ export async function readOpayOffered(): Promise<boolean> {
   } catch {
     console.error('payments: OPay switch not read', 'configuration')
     return false
+  }
+}
+
+/** The promo code an order was made with, so Try again keeps it; null when it had none or can't be read. Students can't
+ *  read it, so the server does: only for an order already read as this student's own. */
+export async function readOrderPromoCode(orderId: string): Promise<string | null> {
+  try {
+    return (await readOrder(createServiceRpc(), orderId)).order?.promo_code ?? null
+  } catch (error) {
+    console.error('payments: order promo code not read', error instanceof Error ? error.name : 'unknown')
+    return null
   }
 }
 

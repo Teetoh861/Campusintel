@@ -12,6 +12,7 @@ import { decimalToKobo, koboToDecimal } from './money'
 import { parseEventEnvelope, ProviderRejectedError, ProviderUnavailableError, safeProviderMessage } from './provider'
 import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentMethod, PaymentProvider, RefundRequest,
   RefundSnapshot, WebhookCheck } from './provider'
+import { CANCELLED_PARAM, CANCELLED_VALUE } from './paths'
 import { SIGNATURE_HEADER, verifySignature } from './signature'
 import { bachsCheckoutOrigin } from './checkout-origin.cjs'
 
@@ -40,6 +41,13 @@ export function bachsApiBase(apiKey: string): string | null {
 
 function opaque(value: unknown): string | null {
   return typeof value === 'string' && OPAQUE_ID.test(value) ? value : null
+}
+
+/** Where Bachs sends a student who cancels or abandons the checkout: the same return page, told so. */
+function cancelUrlFor(returnUrl: string): string {
+  const url = new URL(returnUrl)
+  url.searchParams.set(CANCELLED_PARAM, CANCELLED_VALUE)
+  return url.toString()
 }
 
 function rejectCheckoutAnswer(check: 'origin' | 'reference' | 'expiry' | 'id' | 'length'): never {
@@ -112,7 +120,7 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
         metadata: { order_id: input.orderId },
         expires_in_minutes: minutes,
         success_url: input.returnUrl,
-        cancel_url: input.returnUrl,
+        cancel_url: cancelUrlFor(input.returnUrl),
       }, `checkout-${input.orderId}`)
       const checkoutId = opaque(json.checkout_id)
       const checkoutUrl = typeof json.checkout_url === 'string' ? json.checkout_url : ''

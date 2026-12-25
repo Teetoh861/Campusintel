@@ -98,6 +98,13 @@ export function naira(kobo: number): string {
   return `₦${NAIRA.format(Math.round(kobo / 100))}`
 }
 
+const NAIRA_KOBO = new Intl.NumberFormat('en-NG', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+
+/** ₦4,060, or ₦3,552.50 when there are kobo: every amount a student must pay to the kobo, or did. */
+export function nairaExact(kobo: number): string {
+  return kobo % 100 === 0 ? naira(kobo) : `₦${NAIRA_KOBO.format(kobo / 100)}`
+}
+
 export const PLAN_TIER_NAME: Record<PlanTier, string> = { standard: 'Standard', plus: 'Plus' }
 export const PLAN_PERIOD_NAME: Record<PlanPeriod, string> = { semester: 'Semester', session: 'Session' }
 export const CAMPUS_BOT_PLAN_LINE = 'Campus Bot: explains answers, helps while you read and makes practice from your notes'
@@ -213,11 +220,14 @@ export const CONFIRM_COPY = {
   coursesHeading: (count: number) => `Your ${count} ${count === 1 ? 'course' : 'courses'}`,
   // The one sentence before any commitment that fixes the student's courses (a plan, a free pass, a free month).
   setAfterPaying: COURSES_FIXED_LINE,
-  pay: (priceKobo: number) => `Pay ${naira(priceKobo)}`,
+  // The totals above Pay (owner, 25 Dec 2026): the plan's price, this fee, then what the student pays in all.
+  fee: 'Processing fee (1.5%)',
+  total: 'Total to pay',
+  pay: (totalKobo: number) => `Pay ${nairaExact(totalKobo)}`,
   opening: 'Please wait…',
-  securePayment: `Secure payment by Bachs. ${PROCESSING_FEE_NOTICE}`,
-  // On the checkout page only (owner-approved, 22 Dec 2026): a transfer without the fee, or in parts, adds no plan.
-  exactTotal: 'If you pay by bank transfer, send the exact total Bachs shows, in one transfer.',
+  securePayment: 'Secure payment by Bachs.',
+  // On the checkout page only (owner, 25 Dec 2026): a transfer without the fee, or in parts, adds no plan.
+  exactTotal: (totalKobo: number) => `If you pay by bank transfer, send exactly ${nairaExact(totalKobo)} in one transfer.`,
   notNow: 'Not now',
   free: 'Free',
   needsSelection: 'Confirm your courses for this semester to choose a plan.',
@@ -265,6 +275,7 @@ export const CHECKOUT_PROBLEM: Record<string, string> = {
 }
 
 export const RETURN_COPY = {
+  title: 'Your payment',
   confirmingTitle: 'Confirming your payment',
   confirmingBody: 'This usually takes a few seconds.',
   stillTitle: 'We’re still confirming your payment',
@@ -279,7 +290,8 @@ export const RETURN_COPY = {
   failedTitle: 'Your payment didn’t go through',
   failedBody: 'No plan was added. If money left your account, message us with the time you paid and we’ll sort it out.',
   cancelledTitle: 'Payment not completed',
-  cancelledBody: 'No plan was added.',
+  // Also what a student who left the payment page without paying sees straight away (owner, 25 Dec 2026).
+  cancelledBody: 'No plan was added. If you have already sent a transfer, we will add your plan when it arrives.',
   alreadyTitle: 'You’re already subscribed',
   duplicateBody: 'We received two payments for this plan. We’ll refund the extra one. You don’t need to do anything.',
   refundPendingTitle: 'Your refund is being processed',
@@ -296,6 +308,7 @@ export const RETURN_COPY = {
   messageUs: 'Message us',
   backToAccess: 'Back to Plan & Access',
   accessLink: 'Plan & Access',
+  toDashboard: 'Go to Dashboard',
   plan: 'Plan', amount: 'Amount', amountReceived: 'Amount received', reference: 'Payment reference',
 } as const
 

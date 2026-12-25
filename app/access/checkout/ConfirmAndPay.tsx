@@ -1,9 +1,9 @@
 'use client'
 // app/access/checkout/ConfirmAndPay.tsx — The confirm screen around its pay form: the reason the checkout route sent
-// back, then the page's own content, then the promo code and the form. The reason is read here, in the browser, and
-// never rendered by the server, so the router's copy of this page has none and Back can't bring it back. It shows once:
-// it leaves the address straight away, so a reload starts clean, and it goes when the student presses Pay again or
-// edits the promo code.
+// back, then the page's own content, then the promo code, the totals and the form. The reason is read here, in the
+// browser, and never rendered by the server, so the router's copy of this page has none and Back can't bring it back.
+// It shows once: it leaves the address straight away, so a reload starts clean, and it goes when the student presses Pay
+// again or edits the promo code.
 import { useEffect, useState } from 'react'
 import { Notice } from '@/components/student/Notice'
 import { CHECKOUT_PROBLEM } from '@/lib/entitlements/presentation'
@@ -28,10 +28,12 @@ export type PromoField = {
   code: string | null; applied: string | null; problem: string | null; appliedCode: string | null
 }
 
-export function ConfirmAndPay({ children, plan, priceKobo, promo, expectedRevision, requestId, continuityToken }: {
+export function ConfirmAndPay({ children, plan, totals, totalKobo, promo, expectedRevision, requestId, continuityToken }: {
   // What the server rendered between the reason and the form: the study context, the courses and the notice.
   children: ReactNode
-  plan: PlanKey; priceKobo: number; promo: PromoField
+  plan: PlanKey; promo: PromoField
+  // The totals block, and the total Pay names, both from the server.
+  totals: ReactNode; totalKobo: number
   expectedRevision: number; requestId: string; continuityToken: string
 }): ReactElement {
   const [problem, setProblem] = useState<string | null>(null)
@@ -57,7 +59,8 @@ export function ConfirmAndPay({ children, plan, priceKobo, promo, expectedRevisi
     {/* A new answer from the server draws the field afresh. */}
     <PromoCode key={`${plan}:${promo.code}:${promo.problem}`} plan={plan} code={promo.code} applied={promo.applied}
       problem={promo.problem} onEdit={() => setProblem(null)} />
-    <CheckoutForm plan={plan} priceKobo={priceKobo} promoCode={promo.appliedCode} expectedRevision={expectedRevision}
+    {totals}
+    <CheckoutForm plan={plan} totalKobo={totalKobo} promoCode={promo.appliedCode} expectedRevision={expectedRevision}
       requestId={requestId} continuityToken={continuityToken} onSubmitStart={() => setProblem(null)} />
   </>
 }
