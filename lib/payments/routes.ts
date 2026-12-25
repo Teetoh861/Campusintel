@@ -1,12 +1,12 @@
 // lib/payments/routes.ts — Request handling for the payment routes, with every outside dependency injected.
 // Checkout is a same-origin form POST (a 303 to the hosted page is a top-level navigation, which is what the CSP
 // form-action entry allows); the order route answers the order's own student only, from our database; the webhook
-// takes no session; reconcile takes the cron bearer only, and also sends the team's refund alerts (lib/payments/alerts.ts).
+// takes no session; reconcile takes the cron bearer only, and also queues and sends the team's alerts (lib/payments/alerts.ts).
 import 'server-only'
 import { timingSafeEqual } from 'node:crypto'
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
-import { sendPaymentAlerts } from './alerts'
+import { queuePaymentCaseAlerts, sendPaymentAlerts } from './alerts'
 import type { AlertRun } from './alerts'
 import { PLAN_KEYS, startCheckout } from './checkout'
 import { readAlertSettings } from './config'
@@ -29,8 +29,9 @@ export type RouteDeps = {
   cronSecret: string | undefined
   isTrustedOrigin?(origin: string | null): boolean
   now?: () => number
-  /** Sends due refund alerts until the deadline; by default with this deployment's alert settings. */
-  sendAlerts?(deadline: number): Promise<AlertRun>
+  /** Sends due alerts until the deadline, payment cases included when this run queued them; by default with this
+   *  deployment's alert settings. */
+  sendAlerts?(deadline: number, paymentCases: boolean): Promise<AlertRun>
   /** Anonymous promo reports, in a separately bounded slot after the alerts. */
   sendPromoReports?(deadline: number): Promise<PromoReportRun>
 }
@@ -38,7 +39,7 @@ export type RouteDeps = {
 const FORM_MAX_BYTES = 2048
 const MIN_CRON_SECRET_BYTES = 32
 const RECONCILE_BUDGET_MS = 40_000
-// Refund alerts get their own slot after the checks: none starts later than this after the checks' budget, so a
+// Alerts are queued and sent in their own slot after the checks: none starts later than this after the checks' budget, so a
 // backlog of checks never holds them up for long. Each send is bounded (lib/payments/alerts.ts), so the run still ends
 // inside the route's 60-second limit.
 const ALERT_BUDGET_MS = 10_000
@@ -180,22 +181,27 @@ export async function handleReconcile(request: Request, deps: RouteDeps): Promis
     const includeLate = new URL(request.url).searchParams.get('late') !== '0'
     const summary = await reconcileOrders({ rpc: deps.rpc, providerFor: deps.providerFor },
       { includeLate, deadline, now })
-    const alerts = await sendAlerts(deps, Math.min(now() + ALERT_BUDGET_MS, deadline + ALERT_BUDGET_MS))
+    const alertDeadline = Math.min(now() + ALERT_BUDGET_MS, deadline + ALERT_BUDGET_MS)
+    const payment_cases = await queuePaymentCaseAlerts({ rpc: deps.rpc, now }, alertDeadline)
+    // Only a run that queued asks for payment cases. Any other, or a database without 20261225130000, claims refund
+    // alerts as before, so a fault with the payment cases never holds those up.
+    const alerts = await sendAlerts(deps, alertDeadline, payment_cases.state === 'queued')
     const promo_reports = await sendReports(deps,
       Math.min(now() + PROMO_REPORT_BUDGET_MS, deadline + ALERT_BUDGET_MS + PROMO_REPORT_BUDGET_MS))
-    return privateJson({ status: 'ok', ...summary, alerts, promo_reports }, 200)
+    return privateJson({ status: 'ok', ...summary, payment_cases, alerts, promo_reports }, 200)
   } catch (error) {
     console.error('payments: reconcile failed', error instanceof Error ? error.name : 'unknown')
     return privateJson({ status: 'unavailable' }, 503)
   }
 }
 
-/** The refund alerts, after the checks. A failure here never fails the checks' answer: unsent alerts wait for the next
+/** The alerts, after the checks. A failure here never fails the checks' answer: unsent alerts wait for the next
  *  run. */
-async function sendAlerts(deps: RouteDeps, deadline: number): Promise<AlertRun | { state: 'unavailable' }> {
+async function sendAlerts(deps: RouteDeps, deadline: number, paymentCases: boolean):
+  Promise<AlertRun | { state: 'unavailable' }> {
   try {
-    return await (deps.sendAlerts ?? (until => sendPaymentAlerts({ rpc: deps.rpc, settings: readAlertSettings(),
-      now: deps.now }, until)))(deadline)
+    return await (deps.sendAlerts ?? ((until, cases) => sendPaymentAlerts({ rpc: deps.rpc, settings: readAlertSettings(),
+      now: deps.now, paymentCases: cases }, until)))(deadline, paymentCases)
   } catch (error) {
     console.error('payments: alerts failed', error instanceof Error ? error.name : 'unknown')
     return { state: 'unavailable' }
