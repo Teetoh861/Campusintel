@@ -63,9 +63,10 @@ test('the figures equal what the content pipeline publishes for courses on the c
 
 test('the catalogue is changed only by the migrations the figures were checked against', () => {
   const files = fs.readdirSync(MIGRATIONS)
-  // Official bank migrations are generated, one per import, and counted from the import list.
+  // Official bank migrations are generated, one per import (the two GST answer corrections of 24 Dec 2026 share one), and
+  // counted from the import list.
   assert.deepEqual(files.filter(name => /_official_bank_/.test(name)).sort(),
-    ['20261106090000_official_bank_rows.sql', ...IMPORTS.map(entry => entry.migration)].sort())
+    ['20261106090000_official_bank_rows.sql', ...new Set(IMPORTS.map(entry => entry.migration))].sort())
   const writes = /(?:insert into|update|delete from)\s+public\.(?:departments|courses|institutional_courses|course_applicability)\b/i
   // A study guide import that creates its course registers it and links its catalogue course through private.study_guide,
   // so its migration names neither table: the guide import list says which imports do.

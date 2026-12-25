@@ -78,7 +78,8 @@ function contentLayers(manifest = buildManifest()) {
     // button moves: it relinks nothing.
     const followed = plan.copyOf ? later.find(other => other.migration === plan.source) : plan
     if (followed.wording || followed.keepsTopics) {
-      const before = later.find(other => other.migration === plan.previous) ?? [...plans, ...copies].find(other => other.migration === plan.previous)
+      // On its own course: the GST answers of 24 Dec 2026 revise two banks in one migration.
+      const before = [...later, ...plans, ...copies].find(other => other.migration === plan.previous && other.courseId === plan.courseId)
       assert.deepEqual(plan.sections, before.sections ?? before.bank.topics, `${plan.code}: a revision of wording only keeps its topics`)
       assert.ok(!plan.guidePractice, `${plan.code}: a revision of wording only moves no button`)
       continue

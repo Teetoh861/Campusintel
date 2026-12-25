@@ -259,13 +259,13 @@ insert into outcome values ('GST111:exam', public.practice_start(pg_temp.s(6), '
 select is((select jsonb_build_array(result->>'state', result->'attempt'->>'mode', (result->'attempt'->>'question_count')::int, (result->'attempt'->>'duration_seconds')::int, jsonb_array_length(result->'attempt'->'questions')) from outcome where key = 'GST111:exam'), '["ready","exam",50,1800,50]'::jsonb, 'GST111: exam settings remain 50 questions and 30 minutes');
 reset role;
 select pg_temp.student(26, 'GST111', false);
-select is(private.official_bank_gst111_revision('rollback'), 'rolled-back', 'GST111: restore the earlier bank to record an earlier answer');
+select is(private.official_bank_gst111_answers_24dec('rollback'), 'rolled-back', 'GST111: restore the earlier bank to record an earlier answer');
 set local role service_role;
-insert into outcome values ('GST111:earlier', public.practice_start(pg_temp.s(26), 'e4aae4be-e241-5101-8b04-bd9a6c5e1be7', '40000000-0000-4000-8000-000000000008', 'new', null, 10, 10800, '[]', null, null, null, 'instant', 'Listening Skills and Note-taking'));
+insert into outcome values ('GST111:earlier', public.practice_start(pg_temp.s(26), 'e4aae4be-e241-5101-8b04-bd9a6c5e1be7', '40000000-0000-4000-8000-000000000008', 'new', null, 10, 10800, '[]', null, null, null, 'instant', 'Listening Skills'));
 select is((select result->>'state' from outcome where key = 'GST111:earlier'), 'ready', 'GST111: the earlier practice attempt starts before an exam is opened');
 select is(public.practice_pick(pg_temp.s(26), 'e4aae4be-e241-5101-8b04-bd9a6c5e1be7', pg_temp.question('e4aae4be-e241-5101-8b04-bd9a6c5e1be7'), pg_temp.correct('e4aae4be-e241-5101-8b04-bd9a6c5e1be7'))->>'state', 'picked', 'GST111: an answer is recorded against the previous bank');
 reset role;
-select is(private.official_bank_gst111_revision('apply'), 'applied', 'GST111: apply the bank update after the answer');
+select is(private.official_bank_gst111_answers_24dec('apply'), 'applied', 'GST111: apply the bank update after the answer');
 select is((select count(*)::int from public.quiz_attempt_answers a join public.managed_content_items i on i.question_id = a.question_id where a.attempt_id = 'e4aae4be-e241-5101-8b04-bd9a6c5e1be7' and a.is_correct and i.published_revision is not null), 1, 'GST111: the earlier correct answer still belongs to the live question');
 set local role service_role;
 insert into outcome values ('GST111:progress', public.practice_course_progress(pg_temp.s(26), '40000000-0000-4000-8000-000000000008', '["Listening Skills","Speaking Skills I: The Sounds of English","Speaking Skills II: The Syllable, Stress and Intonation","Reading Skills I: Strategies for Effective Reading","Reading Skills II: Comprehension and Summary","Reading Skills III: Study Reading","Writing Skills I: The Paragraph","Writing Skills II: Essay Writing","Vocabulary Development","Grammar I: Word Classes and Phrases","Grammar II: Clauses and Sentences","Understanding the Library, Information Resources and Use","Information Retrieval Tools","Style Manual: Citation and Referencing"]'::jsonb));
