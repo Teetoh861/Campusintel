@@ -27,6 +27,10 @@
 //   node scripts/entitlements/ops.cjs payment-status --project <test|production> | payments-health | open-sales | close-sales | opay-status |
 //       opay-switch | campus-bot-model | campus-bot-cap | campus-bot-writer | campus-bot-refill | ai-limits | payment-verify | payment-fulfil | refund | refund-retry |
 //       reconcile-now | promo-code | promo-uses | promo-report-to | promo-report-exclude ...
+//   node scripts/entitlements/ops.cjs payments-unmatched --project <test|production> [--state open|closed]
+//   node scripts/entitlements/ops.cjs payments-unmatched-close --project <test|production> --case <uuid>
+//       --as matched | returned --manual-reference <ref> --account-last4 <4 digits> | returned-by-bachs | nothing-due
+//       --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs opay-switch --project <test|production> --state on|off --actor <name> --reason <text>
 //   node scripts/entitlements/ops.cjs promo-report-to --project <test|production> --code LEGACY500
 //       --to <address>[,<address>] | none --actor <name> --reason <text>

@@ -11,7 +11,7 @@ const COMMANDS = ['status', 'grant', 'change-grant', 'early-access-report', 'con
 COMMANDS.push('campus-bot-feature', 'campus-bot-reply-limits', 'campus-bot-checker', 'campus-bot-set-checker',
   'campus-bot-course', 'campus-bot-clear-explanations', 'campus-bot-status', 'campus-bot-explanations',
   'import-early-access', 'member', 'reconcile-early-access', 'promo-code', 'promo-uses', 'promo-report-to', 'promo-report-exclude',
-  'opay-status', 'opay-switch')
+  'opay-status', 'opay-switch', 'payments-unmatched', 'payments-unmatched-close')
 
 test('every command refuses a missing, invalid or mismatched project before reading a key or sending anything', async () => {
   let reads = 0, sent = 0
