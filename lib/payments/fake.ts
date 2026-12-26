@@ -4,8 +4,8 @@
 // returns the same session, as Bachs' Idempotency-Key does.
 import 'server-only'
 import { parseEventEnvelope, ProviderRejectedError, ProviderUnavailableError } from './provider'
-import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentProvider, RefundRequest, RefundSnapshot,
-  WebhookCheck } from './provider'
+import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentProvider, PaymentSnapshot, RefundRequest,
+  RefundSnapshot, WebhookCheck } from './provider'
 import { SIGNATURE_HEADER, signatureHeader, verifySignature } from './signature'
 
 export const FAKE_WEBHOOK_SECRET = 'fake-provider-test-secret-never-used-for-money'
@@ -16,6 +16,8 @@ export type FakeProvider = PaymentProvider & {
   /** Set what the provider will report for a checkout from now on. */
   setCheckout(checkoutId: string, answer: Pick<CheckoutSnapshot, 'status'> & { payment?: FakePayment | null;
     reference?: string | null }): void
+  /** Set what the provider will report for a payment read by its own id; one never set is unknown (404). */
+  setPayment(answer: PaymentSnapshot): void
   /** What a new refund gets from now on; 'refused' is a 400 with Bachs' code and words. */
   setRefundOutcome(outcome: RefundSnapshot['status'] | 'unavailable' | 'refused'): void
   /** What the payment read says about is_refundable from now on (null: it doesn't say). */
@@ -23,7 +25,7 @@ export type FakeProvider = PaymentProvider & {
   failNextRead(times?: number): void
   /** A signed delivery for the webhook route, as Bachs would send it. */
   signedDelivery(event: Record<string, unknown>, timestamp?: number): { body: string; headers: Headers }
-  readonly calls: { create: number; read: number; refund: number; refundable: number }
+  readonly calls: { create: number; read: number; payment: number; refund: number; refundable: number }
   /** The amount asked for by each refund, by idempotency key (undefined: the whole payment). */
   readonly refundAmounts: Map<string, number | undefined>
 }
@@ -35,8 +37,9 @@ export function fakeCheckoutId(orderId: string): string {
 export function createFakeProvider(options: { now?: () => number } = {}): FakeProvider {
   const now = options.now ?? Date.now
   const sessions = new Map<string, CheckoutSnapshot>()
+  const payments = new Map<string, PaymentSnapshot>()
   const refunds = new Map<string, RefundSnapshot>()
-  const calls = { create: 0, read: 0, refund: 0, refundable: 0 }
+  const calls = { create: 0, read: 0, payment: 0, refund: 0, refundable: 0 }
   const refundAmounts = new Map<string, number | undefined>()
   let refundOutcome: RefundSnapshot['status'] | 'unavailable' | 'refused' = 'pending'
   let refundable: boolean | null = true
@@ -66,6 +69,12 @@ export function createFakeProvider(options: { now?: () => number } = {}): FakePr
       if (session === undefined) throw new ProviderRejectedError('fake checkout not found', 'NOT_FOUND', 404)
       return structuredClone(session)
     },
+    async getPayment(paymentId: string): Promise<PaymentSnapshot> {
+      calls.payment += 1
+      const found = payments.get(paymentId)
+      if (found === undefined) throw new ProviderRejectedError('fake payment not found', 'NOT_FOUND', 404)
+      return structuredClone(found)
+    },
     async refund(input: RefundRequest): Promise<RefundSnapshot> {
       calls.refund += 1
       if (refundOutcome === 'unavailable') throw new ProviderUnavailableError('fake refund unavailable')
@@ -91,6 +100,7 @@ export function createFakeProvider(options: { now?: () => number } = {}): FakePr
         reference: answer.reference !== undefined ? answer.reference : current?.reference ?? null,
         payment: answer.payment !== undefined ? answer.payment : current?.payment ?? null })
     },
+    setPayment(answer) { payments.set(answer.payment.id, answer) },
     async paymentRefundable(): Promise<boolean | null> {
       calls.refundable += 1
       return refundable

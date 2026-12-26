@@ -25,6 +25,10 @@ and `app/api/payments/` (part 2a). Screens come in part 3; Campus Bot enforcemen
 5. Whatever the source (webhook, return page, reconcile, operator), a grant needs a Bachs-verified payment that is
    `succeeded`, `accepted` or `overpaid` on a completed checkout for this order, with the amount and currency
    checked against the order. Part 1's unique keys make every replay, retry or race produce one fulfilment.
+6. A payment Bachs made on a checkout that isn't completed never gives a plan. For ten minutes it waits, while the checkout
+   may still be completing; after that the scheduled check sends the order to review (`checks_stopped_for_review`).
+7. A `collection.succeeded` also names its own payment. When the order already has a payment and this is another one, the
+   server reads it from Bachs by its id and records it as `extra-payment`: no second plan, one alert (see Duplicates).
 
 Bachs adds its processing fee on top of the price, so a student who pays what Bachs asked for pays more than the
 order amount. That is not an overpayment. Less than the order is `amount-mismatch` (no grant). More than Bachs asked for
@@ -99,8 +103,8 @@ Orders beyond the 48-hour reconciliation window are checked once more, then expi
 48 hours. A late check that becomes due is retained across day 14: it gets that final check, then stops. Completed check
 results are recorded on the order. A failed check (Bachs unavailable, a timeout, a database error) is recorded too
 (`last_check_result`) and retried after 5, then 15, then every 60 minutes, without advancing the normal schedule; the
-order stays counted as overdue from when it first became due. A permanent refusal (a checkout Bachs doesn't know, or an
-answer that can't be this order's) stops checks and lists the order under `checks_stopped_for_review`; check it in the
+order stays counted as overdue from when it first became due. A permanent refusal (a checkout Bachs doesn't know, an
+answer that can't be this order's, or a payment on a checkout that isn't completed) stops checks and lists the order under `checks_stopped_for_review`; check it in the
 Bachs dashboard and use `payment-fulfil --project production --provider-ref` if a payment exists, so late checks can finish.
 `payments-health --project production` reports `checks_overdue_6h`, the number of orders due (or failing) for more than six hours; investigate
 a nonzero count rather than assuming the schedule drained the queue.
@@ -546,8 +550,11 @@ request id once the excess has settled; keep the student's original `--requested
 
 **Duplicates.** Two payments for the same semester: the second order becomes `paid-duplicate` (no second grant) and
 shows in `payments-health --project production`. Refund it the same day with `refund --project production --order <id> --class duplicate --request <uuid>
---confirm`. A second payment on the same order is flagged `extra-payment`; refund that payment the same way, adding
-`--payment <payment id>` from `payment-status --project production`.
+--confirm`. A second payment on the same order is recorded as `extra-payment` when its `collection.succeeded` arrives,
+flags the order and emails the team; refund that payment the same way, adding `--payment <payment id>` from
+`payment-status --project production`. It is recorded only after Bachs confirms it by its own id and it names this order.
+If it can't be recorded (another order's reference, an amount or method we can't read, or a payment Bachs doesn't know),
+the server log says `payments: second payment needs review` with the reason and the order id, and nothing changes.
 
 **`promo-reused`.** A student opened two promo orders, paid one, had it refunded, then paid the other. The second
 payment is granted, because the student paid what we asked, and the order is flagged `promo-reused` with no second

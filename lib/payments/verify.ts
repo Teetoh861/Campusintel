@@ -7,8 +7,8 @@ import { randomUUID } from 'node:crypto'
 import { OPERATOR_WRITE_TIMEOUT_MS, PAYMENT_CHECK_TIMEOUT_MS, PaymentTimeoutError, RECONCILE_RUN_TIMEOUT_MS,
   RECONCILE_START_BUDGET_MS, withPaymentTimeout } from './timeouts'
 import { checkoutTotal } from './fee'
-import { decideCheckout, ProviderRejectedError, ProviderUnavailableError } from './provider'
-import type { CheckoutDecision, PaymentProvider } from './provider'
+import { decideCheckout, decideSecondPayment, ProviderRejectedError, ProviderUnavailableError } from './provider'
+import type { PaidPayment, PaymentProvider } from './provider'
 import { call, readOrder } from './rpc'
 import type { PaymentRpc } from './rpc'
 
@@ -35,12 +35,23 @@ export type VerifyResult =
 /** One log line when a confirmed payment was not charged at the price plus the fee our checkout page showed: Bachs' fee
  *  has changed, or our sum is wrong. It never touches the payment. What Bachs charged is what it asked for or, when it
  *  didn't say, what arrived on a payment it calls succeeded (exactly what it asked for, 20261212110000). */
-function reportUnexpectedCharge(orderId: string, priceKobo: number, paid: Extract<CheckoutDecision, { action: 'fulfil' }>): void {
+function reportUnexpectedCharge(orderId: string, priceKobo: number, paid: PaidPayment): void {
   const chargedKobo = paid.requestedKobo ?? (paid.status === 'succeeded' ? paid.amountKobo : null)
   const expectedKobo = checkoutTotal(priceKobo)?.totalKobo
   if (chargedKobo === null || expectedKobo === undefined || chargedKobo === expectedKobo) return
   console.error('payments: charged amount differs from price plus fee',
     `order=${orderId} charged_kobo=${chargedKobo} expected_kobo=${expectedKobo}`)
+}
+
+/** Record a payment the provider has just confirmed. The database decides what it is (fulfil_payment) and answers a
+ *  payment it already holds with the first answer, so any number of callers, at once or later, record it once. */
+function recordPayment(rpc: PaymentRpc, orderId: string, providerId: string, paid: PaidPayment, source: FulfilSource,
+  actor: string): Promise<z.infer<typeof fulfilResult>> {
+  return call(rpc, 'fulfil_payment', { p_order_id: orderId, p_provider: providerId,
+    p_provider_payment_id: paid.paymentId, p_provider_status: paid.status, p_amount_kobo: paid.amountKobo,
+    p_requested_kobo: paid.requestedKobo, p_currency: paid.currency, p_method: paid.method,
+    p_provider_paid_at: paid.paidAt, p_source: source, p_actor: actor }, fulfilResult,
+  source === 'operator' ? { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS } : undefined)
 }
 
 /**
@@ -61,10 +72,7 @@ export async function verifyOrder(deps: VerifyDeps, orderId: string, source: Ful
   const decision = decideCheckout(await withPaymentTimeout(signal => provider.getCheckout(checkoutId, { signal }),
     PAYMENT_CHECK_TIMEOUT_MS, deps.signal), order.id)
   if (decision.action === 'fulfil') {
-    const result = await call(deps.rpc, 'fulfil_payment', { p_order_id: order.id, p_provider: provider.id,
-      p_provider_payment_id: decision.paymentId, p_provider_status: decision.status, p_amount_kobo: decision.amountKobo,
-      p_requested_kobo: decision.requestedKobo, p_currency: decision.currency, p_method: decision.method,
-      p_provider_paid_at: decision.paidAt, p_source: source, p_actor: actor }, fulfilResult, source === 'operator' ? { timeoutMs: OPERATOR_WRITE_TIMEOUT_MS } : undefined)
+    const result = await recordPayment(deps.rpc, order.id, provider.id, decision, source, actor)
     if (result.outcome === 'fulfilled') reportUnexpectedCharge(order.id, order.amount_kobo, decision)
     return { state: 'fulfilment', outcome: result.outcome ?? null, orderStatus: result.order_status ?? null, result }
   }
@@ -80,6 +88,41 @@ export async function verifyOrder(deps: VerifyDeps, orderId: string, source: Ful
   }
   return { state: 'waiting', providerStatus: decision.action === 'wait' ? decision.providerStatus : decision.outcome,
     orderStatus: order.status }
+}
+
+/**
+ * A payment the provider reports for an order that may already have one. verifyOrder records an order's first payment and
+ * stops there: the checkout names one payment, so another never shows in it. This reads the named payment by its own id
+ * and records it, as the extra payment fulfil_payment makes of any payment after the first: no plan, one alert, and a
+ * refund by its payment id. An order without a first payment is left to verifyOrder, whatever this payment says, so
+ * nothing here can grant. A payment already recorded, first or second, ends after one read of our own database.
+ */
+export async function recordSecondPayment(deps: VerifyDeps, orderId: string, paymentId: string, source: FulfilSource,
+  actor: string): Promise<'none' | 'recorded' | 'review'> {
+  const { order } = await readOrder(deps.rpc, orderId)
+  if (order === null || !order.payments.some(payment => payment.outcome !== 'extra-payment')
+      || order.payments.some(payment => payment.provider_payment_id === paymentId)) return 'none'
+  const provider = deps.providerFor(order.provider)
+  if (provider === null) return 'none'
+  const review = (reason: string): 'review' => {
+    console.error('payments: second payment needs review', `${reason} order=${order.id}`)
+    return 'review'
+  }
+  let snapshot
+  try {
+    snapshot = await withPaymentTimeout(signal => provider.getPayment(paymentId, { signal }), PAYMENT_CHECK_TIMEOUT_MS,
+      deps.signal)
+  } catch (error) {
+    if (error instanceof ProviderRejectedError && error.status === 404) return review('unknown-payment')
+    throw error
+  }
+  const decision = decideSecondPayment(snapshot, order)
+  if (decision.action === 'none') return 'none'
+  if (decision.action === 'review') return review(decision.reason)
+  // The provider said it was paid and its own record doesn't yet: the caller tries again. No scheduled check would.
+  if (decision.action === 'wait') throw new ProviderUnavailableError('second payment not confirmed yet')
+  const result = await recordPayment(deps.rpc, order.id, provider.id, decision, source, actor)
+  return result.outcome === 'extra-payment' ? 'recorded' : review(result.outcome ?? result.state)
 }
 
 const checkRow = z.object({ order_id: z.string().uuid(), action: z.enum(['check', 'expire', 'late-check']) })
@@ -139,6 +182,8 @@ async function checkOne(deps: VerifyDeps, row: z.infer<typeof checkRow>, summary
     const result = await verifyOrder(deps, row.order_id, 'reconcile', 'system:reconcile')
     if (result.state === 'fulfilment') { summary.fulfilled += 1; return 'fulfilled' }
     if (result.state === 'ended') { summary.ended += 1; return 'ended' }
+    // Paid, but its checkout never completed: a person looks at it now. It is not an unpaid order that ran out.
+    if (result.state === 'review' && result.reason === 'checkout-not-completed') { summary.waiting += 1; return 'review' }
     if (row.action === 'expire' && result.state !== 'settled' && result.state !== 'provider-unavailable') {
       const expired = await call(deps.rpc, 'record_payment_outcome', { p_order_id: row.order_id, p_outcome: 'expired',
         p_provider_status: null, p_source: 'reconcile' }, outcomeResult)

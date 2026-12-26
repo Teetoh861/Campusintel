@@ -2,7 +2,8 @@
 // Checkout: POST /v1/checkout-sessions priced from our order (never the client) as an exact NGN decimal string,
 // bank transfer and, while the site's switch is on, OPay, our order id as the reference (unique for good on Bachs' side)
 // and in metadata, and an Idempotency-Key tied to the order, so a retry or a double tap gets the same session. Verify:
-// GET the session.
+// GET the session; a second payment on an order, which its session doesn't name, by GET /v1/payments/{id}. The session,
+// both webhooks, the payment read and the payments list all give a payment the same id (sandbox, 26 December 2026).
 // Refund: POST /v1/refunds, one per payment; bank transfers and OPay cannot be refunded there. Before a card's first
 // refund, GET /v1/payments/{id} says whether it can take one: only its is_refundable is read, and the rest of that body
 // (cardholder, customer and account details) is dropped unread. Error messages carry Bachs' error_code only: response
@@ -10,8 +11,8 @@
 import 'server-only'
 import { decimalToKobo, koboToDecimal } from './money'
 import { parseEventEnvelope, ProviderRejectedError, ProviderUnavailableError, safeProviderMessage } from './provider'
-import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentMethod, PaymentProvider, RefundRequest,
-  RefundSnapshot, WebhookCheck } from './provider'
+import type { CheckoutRequest, CheckoutSnapshot, CreatedCheckout, PaymentMethod, PaymentProvider, PaymentSnapshot,
+  ProviderPayment, RefundRequest, RefundSnapshot, WebhookCheck } from './provider'
 import { CANCELLED_PARAM, CANCELLED_VALUE } from './paths'
 import { SIGNATURE_HEADER, verifySignature } from './signature'
 import { bachsCheckoutOrigin } from './checkout-origin.cjs'
@@ -61,6 +62,22 @@ function methodOf(value: unknown): PaymentMethod | 'other' | null {
   if (value === 'NGN_BANK_TRANSFER' || value === 'BANK_TRANSFER') return 'bank_transfer'
   if (value === OPAY_METHOD) return 'opay'
   return 'other'
+}
+
+/** A Bachs payment (a session's charge, or one read by its id) reduced to what is recorded. The rest of the object holds
+ *  customer and account details, and is dropped here unread. */
+function paymentFrom(charge: Record<string, unknown>, sessionMethod?: unknown): ProviderPayment {
+  const id = opaque(charge.payment_id)
+  if (id === null) throw new ProviderRejectedError('Bachs charge without a usable id')
+  const status = typeof charge.status === 'string' ? charge.status.toLowerCase() : 'unknown'
+  // What arrived, not what was asked: an overpayment is granted and flagged, an underpayment is not granted.
+  const received = typeof charge.amount_paid === 'string' ? charge.amount_paid : status === 'succeeded' ? charge.amount : null
+  // What was asked: the charge's "Requested amount", Bachs' processing fee included (read 12 December 2026).
+  // Only a payment above it is an overpayment.
+  return { id, status, amountKobo: decimalToKobo(received), requestedKobo: decimalToKobo(charge.amount),
+    currency: typeof charge.currency === 'string' && /^[A-Z]{3}$/.test(charge.currency) ? charge.currency : null,
+    method: methodOf(charge.payment_method ?? sessionMethod),
+    paidAt: typeof charge.completed_at === 'string' && !Number.isNaN(Date.parse(charge.completed_at)) ? charge.completed_at : null }
 }
 
 function refundStatus(value: unknown): RefundSnapshot['status'] {
@@ -152,24 +169,19 @@ export function createBachsProvider(options: BachsOptions): PaymentProvider {
         throw new ProviderRejectedError('Bachs checkout answer did not match the request')
       }
       const charge = typeof json.charge === 'object' && json.charge !== null ? json.charge as Record<string, unknown> : null
-      let payment: CheckoutSnapshot['payment'] = null
-      if (charge !== null) {
-        const id = opaque(charge.payment_id)
-        if (id === null) throw new ProviderRejectedError('Bachs charge without a usable id')
-        const paymentStatus = typeof charge.status === 'string' ? charge.status.toLowerCase() : 'unknown'
-        // What arrived, not what was asked: an overpayment is granted and flagged, an underpayment is not granted.
-        const received = typeof charge.amount_paid === 'string' ? charge.amount_paid
-          : paymentStatus === 'succeeded' ? charge.amount : null
-        // What was asked: the charge's "Requested amount", Bachs' processing fee included (read 12 December 2026).
-        // Only a payment above it is an overpayment.
-        payment = { id, status: paymentStatus, amountKobo: decimalToKobo(received),
-          requestedKobo: decimalToKobo(charge.amount),
-          currency: typeof charge.currency === 'string' && /^[A-Z]{3}$/.test(charge.currency) ? charge.currency : null,
-          method: methodOf(charge.payment_method ?? json.payment_method),
-          paidAt: typeof charge.completed_at === 'string' && !Number.isNaN(Date.parse(charge.completed_at)) ? charge.completed_at : null }
-      }
       return { checkoutId, status: status as CheckoutSnapshot['status'],
-        reference: typeof json.reference === 'string' ? json.reference : null, payment }
+        reference: typeof json.reference === 'string' ? json.reference : null,
+        payment: charge === null ? null : paymentFrom(charge, json.payment_method) }
+    },
+
+    async getPayment(paymentId: string, options?: { signal?: AbortSignal }): Promise<PaymentSnapshot> {
+      if (opaque(paymentId) === null) throw new ProviderRejectedError('Invalid payment id')
+      const { json } = await request('GET', `/v1/payments/${encodeURIComponent(paymentId)}`, TIMEOUTS.read,
+        undefined, undefined, options?.signal)
+      const payment = paymentFrom(json)
+      if (payment.id !== paymentId) throw new ProviderRejectedError('Bachs payment answer did not match the request')
+      return { reference: typeof json.reference === 'string' ? json.reference : null, checkoutId: opaque(json.checkout_id),
+        payment }
     },
 
     async refund(input: RefundRequest): Promise<RefundSnapshot> {
