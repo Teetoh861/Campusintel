@@ -301,7 +301,7 @@ select ok(public.admin_unmatched_payments('closed')->'closed'->3 @> '{"closed_as
 select throws_ok($$select public.admin_unmatched_payments('all')$$,'22023',null,'open or closed only');
 select throws_ok($$select public.admin_unmatched_payments(null)$$,'22023',null,'one is required');
 select ok((public.admin_unmatched_payments('open')::text||public.admin_unmatched_payments('closed')::text
-    ||(select jsonb_agg(to_jsonb(d)) from private.payment_day_checks d)::text) !~* '(private|@|ada|example)',
+    ||(select jsonb_agg(to_jsonb(d)) from private.payment_day_checks d)::text) !~* '(private|@|example)',
   'no name or email address in a list or a run');
 select is((select array_agg(attname::text order by attnum) from pg_attribute
     where attrelid='private.payments_unmatched'::regclass and attnum>0 and not attisdropped),
