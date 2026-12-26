@@ -1,0 +1,150 @@
+[
+ {
+  "id": "LIVE-ROW-37",
+  "file": "LAG-BUA123_Question_Bank.json",
+  "what_changed": "Explanation corrected; answer letter unchanged (A).",
+  "old": {
+   "explanation": "Downward communication flows from higher levels of authority to lower levels, for example instructions, policies and circulars. Option B flows from subordinates to superiors, and option C flows between people at the same level."
+  },
+  "new": {
+   "explanation": "Downward communication flows from higher levels of authority to lower levels, for example instructions, policies and circulars. Option B flows from subordinates to superiors, and option D flows between people at the same level."
+  },
+  "finding_severity": "wrong fact",
+  "source": "Option list of the question; guide Lesson 5.3 (horizontal = same level)"
+ },
+ {
+  "id": "LIVE-ROW-218",
+  "file": "LAG-BUA123_Question_Bank.json",
+  "what_changed": "Explanation corrected; answer letter unchanged (D).",
+  "old": {
+   "explanation": "The linear model shows communication moving in one direction from sender to receiver through encoding, message, channel and decoding, with feedback and noise added in later versions. Option A is about media influence passing through opinion leaders, while options C and B are hierarchy-of-effects models of buyer response."
+  },
+  "new": {
+   "explanation": "The linear model shows communication moving in one direction from sender to receiver through encoding, message, channel and decoding; Shannon and Weaver's version includes noise, and feedback was added only in later, interactive models. Option A is about media influence passing through opinion leaders, while options C and B are hierarchy-of-effects models of buyer response."
+  },
+  "finding_severity": "wrong fact",
+  "source": "Guide Lesson 5.5 (Shannon-Weaver 1949 includes a noise source; main weakness: no feedback); LIVE-ROW-23"
+ },
+ {
+  "id": "LIVE-ROW-243",
+  "file": "LAG-BUA123_Question_Bank.json",
+  "what_changed": "Explanation corrected; answer letter unchanged (A).",
+  "old": {
+   "explanation": "The innovation-adoption model moves from awareness and interest through evaluation and trial to adoption of a new product. Option D is AIDA, option B is DAGMAR, and option C is the information-processing model."
+  },
+  "new": {
+   "explanation": "The innovation-adoption model moves from awareness and interest through evaluation and trial to adoption of a new product. Option D is AIDA, option B is DAGMAR, and option C is a different communications-response sequence, not innovation-adoption."
+  },
+  "finding_severity": "wrong fact",
+  "source": "Guide Lesson 2.3 Explain more (exposure, reception, cognitive response ... behaviour is a different communications-response sequence; information processing is McGuire: presentation to behaviour)"
+ },
+ {
+  "id": "LIVE-ROW-167",
+  "file": "LAG-BUA123_Question_Bank.json",
+  "what_changed": "Explanation corrected; answer letter unchanged (A).",
+  "old": {
+   "explanation": "Direct marketing completes the traditional five tools of the communications mix. Packaging, pricing and distribution in options B, C and D are elements of the wider marketing mix, not tools of the communications mix."
+  },
+  "new": {
+   "explanation": "Direct marketing completes the traditional five tools of the communications mix. Packaging in option B is at most an extra communication element in the wider mix, not one of the traditional five tools, while pricing and distribution in options C and D are marketing-mix elements, not communication tools."
+  },
+  "finding_severity": "unclear",
+  "source": "Guide Lesson 3.2 (Other tools in the wider mix: Packaging)"
+ },
+ {
+  "id": "LIVE-ROW-385",
+  "file": "LAG-BUA123_Question_Bank.json",
+  "what_changed": "Explanation corrected; answer letter unchanged (C).",
+  "old": {
+   "explanation": "Trust is the confidence one party has that the other is reliable, honest and will keep its promises. Option A, commitment, is the desire to keep a valued relationship going, while options B and D are about knowing a brand exists and being pleased with a purchase."
+  },
+  "new": {
+   "explanation": "Trust is the confidence one party has that the other is reliable, honest and will keep its promises. Option A, commitment, is the desire to keep a valued relationship going, while option B, satisfaction, is being pleased with a purchase and option D, awareness, is knowing a brand exists."
+  },
+  "finding_severity": "unclear",
+  "source": "Option list of the question; guide Lesson 7.2"
+ },
+ {
+  "id": "Guide home page: How you're assessed",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Exam-format claim replaced with the standard line; marks split kept (it is in the official outline).",
+  "old": "The exam is objective (CBT), with some theory questions. Expect definitions, lists, counts, models, authors and short applications to Nigerian businesses.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+  "finding_severity": "rule",
+  "source": "Official outline COURSE CONTENTS BUA 123 MARKETING COMMUNICATION.docx (Drive 1E6qzAZ3iDJkk0dgnJoHFaIGEtLYtvEzP), EVALUATION; owner decision 8"
+ },
+ {
+  "id": "Guide home page: Course outcomes",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Seven unofficial outcomes replaced with the four learning outcomes of the official outline.",
+  "old": "7 outcomes (plan MarCom and choose the mix; source/message/receiver/medium/opinion leaders; forms of business communication; social media/WOM/digital; etc.)",
+  "new": "1. Identify and evaluate marketing communication techniques as well as the principles and theories applicable to each. 2. Explain the marketing communication process. 3. Design the organisational structure for the marketing communication function. 4. Apply relevant concepts, principles and theories to solve marketing communications problems.",
+  "finding_severity": "wrong fact",
+  "source": "Official outline (Drive 1E6qzAZ3iDJkk0dgnJoHFaIGEtLYtvEzP), Learning Outcomes"
+ },
+ {
+  "id": "Guide Topic 1 lesson order",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Types lesson moved after Emergence and Exchange (now 1.4); text unchanged.",
+  "old": "1.2 Types; 1.3 Emergence; 1.4 Exchange",
+  "new": "1.2 Emergence; 1.3 Exchange; 1.4 Types",
+  "finding_severity": "rule",
+  "source": "Official outline Session One order; class note 2025 LAG BUA 123 (Drive 1qcIbb9b2pq3dgWH1YyirrX_I7SLoPn7N) Part One Sections B and C"
+ },
+ {
+  "id": "Guide Topic 8 lesson order",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Lessons 8.3 and 8.4 swapped; text unchanged.",
+  "old": "8.3 Digital marketing communication and paid, owned, earned media; 8.4 Crafting digital marketing",
+  "new": "8.3 Crafting digital marketing; 8.4 Digital marketing communication and paid, owned, earned media",
+  "finding_severity": "rule",
+  "source": "Official outline Session Eight order"
+ },
+ {
+  "id": "Guide topic openings",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Check only: \"What you must know\" heading above each topic summary (not shown in the export). No wording change.",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "Platform layout rule; guide checker note"
+ },
+ {
+  "held": []
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "LIVE-ROW-88; guide Lesson 1.3 timeline and Topic 1 recap",
+    "why": "Class note (2025 LAG BUA 123 MARKETING COMMUNICATION.pdf, Drive 1qcIbb9b2pq3dgWH1YyirrX_I7SLoPn7N, Part One Section B) says: \"Major campaigns such as “Think Small” campaign by Volkswagen in the 1960 demonstrated how television could be used for storytelling, fostering emotional connections with audiences.\" Outside sources describe Think Small (DDB, 1959) as a print campaign. The content follows the class note (owner decision 1). See QUESTIONS.json."
+   },
+   {
+    "id": "Guide Lesson 3.2 (and 1.2) number of traditional tools; LIVE-ROW-167",
+    "why": "Class note (Part Two Section A) gives five traditional tools including direct marketing; the course outline description names four elements of promotion. Guide and bank follow the class note. No change."
+   }
+  ]
+ },
+ {
+  "rejected": []
+ },
+ {
+  "id": "Guide platform files T0-T8",
+  "file": "LAG-BUA123_Study_Guide_Platform_Files/T0.md ... T8.md",
+  "what_changed": "The live study guide (as on the platform on 22 Dec 2026) is now provided as full platform files: T0 (home page) and T1-T8 (one per topic, 45 lessons). Live wording transcribed unchanged, then the 4 changes and 1 check in GUIDE_FIX_LIST.md applied: How you're assessed line; Course outcomes (the outline's four); Topic 1 lesson order (Types moved to 1.4); Topic 8 lessons 8.3 and 8.4 swapped; 'What you must know:' heading added to each of the 8 topic summaries. Replace the live guide with these files.",
+  "old": "Live guide only (no editable files); fix list to be applied by hand on the platform.",
+  "new": "Full guide files T0-T8 with the fix list already applied.",
+  "finding_severity": "wording",
+  "source": "Live Study guide.pdf (22 Dec 2026); GUIDE_FIX_LIST.md; official outline COURSE CONTENTS BUA 123 MARKETING COMMUNICATION.docx (Drive 1E6qzAZ3iDJkk0dgnJoHFaIGEtLYtvEzP) for level and units (100L, First Semester, 3 Units)"
+ },
+ {
+  "notes": [
+   "LIVE-ROW-1 to LIVE-ROW-516: ID to be filled from the platform export; match by question text. The live export carries no question IDs.",
+   "The bank is the live bank as exported on 22 Dec 2026 (516 questions, all checked equal to Practice questions.xlsx); the \"origin\" field of the work file was dropped to keep the standard bank schema.",
+   "Topic labels already equal the live topic names; none changed.",
+   "No theory set exists for this course (none on the platform, none in the work pack) and no real past THEORY paper was found in Drive (only the 100-MCQ \"LAG BUA 123 MCQ - PART TWO\" file), so there is no theory file.",
+   "The scanned file \"BUA 111 (PRINCIPLES OF MARKETING) AND MARKETING COMMUNICATION (BUA 111.pdf\" (Drive 142qgtRKGVIG7gfY8cW3HpZnW7C6_gETE) has no text layer and is over the connector download limit, so it could not be opened.",
+   "No formula sheet for this course. The guide PDF was not remade.",
+   "live_loss.py on the new guide files: every live line is kept except page footers, table-layout noise and the PDF's own title line, plus the old text the fix list replaced on purpose (old exam-format line and old course outcomes)."
+  ]
+ }
+]

@@ -1,0 +1,717 @@
+[
+ {
+  "id": "LIVE-ROW-1",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "What is the primary concern of philosophy as a discipline?",
+  "options": {
+   "A": "To understand the ultimate nature of things",
+   "B": "To provide entertainment",
+   "C": "To create laws",
+   "D": "To develop technology"
+  },
+  "answer": "A",
+  "explanation": "Philosophy is an intellectual concern with the ultimate nature of things: the ground of reality, truth and value. Making laws or building technology belongs to other fields, not to philosophy's core concern."
+ },
+ {
+  "id": "LIVE-ROW-2",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Which of the following is NOT one of the core areas of philosophy?",
+  "options": {
+   "A": "Metaphysics",
+   "B": "Sociology",
+   "C": "Epistemology",
+   "D": "Aesthetics"
+  },
+  "answer": "B",
+  "explanation": "Sociology is a social science. Metaphysics (reality), epistemology (knowledge) and aesthetics (a branch of axiology, the theory of value) are all core areas of philosophy."
+ },
+ {
+  "id": "LIVE-ROW-3",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Which of the following best describes axiology?",
+  "options": {
+   "A": "The study of knowledge",
+   "B": "The theory of value, covering ethics and aesthetics",
+   "C": "The study of existence",
+   "D": "The study of logic"
+  },
+  "answer": "B",
+  "explanation": "Axiology is the theory of value, and it splits into ethics (the value of conduct) and aesthetics (beauty and art). The study of knowledge is epistemology and the study of existence is metaphysics."
+ },
+ {
+  "id": "LIVE-ROW-4",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Which of these is one of the problems of philosophy?",
+  "options": {
+   "A": "Lack of interest from students",
+   "B": "Too many philosophical texts",
+   "C": "The problem of defining its own scope",
+   "D": "The influence of technology"
+  },
+  "answer": "C",
+  "explanation": "The problem of scope asks what falls inside the range of philosophy and what falls outside it, and different schools answer it differently. The other options are not philosophical problems at all."
+ },
+ {
+  "id": "LIVE-ROW-5",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Why is it important to study the history of philosophy?",
+  "options": {
+   "A": "To understand how philosophical thought has developed",
+   "B": "To memorise philosophical texts",
+   "C": "To criticise only modern philosophy",
+   "D": "To dismiss past ideas"
+  },
+  "answer": "A",
+  "explanation": "The history of philosophy is part of philosophy itself: you cannot study its problems properly without knowing how thinking on them developed. Memorising texts or dismissing past ideas misses that purpose."
+ },
+ {
+  "id": "LIVE-ROW-6",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Which of the following is a characteristic of scientific knowledge?",
+  "options": {
+   "A": "It is subjective and personal",
+   "B": "It comes from philosophical speculation",
+   "C": "It never changes",
+   "D": "It is based on observation and experiment"
+  },
+  "answer": "D",
+  "explanation": "Scientific knowledge rests on observation and experiment, and it keeps changing as new facts suggest new hypotheses. That is why the claim that it never changes is wrong."
+ },
+ {
+  "id": "LIVE-ROW-7",
+  "topic": "Problems and Scope of Philosophy",
+  "question": "Which philosopher opens his Introduction to Metaphysics with the question \"Why is there something and not nothing?\"",
+  "options": {
+   "A": "Martin Heidegger",
+   "B": "Aristotle",
+   "C": "Immanuel Kant",
+   "D": "David Hume"
+  },
+  "answer": "A",
+  "explanation": "Martin Heidegger opens Introduction to Metaphysics with this question about why anything exists at all. Aristotle also wrote on metaphysics, but this opening question is Heidegger's."
+ },
+ {
+  "id": "LIVE-ROW-8",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What does metaphysics primarily study?",
+  "options": {
+   "A": "Moral values",
+   "B": "Human behaviour",
+   "C": "Being and reality",
+   "D": "Historical events"
+  },
+  "answer": "C",
+  "explanation": "Metaphysics asks what reality is and what the world is made of; it studies being as being. Moral values belong to ethics, not metaphysics."
+ },
+ {
+  "id": "LIVE-ROW-9",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What does ontology study?",
+  "options": {
+   "A": "Knowledge",
+   "B": "Being as being",
+   "C": "Values",
+   "D": "Human actions"
+  },
+  "answer": "B",
+  "explanation": "Ontology, or metaphysica generalis, is the science of being as being. Aristotle described metaphysics as the study of being qua being. Knowledge is epistemology's subject and values are axiology's."
+ },
+ {
+  "id": "LIVE-ROW-10",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "How is metaphysics related to the positive sciences?",
+  "options": {
+   "A": "It is a part of the positive sciences",
+   "B": "It contradicts their findings",
+   "C": "It is the ground of the positive sciences",
+   "D": "It is irrelevant to them"
+  },
+  "answer": "C",
+  "explanation": "Metaphysics is a core branch of philosophy and the ground of the positive sciences: it supplies the basic account of reality the sciences take for granted. It is not a part of the sciences or opposed to them."
+ },
+ {
+  "id": "LIVE-ROW-11",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What does metaphysica generalis study?",
+  "options": {
+   "A": "One specific kind of being",
+   "B": "Human actions",
+   "C": "Historical events",
+   "D": "Being in general, reality as a whole"
+  },
+  "answer": "D",
+  "explanation": "Metaphysica generalis studies being in general and reality in its totality, not this or that being. Studying one specific kind of being is the work of metaphysica specialis."
+ },
+ {
+  "id": "LIVE-ROW-12",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Which early Greek philosopher held that Being is \"One\" and permanent?",
+  "options": {
+   "A": "Parmenides",
+   "B": "Plato",
+   "C": "Aristotle",
+   "D": "Socrates"
+  },
+  "answer": "A",
+  "explanation": "Parmenides of the Eleatic school held that Being is \"One\" and permanent, an unchanging unity. Plato is linked to the Forms, not to this Eleatic view of the One."
+ },
+ {
+  "id": "LIVE-ROW-13",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What does metaphysica specialis refer to?",
+  "options": {
+   "A": "Being in general",
+   "B": "The specialised sciences, each studying one region of being",
+   "C": "Moral values",
+   "D": "Historical events only"
+  },
+  "answer": "B",
+  "explanation": "Metaphysica specialis refers to the fragmented, specialised sciences such as physics, chemistry, biology and history, each of which studies one region of being. Being in general is metaphysica generalis."
+ },
+ {
+  "id": "LIVE-ROW-14",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Which of these is a key question in metaphysics?",
+  "options": {
+   "A": "What is the best way to live?",
+   "B": "What is the nature of knowledge?",
+   "C": "What is the ultimate nature of reality?",
+   "D": "What are the laws of society?"
+  },
+  "answer": "C",
+  "explanation": "Metaphysics asks what reality ultimately is and what the world is made of. \"What is the nature of knowledge?\" is the question of epistemology, and \"How should we live?\" belongs to ethics."
+ },
+ {
+  "id": "LIVE-ROW-15",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What does neo-metaphysicism describe?",
+  "options": {
+   "A": "Relying only on empirical evidence",
+   "B": "An open-minded approach to knowledge",
+   "C": "Rejecting all forms of knowledge",
+   "D": "Holding a view dogmatically, against counter-evidence"
+  },
+  "answer": "D",
+  "explanation": "Neo-metaphysicism is the know-it-all, \"holier-than-thou\" attitude of holding a view dogmatically against counter-evidence, with an either-or approach. An open-minded approach is its opposite."
+ },
+ {
+  "id": "LIVE-ROW-16",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "What criticism do positivists such as A. J. Ayer make of metaphysics?",
+  "options": {
+   "A": "It deals with imaginary, speculative entities that cannot be verified",
+   "B": "It relies too much on empirical evidence",
+   "C": "It encourages open-mindedness",
+   "D": "It is a branch of the natural sciences"
+  },
+  "answer": "A",
+  "explanation": "Positivists such as A. J. Ayer say metaphysics deals with imaginary, mysterious entities and is a misuse of language, since its claims cannot be checked by experience. Relying too much on evidence is the opposite of their complaint."
+ },
+ {
+  "id": "LIVE-ROW-17",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Which philosopher is known for the statement \"I think, therefore I am\"?",
+  "options": {
+   "A": "Socrates",
+   "B": "Plato",
+   "C": "Hume",
+   "D": "Descartes"
+  },
+  "answer": "D",
+  "explanation": "René Descartes said cogito ergo sum, \"I think, therefore I am\", after using systematic (methodic) doubt to clear away every belief that was not certain. Hume was an empiricist sceptic, but the cogito is Descartes'."
+ },
+ {
+  "id": "LIVE-ROW-18",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "What is the main problem that epistemology deals with?",
+  "options": {
+   "A": "The nature of knowledge and belief",
+   "B": "The nature of reality",
+   "C": "The nature of morality",
+   "D": "The nature of existence"
+  },
+  "answer": "A",
+  "explanation": "Epistemology studies the nature, origin, scope, limits and reliability of human knowledge. The nature of reality and existence is the problem of metaphysics, and morality is the problem of ethics."
+ },
+ {
+  "id": "LIVE-ROW-19",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "What does philosophical scepticism hold?",
+  "options": {
+   "A": "That there are absolute truths",
+   "B": "That every belief is equally valid",
+   "C": "That certain knowledge is doubtful or impossible",
+   "D": "That only empirical evidence counts"
+  },
+  "answer": "C",
+  "explanation": "Sceptics deny that man can know anything with certainty. Accepting every belief as valid is the opposite of the sceptic's doubt."
+ },
+ {
+  "id": "LIVE-ROW-20",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Which of these questions is NOT an epistemological question?",
+  "options": {
+   "A": "What can we know?",
+   "B": "What is the nature of reality?",
+   "C": "How do we acquire knowledge?",
+   "D": "What are the limits of human knowledge?"
+  },
+  "answer": "B",
+  "explanation": "The nature of reality is a metaphysical question. Epistemology asks about knowledge: what we can know, how we come to know it and where its limits lie."
+ },
+ {
+  "id": "LIVE-ROW-21",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "What is the difference between a priori and a posteriori knowledge?",
+  "options": {
+   "A": "A priori knowledge comes from experience, while a posteriori knowledge is independent of it",
+   "B": "Both come from experience",
+   "C": "A priori knowledge is independent of experience, while a posteriori knowledge comes from experience",
+   "D": "Both are independent of experience"
+  },
+  "answer": "C",
+  "explanation": "A priori knowledge is valid independently of experience, while a posteriori knowledge is valid from fact and experience. The tempting option swaps the two terms around."
+ },
+ {
+  "id": "LIVE-ROW-22",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Which of the following best describes empiricism?",
+  "options": {
+   "A": "Knowledge comes from experience",
+   "B": "Knowledge comes mainly from reason",
+   "C": "Knowledge is innate",
+   "D": "Knowledge is purely subjective"
+  },
+  "answer": "A",
+  "explanation": "Empiricism holds that all knowledge comes from experience; John Locke is the father of classical empiricism. Knowledge from reason is rationalism, its rival position."
+ },
+ {
+  "id": "LIVE-ROW-23",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Which of the following is a feature of rationalism?",
+  "options": {
+   "A": "Knowledge comes mainly from sense experience",
+   "B": "Knowledge comes mainly from reason",
+   "C": "Knowledge is subjective and personal",
+   "D": "Knowledge depends on cultural context"
+  },
+  "answer": "B",
+  "explanation": "Rationalism (from the Latin ratio, reason) holds that reason, using the mathematical method, gives certain knowledge, and it distrusts the senses. Descartes is the father of modern rationalism. Knowledge from the senses is empiricism."
+ },
+ {
+  "id": "LIVE-ROW-24",
+  "topic": "Ethics and Aesthetics",
+  "question": "In ethics, what does the normative branch do?",
+  "options": {
+   "A": "It describes the moral beliefs people actually hold",
+   "B": "It records historical ethical practices",
+   "C": "It studies legal systems",
+   "D": "It sets the norms and principles that guide conduct"
+  },
+  "answer": "D",
+  "explanation": "Normative ethics sets the norms and principles that guide conduct, saying what ought to be done. Describing the moral beliefs people actually hold is descriptive work, not normative."
+ },
+ {
+  "id": "LIVE-ROW-25",
+  "topic": "Ethics and Aesthetics",
+  "question": "What is the relationship between ethics and morality?",
+  "options": {
+   "A": "They are completely unrelated",
+   "B": "Ethics is the branch of philosophy that studies morality",
+   "C": "Morality is a branch of ethics",
+   "D": "They mean exactly the same thing"
+  },
+  "answer": "B",
+  "explanation": "Ethics, also called moral philosophy, is the branch of philosophy that studies morality and the norms of conduct. Morality is its subject matter, not a branch of it."
+ },
+ {
+  "id": "LIVE-ROW-26",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which philosopher is associated with the categorical imperative?",
+  "options": {
+   "A": "Hume",
+   "B": "Locke",
+   "C": "Descartes",
+   "D": "Kant"
+  },
+  "answer": "D",
+  "explanation": "Kant's categorical imperative is the main example of a deontological (\"motivist\") theory, where duty and motive decide whether an act is right. Kant also distinguished a priori from a posteriori knowledge."
+ },
+ {
+  "id": "LIVE-ROW-27",
+  "topic": "Ethics and Aesthetics",
+  "question": "What is the main focus of ethics as a branch of philosophy?",
+  "options": {
+   "A": "Beauty",
+   "B": "Human behaviour as a science",
+   "C": "Moral values and principles of conduct",
+   "D": "Knowledge"
+  },
+  "answer": "C",
+  "explanation": "Ethics studies how we ought to behave, the standard of right and wrong and the principles of conduct. Beauty is the subject of aesthetics and knowledge is the subject of epistemology."
+ },
+ {
+  "id": "LIVE-ROW-28",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which of the following best describes aesthetics?",
+  "options": {
+   "A": "The study of moral dilemmas",
+   "B": "The study of human emotions",
+   "C": "The study of social structures",
+   "D": "The study of beauty and art"
+  },
+  "answer": "D",
+  "explanation": "Aesthetics studies beauty and ugliness and the standards of judgement in the arts; it is also called the philosophy of art. Moral dilemmas belong to ethics."
+ },
+ {
+  "id": "LIVE-ROW-29",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which ethical theory aims at the greatest happiness for the greatest number?",
+  "options": {
+   "A": "Utilitarianism",
+   "B": "Deontology",
+   "C": "Virtue ethics",
+   "D": "Ethical relativism"
+  },
+  "answer": "A",
+  "explanation": "Utilitarianism, associated with Bentham and J. S. Mill, is a consequentialist theory that seeks the greatest happiness for the greatest number. Deontology judges acts by duty and motive instead of results."
+ },
+ {
+  "id": "LIVE-ROW-30",
+  "topic": "Ethics and Aesthetics",
+  "question": "What decides whether an act is right in deontological ethics?",
+  "options": {
+   "A": "The consequences of the act",
+   "B": "Duty and the motive behind the act",
+   "C": "The cultural context",
+   "D": "The emotions the act produces"
+  },
+  "answer": "B",
+  "explanation": "In deontological theories, duty and motive decide (deon means duty); Kant's categorical imperative is the main example. Judging by consequences is the consequentialist (teleological) approach."
+ },
+ {
+  "id": "LIVE-ROW-31",
+  "topic": "Ethics and Aesthetics",
+  "question": "What does ethical relativism hold?",
+  "options": {
+   "A": "There are universal moral truths",
+   "B": "Morality comes from reason alone",
+   "C": "Society and culture decide what is moral; there is no universal standard",
+   "D": "Morality is fixed by religion"
+  },
+  "answer": "C",
+  "explanation": "Ethical relativism says society and culture decide what is right, so there is no universal moral standard. The view that morality comes from God's command is a different theory."
+ },
+ {
+  "id": "LIVE-ROW-32",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which of the following is a key question in aesthetics?",
+  "options": {
+   "A": "What is the nature of good and evil?",
+   "B": "How do we acquire knowledge?",
+   "C": "What is the meaning of life?",
+   "D": "What makes something a work of art?"
+  },
+  "answer": "D",
+  "explanation": "Aesthetics, the philosophy of art, asks what art is, what beauty is and how art should be judged. Good and evil is a question for ethics, and how we acquire knowledge is a question for epistemology."
+ },
+ {
+  "id": "LIVE-ROW-33",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which ethical theory judges actions mainly by the intention behind them?",
+  "options": {
+   "A": "Deontology",
+   "B": "Utilitarianism",
+   "C": "Ethical egoism",
+   "D": "Hedonism"
+  },
+  "answer": "A",
+  "explanation": "Deontological theories judge acts by duty and motive, which is why Kant's theory is called \"motivist\". Utilitarianism, ethical egoism and hedonism are consequentialist: they judge acts by their results."
+ },
+ {
+  "id": "LIVE-ROW-34",
+  "topic": "Socio-Political Philosophy",
+  "question": "What is the main focus of socio-political philosophy?",
+  "options": {
+   "A": "Individual psychology",
+   "B": "The principles of a proper social system and the state",
+   "C": "Metaphysical concepts",
+   "D": "Aesthetic values"
+  },
+  "answer": "B",
+  "explanation": "Socio-political philosophy investigates the principles of a proper social system, evaluates the aims of human communities and prescribes how an ideal state ought to be organised. Aesthetic values belong to aesthetics."
+ },
+ {
+  "id": "LIVE-ROW-35",
+  "topic": "Socio-Political Philosophy",
+  "question": "What do anarchists such as Proudhon and Bakunin want?",
+  "options": {
+   "A": "Absolute government control",
+   "B": "A return to monarchy",
+   "C": "The state abolished",
+   "D": "A strong central authority"
+  },
+  "answer": "C",
+  "explanation": "Anarchists such as Godwin, Proudhon, Bakunin and Kropotkin want the state abolished. Absolute government is closer to Hobbes' absolute sovereign, the very thing anarchists reject."
+ },
+ {
+  "id": "LIVE-ROW-36",
+  "topic": "Socio-Political Philosophy",
+  "question": "What is the main idea of social contract theory?",
+  "options": {
+   "A": "The state should have absolute power over individuals",
+   "B": "Economic factors alone drive society",
+   "C": "Individuals need no government",
+   "D": "Society and government are formed by an agreement among individuals"
+  },
+  "answer": "D",
+  "explanation": "Social contract theory explains the state as the product of an agreement among individuals: in Hobbes, men surrender their natural liberties to a sovereign. Absolute state power is Hobbes' particular conclusion, not the core idea of the theory itself."
+ },
+ {
+  "id": "LIVE-ROW-37",
+  "topic": "Socio-Political Philosophy",
+  "question": "Which philosopher developed historical materialism and proposed socialism as an alternative to capitalism?",
+  "options": {
+   "A": "Karl Marx",
+   "B": "John Stuart Mill",
+   "C": "Adam Smith",
+   "D": "Max Weber"
+  },
+  "answer": "A",
+  "explanation": "Karl Marx (1818–1883) developed dialectical and historical materialism and proposed socialism as an alternative to capitalism. J. S. Mill is known for utilitarianism, not historical materialism."
+ },
+ {
+  "id": "LIVE-ROW-38",
+  "topic": "Logic, Inference and Argument",
+  "question": "What is the main concern of logic as a branch of philosophy?",
+  "options": {
+   "A": "Human emotions",
+   "B": "Distinguishing valid from invalid reasoning",
+   "C": "Aesthetic values",
+   "D": "Historical events"
+  },
+  "answer": "B",
+  "explanation": "Logic distinguishes correct (valid) reasoning from incorrect reasoning and helps detect fallacies. It is the instrument of philosophy, not a study of emotions or art."
+ },
+ {
+  "id": "LIVE-ROW-39",
+  "topic": "Logic, Inference and Argument",
+  "question": "What is a syllogism?",
+  "options": {
+   "A": "A type of inductive reasoning",
+   "B": "A logical fallacy",
+   "C": "A method of emotional persuasion",
+   "D": "A deductive argument with two premises and a conclusion"
+  },
+  "answer": "D",
+  "explanation": "A syllogism is a deductive argument made of two premises and a conclusion, as in \"All men are mortal; Amadi is a man; therefore Amadi is mortal\". It is a valid form of reasoning, not a fallacy."
+ },
+ {
+  "id": "LIVE-ROW-40",
+  "topic": "Logic, Inference and Argument",
+  "question": "Which of the following is true of an inductive argument?",
+  "options": {
+   "A": "Its conclusion follows only with probability",
+   "B": "Its premises guarantee the conclusion",
+   "C": "It is always valid",
+   "D": "It rests only on mathematical proof"
+  },
+  "answer": "A",
+  "explanation": "An inductive argument's premises do not give conclusive grounds for its conclusion; the conclusion follows only with probability, a matter of degree. Guaranteed conclusions are the mark of deduction."
+ },
+ {
+  "id": "LIVE-ROW-41",
+  "topic": "Logic, Inference and Argument",
+  "question": "Who first systematised logic?",
+  "options": {
+   "A": "Immanuel Kant",
+   "B": "David Hume",
+   "C": "Aristotle",
+   "D": "Friedrich Nietzsche"
+  },
+  "answer": "C",
+  "explanation": "Aristotle first systematised logic, and classical syllogistic logic comes from him. Much later, George Boole developed a calculus of logic in Laws of Thought (1854)."
+ },
+ {
+  "id": "LIVE-ROW-42",
+  "topic": "Logic, Inference and Argument",
+  "question": "What does validity mean in a logical argument?",
+  "options": {
+   "A": "The conclusion follows necessarily from the premises",
+   "B": "The premises are true",
+   "C": "The argument is popular",
+   "D": "The argument appeals to emotion"
+  },
+  "answer": "A",
+  "explanation": "An argument is valid when its conclusion follows from its premises by its form. True premises are a separate matter: a valid argument with a false premise is valid but unsound."
+ },
+ {
+  "id": "LIVE-ROW-43",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is an INVALID argument?",
+  "options": {
+   "A": "All humans are mortal; Socrates is a human; therefore, Socrates is mortal.",
+   "B": "All birds can fly; penguins are birds; therefore, penguins can fly.",
+   "C": "If it rains, the ground will be wet; the ground is wet; therefore, it rained.",
+   "D": "All mammals are warm-blooded; whales are mammals; therefore, whales are warm-blooded."
+  },
+  "answer": "C",
+  "explanation": "The rain argument affirms the consequent (p ⊃ q; q; ∴ p), a formal fallacy: the ground could be wet for another reason. The penguin argument is tempting, but its form is valid; it only has a false premise, which makes it unsound, not invalid."
+ },
+ {
+  "id": "LIVE-ROW-44",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "What is a logical fallacy?",
+  "options": {
+   "A": "A valid argument",
+   "B": "An error in reasoning that makes an argument defective",
+   "C": "A type of deductive reasoning",
+   "D": "A principle of sound argument"
+  },
+  "answer": "B",
+  "explanation": "A fallacy is an error in reasoning, and one use of logic is to detect such errors. A valid argument is the opposite of a fallacious one."
+ },
+ {
+  "id": "LIVE-ROW-45",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "What does the law of contradiction (non-contradiction) state?",
+  "options": {
+   "A": "Contradictory statements can both be true",
+   "B": "It has nothing to do with reasoning",
+   "C": "It is a method of emotional persuasion",
+   "D": "A statement and its contradiction cannot both be true at the same time"
+  },
+  "answer": "D",
+  "explanation": "The law of contradiction is one of the three laws of thought, with identity and excluded middle: a thing cannot both be and not be in the same respect, so a statement and its denial cannot both be true."
+ },
+ {
+  "id": "LIVE-ROW-46",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is a disjunctive syllogism?",
+  "options": {
+   "A": "All cats are mammals; Felix is a cat; therefore, Felix is a mammal.",
+   "B": "Either it is raining or it is sunny; it is not raining; therefore, it is sunny.",
+   "C": "If it is a dog, then it barks; it is a dog; therefore, it barks.",
+   "D": "All humans are mortal; Socrates is a human; therefore, Socrates is mortal."
+  },
+  "answer": "B",
+  "explanation": "A disjunctive syllogism has the form p ∨ q; ~p; ∴ q: deny one disjunct and affirm the other. The \"if it is a dog\" argument is modus ponens, a different rule of inference."
+ },
+ {
+  "id": "LIVE-ROW-47",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is a formal fallacy?",
+  "options": {
+   "A": "Modus ponens",
+   "B": "Modus tollens",
+   "C": "Affirming the consequent",
+   "D": "Disjunctive syllogism"
+  },
+  "answer": "C",
+  "explanation": "Affirming the consequent (p ⊃ q; q; ∴ p) is a formal fallacy, a mistaken version of modus ponens. Modus ponens, modus tollens and disjunctive syllogism are valid rules of inference."
+ },
+ {
+  "id": "LIVE-ROW-48",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is a conditional (hypothetical) statement?",
+  "options": {
+   "A": "\"It is raining.\"",
+   "B": "\"All birds can fly.\"",
+   "C": "\"You should study for the exam.\"",
+   "D": "\"If it rains, then the ground will be wet.\""
+  },
+  "answer": "D",
+  "explanation": "A conditional statement has the \"if p, then q\" form (p ⊃ q). \"It is raining\" is a simple statement and \"All birds can fly\" is a universal statement, not a conditional."
+ },
+ {
+  "id": "LIVE-ROW-49",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "What is the fallacy of affirming the consequent?",
+  "options": {
+   "A": "Concluding that p is true because \"if p then q\" and q are true",
+   "B": "Concluding that q is true because \"if p then q\" and p are true",
+   "C": "Offering only two options when more exist",
+   "D": "Diverting attention to an irrelevant issue"
+  },
+  "answer": "A",
+  "explanation": "Affirming the consequent has the form p ⊃ q; q; ∴ p, so it reasons back from the consequent to the antecedent. Concluding q from p is modus ponens, which is valid."
+ },
+ {
+  "id": "LIVE-ROW-50",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "What is the fallacy of denying the antecedent?",
+  "options": {
+   "A": "Concluding that p is true because \"if p then q\" and q are true",
+   "B": "Concluding that q is false because \"if p then q\" holds and p is false",
+   "C": "Offering only two options when more exist",
+   "D": "Diverting attention to an irrelevant issue"
+  },
+  "answer": "B",
+  "explanation": "Denying the antecedent has the form p ⊃ q; ~p; ∴ ~q, a mistaken version of modus tollens. Concluding p from q is a different fallacy, affirming the consequent."
+ },
+ {
+  "id": "LIVE-ROW-51",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "What is modus ponens?",
+  "options": {
+   "A": "A form of reasoning that affirms the consequent",
+   "B": "A form of reasoning that denies the antecedent",
+   "C": "A valid rule: if \"p implies q\" and p is true, then q is true",
+   "D": "A logical fallacy"
+  },
+  "answer": "C",
+  "explanation": "Modus ponens is one of the nine rules of inference: p ⊃ q; p; ∴ q. Affirming the consequent and denying the antecedent are the fallacies that imitate valid rules."
+ },
+ {
+  "id": "LIVE-ROW-52",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is an example of a red herring?",
+  "options": {
+   "A": "\"If it is a cat, then it is a mammal; it is a mammal; therefore, it is a cat.\"",
+   "B": "\"If it is a bird, then it can fly; it is a bird; therefore, it can fly.\"",
+   "C": "\"If you care about the environment, you should support this policy.\"",
+   "D": "\"We shouldn't worry about climate change when so many people are unemployed.\""
+  },
+  "answer": "D",
+  "explanation": "A red herring diverts attention to an irrelevant issue: unemployment is brought in to steer away from climate change. The cat argument is a fallacy too, but it is affirming the consequent, not a red herring."
+ },
+ {
+  "id": "LIVE-ROW-53",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is an example of a hasty generalisation?",
+  "options": {
+   "A": "\"My friend got sick after eating at that restaurant; therefore, that restaurant is unsafe.\"",
+   "B": "\"If it rains, the ground will be wet; it is not raining; therefore, the ground is not wet.\"",
+   "C": "\"If you don't support this policy, you must not care about the environment.\"",
+   "D": "\"If we allow students to redo tests, soon they'll expect to redo every assignment.\""
+  },
+  "answer": "A",
+  "explanation": "A hasty generalisation draws a broad conclusion from too little evidence: one friend's illness becomes a verdict on the whole restaurant. The test-redo example is a slippery slope, not a hasty generalisation."
+ },
+ {
+  "id": "LIVE-ROW-54",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is an example of a false dilemma?",
+  "options": {
+   "A": "\"If it rains, then the ground will be wet; it is not raining; therefore, the ground is not wet.\"",
+   "B": "\"You either support this policy, or you don't care about the environment.\"",
+   "C": "\"If you care about the environment, you should support this policy.\"",
+   "D": "\"If we allow students to redo tests, soon they'll expect to redo every assignment.\""
+  },
+  "answer": "B",
+  "explanation": "A false dilemma (false dichotomy) offers only two options when more exist, like \"either you are with me or against me\". The rain example is denying the antecedent, a different fallacy."
+ },
+ {
+  "id": "LIVE-ROW-55",
+  "topic": "Fallacies and Conditional Statements",
+  "question": "Which of the following is an example of circular reasoning (begging the question)?",
+  "options": {
+   "A": "\"If it is a dog, then it barks; it is a dog; therefore, it barks.\"",
+   "B": "\"If it rains, then the ground will be wet; it is not raining; therefore, the ground is not wet.\"",
+   "C": "\"The law is valid because it is the law.\"",
+   "D": "\"If we allow students to redo tests, soon they'll expect to redo every assignment.\""
+  },
+  "answer": "C",
+  "explanation": "Begging the question (petitio principii) assumes the conclusion in the premise: the law is \"valid\" only because it is the law. The dog argument is modus ponens, which is valid."
+ }
+]

@@ -1,0 +1,639 @@
+[
+ {
+  "id": "LIVE-ROW-224",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation: wrong statement about options C and D corrected",
+  "old": "Shareholders are the owners of a company, and their reward for investing is a share of the profit paid out as dividends. Option B, wages and salaries, goes to employees, while C and D describe what government and the community expect from a business.",
+  "new": "Shareholders are the owners of a company, and their reward for investing is a share of the profit paid out as dividends. Option B, wages and salaries, goes to employees. Option C, provision of infrastructure, is what government gives to businesses, and option D, community services, is what the community receives from a business.",
+  "finding_severity": "wrong fact",
+  "source": "Guide Lesson 1.1 stakeholder table (government gives infrastructure, receives taxes; community receives community services)"
+ },
+ {
+  "id": "LIVE-ROW-73",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation: stakeholder view removed from the list of the four CSR perspectives",
+  "old": "Autocratic is a leadership style in which a manager decides alone; it is not a CSR perspective. Minimalist, defensive and proactive are all perspectives on CSR, along with the cynical perspective and the stakeholder view.",
+  "new": "Autocratic is a leadership style in which a manager decides alone; it is not a CSR perspective. Minimalist, defensive and proactive are all perspectives on CSR, along with the cynical perspective; together these are the four perspectives on CSR.",
+  "finding_severity": "unclear",
+  "source": "Guide Lesson 4.3 \"Four perspectives on CSR\""
+ },
+ {
+  "id": "LIVE-ROW-25",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation: source-pointing wording removed",
+  "old": "FDI is the example given for the level of investment in an economy. Volume of international trade is a tempting choice, but it is measured by export trade, such as Nigeria's non-oil exports, not by investment flows.",
+  "new": "FDI is a common measure of the level of investment in an economy. Volume of international trade is a tempting choice, but it is measured by export trade, such as Nigeria's non-oil exports, not by investment flows.",
+  "finding_severity": "rule",
+  "source": "RULES.md check 3"
+ },
+ {
+  "id": "LIVE-ROW-30",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation: source-pointing wording removed",
+  "old": "An economy can be described at the level of a household or family, and Idera's family income is the example used for this level. An institution is a different level, such as all business activity around the UNILAG campus.",
+  "new": "An economy can be described at the level of a household or family, and Idera's family income is an economy at that level. An institution is a different level, such as all business activity around the UNILAG campus.",
+  "finding_severity": "rule",
+  "source": "RULES.md check 3"
+ },
+ {
+  "id": "LIVE-ROW-217",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation: source-pointing wording removed",
+  "old": "Remote work and flexible hours are the examples given for offering flexible work arrangements. Rewarding accomplishments is a separate strategy that uses bonuses, gift cards and public recognition.",
+  "new": "Remote work and flexible hours are ways of offering flexible work arrangements. Rewarding accomplishments is a separate strategy that uses bonuses, gift cards and public recognition.",
+  "finding_severity": "rule",
+  "source": "RULES.md check 3"
+ },
+ {
+  "id": "LIVE-ROW-251",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A rewritten (wrong option) so that the correct option no longer relies on \"All of these\"",
+  "old": "Improvement of performance",
+  "new": "It guarantees that the firm will make a profit",
+  "finding_severity": "rule",
+  "source": "Owner rule: AOTA as marked answer reworded; guide Lesson 1.3"
+ },
+ {
+  "id": "LIVE-ROW-251",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B (\"All of these\") now states the answer itself; answer letter B kept",
+  "old": "All of these",
+  "new": "It helps the firm identify opportunities and threats, improve its performance and cope with rapid changes",
+  "finding_severity": "rule",
+  "source": "Owner rule; guide Lesson 1.3 (Importance)"
+ },
+ {
+  "id": "LIVE-ROW-251",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C rewritten (wrong option)",
+  "old": "Identification of opportunities and threats",
+  "new": "It allows the firm to control its external environment",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 1.3 (external environment is uncontrollable)"
+ },
+ {
+  "id": "LIVE-ROW-251",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D rewritten (wrong option)",
+  "old": "Coping with rapid changes",
+  "new": "It removes all uncertainty from business decisions",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 1.3 (features: uncertain; certainty is not a feature)"
+ },
+ {
+  "id": "LIVE-ROW-251",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation rewritten to match new options",
+  "old": "Studying the business environment helps a firm identify opportunities and threats, improve its performance and cope with rapid changes. Since A, C and D are all genuine benefits, B (all of these) is the best answer.",
+  "new": "Studying the business environment helps a firm identify opportunities and threats, improve its performance and cope with rapid changes. It cannot guarantee profit or remove all uncertainty, and the external environment stays outside the firm's control, so A, C and D are wrong.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 1.3"
+ },
+ {
+  "id": "LIVE-ROW-282",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A rewritten (wrong option)",
+  "old": "They give an outlet for entrepreneurs.",
+  "new": "They reduce the number of jobs available.",
+  "finding_severity": "rule",
+  "source": "Owner rule; guide Lesson 6.1 (Trap line)"
+ },
+ {
+  "id": "LIVE-ROW-282",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B rewritten (wrong option)",
+  "old": "They can provide specialist support to larger companies.",
+  "new": "They curb competition in the market.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.1 (Trap line)"
+ },
+ {
+  "id": "LIVE-ROW-282",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C rewritten (wrong option)",
+  "old": "They can be innovators of new products.",
+  "new": "They raise the tax burden on consumers.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.1 (Trap line)"
+ },
+ {
+  "id": "LIVE-ROW-282",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D (\"All the above.\") now states the answer itself; answer letter D kept",
+  "old": "All the above.",
+  "new": "They give entrepreneurs an outlet, provide specialist support to larger companies and introduce new products.",
+  "finding_severity": "rule",
+  "source": "Owner rule; guide Lesson 6.1 (Role of small businesses)"
+ },
+ {
+  "id": "LIVE-ROW-282",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation rewritten to match new options",
+  "old": "Small businesses matter to an economy in several ways: they give entrepreneurs an outlet, supply specialist goods and services to larger firms, and introduce new products and ideas. Since Options A, B and C are all true, D is the best answer.",
+  "new": "Small businesses matter to an economy because they give entrepreneurs an outlet, supply specialist goods and services to larger firms and introduce new products and ideas. They do not cut jobs, curb competition or raise the tax burden: they create jobs and inject competition, so A, B and C are wrong.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.1"
+ },
+ {
+  "id": "LIVE-ROW-286",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A rewritten (wrong option)",
+  "old": "It helps to persuade others to commit funding to the venture.",
+  "new": "It guarantees that the venture will make a profit.",
+  "finding_severity": "rule",
+  "source": "Owner rule; guide Lesson 6.3"
+ },
+ {
+  "id": "LIVE-ROW-286",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B rewritten (wrong option)",
+  "old": "Can help demonstrate the viability of the venture.",
+  "new": "It removes all risk from the venture.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.3 / 6.4"
+ },
+ {
+  "id": "LIVE-ROW-286",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C rewritten (wrong option)",
+  "old": "Provides a guide for business activities by defining objectives.",
+  "new": "It is written only after the business has grown.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.3 (prepared in the initiation stage)"
+ },
+ {
+  "id": "LIVE-ROW-286",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D (\"All the above.\") now states the answer itself; answer letter D kept",
+  "old": "All the above.",
+  "new": "It persuades others to commit funding, demonstrates the venture's viability and guides activities by defining objectives.",
+  "finding_severity": "rule",
+  "source": "Owner rule; guide Lesson 6.3 (Why a business plan is significant)"
+ },
+ {
+  "id": "LIVE-ROW-286",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "explanation rewritten to match new options",
+  "old": "A business plan does several jobs: it persuades lenders and investors to commit funds, shows that the venture can succeed, and guides activities by setting out objectives. Since Options A, B and C are all true, D is the best answer.",
+  "new": "A business plan persuades lenders and investors to commit funds, shows that the venture can succeed and guides activities by setting out objectives. No plan can guarantee profit or remove all risk, and the plan is written at the start-up (initiation) stage, not after growth, so A, B and C are wrong.",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.3"
+ },
+ {
+  "id": "LIVE-ROW-229",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "question: grammar",
+  "old": "________ are form of organizations which venture into business activities with the sole purpose of providing service to the members in the most efficient and affordable manner",
+  "new": "________ are forms of organization which venture into business activities with the sole purpose of providing service to the members in the most efficient and affordable manner",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-230",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "question: grammar",
+  "old": "Primary Activities within the basic value chain consists of all except",
+  "new": "Primary activities within the basic value chain consist of all except",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-231",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "question: grammar",
+  "old": "There are ____ basic set of activities within the value chain as propounded by Porter",
+  "new": "There are ____ basic sets of activities within the value chain as propounded by Porter",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-235",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "question: grammar",
+  "old": "Which of this business environment is controllable?",
+  "new": "Which of these business environments is controllable?",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-242",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B: grammar",
+  "old": "the customs, values, attitudes, and demographic characteristics of the society in which the organization function",
+  "new": "the customs, values, attitudes, and demographic characteristics of the society in which the organization functions",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-248",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C: \"economical\" corrected to \"economic\"",
+  "old": "Internal, external, and economical environment",
+  "new": "Internal, external, and economic environment",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-248",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D: \"Economical\" corrected to \"Economic\"",
+  "old": "Economical and internal environment",
+  "new": "Economic and internal environment",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-109",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A: verb form fitted to the stem \"Which of the following can it NOT do?\"",
+  "old": "Guaranteeing that the business will make a profit",
+  "new": "Guarantee that the business will make a profit",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-109",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B: verb form fitted to the stem \"Which of the following can it NOT do?\"",
+  "old": "Persuading funders to invest",
+  "new": "Persuade funders to invest",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-109",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C: verb form fitted to the stem \"Which of the following can it NOT do?\"",
+  "old": "Demonstrating the venture's viability",
+  "new": "Demonstrate the venture's viability",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-109",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D: verb form fitted to the stem \"Which of the following can it NOT do?\"",
+  "old": "Defining objectives to direct activities",
+  "new": "Define objectives to direct activities",
+  "finding_severity": "typo",
+  "source": "Read of text"
+ },
+ {
+  "id": "LIVE-ROW-265",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A: capital letter",
+  "old": "can issue stock to raise capital",
+  "new": "Can issue stock to raise capital",
+  "finding_severity": "typo",
+  "source": "Option formatting"
+ },
+ {
+  "id": "LIVE-ROW-288",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option A: capital letter / full stop",
+  "old": "there is a high failure rate.",
+  "new": "There is a high failure rate.",
+  "finding_severity": "typo",
+  "source": "Option formatting"
+ },
+ {
+  "id": "LIVE-ROW-288",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option B: capital letter / full stop",
+  "old": "less help from various agencies.",
+  "new": "Less help from various agencies.",
+  "finding_severity": "typo",
+  "source": "Option formatting"
+ },
+ {
+  "id": "LIVE-ROW-288",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option C: capital letter / full stop",
+  "old": "there are more funds required.",
+  "new": "There are more funds required.",
+  "finding_severity": "typo",
+  "source": "Option formatting"
+ },
+ {
+  "id": "LIVE-ROW-288",
+  "file": "BUA101_Question_Bank.json",
+  "what_changed": "option D: capital letter / full stop",
+  "old": "less satisfaction of the owners",
+  "new": "Less satisfaction of the owners.",
+  "finding_severity": "typo",
+  "source": "Option formatting"
+ },
+ {
+  "id": "G01 (Home page)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "exam-format claim removed",
+  "old": "The exam is objective (CBT), with some theory questions. Expect definitions, lists, counts, Nigerian institutions and examples.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format. Know the definitions, lists, counts, Nigerian institutions and examples in every topic.",
+  "finding_severity": "rule",
+  "source": "OWNER_DECISIONS 8; official 2024/25 outline states no format"
+ },
+ {
+  "id": "G02 (Topics 1-10)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "'What you must know' heading added above each topic opener if missing on the live page",
+  "old": "(no heading)",
+  "new": "What you must know",
+  "finding_severity": "rule",
+  "source": "RULES.md platform layout; 0 matches in live export"
+ },
+ {
+  "id": "G03 (Lesson 1.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "'all of these' coaching removed",
+  "old": "... better planning. (\"All of these\" is the answer.)",
+  "new": "... better planning.",
+  "finding_severity": "unclear",
+  "source": "LIVE-ROW-251 rewritten"
+ },
+ {
+  "id": "G04 (Lesson 2.4)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Update line for 9mobile rebrand",
+  "old": "Telecoms (MTN, Airtel, Glo, 9mobile), cement, airlines",
+  "new": "Telecoms (MTN, Airtel, Glo, 9mobile), cement, airlines. Update: 9mobile has traded as T2 since August 2025.",
+  "finding_severity": "unclear",
+  "source": "OWNER_DECISIONS 2; https://www.premiumtimesng.com/news/more-news/812957-again-9mobile-rebrands-as-t2.html (9 Aug 2025)"
+ },
+ {
+  "id": "G05 (Lesson 4.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "stakeholder view added (tested by LIVE-ROW-72)",
+  "old": "",
+  "new": "Some texts also speak of a stakeholder view of CSR: a business should balance the interests of all its stakeholders ..., not only those of its owners.",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-72"
+ },
+ {
+  "id": "G06 (Lesson 5.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Plc line no longer calls the class note's expansion wrong",
+  "old": "Plc means public limited company; \"public liability company\" is a wrong expansion.",
+  "new": "Plc means public limited company; your class material also writes it as public liability company.",
+  "finding_severity": "class material differs",
+  "source": "Class note 'BUA 101 LECTURE NOTE 2025' (Drive 11Yf56yKt0L906gpV4Etcyuhp1rF9_xZ6): 'Plc., meaning Public Liability Company'; OWNER_DECISIONS 1"
+ },
+ {
+  "id": "G07 (Lesson 5.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "CAMA 2020 change recast as an Update line; class figures (2-50, 7) kept as main text",
+  "old": "Under CAMA 2020, a single person may now form a private company; for this course, keep 2 to 50 as the private range and a minimum of 7 for a public company.",
+  "new": "For this course, keep 2 to 50 as the private range and a minimum of 7 for a public company. Update: under CAMA 2020 one person may form a private company, and a public company needs at least two members.",
+  "finding_severity": "class material differs",
+  "source": "OWNER_DECISIONS 1-2; class note (minimum seven); CAMA 2020 s.18 via https://www.cliffedekkerhofmeyr.com/en/guides/africa-corporate/nigeria/entity-setup/what-are-the-different-types-of-companies-that-can-be-incorporated.html"
+ },
+ {
+  "id": "G08 (Lesson 6.1)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "SMEDAN Update line (nano band)",
+  "old": "micro under 10, small 10 to 49, medium 50 to 199",
+  "new": "(unchanged) + Update: SMEDAN now also lists nano businesses (1 to 2 people), with micro at 3 to 9; small (10 to 49) and medium (50 to 199) are unchanged.",
+  "finding_severity": "unclear",
+  "source": "SMEDAN National Policy on MSMEs (micro <10, small 10-49, medium 50-199): https://www.smedan.gov.ng/images/PDF/NATIONAL-POLICY-ON-MSMEsNew.pdf ; SMEDAN 'Types of businesses' (27 Jan 2025: nano 1-2, micro 3-9, small 10-49, medium 50-199): https://smedan.gov.ng/types-of-businesses/ ; class material has no SMEDAN content"
+ },
+ {
+  "id": "G09 (Lesson 6.1)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "'all the above' coaching replaced by the facts",
+  "old": "When a question asks why small businesses are important and offers several true reasons plus \"all the above\", the answer is all the above: ...",
+  "new": "Why small businesses are important: they give entrepreneurs an outlet, provide specialist support to big firms and introduce new products. All three are correct reasons.",
+  "finding_severity": "unclear",
+  "source": "LIVE-ROW-282 rewritten"
+ },
+ {
+  "id": "G10 (Lesson 6.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "'all the above' coaching replaced; purpose of small-business strategy added (LIVE-ROW-107)",
+  "old": "When \"all the above\" follows persuading funders, showing viability and guiding activities, choose all the above.",
+  "new": "A business plan persuades funders, shows viability and guides activities; all three are correct reasons why it matters. No plan can guarantee profit. / The purpose of a small-business strategy is to achieve the firm's stated objectives.",
+  "finding_severity": "unclear; guide coverage",
+  "source": "LIVE-ROW-286, LIVE-ROW-107"
+ },
+ {
+  "id": "G11 (Lesson 7.1)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Mintzberg named (LIVE-ROW-111, 112, 117, 120, 121)",
+  "old": "The three groups of managerial roles (10 roles in all):",
+  "new": "The three groups of managerial roles (10 roles in all), identified by Henry Mintzberg:",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-111"
+ },
+ {
+  "id": "G12 (Lesson 7.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "span of management; divisional by customer; network structure/virtual organisation; centralisation",
+  "old": "Span of control: ... / divisional (by product or region)",
+  "new": "Span of control (also called span of management) ... / divisional (by product, region (geography) or customer), ... network ... virtual organisation / Centralisation ... Decentralisation ...",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-142-145, 148, 149, 152, 171"
+ },
+ {
+  "id": "G13 (Lesson 7.3)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Tuckman's five stages; groupthink and free-riding",
+  "old": "",
+  "new": "Tuckman's five stages ... / Disadvantages of teams: groupthink, free-riding, conflict and slower decisions.",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-162-169"
+ },
+ {
+  "id": "G14 (Lesson 7.6)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Katz named (LIVE-ROW-122)",
+  "old": "",
+  "new": "Technical, human (interpersonal) and conceptual skills form Robert Katz's three-skill model; decision-making skills are often added as a fourth.",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-122"
+ },
+ {
+  "id": "G15 (Lesson 9.5)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Skinner named (LIVE-ROW-211)",
+  "old": "Reinforcement theory: behaviour ...",
+  "new": "Reinforcement theory (B. F. Skinner): behaviour ...",
+  "finding_severity": "guide coverage",
+  "source": "LIVE-ROW-211"
+ },
+ {
+  "id": "G16 (Lesson 10.1)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "'all of the above' coaching replaced by the facts",
+  "old": "When a question asks what is exchanged in EC and offers money, goods, services and \"all of the above\", choose all of the above. ...",
+  "new": "Money, goods and services are all exchanged in EC, and sales, purchasing and services are all examples of e-business.",
+  "finding_severity": "unclear",
+  "source": "Guide checker finding on 'all of the above' coaching"
+ },
+ {
+  "id": "LIVE-Q01",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q02",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q03",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q04",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q05",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q06",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q08",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q09",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "id": "LIVE-Q10",
+  "file": "BUA101_Theory_Questions.json",
+  "what_changed": "theory question taken verbatim from the guide's end-of-topic 'Theory question'; model answer, marks and marking points written from the guide",
+  "old": "(question only, no model answer or marks)",
+  "new": "model answer + marking points",
+  "finding_severity": "",
+  "source": "guide_live_export.txt; guide checker: all 10 answerable from the guide"
+ },
+ {
+  "held": [
+   {
+    "id": "Topic list against the official outline",
+    "why": "Owner decision: whether 'Organization and Teamwork' (50 live questions use this label; exam study notes list it as its own topic 8) gets its own guide topic, and what to do with guide Topic 10. Nothing renumbered. See QUESTIONS.json."
+   }
+  ]
+ },
+ {
+  "rejected": [
+   {
+    "id": "LIVE-ROW-142 to LIVE-ROW-171 and LIVE-ROW-355 to LIVE-ROW-364 (topic 'Organization and Teamwork' -> 'Management Roles, Functions and Skills')",
+    "why": "'Organization and Teamwork' is a live topic name (task rule: labels must equal the live topic names) and the class exam study notes list 'Organizing and Teamwork' as its own topic. Label kept; the guide gap is fixed by G12/G13 and raised in QUESTIONS.json."
+   },
+   {
+    "id": "LIVE-ROW-172 to 194, 227, 230-232, 247, 365-374 (topic 'Production Systems' -> 'Production Systems and Operations')",
+    "why": "'Production Systems' is the live topic name and the class study notes' title. Label kept; guide title difference raised in QUESTIONS.json."
+   },
+   {
+    "id": "Guide Lesson 1.4/7.2 old-code BUS 112 points (non-compliance consequences, SEC 1980, 'policy: a guide to action')",
+    "why": "Marked optional by the checker; from the old BUS 112 outline, not the 2024/25 outline; no live question tests them. No change (OWNER_DECISIONS 6)."
+   },
+   {
+    "id": "LIVE-ROW-251 checker fix (turn into a NOT question)",
+    "why": "Replaced by the owner's rule: the correct option now states the answer itself (letter B kept)."
+   },
+   {
+    "id": "LIVE-ROW-282 and LIVE-ROW-286 checker fixes (EXCEPT questions)",
+    "why": "The 286 version would have been an exact repeat of LIVE-ROW-109. Both reworded per the owner's rule instead (correct option D states the answer itself)."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide Lesson 5.3 'GTBank Plc' example",
+    "class_version": "Class note uses GTBank Plc as a public company.",
+    "other_version": "Since the 2021 reorganisation the listed company is Guaranty Trust Holding Company Plc (GTCO).",
+    "action": "Unchanged (class example)."
+   },
+   {
+    "id": "Guide Lesson 5.3 'minimum 7' for a public company",
+    "class_version": "Class note: a public company must have at least seven persons.",
+    "other_version": "CAMA 2020: at least two members.",
+    "action": "7 kept as main text; CAMA 2020 given as an Update line (G07)."
+   },
+   {
+    "id": "Guide Lesson 5.3 meaning of Plc",
+    "class_version": "Class note: 'Plc., meaning Public Liability Company'.",
+    "other_version": "Public limited company.",
+    "action": "Guide no longer calls the class wording wrong; both given (G06)."
+   }
+  ]
+ },
+ {
+  "id": "guide T0.md-T10.md",
+  "file": "BUA101_Study_Guide_Platform_Files/T0.md to T10.md",
+  "what_changed": "Study guide rebuilt as full platform files (T0 home page, T1 to T10 topics, 58 lessons) by transcribing the live guide word for word; all 16 GUIDE_FIX_LIST.md edits (G01 to G16) then applied. Replace the live guide with these files.",
+  "old": "Live guide only (Study guide.pdf as on the platform, 22 Dec 2026); fixes listed in GUIDE_FIX_LIST.md for editing on the platform",
+  "new": "BUA101_Study_Guide_Platform_Files/T0.md to T10.md, with G01 to G16 already applied",
+  "finding_severity": "rule",
+  "source": "Live study guide PDF (22 Dec 2026); GUIDE_FIX_LIST.md"
+ },
+ {
+  "notes": [
+   {
+    "note": "SMEDAN size bands (LIVE-ROW-89 to 92) checked first: the SMEDAN National Policy on MSMEs gives micro under 10, small 10-49, medium 50-199 employees, exactly as the guide and the four questions. SMEDAN's 27 Jan 2025 web article adds nano (1-2) and puts micro at 3-9. The class material (lecture note, Module 1 slides, production/motivation slides, economics slides, exam study notes) does not mention SMEDAN, so there is no class-note conflict. Questions unchanged; guide gets one Update line (G08)."
+   },
+   {
+    "note": "All 389 bank IDs are placeholders LIVE-ROW-1 to LIVE-ROW-389 (row numbers of the live 'Practice questions.xlsx'); real platform IDs are unknown."
+   },
+   {
+    "note": "No real past THEORY paper for BUA 101 (or BUS 111/112) was found in Drive: the three question files are objective only. No past theory questions added."
+   },
+   {
+    "note": "Second review of 54 checker findings: 41 agreed, 6 agreed with a better fix, 5 rejected, 1 kept as class material (GTBank), 1 held for the owner (topic structure)."
+   }
+  ]
+ }
+]

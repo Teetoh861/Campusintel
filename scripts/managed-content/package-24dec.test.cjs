@@ -4,11 +4,12 @@ const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const path = require('node:path')
 const { test } = require('node:test')
-const { COURSES, ENGINE_MIGRATION, PACKAGE, migrationFor } = require('./package-24dec-config.cjs')
+const { COURSES, ENGINE_MIGRATION, PACKAGE, RETIRE_MIGRATION, migrationFor } = require('./package-24dec-config.cjs')
 const { SHAPES, SOURCE, decoded, readCourse, sourceFile, sourceOutputs } = require('./package-24dec-import.cjs')
-const { readHome, readTopic, topicLayout } = require('./package-24dec-layout.cjs')
+const { numberedLines, readHome, readTopic, topicLayout, words } = require('./package-24dec-layout.cjs')
 const { isRecorded, matchQuestions, namesId, takeChanges } = require('./package-24dec-match.cjs')
-const { allReviewed } = require('./package-24dec.cjs')
+const { allReviewed, keepSiteLines, linesGone, sameCells, theoryPayloads } = require('./package-24dec.cjs')
+const { courseDocument, engineSql, retireSql } = require('./package-24dec-sql.cjs')
 const { UNDO, withUndo } = require('./package-24dec-tests.cjs')
 
 const MIGRATIONS = path.resolve(__dirname, '../../supabase/migrations')
@@ -95,7 +96,104 @@ test('a guide file changes layout and no word', () => {
   assert.deepEqual([read.rules, read.theory.answerLabel], [['theory answer: its label'], '*Answer outline:*'])
   assert.equal(readTopic(`${TOPIC}\n### Theory question\n\nExplain two forms.\n${nudge}`, 'T2').theoryPrompt, 'Explain two forms.')
   assert.throws(() => topicLayout(`${TOPIC}\n> **Practise this topic →** [[NUDGE:3]]\n`, 'T2'), /this topic's practice link/)
-  assert.throws(() => readTopic(`${TOPIC}\n### Quick check\n\n1. What?\n`, 'T2'), /unexpected section/)
+  assert.throws(() => readTopic(`${TOPIC}\n### Further reading\n\n- A book.\n${nudge}`, 'T2'), /unexpected section/)
+  assert.deepEqual(readTopic(`${TOPIC.replace('- One form.', '#### Two kinds\n\n- One form.')}${nudge}`, 'T2').lessons[0].mustKnow[0].text, [{ text: 'Two kinds', bold: true }])
+})
+
+// GST111 and GST212 as her files have them: every question of the quick check on one line (task 40).
+const CHECKED = `## Topic 2: Listening
+
+**What you must know**
+
+- **Listening** is active.
+
+### Lesson 2.1: The factors
+
+**Must know**
+
+- Three factors.
+
+### Quick check
+
+1. Define listening. 2. Name the three factors (e.g. noise)? 3. Say "why". 4. Give 2. or more reasons.
+
+> **Practise this topic →** [[NUDGE:2]]
+`
+test('the questions of a quick check are a numbered list, one a line, and every word stays', () => {
+  const topic = readTopic(CHECKED, 'T2'), questions = topic.recap[0].items.map(item => item.text.map(part => part.text).join(''))
+  assert.deepEqual(questions, ['Define listening.', 'Name the three factors (e.g. noise)?', 'Say "why".', 'Give 2. or more reasons.'])
+  assert.deepEqual([topic.format, topic.recapTitle, topic.recap[0].ordered, topic.introMore[0].type], ['sections', 'Quick check', true, 'list'])
+  assert.equal(questions.map((question, index) => `${index + 1}. ${question}`).join(' '), CHECKED.split('### Quick check\n\n')[1].split('\n')[0])
+  assert.deepEqual(words(topicLayout(CHECKED, 'T2').source), words(CHECKED).slice(0, words(topicLayout(CHECKED, 'T2').source).length))
+  // A list that skips a number, or repeats one, is not split by guess.
+  assert.deepEqual(numberedLines('1. One. 3. Three.', 'x'), ['1. One. 3. Three.'])
+  assert.throws(() => numberedLines('1. One. 2. Two. 2. Again.', 'x'), /number 2 once/)
+  // GST212 closes with a recap: the quick check is the section before it.
+  const recap = readTopic(CHECKED.replace('\n> **Practise', '\n### One-minute recap\n\nIt is active.\n\n> **Practise'), 'T2')
+  assert.deepEqual([recap.recapTitle, recap.lessons.at(-1).title, recap.lessons.at(-1).number], ['One-minute recap', 'Quick check', '2.2'])
+})
+
+test('every GST111 and GST212 topic on the site has its quick check as a list of questions', () => {
+  for (const code of ['GST111', 'GST212']) {
+    const course = COURSES.find(row => row.code === code), sql = fs.readFileSync(path.join(MIGRATIONS, migrationFor(course)), 'utf8')
+    const doc = JSON.parse([...sql.matchAll(/\$package_24dec\$([\s\S]*?)\$package_24dec\$/g)].map(row => row[1]).join(''))
+    const topics = doc.items.filter(item => item.kind === 'note').map(item => item.after)
+    assert.equal(topics.length, course.expected.topics, code)
+    for (const topic of topics) {
+      const [list, ...rest] = topic.recapTitle === 'Quick check' ? topic.recap : topic.lessons.find(lesson => lesson.title.startsWith('Quick check')).mustKnow
+      assert.ok(list.type === 'list' && list.ordered && list.items.length > 3 && !rest.length, `${code} topic ${topic.number}`)
+      for (const item of list.items) assert.doesNotMatch(item.text.map(part => part.text).join(''), /[.?] \d+\. [A-Z]/, `${code} topic ${topic.number}: one question a line`)
+    }
+  }
+})
+
+test('a lesson or a line whose text on the site stays is the site\'s, and nothing else of hers changes', () => {
+  const nudge = '\n> **Practise this topic →** [[NUDGE:2]]\n', two = TOPIC.replace('- One form.', '- One form (1971).\n- Another form.') + nudge
+  const site = readTopic(two.replace('1971', '1970').replace('- Another form.', '- Another form of it.'), 'T2'), hers = readTopic(two, 'T2')
+  assert.deepEqual(readTopic(two, 'T2', { 2.1: site.lessons[0] }).lessons, site.lessons)
+  const kept = keepSiteLines({ code: 'X', siteLines: { 2.1: ['One form'] } }, hers, site)
+  assert.deepEqual(kept.lessons[0].mustKnow[0].items.map(item => item.text[0].text), ['One form (1970).', 'Another form.'])
+  assert.throws(() => keepSiteLines({ code: 'X', siteLines: { 2.1: ['Third form'] } }, hers, site), /one line on each side/)
+  assert.throws(() => keepSiteLines({ code: 'X', siteLines: { 2.1: ['One form'] } }, hers, hers), /and another/)
+})
+
+test('a line that goes from a page is found, however it is spaced; a changed number or sign is another line', () => {
+  const page = text => ({ body: text })
+  assert.deepEqual(linesGone(page('Cost is  the price; 1. Pay it.'), page('Cost is the price, 1. Pay it.'), []), [])
+  assert.deepEqual(linesGone(page('Slope = -2 at 1.5%'), page('Slope = -2 at 1.4%'), []), ['Slope = -2 at 1.5%'])
+  assert.deepEqual(linesGone(page('MR = 100 - 10Q'), page('MR = 100 10Q'), []), ['MR = 100 - 10Q'])
+  assert.deepEqual(linesGone(page('Set up in 1992.'), page('Set up in 1991.'), [{ old: 'in 1992', new: 'in 1991' }]), [])
+})
+
+test('options in another order are taken only where she records it, and the answer stays the same option', () => {
+  const live = question('X-1', 'What is a wage?'), hers = question('X-1', 'What is a wage?', { options: ['two', 'one', 'three', 'four'], correctOption: 0 })
+  const said = [{ id: 'X-1', what_changed: 'option positions swapped', old: 'answer B', new: 'answer A (same correct option text)' }]
+  const swapped = [{ id: 'X-1', what_changed: 'answer', old: 'B', new: 'A' }, { id: 'X-1', what_changed: 'option A', old: 'one', new: 'two' }, { id: 'X-1', what_changed: 'option B', old: 'two', new: 'one' }]
+  for (const changes of [said, swapped]) assert.deepEqual([takeChanges({ hers, live }, changes).payload.options, takeChanges({ hers, live }, changes).payload.correctOption], [['two', 'one', 'three', 'four'], 0])
+  const other = question('X-1', 'What is a wage?', { options: ['two', 'one', 'three', 'four'], correctOption: 1 })
+  for (const changes of [said, swapped, swapped.slice(0, 2)]) assert.equal(takeChanges({ hers: other, live }, changes).payload, live.payload, 'another option marked')
+  assert.equal(takeChanges({ hers, live }, swapped.slice(0, 2)).payload, live.payload, 'half a record')
+})
+
+test('her records in their other forms: JSON text, a numbered topic, a short text inside a longer one', () => {
+  const live = question('X-1', 'What is a wage?', { section: 'Pay', options: ['a', 'b', 'c', 'All of these'], correctOption: 3, explanation: 'All three pay, so "All of these" is right. a wage is pay.' })
+  const hers = question('X-1', 'What is a wage?', { section: 'Labour', options: ['a', 'b', 'c', 'a, b and c'], correctOption: 3, explanation: 'All three pay, so a, b and c is right. A wage is pay.' })
+  const changes = [{ id: 'X-1', what_changed: 'option D', old: 'All of these', new: 'a, b and c' }, { id: 'X-1', what_changed: 'topic', old: '2. Pay', new: 'Labour' },
+    { id: 'X-1', what_changed: 'explanation', old: 'so "All of these" is right', new: 'so a, b and c is right' }, { id: 'X-1', what_changed: 'explanation', old: "sentence(s) starting with lower-case 'a'", new: "capital 'A'" }]
+  const { payload, listed } = takeChanges({ hers, live }, changes)
+  assert.deepEqual([payload, listed], [hers.payload, []])
+  const json = [{ id: 'X-1', what_changed: 'one version', old: '{"question": "What is a wage?"}', new: '{"question": "What is a wage now?"}' }]
+  assert.equal(takeChanges({ hers: question('X-1', 'What is a wage now?'), live: question('X-1', 'What is a wage?') }, json).payload.prompt, 'What is a wage now?')
+  // A change she only describes is taken where the config names it, and only there.
+  const reworded = { hers: question('X-1', 'What is pay?'), live: question('X-1', 'What is a wage?', { explanation: 'Why What is pay?' }) }
+  assert.deepEqual(takeChanges(reworded, [], { said: name => name === 'X-1 question' }).taken, ['question'])
+})
+
+test('a theory table keeps its cells, and a sub-part indented under a paragraph is a paragraph', () => {
+  assert.throws(() => sameCells('Cash | 8,000 | ', 'Cash |  | 8,000', 'x'), /the cells of this row/)
+  sameCells('Cash | 8,000 | ', 'Cash | 8,000 |  ', 'x')
+  const row = { id: 'X-T001', topic: 'T', question: '(a) Find the interest:\n\n  (i) simple; (ii) compound. (15 marks)', marks: 15, model_answer: 'It is ₦5.', marking_points: ['Interest found (15 marks)'] }
+  assert.equal(theoryPayloads(row, 'x').theory_question.prompt, '(a) Find the interest:\n\n(i) simple; (ii) compound. (15 marks)')
 })
 
 test('a home page gives the fields the site shows, and names what it does not show', () => {
@@ -136,6 +234,8 @@ test('one migration a course, after the publisher, each naming its own course an
   const files = COURSES.map(migrationFor)
   assert.deepEqual(files, [...new Set(files)].sort())
   assert.ok(files.every(file => file > ENGINE_MIGRATION))
+  // The publisher learns to take a topic off the site before the first course that does.
+  assert.ok(COURSES.filter(course => (COURSES.find(row => row.code === course.copyOf) ?? course).retired).every(course => migrationFor(course) > RETIRE_MIGRATION))
   for (const course of COURSES) {
     const sql = fs.readFileSync(path.join(MIGRATIONS, migrationFor(course)), 'utf8')
     assert.deepEqual([...sql.matchAll(/^select private\.apply_package_course\('([a-z0-9_]+)', 'apply'\);$/gm)].map(row => row[1]),
@@ -149,4 +249,15 @@ test('an earlier test gets the undo once, under its plan', () => {
   assert.equal(once, `begin;\nselect no_plan();\n${UNDO}\nselect 1;\n`)
   assert.equal(withUndo(once, 'x'), once)
   assert.throws(() => withUndo('begin;\n', 'x'), /one line opens its plan/)
+})
+
+test('the publisher that takes a topic off the site is the first one, with that and nothing else', () => {
+  assert.equal(fs.readFileSync(path.join(MIGRATIONS, ENGINE_MIGRATION), 'utf8'), engineSql(), 'the first one is on the site and stays')
+  const retire = retireSql(), lines = sql => sql.split('\n').map(line => line.replace('create or replace function', 'create function'))
+  const first = new Set(lines(engineSql())), added = lines(retire).filter(line => !line.startsWith('--') && !first.has(line))
+  assert.ok(added.length > 0 && added.length < 16 && added.every(line => !/\b(delete|drop|alter|grant)\b/i.test(line)), added.join('\n'))
+  assert.doesNotMatch(retire, /^create function|^revoke|^grant/m)
+  const document = JSON.parse(courseDocument({ rule: 'x', courseId: 'c', contentKey: 'k', audited: {}, items: [
+    { kind: 'note', itemId: 'n', sourceKey: 'guide-topic:6', base: 2, md5: 'm', before: {}, after: null, retire: true }] }))
+  assert.deepEqual(document.items, [{ kind: 'note', itemId: 'n', sourceKey: 'guide-topic:6', base: 2, md5: 'm', retire: true }])
 })

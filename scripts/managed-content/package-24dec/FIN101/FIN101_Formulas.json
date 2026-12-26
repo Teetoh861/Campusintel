@@ -1,0 +1,401 @@
+[
+ {
+  "id": "FIN101-F001",
+  "course": "FIN101",
+  "topic": "Overview of finance",
+  "name": "Dividend paid",
+  "formula": "Dividend = Payout ratio × Profit after tax"
+ },
+ {
+  "id": "FIN101-F002",
+  "course": "FIN101",
+  "topic": "Overview of finance",
+  "name": "Retained earnings",
+  "formula": "Retained = Profit after tax − Dividend"
+ },
+ {
+  "id": "FIN101-F003",
+  "course": "FIN101",
+  "topic": "Overview of finance",
+  "name": "Budget variance",
+  "formula": "Variance = Actual − Budget; % = Variance ÷ Budget × 100"
+ },
+ {
+  "id": "FIN101-F004",
+  "course": "FIN101",
+  "topic": "Objective of a firm",
+  "name": "Net present value",
+  "formula": "NPV = Σ [Cash flow ÷ (1 + r)ⁿ] − Initial cost"
+ },
+ {
+  "id": "FIN101-F005",
+  "course": "FIN101",
+  "topic": "Objective of a firm",
+  "name": "Gain in shareholder wealth",
+  "formula": "Gain = Shares × (Closing price − Opening price + Dividend per share)"
+ },
+ {
+  "id": "FIN101-F006",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Expected return",
+  "formula": "ER = Σ (P × R)"
+ },
+ {
+  "id": "FIN101-F007",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Variance",
+  "formula": "Variance = Σ P × (R − ER)²"
+ },
+ {
+  "id": "FIN101-F008",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Variance (shortcut)",
+  "formula": "Variance = Σ (P × R²) − ER²"
+ },
+ {
+  "id": "FIN101-F009",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Standard deviation",
+  "formula": "SD = √Variance"
+ },
+ {
+  "id": "FIN101-F010",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Coefficient of variation",
+  "formula": "CV = SD ÷ ER × 100"
+ },
+ {
+  "id": "FIN101-F011",
+  "course": "FIN101",
+  "topic": "Analysis of risk",
+  "name": "Decision rule",
+  "formula": "Risk-averse: lowest CV; risk-taker: highest risk; risk-neutral: highest ER"
+ },
+ {
+  "id": "FIN101-F012",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Simple interest",
+  "formula": "SI = P × R × T; A = P(1 + RT)"
+ },
+ {
+  "id": "FIN101-F013",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Banker's interest",
+  "formula": "SI = P × R × Days ÷ 360"
+ },
+ {
+  "id": "FIN101-F014",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Compound amount",
+  "formula": "FV = PV × (1 + r)ⁿ"
+ },
+ {
+  "id": "FIN101-F015",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "m times a year",
+  "formula": "FV = PV × (1 + r/m)^(n × m)"
+ },
+ {
+  "id": "FIN101-F016",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Continuous compounding",
+  "formula": "FV = PV × e^(r × n)"
+ },
+ {
+  "id": "FIN101-F017",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Present value",
+  "formula": "PV = FV ÷ (1 + r)ⁿ"
+ },
+ {
+  "id": "FIN101-F018",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Effective annual rate",
+  "formula": "EAR = (1 + r/m)^m − 1"
+ },
+ {
+  "id": "FIN101-F019",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Time",
+  "formula": "n = log(FV ÷ PV) ÷ log(1 + r)"
+ },
+ {
+  "id": "FIN101-F020",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Rate",
+  "formula": "r = (FV ÷ PV)^(1/n) − 1"
+ },
+ {
+  "id": "FIN101-F021",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "FV of ordinary annuity",
+  "formula": "FV = A × [(1 + r)ⁿ − 1] ÷ r"
+ },
+ {
+  "id": "FIN101-F022",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "PV of ordinary annuity",
+  "formula": "PV = A × [1 − (1 + r)⁻ⁿ] ÷ r"
+ },
+ {
+  "id": "FIN101-F023",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Annuity due",
+  "formula": "FV or PV (due) = Ordinary FV or PV × (1 + r)"
+ },
+ {
+  "id": "FIN101-F024",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Perpetuity",
+  "formula": "PV = A ÷ r"
+ },
+ {
+  "id": "FIN101-F025",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Deferred annuity",
+  "formula": "PV = A × [1 − (1 + r)⁻ⁿ] ÷ r × (1 + r)⁻ᵏ"
+ },
+ {
+  "id": "FIN101-F026",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Sinking fund",
+  "formula": "A = FV × r ÷ [(1 + r)ⁿ − 1]"
+ },
+ {
+  "id": "FIN101-F027",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Loan instalment",
+  "formula": "A = Loan × r ÷ [1 − (1 + r)⁻ⁿ]"
+ },
+ {
+  "id": "FIN101-F028",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Arithmetic progression",
+  "formula": "Tₙ = a + (n − 1)d; Sₙ = n/2 × [2a + (n − 1)d]"
+ },
+ {
+  "id": "FIN101-F029",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Geometric progression",
+  "formula": "Tₙ = a × rⁿ⁻¹; Sₙ = a(rⁿ − 1) ÷ (r − 1)"
+ },
+ {
+  "id": "FIN101-F030",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Sum to infinity",
+  "formula": "S∞ = a ÷ (1 − r), −1 < r < 1"
+ },
+ {
+  "id": "FIN101-F031",
+  "course": "FIN101",
+  "topic": "Financial mathematics",
+  "name": "Present value of wealth",
+  "formula": "W₀ = Y₀ + Y₁ ÷ (1 + r)"
+ },
+ {
+  "id": "FIN101-F032",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Working capital",
+  "formula": "Working capital = Current assets − Current liabilities"
+ },
+ {
+  "id": "FIN101-F033",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Current ratio",
+  "formula": "Current assets ÷ Current liabilities (ideal 2 : 1)"
+ },
+ {
+  "id": "FIN101-F034",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Quick ratio",
+  "formula": "(Current assets − Inventory) ÷ Current liabilities (ideal 1 : 1)"
+ },
+ {
+  "id": "FIN101-F035",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Cash ratio",
+  "formula": "Cash ÷ Current liabilities"
+ },
+ {
+  "id": "FIN101-F036",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Inventory turnover",
+  "formula": "Cost of sales ÷ Average inventory"
+ },
+ {
+  "id": "FIN101-F037",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Receivables days",
+  "formula": "Trade receivables ÷ Credit sales × 365"
+ },
+ {
+  "id": "FIN101-F038",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Payables days",
+  "formula": "Trade payables ÷ Credit purchases × 365"
+ },
+ {
+  "id": "FIN101-F039",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Asset turnover",
+  "formula": "Sales ÷ Total assets"
+ },
+ {
+  "id": "FIN101-F040",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Gross / net margin",
+  "formula": "Gross (or net) profit ÷ Sales × 100"
+ },
+ {
+  "id": "FIN101-F041",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "ROCE",
+  "formula": "EBIT ÷ Capital employed × 100; Capital employed = Total assets − Current liabilities"
+ },
+ {
+  "id": "FIN101-F042",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "ROE",
+  "formula": "Profit after tax ÷ Shareholders' equity × 100"
+ },
+ {
+  "id": "FIN101-F043",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Gearing",
+  "formula": "(Debt + Preference capital) ÷ Equity capital"
+ },
+ {
+  "id": "FIN101-F044",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Debt ratio",
+  "formula": "Total debt ÷ Total assets × 100"
+ },
+ {
+  "id": "FIN101-F045",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Interest cover",
+  "formula": "EBIT ÷ Interest"
+ },
+ {
+  "id": "FIN101-F046",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "EPS",
+  "formula": "(Profit after tax − Preference dividend) ÷ Number of ordinary shares"
+ },
+ {
+  "id": "FIN101-F047",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "DPS",
+  "formula": "Ordinary dividend ÷ Number of ordinary shares"
+ },
+ {
+  "id": "FIN101-F048",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "P/E ratio",
+  "formula": "Market price per share ÷ EPS"
+ },
+ {
+  "id": "FIN101-F049",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Dividend yield",
+  "formula": "DPS ÷ Market price per share × 100"
+ },
+ {
+  "id": "FIN101-F050",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Earnings yield",
+  "formula": "EPS ÷ Market price per share × 100"
+ },
+ {
+  "id": "FIN101-F051",
+  "course": "FIN101",
+  "topic": "Financial statement analysis",
+  "name": "Dividend cover",
+  "formula": "EPS ÷ DPS; Payout ratio = DPS ÷ EPS × 100"
+ },
+ {
+  "id": "FIN101-F052",
+  "course": "FIN101",
+  "topic": "Financial markets",
+  "name": "Treasury bill discount",
+  "formula": "Discount = Face value × Rate × Days ÷ 365"
+ },
+ {
+  "id": "FIN101-F053",
+  "course": "FIN101",
+  "topic": "Financial markets",
+  "name": "Treasury bill yield",
+  "formula": "Yield = (Discount ÷ Price) × (365 ÷ Days)"
+ },
+ {
+  "id": "FIN101-F054",
+  "course": "FIN101",
+  "topic": "Financial markets",
+  "name": "Cost of trade credit",
+  "formula": "[d ÷ (100 − d)] × [365 ÷ (Credit period − Discount period)]"
+ },
+ {
+  "id": "FIN101-F055",
+  "course": "FIN101",
+  "topic": "Financial markets",
+  "name": "Factoring advance",
+  "formula": "Advance = Advance rate × Receivables; Fee = Fee rate × Receivables"
+ },
+ {
+  "id": "FIN101-F056",
+  "course": "FIN101",
+  "topic": "Forms of business firm",
+  "name": "Partnership profit",
+  "formula": "Remainder = Profit − Interest on capital − Salaries; shared in the agreed ratio"
+ },
+ {
+  "id": "FIN101-F057",
+  "course": "FIN101",
+  "topic": "Forms of business firm",
+  "name": "No agreement",
+  "formula": "Profit shared equally; no interest on capital or salary"
+ }
+]

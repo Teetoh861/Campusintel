@@ -1,0 +1,116 @@
+[
+  {
+    "id": "AMS103-T001",
+    "topic": "The Computer System: Hardware, Humanware and Components",
+    "question": "(a) Distinguish between RAM and ROM under four headings. (8 marks)\n\n(b) Explain the term secondary storage and give three examples. (4.5 marks)\n\n(c) Distinguish between batch processing and real-time processing, giving two examples of each. (5 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)**\n\n| | RAM (Random Access Memory) | ROM (Read-Only Memory) |\n|---|---|---|\n| Use | Holds the operating system, programs and data **currently in use** | Holds firmware such as the **BIOS** and the **bootstrap loader** that starts the computer |\n| Read/write | Can be read and written | Written by the manufacturer; users cannot change it |\n| Volatility | **Volatile**: loses its contents when power is off | **Non-volatile**: keeps its contents permanently |\n| Examples | DRAM, SDRAM, SRAM | BIOS chip |\n\n**(b)** Secondary storage keeps data and programs **permanently outside main memory**, so they survive when power is off. Examples: hard disk (magnetic), DVD or CD (optical), USB flash drive, magnetic tape. RAM, ROM and cache are **not** secondary storage.\n\n**(c)** In **batch processing**, transactions are collected over a period and processed together at a scheduled time, so results are delayed (e.g. monthly payroll, electricity billing). In **real-time processing**, each input is processed immediately so the output can affect what is happening now; it is time-critical and always up to date (e.g. air traffic control, patient monitoring).",
+    "marking_points": [
+      "(a) Four headings, two marks each (8 marks)",
+      "(b) Meaning of secondary storage (1.5 marks)",
+      "(b) Three examples (3 marks)",
+      "(c) Batch vs real-time explained (3 marks)",
+      "(c) Two examples of each (2 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T002",
+    "topic": "Information Representation and Number Systems",
+    "question": "(a) Define a bit, a nibble and a byte. (3 marks)\n\n(b) Convert 157₁₀ to binary, octal and hexadecimal, showing your working. (6 marks)\n\n(c) Convert 101101.101₂ to decimal. (4 marks)\n\n(d) Convert 23.625₁₀ to binary. (4.5 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** A **bit** (binary digit) is the smallest unit of data: 0 or 1. A **nibble** is 4 bits. A **byte** is 8 bits.\n\n**(b)** Binary: 157÷2 = 78 r1; 78÷2 = 39 r0; 39÷2 = 19 r1; 19÷2 = 9 r1; 9÷2 = 4 r1; 4÷2 = 2 r0; 2÷2 = 1 r0; 1÷2 = 0 r1. Reading bottom to top: **10011101₂**.\n\nOctal: 157÷8 = 19 r5; 19÷8 = 2 r3; 2÷8 = 0 r2 → **235₈** (check by grouping: 10 | 011 | 101 = 2 3 5).\n\nHex: 157÷16 = 9 r13 (D); 9÷16 = 0 r9 → **9D₁₆** (check: 1001 | 1101 = 9 D).\n\n**(c)** Whole part: 101101₂ = 32 + 8 + 4 + 1 = 45. Fraction: .101₂ = ½ + 0 + ⅛ = 0.625. So 101101.101₂ = **45.625**.\n\n**(d)** Whole part: 23 = 16 + 4 + 2 + 1 = 10111. Fraction: 0.625 × 2 = 1.25 → 1; 0.25 × 2 = 0.5 → 0; 0.5 × 2 = 1.0 → 1 → .101 (read top to bottom). So 23.625 = **10111.101₂**.",
+    "marking_points": [
+      "(a) Three definitions (3 marks)",
+      "(b) Binary with working (2 marks)",
+      "(b) Octal (2 marks)",
+      "(b) Hexadecimal (2 marks)",
+      "(c) Whole and fraction parts, 45.625 (4 marks)",
+      "(d) 10111.101 with working (4.5 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T003",
+    "topic": "Information Representation and Number Systems",
+    "question": "Work the following in binary, showing your working.\n\n(a) 110110₂ + 101011₂ (3 marks)\n\n(b) 11101₂ − 1110₂ (3 marks)\n\n(c) 1101₂ × 101₂ (3 marks)\n\n(d) Find the 8-bit 2's complement of 23, and use it to work out 30 − 23. (5 marks)\n\n(e) Find the 9's and 10's complements of 3825. (3.5 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** 110110 (54) + 101011 (43) = **1100001₂** (= 97).\n\n**(b)** 11101 (29) − 1110 (14) = **1111₂** (= 15).\n\n**(c)** 1101 × 101: 1101 + 0000 + 110100 = **1000001₂** (13 × 5 = 65).\n\n**(d)** 23 = 00010111. Flip every bit: 11101000. Add 1: **11101001** (= −23).\n\n30 − 23 = 30 + (−23): 00011110 + 11101001 = 1 00000111. Drop the carry out of the 8th bit: **00000111₂ = 7**.\n\n**(e)** 9's complement: 9 − 3 = 6, 9 − 8 = 1, 9 − 2 = 7, 9 − 5 = 4 → **6174**. 10's complement = 6174 + 1 = **6175**.",
+    "marking_points": [
+      "(a) 1100001 (3 marks)",
+      "(b) 1111 (3 marks)",
+      "(c) 1000001 (3 marks)",
+      "(d) 2's complement of 23 (2.5 marks)",
+      "(d) 30 − 23 = 00000111 (2.5 marks)",
+      "(e) 6174 and 6175 (3.5 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T004",
+    "topic": "Information Representation and Number Systems",
+    "question": "(a) How many bytes and how many bits are there in 8 MB (1 MB = 1,024 × 1,024 bytes)? (5 marks)\n\n(b) How long will it take to transfer a file of 2,147,483,648 bytes over a link of 50 Mbit/s (1 Mbit/s = 1,000,000 bits per second)? (6 marks)\n\n(c) How much data, in megabytes, is transferred in 2 minutes at 40 Mbit/s? (4.5 marks)\n\n(d) Explain why bytes must be changed to bits before dividing by a speed in Mbit/s. (2 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** 8 × 1,024 × 1,024 = **8,388,608 bytes**. × 8 = **67,108,864 bits**.\n\n**(b)** Bits = 2,147,483,648 × 8 = 17,179,869,184. Time = 17,179,869,184 ÷ 50,000,000 = **343.6 seconds** (about 5.7 minutes).\n\n**(c)** 2 minutes = 120 s. Data = 40 × 120 = 4,800 megabits. ÷ 8 = **600 megabytes** (600,000,000 bytes, since the speed uses mega = 1,000,000).\n\n**(d)** Link speeds are measured in **bits** per second, while file sizes are in **bytes**. One byte is 8 bits, so dividing bytes by a bit-speed would understate the time eight times.",
+    "marking_points": [
+      "(a) Bytes (2.5 marks)",
+      "(a) Bits (2.5 marks)",
+      "(b) Conversion to bits (3 marks)",
+      "(b) Time 343.6 s (3 marks)",
+      "(c) 600 MB with working (4.5 marks)",
+      "(d) Explanation (2 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T005",
+    "topic": "Introduction to Programming and Visual Basic",
+    "question": "(a) State four rules for naming variables in Visual Basic, and classify Tax Rate, Tax_Rate and 2Rate as valid or invalid. (6 marks)\n\n(b) State the order of precedence of VB arithmetic operators and evaluate: (i) 5 + 3 * 2 ^ 2 Mod 5; (ii) 25 \\ 4 * 2; (iii) -2 ^ 4. (8 marks)\n\n(c) State a suitable data type for a course code, a CGPA and a Yes/No answer. (3.5 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** A variable name must begin with a letter; may contain only letters, digits and underscores (no spaces or symbols); must not be a keyword; must not exceed 255 characters. `Tax_Rate` is **valid**; `Tax Rate` is **invalid** (space); `2Rate` is **invalid** (starts with a digit).\n\n**(b)** Order: `^` → negation → `*` and `/` → `\\` (integer division) → `Mod` → `+` and `−`.\n\n(i) 2 ^ 2 = 4; 3 * 4 = 12; 12 Mod 5 = 2; 5 + 2 = **7**.\n\n(ii) `*` comes before `\\`: 4 * 2 = 8; 25 \\ 8 = **3**.\n\n(iii) `^` comes before negation: −(2 ^ 4) = **−16**.\n\n**(c)** Course code (e.g. \"FSC113\"): **String**. CGPA (e.g. 4.35): **Single, Double or Decimal**. Yes/No: **Boolean** (True/False).",
+    "marking_points": [
+      "(a) Four rules (4 marks)",
+      "(a) Classification (2 marks)",
+      "(b) Order of precedence (2 marks)",
+      "(b) Three evaluations, 2 marks each (6 marks)",
+      "(c) Three data types (3.5 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T006",
+    "topic": "Control Structures in Visual Basic",
+    "question": "(a) Name the three control structures and give one VB statement for each. (4.5 marks)\n\n(b) Trace the loop below and state the number of passes and the final value of Sum. (5 marks)\n\n```\nSum = 0\nFor i = 1 To 9 Step 2\n    Sum = Sum + i\nNext i\n```\n\n(c) Trace the loop below and state the final values of Amount and Years. (5 marks)\n\n```\nAmount = 300: Years = 0\nDo While Amount < 5000\n    Amount = Amount * 2\n    Years = Years + 1\nLoop\n```\n\n(d) Distinguish between Do While...Loop and Do...Loop Until. (3 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** **Sequence:** ordinary statements run in order, e.g. `Total = A + B`. **Selection:** If...Then...Else or Select Case. **Iteration:** For...Next, Do...Loop or While...Wend.\n\n**(b)** i takes the values 1, 3, 5, 7, 9: passes = whole part of (9 − 1) ÷ 2 = 4, plus 1 = **5**. Sum = 1 + 3 + 5 + 7 + 9 = **25**.\n\n**(c)** Passes: 600 (1), 1,200 (2), 2,400 (3), 4,800 (4), 9,600 (5). Now 9,600 < 5,000 is False, so the loop stops. **Amount = 9,600; Years = 5.**\n\n**(d)** Do While...Loop tests its condition at the **top** and repeats while it is True, so it may not run at all. Do...Loop Until tests at the **bottom** and repeats until the condition becomes True, so its body always runs **at least once**.",
+    "marking_points": [
+      "(a) Three structures with statements (4.5 marks)",
+      "(b) 5 passes (2 marks)",
+      "(b) Sum = 25 (3 marks)",
+      "(c) Trace (3 marks)",
+      "(c) Amount 9,600 and Years 5 (2 marks)",
+      "(d) Difference (3 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T007",
+    "topic": "Computer Applications and the Computing Discipline",
+    "question": "(a) A shop gives 10% off purchases of ₦50,000 or more and 5% off purchases of ₦20,000 or more, using an If...ElseIf...Else statement. Write the statement and find the discount on purchases of ₦75,000, ₦20,000 and ₦15,000. (7.5 marks)\n\n(b) A spreadsheet holds weekly sales of ₦12,000, ₦15,500, ₦9,000, ₦20,500 and ₦13,000 in B2:B6. Write formulas for the total, the average and a 5% commission on the total, and work them out. (6 marks)\n\n(c) Explain what happens to these results if one sale is changed. (4 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)**\n\n```\nIf Amount >= 50000 Then\n    Discount = Amount * 0.1\nElseIf Amount >= 20000 Then\n    Discount = Amount * 0.05\nElse\n    Discount = 0\nEnd If\n```\n\n- ₦75,000: first test True → 75,000 × 0.1 = **₦7,500**.\n- ₦20,000: first test False; 20,000 >= 20,000 True → 20,000 × 0.05 = **₦1,000**.\n- ₦15,000: both tests False → **₦0**.\n\n**(b)** B7: `=SUM(B2:B6)` = 12,000 + 15,500 + 9,000 + 20,500 + 13,000 = **₦70,000**.\n\nB8: `=AVERAGE(B2:B6)` = 70,000 ÷ 5 = **₦14,000**.\n\nB9: `=B7*5%` = 70,000 × 0.05 = **₦3,500**.\n\n**(c)** The cells hold **formulas**, not typed numbers, so the spreadsheet **recalculates automatically**: if a sale changes, the total, average and commission update at once without retyping. This is the main advantage of a spreadsheet over manual calculation.",
+    "marking_points": [
+      "(a) Correct If...ElseIf statement (3 marks)",
+      "(a) Three discounts (4.5 marks)",
+      "(b) Three formulas with results (6 marks)",
+      "(c) Automatic recalculation explained (4 marks)"
+    ]
+  },
+  {
+    "id": "AMS103-T008",
+    "topic": "Computer Applications and the Computing Discipline",
+    "question": "(a) Explain how the operating system kernel supports the execution of a program. (8 marks)\n\n(b) Three processes arrive together: P1 needs 6 ms, P2 needs 4 ms and P3 needs 2 ms of CPU time. Using Round Robin scheduling with a quantum of 2 ms, show the order in which they run and find when each finishes. (7 marks)\n\n(c) Explain why Round Robin makes a single CPU appear to run several programs at once. (2.5 marks)",
+    "marks": 17.5,
+    "model_answer": "**(a)** When a program is started, a **system call** asks the kernel to run it. The kernel **creates a process** and records it in a **Process Control Block**; it **allocates and protects memory** and loads the program into it; it places the process in the **ready queue**, and the **scheduler** gives it CPU time, switching between processes (**context switching**). While running, the program makes system calls (file access, printing), which the kernel carries out through **device drivers**. When the program ends, the kernel **frees its memory and other resources**.\n\n**(b)**\n\n| Time (ms) | Runs | Remaining after |\n|---|---|---|\n| 0–2 | P1 | P1 4 |\n| 2–4 | P2 | P2 2 |\n| 4–6 | P3 | P3 0: **finishes at 6 ms** |\n| 6–8 | P1 | P1 2 |\n| 8–10 | P2 | P2 0: **finishes at 10 ms** |\n| 10–12 | P1 | P1 0: **finishes at 12 ms** |\n\nCheck: total CPU time = 6 + 4 + 2 = 12 ms, the finish time of the last process.\n\n**(c)** Each process gets a short time slice in turn and the CPU switches every few milliseconds. The switching is so fast that users see all programs making progress together (**multitasking**), although only one runs at any instant on a single core.",
+    "marking_points": [
+      "(a) Kernel steps (8 marks)",
+      "(b) Correct order of time slices (4 marks)",
+      "(b) Finish times 6, 10 and 12 ms (3 marks)",
+      "(c) Multitasking explanation (2.5 marks)"
+    ]
+  }
+]

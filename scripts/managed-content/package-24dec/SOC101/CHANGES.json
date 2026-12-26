@@ -1,0 +1,829 @@
+[
+ {
+  "id": "all 537 questions",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "topic names carried number prefixes, e.g. '1. Introduction to Sociology'",
+  "new": "exact live topic names without number prefixes, e.g. 'Introduction to Sociology'",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "SOC-0012",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Intergenerational",
+  "new": "Ascribed",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0012",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Vertical",
+  "new": "Endogamous",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0012",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Horizontal",
+  "new": "Hereditary",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0012",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Intergenerational, vertical or horizontal",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0012",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Social mobility can be described in several ways: intergenerational (comparing a person's position with their parents'), vertical (moving up or down the class ladder) and horizontal (moving to a different position at roughly the same level). Since each listed type is genuine, \"All of the above\" is the best answer.",
+  "new": "Social mobility can be intergenerational (comparing a person's position with their parents'), vertical (moving up or down the class ladder) or horizontal (moving to a different position at roughly the same level). Ascribed, endogamous and hereditary describe closed systems such as caste, where position is fixed by birth, not types of mobility.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Self knowledge",
+  "new": "To stop all change from happening in society",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "To figure out what is going on around us in the world",
+  "new": "To prove that society never changes",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "To figure out how to intervene in our lives",
+  "new": "To predict every future event exactly",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Self knowledge, figuring out what is going on around us in the world, and figuring out how to intervene in our lives",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Studying social change helps us understand ourselves, make sense of what is happening in the world around us, and decide how to respond to or shape those changes. Since the other options are all valid reasons, choosing just one of them would be incomplete.",
+  "new": "Studying social change helps us understand ourselves, make sense of what is happening in the world around us, and decide how to respond to or shape those changes in our own lives. It cannot stop change, because change is constant and inevitable, and it does not allow exact prediction of every future event.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0077",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "It is shared",
+  "new": "It is inborn",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0077",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "It is learned",
+  "new": "It is fixed and never changes",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0077",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "It is socially transmitted",
+  "new": "It is the product of one person's imagination",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0077",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "It is shared, learned and socially transmitted",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0077",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Culture is shared by members of a group, learned rather than inherited biologically, and transmitted from one generation to the next. Because each listed feature is true, \"All of the above\" is the complete answer.",
+  "new": "Culture is shared by members of a group, learned rather than inherited biologically, and transmitted from one generation to the next. It is not inborn, it is dynamic rather than fixed, and it comes from interaction among many people, not from one person's imagination.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0090",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Talcott Parsons",
+  "new": "Karl Marx",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0090",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Wilbert Moore",
+  "new": "Max Weber",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0090",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Kingsley Davis",
+  "new": "Vilfredo Pareto",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0090",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Talcott Parsons, Kingsley Davis and Wilbert Moore",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0090",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The functionalist theory of stratification argues that inequality is necessary to make sure the most important positions are filled by the most capable people. Kingsley Davis and Wilbert Moore set out the best-known version of this argument, and Talcott Parsons also explained stratification in functionalist terms, so \"All of the above\" is the best answer rather than any single name.",
+  "new": "The functionalist theory of stratification argues that inequality is necessary to make sure the most important positions are filled by the most capable people. Kingsley Davis and Wilbert Moore set out the best-known version of this argument, and Talcott Parsons also explained stratification in functionalist terms. Marx gave the conflict view, Weber the three-dimensional view (class, status and party), and Pareto belongs to elite theory.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0238",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Global economy",
+  "new": "Higher tariffs and import quotas",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0238",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Globalizing technology",
+  "new": "Closed national borders",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0238",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Political changes",
+  "new": "The decline of communication technology",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0238",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "A global economy, globalizing technology and political changes",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0238",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Globalization has been driven by the growth of a global economy, new technologies that connect the world, and political changes that opened borders to trade and movement. Since all three contributed, \"All of the above\" is correct; choosing only one leaves out the other factors.",
+  "new": "Globalization has been driven by the growth of a global economy, new technologies that connect the world, and political changes that opened borders to trade and movement. Higher tariffs and quotas and closed borders restrict trade and movement, so they hold globalization back rather than help it.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0272",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Biological inheritance",
+  "new": "Culture shock",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0272",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Cultural determinants",
+  "new": "Cultural lag",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0272",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Group experience",
+  "new": "Role strain",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0272",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Biological inheritance, cultural determinants and group experience",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "SOC-0272",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Personality develops from biological inheritance, cultural influences and the experiences people have in groups, so all three are factors. Picking any one alone would leave out the other influences, which is why \"All of the above\" is correct.",
+  "new": "Personality develops from biological inheritance, cultural influences and the experiences people have in groups, together with each person's unique experience. Culture shock, cultural lag and role strain are concepts about culture and roles, not factors in the development of personality.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "S101N2-116",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Family, school, peer pressure and social media are four agents of socialization, the channels through which people learn their culture. Beliefs, norms, values and laws are components of culture that shape socialization, not the agents that carry it out.",
+  "new": "Family, school, the peer group (peer pressure) and social media are four agents of socialization, the channels through which people learn their culture. Beliefs, norms, values and laws are components of culture that shape socialization, not the agents that carry it out.",
+  "finding_severity": "typo",
+  "source": "explanation now matches the wording of the marked option; \"peer pressure\" (the wording of the class slide) is kept in brackets"
+ },
+ {
+  "id": "S101N2-070",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The study of social structure asks what gives social life, what brings about change and development, how social life relates to behaviour, and where power, authority and inequality come from. How the brain stores memories is a question about individual mental processes, which belongs to psychology rather than sociology.",
+  "new": "The study of social structure asks what gives rise to social life, what brings about change and development, how social life relates to behaviour, and where power, authority and inequality come from. How the brain stores memories is a question about individual mental processes, which belongs to psychology rather than sociology.",
+  "finding_severity": "typo",
+  "source": "garbled phrase completed; the four questions are now also in guide Lesson 3.1"
+ },
+ {
+  "id": "SOC-0287",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Karl Marx developed the theory of social class, arguing that society is divided by people's relation to the means of production, into owners (bourgeoisie) and workers (proletariat). \"Max Weber\", Weber, later added status and party to class but built on Marx's earlier work. \"Ralf Dahrendorf\", Dahrendorf, came much later, and \"Talcott Parsons\", Parsons, was a functionalist.",
+  "new": "Karl Marx developed the theory of social class, arguing that society is divided by people's relation to the means of production, into owners (bourgeoisie) and workers (proletariat). Max Weber later added status and party to class but built on Marx's earlier work. Ralf Dahrendorf came much later, and Talcott Parsons was a functionalist.",
+  "finding_severity": "typo",
+  "source": "garbled text in the source (names repeated in quotation marks)"
+ },
+ {
+  "id": "SOC-0233",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The University of Lagos has asked all students who do not know their social statuses to do a social registration. The students are being described here as",
+  "new": "The University of Lagos has asked all students who have not completed their registration to do so. The students are being described here as",
+  "finding_severity": "unclear",
+  "source": "confusing stem reworded to agree with its own explanation; answer unchanged (B)"
+ },
+ {
+  "id": "SOC-0196",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Social Structure and Dynamics",
+  "new": "Social Institutions and Social Change",
+  "finding_severity": "unclear",
+  "source": "the point is taught in guide Lesson 6.2; label now matches the topic that teaches it"
+ },
+ {
+  "id": "SOC-0021",
+  "file": "SOC101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Social Structure and Dynamics",
+  "new": "Contemporary Issues in Sociology",
+  "finding_severity": "unclear",
+  "source": "the point is taught in guide Lesson 7.2; label now matches the topic that teaches it"
+ },
+ {
+  "id": "T0 How you are assessed",
+  "file": "SOC101_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text",
+  "old": "- Continuous assessment (tests and assignments): 30 to 50 marks under UNILAG regulations, as set by the Faculty.\n- Final exam: the remaining marks, lasting 1 to 3 hours.\n",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "owner decision 8: the official 2024/25 outline states no marks split or exam length"
+ },
+ {
+  "id": "Lesson 1.1 (for S101N1-012 to S101N1-015)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "sociology of law; medical sociology (sociology of health and illness); industrial sociology (sociology of work);",
+  "new": "sociology of law; medical sociology (also called sociology of medicine; sociology of health and illness); sociology of economic life (sociology of work); industrial sociology;",
+  "finding_severity": "guide coverage",
+  "source": "lecture 1 slides and Topic 1 class note in Drive"
+ },
+ {
+  "id": "Lesson 1.1 (for S101N1-017, S101N1-018, S101N1-028, SOC-0217)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "- **The sociological imagination** (C. Wright Mills, 1959):",
+  "new": "- **Uses of sociology:** it improves our understanding of human beings, their behaviour and society, and it is helpful in every career field.\n- A **social problem** is one that arises from **human interaction** and the way society is organised (crime, unemployment, poverty), not from purely physical or environmental causes.\n- **The sociological imagination** (C. Wright Mills, 1959):",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive (uses of sociology); live question SOC-0217 (social problem)"
+ },
+ {
+  "id": "Lesson 1.3 (for S101N1-029)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "Sociology was born in Europe in the **19th century**,",
+  "new": "Sociology was born in Europe (it is said to have started in **France**) in the **19th century**,",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive"
+ },
+ {
+  "id": "Lesson 1.3",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "(the \"Age of Reason\", late 17th and 18th centuries; the lecture slide dates it to the late 17th and early 18th centuries)",
+  "new": "(the \"Age of Reason\", late 17th and 18th centuries; often dated to the late 17th and early 18th centuries)",
+  "finding_severity": "rule",
+  "source": "no references to lecture slides in the text"
+ },
+ {
+  "id": "Lesson 1.3 (for S101N1-031, S101N1-032)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "| **The Industrial Revolution** (began in Britain in the second half of the 18th century) |",
+  "new": "| **The Industrial Revolution** (about 1760 to 1840; began in Britain in the second half of the 18th century) |",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive"
+ },
+ {
+  "id": "Lesson 1.4 (for S101N1-031, S101N1-039, S101N1-040)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "- **Coined the word \"sociology\"** and is called the **father of sociology**. He first called",
+  "new": "- **Coined the word \"sociology\"** in **1838** and is called the **father of sociology**. (A French essayist, **Emmanuel Joseph Sieyes**, had used the word earlier, in an unpublished manuscript of **1780**, but Comte made it known.) He first called",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive"
+ },
+ {
+  "id": "Lesson 1.4 (for S101N1-037, S101N1-038)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "and the Greek **logos** (study, knowledge).",
+  "new": "and the Greek **logos** (also given as **logia**: study of, knowledge).",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive uses \"logia\""
+ },
+ {
+  "id": "Lesson 1.4 (for S101N2-053, S101N2-054, S101N2-064, S101N2-065)",
+  "file": "SOC101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "guide text",
+  "old": "refined functionalism (manifest and latent functions).",
+  "new": "refined functionalism (manifest and latent functions); coined the term **self-fulfilling prophecy** (see Lesson 3.7).",
+  "finding_severity": "guide coverage",
+  "source": "lecture 2 slides and Week 3 class note in Drive"
+ },
+ {
+  "id": "Lesson 2.1",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "Textbooks usually mean tension among the roles of a single status (a lecturer pulled between teaching and research); the lecture slide describes it as the difficulty of fulfilling the demands of multiple roles.",
+  "new": "Textbooks usually mean tension among the roles of a single status (a lecturer pulled between teaching and research); it is also described as the difficulty of fulfilling the demands of multiple roles.",
+  "finding_severity": "rule",
+  "source": "no references to lecture slides in the text"
+ },
+ {
+  "id": "Lesson 2.2 (for SOC-0270)",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "A society can also be described as a **network of social relationships**.",
+  "new": "A society can also be described as a **network of social relationships**. **Georg Simmel** defined society as \"a number of individuals connected by interaction\".",
+  "finding_severity": "guide coverage",
+  "source": "live question SOC-0270"
+ },
+ {
+  "id": "Lesson 2.2 (for S101N1-108)",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- Societies differ in size, from very large countries to very small states.",
+  "new": "- Societies differ in size, from very large countries to very small states, e.g. China (about 1.4 billion people) and Vatican City (fewer than 800).",
+  "finding_severity": "guide coverage",
+  "source": "Topic 2 class slides"
+ },
+ {
+  "id": "Lesson 2.3 (for SOC-0080, SOC-0240)",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- **Ethnocentrism:** judging other cultures",
+  "new": "- **Counterculture:** a group whose norms and values **oppose or conflict with** those of the dominant culture.\n- **Culture areas:** regions whose peoples share similar cultures. **Melville Herskovits** mapped the culture areas of Africa, for example the Congo area, the East African Cattle area, the Guinea Coast, the Desert area and the Bushman area.\n- **Ethnocentrism:** judging other cultures",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q78 to Q80; live question SOC-0240"
+ },
+ {
+  "id": "Lesson 2.6 (for S101N2-032)",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- **Macro** theories examine",
+  "new": "- Each major theory (perspective) offers its own distinct explanation of society, so each is called a theoretical **paradigm**.\n- **Macro** theories examine",
+  "finding_severity": "guide coverage",
+  "source": "Topic 2 class slides (\"theoretical paradigms\")"
+ },
+ {
+  "id": "Lesson 2.6 (for S101N2-055 to S101N2-059, S101N2-064, S101N2-065)",
+  "file": "SOC101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "guide text",
+  "old": "- Trap: symbolic interactionism is a **micro** theory; functionalism and conflict theory are **macro** theories.",
+  "new": "- Trap: symbolic interactionism is a **micro** theory; functionalism and conflict theory are **macro** theories.\n- Structural functionalism is treated more fully in Lesson 3.7: its key aspects, its criticisms, Parsons' pattern variables and Merton's self-fulfilling prophecy.",
+  "finding_severity": "guide coverage",
+  "source": "pointer to the new Lesson 3.7"
+ },
+ {
+  "id": "Topic 3 What you must know",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "power relations (power, authority, Weber's three types, elite theory); social mobility and its types; social dynamics and change.",
+  "new": "power relations (power, authority, Weber's three types, elite theory); social mobility and its types; social dynamics and change; structural-functional analysis (key aspects, criticisms, Parsons, Merton, Durkheim).",
+  "finding_severity": "guide coverage",
+  "source": "new Lesson 3.7"
+ },
+ {
+  "id": "Lesson 3.1 (for S101N2-068, S101N2-069, S101N2-070)",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "- **Social dynamics:** the patterns of **interaction and change** within society.",
+  "new": "- **Social patterns:** the recurring, predictable ways in which people behave, interact and organise themselves.\n- **Basic questions** in the study of social structure: What gives rise to social life? What are the sources of change and development? What is the relationship between social life and behaviour? What are the sources of power, authority and inequality?\n- **Social dynamics:** the patterns of **interaction and change** within society.",
+  "finding_severity": "guide coverage",
+  "source": "Week 3 class note in Drive"
+ },
+ {
+  "id": "Lesson 3.4 (for S101N2-094, S101N2-095, S101N2-096, S101N2-098, SOC-0242, SOC-0092)",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "**Sex** is biological; **gender** is the social expectations attached to being male or female.",
+  "new": "**Sex** is biological; **gender** is the social expectations attached to being male or female.\n- **Gender relations** are **relations of power**; they **vary from one context to another** (they do not always take the form of male dominance) and are best understood within **social institutions**. Gender issues matter because **equity is required for development** and because they call attention to a **lack of equity** between men and women.\n- The **UN Commission on the Status of Women** was established in **1946**.\n- **G. P. Murdock** studied **224 societies** and concluded that the sexual division of labour was based on biological differences; later sociologists dispute this.\n- The classic international **poverty line**, popularised by the World Bank, was about **one US dollar a day** per person (since revised upward).",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q43, Q54, Q92, Q103; live questions S101N2-098 and SOC-0242 (UN: ECOSOC resolution 11(II) of 21 June 1946)"
+ },
+ {
+  "id": "Lesson 3.5 (for SOC-0090)",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "Inequality is a device to motivate people.",
+  "new": "Inequality is a device to motivate people. **Talcott Parsons** also explained stratification in functionalist terms.",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q90"
+ },
+ {
+  "id": "Lesson 3.5 (for SOC-0214)",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "every society is ruled by a small **minority (elite)**.",
+  "new": "every society is ruled by a small **minority (elite)**. These classical elite theorists are also called the **neo-Machiavellians**.",
+  "finding_severity": "guide coverage",
+  "source": "live question SOC-0214"
+ },
+ {
+  "id": "Lesson 3.7 (new) (for S101N2-055 to S101N2-059, S101N2-062, S101N2-064, S101N2-065)",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "### One-minute recap\n",
+  "new": "### Lesson 3.7: Structural-functional analysis\n\n**Must know**\n\n- **Structural functionalism** views society as a **complex system of connected parts** that work together to maintain stability and meet people's needs.\n- **Four key aspects:**\n    1. **Social structures:** the established patterns of behaviour that organise society (family, education, government).\n    2. **Functions:** each structure performs specific functions that contribute to the stability of society.\n    3. **Consensus and cooperation:** shared values, norms and cooperation maintain social order.\n    4. **Equilibrium:** society strives for a state of balance in which the parts work together in harmony.\n- **Three criticisms:**\n    1. **Static view:** it focuses on stability and neglects social change and conflict.\n    2. **Justification of inequality:** by stressing the functions institutions perform, it may support existing inequalities.\n    3. **Oversimplification:** it neglects the complexities of individual **agency** and interaction.\n- **Talcott Parsons (1902 to 1979), American:** saw society as a **system** of interconnected parts, like a biological organism; wrote on **social action**; developed the **pattern variables**, pairs of choices people make in social interaction, such as **universalism versus particularism** and **affectivity versus affective neutrality**.\n- **Robert K. Merton (1910 to 2003), American:** refined structural functionalism with **manifest functions** (intended and recognised consequences), **latent functions** (unintended and often unrecognised consequences) and **dysfunctions** (consequences that are negative for the system); developed the **strain theory** of deviance (Lesson 4.6); coined the **self-fulfilling prophecy**: a prediction that, by being made, causes itself to come true.\n- **Émile Durkheim (1858 to 1917), French:** his work on social facts, the collective conscience, the division of labour (mechanical and organic solidarity) and anomie laid the groundwork for structural functionalism.\n- **Naturalists and structuralists:** naturalists stress the natural world, natural laws and empirical observation (for example Charles Darwin); structuralists look at more abstract structures and symbolic systems.\n\n**Explain more**\n\n- Example of a self-fulfilling prophecy: a false rumour that a bank is about to fail makes customers rush to withdraw their money, and the bank then fails.\n- Trap: pattern variables are Parsons'; manifest and latent functions, dysfunctions and the self-fulfilling prophecy are Merton's.\n\n### One-minute recap\n",
+  "finding_severity": "guide coverage",
+  "source": "Week 3 class note in Drive (\"Social structure and its dynamics\")"
+ },
+ {
+  "id": "Topic 3 One-minute recap",
+  "file": "SOC101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "- Mobility: vertical (up/down), horizontal, intergenerational, intragenerational.\n",
+  "new": "- Mobility: vertical (up/down), horizontal, intergenerational, intragenerational.\n- Structural functionalism: structures, functions, consensus, equilibrium; criticisms: static, justifies inequality, oversimplifies. Parsons: pattern variables. Merton: dysfunctions, self-fulfilling prophecy.\n",
+  "finding_severity": "guide coverage",
+  "source": "new Lesson 3.7"
+ },
+ {
+  "id": "Lesson 4.1 (for S101N2-124 to S101N2-130)",
+  "file": "SOC101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "- Without socialization a person cannot become fully human in the social sense: language, manners and moral sense are learned, not inborn.",
+  "new": "- Without socialization a person cannot become fully human in the social sense: language, manners and moral sense are learned, not inborn.\n- **Works to know** (great sociological works on how societies develop and change): **Immanuel Wallerstein** (20th-century American sociologist), *The World System*; **V. I. Lenin** (Russian revolutionary), *Imperialism: The Highest Stage of Capitalism*; **Peter Ekeh**, *Colonialism and the Two Publics: A Theoretical Statement*; **Claude Ake**, *Revolutionary Pressures in Africa*; **Mahmood Mamdani**, *Citizen and Subject: Africa and the Legacy of Late Colonialism*.",
+  "finding_severity": "guide coverage",
+  "source": "Topic 4 class note in Drive"
+ },
+ {
+  "id": "Lesson 4.3 (for S101N2-121, S101N2-122, SOC-0272)",
+  "file": "SOC101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "**Explain more**\n\n- Mead's work laid the groundwork",
+  "new": "- **Factors in the development of personality:** **biological inheritance**, **cultural determinants**, **group experience** and **unique experience** (what happens to that one person alone).\n\n**Explain more**\n\n- Mead's work laid the groundwork",
+  "finding_severity": "guide coverage",
+  "source": "live questions SOC-0272, S101N2-121, S101N2-122"
+ },
+ {
+  "id": "Lesson 5.6 (for S101N3-027)",
+  "file": "SOC101_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "1. **Respect for persons:** treat people",
+  "new": "1. **Respect for persons (autonomy):** treat people",
+  "finding_severity": "guide coverage",
+  "source": "Topic 5 class slides"
+ },
+ {
+  "id": "Lesson 5.6 (for S101N3-026, S101N3-029)",
+  "file": "SOC101_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "- **Major ethical considerations:**\n    - **Avoiding harm:** minimise physical, emotional, social or legal risk.\n    - **Confidentiality:** information given is not disclosed to others.\n    - **Anonymity:** participants' identities are not recorded or cannot be linked to their answers, even by the researcher.\n    - **Deception and disclosure:** avoid misleading participants; reveal the true purpose of the study.\n    - **Honesty** in reporting results (no fabrication or plagiarism).",
+  "new": "- **Four major ethical considerations:**\n    1. **Informed consent:** participants know what the study involves and agree freely to take part.\n    2. **Deception and disclosure:** avoid misleading participants; reveal the true purpose of the study.\n    3. **Confidentiality and anonymity:** confidentiality means information given is not disclosed to others; anonymity means participants' identities are not recorded or cannot be linked to their answers, even by the researcher.\n    4. **Avoiding harm:** minimise physical, emotional, social or legal risk.\n- Researchers must also be **honest** in reporting results (no fabrication or plagiarism).",
+  "finding_severity": "guide coverage",
+  "source": "Topic 5 class slides list these four as the major considerations"
+ },
+ {
+  "id": "Lesson 6.1 (for SOC-0094)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "They are **dynamic, not static**: they change over time.",
+  "new": "They are **dynamic, not static**: they change over time. They are marked by **division of labour and specialization**.",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q94"
+ },
+ {
+  "id": "Lesson 6.4 (for SOC-0224)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "- The health institution now has uniform rules of practice,",
+  "new": "- **HIV/AIDS** is transmitted through sexual intercourse, contaminated sharp objects or blood, and from mother to child; it is **not** spread by casual contact such as sharing a toilet.\n- The health institution now has uniform rules of practice,",
+  "finding_severity": "guide coverage",
+  "source": "live question SOC-0224"
+ },
+ {
+  "id": "Lesson 6.5 (for S101N3-042 to S101N3-045, SOC-0234, SOC-0266, SOC-0271)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "    3. **Population:** changes in size and composition (births, deaths, migration).",
+  "new": "    3. **Population:** changes in size and composition (births, deaths, migration). **Fertility** is the actual number of births in a population; **mortality** is deaths; **morbidity** is illness or disease (not deaths); **migration** is the movement of people. Demographic data come mainly from the **census** and from **vital registration** (the recording of births, deaths, marriages and divorces in a register at the registrar's office).",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q82; live questions"
+ },
+ {
+  "id": "Lesson 6.5 (for S101N3-041, SOC-0070)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "- **Types of social change:** **planned**",
+  "new": "- **Why study social change:** for **self-knowledge**, to understand what is going on in the world around us, and to know how to intervene in our own lives.\n- **Types of social change:** **planned**",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q70"
+ },
+ {
+  "id": "Lesson 6.6 (for S101N1-059)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "(primitive communism, slavery, feudalism, capitalism, socialism and communism)",
+  "new": "(primitive communism, slavery, feudalism, capitalism, socialism, and finally communism, the highest stage: distribution according to need, with no exploitation)",
+  "finding_severity": "guide coverage",
+  "source": "Topic 1 class note in Drive (six stages)"
+ },
+ {
+  "id": "Lesson 6.6 (for S101N3-039, SOC-0065)",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "- **William F. Ogburn** stressed",
+  "new": "- Evolutionary thinking about society drew on **Charles Darwin's** theory of evolution; Spencer and Durkheim applied the simple-to-complex idea to societies.\n- **William F. Ogburn** stressed",
+  "finding_severity": "guide coverage",
+  "source": "departmental past-question paper in Drive (\"Past Questions and Answers I\") Q65"
+ },
+ {
+  "id": "Lesson 6.7",
+  "file": "SOC101_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "- Many textbooks, and the lecture slides, add a fifth type:",
+  "new": "- Many textbooks add a fifth type:",
+  "finding_severity": "rule",
+  "source": "no references to lecture slides in the text"
+ },
+ {
+  "id": "Topic 7 What you must know",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "technology and society (digital divide, social media, surveillance, artificial intelligence); future directions in sociology.",
+  "new": "technology and society (digital divide, social media, surveillance, artificial intelligence); future directions in sociology; understanding and managing social relationships (types of relationship, communication skills, social networks, online conduct, bullying, gossip and exclusion).",
+  "finding_severity": "guide coverage",
+  "source": "new Lesson 7.7"
+ },
+ {
+  "id": "Lesson 7.1 (for S101N3-075)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "such as globalization, inequality, social justice, identity, diversity and technology.",
+  "new": "such as globalization, inequality, social justice, identity, diversity and technology. Studying them helps societies **address their challenges** and **promote social cohesion**.",
+  "finding_severity": "guide coverage",
+  "source": "Topic 7 class note in Drive"
+ },
+ {
+  "id": "Lesson 7.1 (for S101N3-060, S101N3-061, S101N3-072, SOC-0236, SOC-0256, SOC-0257)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- **Types (dimensions):** **economic/financial** (global markets and investment), **cultural** (sharing of music, films, food, values), **political** (international bodies and agreements, e.g. regional groupings such as ECOWAS that allow free movement), **digital** (sharing of information on digital platforms), **ecological** (shared responsibility for climate and environment).",
+  "new": "- **Types:** **cultural** (sharing of music, films, food, values), **digital** (sharing of information on digital platforms), **financial** (global markets and investment), **geographical** (agreements between countries, e.g. ECOWAS, allowing free movement of citizens and goods; some textbooks call this political globalization), **ecological** (shared responsibility for climate and environment).\n- **Economic globalization** is tied to a **dominant capitalist economy**: most nations of the world have gone capitalist. Cuba and China, under communist-party rule, are usually cited as the exceptions.\n- **Glocalization:** thinking globally and acting locally, e.g. a global firm adapting its products to local taste.",
+  "finding_severity": "class material differs",
+  "source": "Topic 7 class note in Drive lists the types as cultural, digital, financial, geographical, ecological; live questions SOC-0236, SOC-0256, SOC-0257"
+ },
+ {
+  "id": "Lesson 7.2 (for SOC-0213)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- **World-systems theory (Immanuel Wallerstein):**",
+  "new": "- **Main theories of globalization:** world-systems theory (Wallerstein), global capitalism theory, global society theory and global culture theory (Appadurai).\n- **World-systems theory (Immanuel Wallerstein):**",
+  "finding_severity": "guide coverage",
+  "source": "live question SOC-0213"
+ },
+ {
+  "id": "Lesson 7.3 (for S101N3-085, S101N3-086, S101N3-087)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- **Causes:** **power dynamics** that let privileged groups protect their position; social distinctions such as class, gender, ethnicity, religion, age and race that shape access to resources; unequal access to education; discrimination.",
+  "new": "- **Two factors contribute to inequality:** (1) **power dynamics**, the power structures that keep inequality going and benefit the privileged; (2) **social constructs** such as religion, gender, prestige, ethnicity, age, race, sexual orientation, intelligence and class, which shape access to resources and opportunities.",
+  "finding_severity": "guide coverage",
+  "source": "Topic 7 class note in Drive (\"Factors contributing to inequality\")"
+ },
+ {
+  "id": "Lesson 7.4 (for S101N3-100)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "based on the **groups** they belong to (religion, ethnic group, profession).",
+  "new": "based on the **groups** they belong to (religion, ethnic group, profession); it is also put as how a group of people sees or refers to themselves, based on shared characteristics such as religion or gender.",
+  "finding_severity": "class material differs",
+  "source": "Topic 7 class note in Drive wording of social identity, used in the explanation of S101N3-100"
+ },
+ {
+  "id": "Lesson 7.7 (new) (for the 37 questions S101N4-001 to S101N4-040)",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "### One-minute recap\n",
+  "new": "### Lesson 7.7: Understanding and managing social relationships\n\n**Must know**\n\n- **Social relationships** are the **connections and interactions** people have with others in society. Their quality affects our **mental and emotional health**, from stress levels to life satisfaction. In today's fast-paced, digital life they are harder to maintain, but they remain essential.\n- **Personal competence** = **self-awareness** + **self-management**. **Social competence** = **social awareness** + **relationship management**.\n- **Four types of social relationship:**\n\n| Type | What it is | Why it matters | Challenges |\n|---|---|---|---|\n| **Family** | Ties with parents, siblings, extended family and in-laws | Emotional support, socialization, a sense of belonging | Balancing family obligations with school or work |\n| **Friendship** | Based on mutual affection, trust and shared interests | Emotional support and companionship | Distance, graduation and life changes |\n| **Romantic** | Emotional and physical intimacy; love, commitment, partnership | Emotional fulfilment and support | Balancing personal wishes with family and society's expectations |\n| **Colleagues and professional** | Formed at work or school; teamwork, respect, shared professional goals | Career development and networking | Workplace politics, competition, power dynamics, keeping professional decorum |\n\n- **In Nigeria:** the family is central; the **extended family** plays a big part in decisions, conflict resolution and celebrations, and **elders** are given special respect. In romantic relationships, **family approval** and cultural rituals matter greatly.\n- **Three communication skills:**\n    1. **Active listening:** fully engaging with the speaker, focusing on the message and responding thoughtfully. It **builds trust**, strengthens bonds and shows respect.\n    2. **Conflict resolution:** addressing disagreements constructively and respectfully. Steps: **stay calm and listen actively; understand the other person's view; apologise when necessary and offer solutions**.\n    3. **Effective expression of emotions:** sharing feelings clearly and honestly while being mindful of the other person's feelings. It fosters trust and intimacy.\n- **Building social networks:** **making friends** (join activities or clubs, show real interest in others, be open to different people), **joining groups** (take part actively, take on leadership roles) and **volunteering** (community service, tutoring, mentoring; e.g. the NYSC).\n- **Managing relationships on social media:**\n    - **Online etiquette:** respectful, mindful conduct online: do not overshare, respect other people's privacy and opinions, mind your tone and language.\n    - **Digital boundaries:** limiting the personal information you share and managing screen time: decide who can contact you and how, and use privacy settings.\n    - **Digital citizenship:** the responsible and ethical use of technology: no cyberbullying or online harassment; contribute positively to online communities.\n- **Challenging situations:**\n    - **Bullying:** unwanted, aggressive behaviour (physical, verbal or cyberbullying). Response: stand up for yourself or seek support from people you trust, and **report it** to the relevant authorities.\n    - **Gossip:** spreading unverified or false information about others. Response: do not spread rumours; confront gossip when necessary; promote openness and honesty.\n    - **Social exclusion:** being left out or marginalised from groups or activities. Response: **be inclusive**, support those left out and help them to join in; hospitality is a tool against exclusion.\n\n**Explain more**\n\n- A student who gives a grandparent full attention and does not interrupt is practising active listening.\n- Turning off notifications at night and limiting who can view your status is setting digital boundaries.\n- Trap: reporting to the authorities is a response to **bullying**; it is not one of the steps of conflict resolution.\n\n### One-minute recap\n",
+  "finding_severity": "guide coverage",
+  "source": "class lecture \"Understanding and Managing Social Relationships\" in Drive"
+ },
+ {
+  "id": "Topic 7 One-minute recap",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- Future: digital, environmental, global, health, security, applied sociology.\n",
+  "new": "- Future: digital, environmental, global, health, security, applied sociology.\n- Social relationships: family, friendship, romantic, professional; personal and social competence; active listening, conflict resolution, expressing emotions; online etiquette, digital boundaries, digital citizenship; bullying, gossip, exclusion.\n",
+  "finding_severity": "guide coverage",
+  "source": "new Lesson 7.7"
+ },
+ {
+  "id": "Topic 7 One-minute recap",
+  "file": "SOC101_Study_Guide_Platform_Files/T7.md",
+  "what_changed": "guide text",
+  "old": "- Globalization = growing interconnectedness; Waters: geography's constraints recede.",
+  "new": "- Globalization = growing interconnectedness; Waters: geography's constraints recede. Types: cultural, digital, financial, geographical, ecological.",
+  "finding_severity": "class material differs",
+  "source": "Topic 7 class note in Drive"
+ },
+ {
+  "id": "SOC101-T001 to SOC101-T015",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "topic label",
+  "old": "topic names carried number prefixes, e.g. '1. Introduction to Sociology'",
+  "new": "exact live topic names without number prefixes",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "SOC101-T003",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- But if change is too rapid or rules are unclear and pay is seen as unjust, workers experience **anomie** (normlessness); Durkheim called this a \"forced\" or abnormal division of labour, which leads to disorder.",
+  "new": "- But if change is too rapid, rules are unclear or pay is seen as unjust, workers experience **anomie** (normlessness). Durkheim treated this as an abnormal form of the division of labour (the \"anomic\" division of labour), which leads to disorder rather than solidarity.",
+  "finding_severity": "wrong fact",
+  "source": "Durkheim, The Division of Labour in Society, Book III: the anomic and the forced division of labour are separate abnormal forms"
+ },
+ {
+  "id": "SOC101-T003",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- Profit comes from the **surplus value** of workers' labour; the owners get richer while wages stay low. Their interests are opposed, which produces **class struggle**.",
+  "new": "- The workers produce the wealth, but the owners take it: the owners get richer while wages stay low. Their interests are opposed, which produces **class struggle**.",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9: \"surplus value\" is not taught in the guide or class notes; reworded in the guide's terms"
+ },
+ {
+  "id": "SOC101-T003",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- **Alienation:** the worker is estranged from (i) the product, which belongs to the owner; (ii) the work process, which is repetitive and controlled by others; (iii) fellow workers, who become competitors; and (iv) their own human nature (creative labour).",
+  "new": "- **Alienation:** the worker is cut off from (i) the product, which belongs to the owner, and (ii) the work process, which is repetitive and controlled by others.",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9: the guide and class slides teach alienation from the product and the work process only"
+ },
+ {
+  "id": "SOC101-T003",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- Bureaucracy is efficient but can become an **\"iron cage\"** of rationalisation that dehumanises workers. Weber would also see",
+  "new": "- Bureaucracy is efficient, but growing **rationalisation** can make work impersonal for the workers. Weber would also see",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9: the \"iron cage\" is not taught in the guide or class notes; rationalisation is"
+ },
+ {
+  "id": "SOC101-T003",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "marking_points",
+  "old": "(a) Alienation with its dimensions (3 marks)",
+  "new": "(a) Alienation explained and applied to the factory: workers cut off from the product and from the work process (3 marks)",
+  "finding_severity": "guide coverage",
+  "source": "marking point now rewards only what the course teaches"
+ },
+ {
+  "id": "SOC101-T009",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- He may accept the label as his identity (**self-fulfilling prophecy**), moving from **primary deviance** (an isolated act) to **secondary deviance** (a deviant career).",
+  "new": "- He may accept the label as his identity and go on to further deviance, so the label becomes a **self-fulfilling prophecy** (Merton's term): he becomes the habitual offender he was said to be.",
+  "finding_severity": "unclear",
+  "source": "primary and secondary deviance are Edwin Lemert's terms and are not taught in the course, so they are removed (owner decision 9); the self-fulfilling prophecy is credited to Merton"
+ },
+ {
+  "id": "SOC101-T004",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "she addresses lecturers by WhatsApp but still greets elders",
+  "new": "she addresses lecturers by first name on WhatsApp but still greets elders",
+  "finding_severity": "typo",
+  "source": "matches the case in the question"
+ },
+ {
+  "id": "SOC101-T013",
+  "file": "SOC101_Theory_Questions.json",
+  "what_changed": "marking_points",
+  "old": "(b) Four causes linked to the mobile-phone example (6 marks)",
+  "new": [
+   "(b) Four causes of social change, 1 mark each (4 marks)",
+   "(b) Causes linked to the spread of mobile phones in Nigeria (2 marks)"
+  ],
+  "finding_severity": "unclear",
+  "source": "marks split stated; total for (b) is still 6"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": []
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "S101N3-100 (explanation: 'Social identity is how a group sees itself')",
+    "class_version": "Topic 7 class note: 'Social Identity: How a group of people sees or refers to themselves, often based on shared characteristics such as religion or gender.'",
+    "other_version": "Guide Lesson 7.4 and S101N3-099: a person's sense of who they are based on the groups they belong to.",
+    "action": "Explanation left unchanged. Guide Lesson 7.4 now gives both wordings so the question and the guide agree."
+   }
+  ]
+ },
+ {
+  "notes": [
+   {
+    "note": "Guide Lesson 7.1 types of globalization: the guide said 'political' where the class note says 'geographical' (and live questions S101N3-060/061 use 'Geographical globalization'). The guide now follows the class wording, with the textbook term in brackets."
+   },
+   {
+    "note": "Finding on SOC-0071 / Hobbes: no guide line added, because SOC-0071 as it stands asks about Darwin and natural selection, which Lesson 1.4 covers; Hobbes is only a wrong option."
+   },
+   {
+    "note": "Theory: no live theory export exists for SOC101, so the set is the 15 package questions with their package IDs SOC101-T001 to SOC101-T015. No real past THEORY paper for SOC101 / SOC 111 was found in Drive (the two past-question files are multiple choice only), so no past theory questions were added."
+   },
+   {
+    "note": "Second review totals over 78 checker findings: 66 agreed, 11 agreed with a better fix, 0 rejected, 1 kept as class material, 0 held."
+   }
+  ]
+ }
+]

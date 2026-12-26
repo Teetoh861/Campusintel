@@ -1,0 +1,1874 @@
+[
+ {
+  "id": "LIVE-ROW-1",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "\"Philosophy is the search for the true meaning of Being.\" Which philosopher sees philosophy in this light?",
+  "options": {
+   "A": "Albert Popkins",
+   "B": "Bertrand Russell",
+   "C": "Martin Heidegger",
+   "D": "Edmund Husserl"
+  },
+  "answer": "C",
+  "explanation": "Martin Heidegger, the German existentialist, saw philosophy as the search for the true meaning of Being, the most basic question of what it means for anything to exist."
+ },
+ {
+  "id": "LIVE-ROW-2",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "________ examines philosophy from the point of view of the meaning of life.",
+  "options": {
+   "A": "Albert Camus",
+   "B": "Plato",
+   "C": "A.S. Stones",
+   "D": "A.J. Ayer"
+  },
+  "answer": "A",
+  "explanation": "Albert Camus, the French existentialist, approached philosophy through the meaning of life, asking whether life is worth living."
+ },
+ {
+  "id": "LIVE-ROW-3",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "According to ________, there is but one truly philosophical problem, and that is suicide.",
+  "options": {
+   "A": "A.J. Ayer",
+   "B": "Albert Camus",
+   "C": "A.S. Stones",
+   "D": "Plato"
+  },
+  "answer": "B",
+  "explanation": "Albert Camus held that the one truly serious philosophical problem is suicide, that is, judging whether life is worth living."
+ },
+ {
+  "id": "LIVE-ROW-4",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "Which of these is a definition of philosophy?",
+  "options": {
+   "A": "The search for reality",
+   "B": "Love of attention",
+   "C": "The search for lost words",
+   "D": "The disagreement of agreement"
+  },
+  "answer": "A",
+  "explanation": "Philosophy can be defined as the search for reality: philosophers seek the ultimate reality behind ordinary experience, as Thales did when he named water as the basic stuff of all things. The other options are not definitions of philosophy."
+ },
+ {
+  "id": "LIVE-ROW-5",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "Which of these disciplines asks fundamental questions about the world, about man's place, and all aspects of human activity and experience?",
+  "options": {
+   "A": "Epistemology",
+   "B": "Philosophy",
+   "C": "Metaphysics",
+   "D": "Ethics"
+  },
+  "answer": "B",
+  "explanation": "Philosophy asks the most fundamental questions about the world, man's place in it and every area of human experience. Metaphysics, epistemology and ethics are only branches of philosophy."
+ },
+ {
+  "id": "LIVE-ROW-6",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "________ defines philosophy as an activity undertaken by human beings who are deeply concerned about who they are and what everything means.",
+  "options": {
+   "A": "Stan Lee",
+   "B": "Eren Yeager",
+   "C": "Stanley Honer",
+   "D": "Immanuel Kant"
+  },
+  "answer": "C",
+  "explanation": "Stanley Honer defined philosophy as an activity of human beings who are deeply concerned about who they are and what everything means."
+ },
+ {
+  "id": "LIVE-ROW-7",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "Which philosopher views philosophy as the science that studies the highest principle of all things?",
+  "options": {
+   "A": "Jean Rousseau",
+   "B": "Jacques Maritain",
+   "C": "Jean Marina",
+   "D": "Jacques Rousseau"
+  },
+  "answer": "B",
+  "explanation": "Jacques Maritain defined philosophy as the science that studies the highest principle of all things."
+ },
+ {
+  "id": "LIVE-ROW-8",
+  "topic": "Conception, Nature, Scope and Problems of Philosophy",
+  "question": "The etymological definition of philosophy translates to",
+  "options": {
+   "A": "Love of wisdom",
+   "B": "Sophie's world",
+   "C": "Love and wisdom",
+   "D": "Love in wisdom"
+  },
+  "answer": "A",
+  "explanation": "Philosophy comes from the Greek philo (love) and sophia (wisdom), so it means love of wisdom."
+ },
+ {
+  "id": "LIVE-ROW-9",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "According to ________, love and strife are the principles of reality.",
+  "options": {
+   "A": "Heraclitus",
+   "B": "Thales",
+   "C": "Anaximander",
+   "D": "Empedocles"
+  },
+  "answer": "D",
+  "explanation": "Empedocles held that the ultimate principles of the universe are love (which unites) and strife (which separates)."
+ },
+ {
+  "id": "LIVE-ROW-10",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "The ancient pre-Socratic philosophers mostly philosophised about",
+  "options": {
+   "A": "The state of nature",
+   "B": "The cosmos",
+   "C": "Social contract",
+   "D": "The primordial"
+  },
+  "answer": "B",
+  "explanation": "The pre-Socratic philosophers focused on the cosmos, looking for the basic stuff of the universe (water for Thales, fire for Heraclitus)."
+ },
+ {
+  "id": "LIVE-ROW-11",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Which of the following tutored Alexander the Great?",
+  "options": {
+   "A": "Aristotle",
+   "B": "None of the above",
+   "C": "Plato",
+   "D": "Hume"
+  },
+  "answer": "A",
+  "explanation": "Alexander the Great was a student of Aristotle."
+ },
+ {
+  "id": "LIVE-ROW-12",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Who wrote the book The City of God?",
+  "options": {
+   "A": "St John Scotus",
+   "B": "St Thomas Aquinas",
+   "C": "St Thomas More",
+   "D": "St Augustine"
+  },
+  "answer": "D",
+  "explanation": "St Augustine of Hippo, the medieval church philosopher, wrote The City of God."
+ },
+ {
+  "id": "LIVE-ROW-13",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Aristotle was a disciple of",
+  "options": {
+   "A": "Thales",
+   "B": "Socrates",
+   "C": "None of the above",
+   "D": "Plato"
+  },
+  "answer": "D",
+  "explanation": "Aristotle studied under Plato at Plato's Academy. Plato himself was the disciple of Socrates."
+ },
+ {
+  "id": "LIVE-ROW-14",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Which of the following is an ancient Greek philosopher?",
+  "options": {
+   "A": "John Locke",
+   "B": "Thales",
+   "C": "Karl Marx",
+   "D": "Hegel"
+  },
+  "answer": "B",
+  "explanation": "Thales of Miletus is an ancient Greek (pre-Socratic) philosopher. Locke, Hegel and Marx are modern philosophers."
+ },
+ {
+  "id": "LIVE-ROW-15",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "The theory of the \"ideal world\" was propounded by",
+  "options": {
+   "A": "Plotinus",
+   "B": "Protagoras",
+   "C": "Socrates",
+   "D": "Plato"
+  },
+  "answer": "D",
+  "explanation": "Plato taught that the true, ideal world is the world of Forms, of which the physical world is only a shadow."
+ },
+ {
+  "id": "LIVE-ROW-16",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Berkeley opines that",
+  "options": {
+   "A": "To be is to be perceived",
+   "B": "The mind is blank at birth",
+   "C": "You cannot step twice into the same river",
+   "D": "The physical world is an illusion"
+  },
+  "answer": "A",
+  "explanation": "Bishop George Berkeley, an idealist, held that to be is to be perceived: things exist only as ideas in a mind."
+ },
+ {
+  "id": "LIVE-ROW-17",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "According to Heraclitus, change is constant in the world.",
+  "options": {
+   "A": "True",
+   "B": "Not always",
+   "C": "If only",
+   "D": "False"
+  },
+  "answer": "A",
+  "explanation": "True. Heraclitus taught that reality consists of constant change and motion; everything is in flux."
+ },
+ {
+  "id": "LIVE-ROW-18",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Whose image and thinking was associated with the words of the Delphi Oracle, \"Man, know thyself\"?",
+  "options": {
+   "A": "Aristotle",
+   "B": "Thales",
+   "C": "Socrates",
+   "D": "Plato"
+  },
+  "answer": "C",
+  "explanation": "Socrates is associated with the Delphic saying \"Man, know thyself\", which reflects his focus on self-examination."
+ },
+ {
+  "id": "LIVE-ROW-19",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "St Aquinas belongs to which group?",
+  "options": {
+   "A": "Medieval thinkers",
+   "B": "Contemporary philosophers",
+   "C": "Pre-Socratic philosophers",
+   "D": "Modern period philosophers"
+  },
+  "answer": "A",
+  "explanation": "St Thomas Aquinas belongs to the medieval period, the age of Christian church philosophers."
+ },
+ {
+  "id": "LIVE-ROW-20",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Plato argues that",
+  "options": {
+   "A": "The physical world is an illusion",
+   "B": "The mind is blank at birth",
+   "C": "You cannot step twice into the same river",
+   "D": "To be is to be perceived"
+  },
+  "answer": "A",
+  "explanation": "Plato argued that the physical world is an illusion, a shadow of the real world of Forms."
+ },
+ {
+  "id": "LIVE-ROW-21",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "\"Man, know thyself\" was a saying ascribed to a popular philosopher of the",
+  "options": {
+   "A": "Medieval period",
+   "B": "Ancient period",
+   "C": "Renaissance period",
+   "D": "Contemporary period"
+  },
+  "answer": "B",
+  "explanation": "\"Man, know thyself\" is linked to Socrates, a philosopher of the ancient period (its Socratic sub-period)."
+ },
+ {
+  "id": "LIVE-ROW-22",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Who held the view that water is the origin of all things?",
+  "options": {
+   "A": "Thales",
+   "B": "Heraclitus",
+   "C": "None of the above",
+   "D": "Plato"
+  },
+  "answer": "A",
+  "explanation": "Thales, the first Greek philosopher, held that water is the origin of all things."
+ },
+ {
+  "id": "LIVE-ROW-23",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Rene Descartes belongs to which group?",
+  "options": {
+   "A": "Contemporary philosophers",
+   "B": "Medieval thinkers",
+   "C": "Pre-Socratic philosophers",
+   "D": "Modern period philosophers"
+  },
+  "answer": "D",
+  "explanation": "Rene Descartes (1596 to 1650), the father of modern philosophy, belongs to the modern period."
+ },
+ {
+  "id": "LIVE-ROW-24",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Heraclitus put forth the notion that",
+  "options": {
+   "A": "To be is to be perceived",
+   "B": "The physical world is an illusion",
+   "C": "The mind is blank at birth",
+   "D": "You cannot step twice into the same river"
+  },
+  "answer": "D",
+  "explanation": "Heraclitus said you cannot step twice into the same river, because both the river and you are always changing."
+ },
+ {
+  "id": "LIVE-ROW-25",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "________ were looking for ultimate reality (the cosmos).",
+  "options": {
+   "A": "Pre-Socratic philosophers",
+   "B": "Modern period philosophers",
+   "C": "Medieval thinkers",
+   "D": "Contemporary philosophers"
+  },
+  "answer": "A",
+  "explanation": "The pre-Socratic philosophers looked for the ultimate reality or basic stuff of the cosmos."
+ },
+ {
+  "id": "LIVE-ROW-26",
+  "topic": "A Survey of the History of Philosophy",
+  "question": "Which of these philosophers predates Zeno of Elea?",
+  "options": {
+   "A": "Pythagoras",
+   "B": "Plato",
+   "C": "Aristotle",
+   "D": "Descartes"
+  },
+  "answer": "A",
+  "explanation": "Pythagoras (about 580 to 500 BC) lived before Zeno of Elea (about 490 BC). Plato and Aristotle came later."
+ },
+ {
+  "id": "LIVE-ROW-27",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Materialism is a branch of",
+  "options": {
+   "A": "Epistemology",
+   "B": "Metaphysics",
+   "C": "Ethics",
+   "D": "Aesthetics"
+  },
+  "answer": "B",
+  "explanation": "Materialism is a metaphysical school: it holds that matter is the ultimate reality."
+ },
+ {
+  "id": "LIVE-ROW-28",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Matter is the condition of reality according to",
+  "options": {
+   "A": "Realism",
+   "B": "Pragmatism",
+   "C": "Materialism",
+   "D": "Idealism"
+  },
+  "answer": "C",
+  "explanation": "Materialism holds that matter is the condition of reality and everything is made of matter."
+ },
+ {
+  "id": "LIVE-ROW-29",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Everything is a product of ideas according to",
+  "options": {
+   "A": "Idealism",
+   "B": "Realism",
+   "C": "Materialism",
+   "D": "Pragmatism"
+  },
+  "answer": "A",
+  "explanation": "Idealism holds that reality is fundamentally mental: everything is a product of ideas or mind."
+ },
+ {
+  "id": "LIVE-ROW-30",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "The study of being is the focus of",
+  "options": {
+   "A": "Epistemology",
+   "B": "Metaphysics",
+   "C": "Ethics",
+   "D": "Phenomenology"
+  },
+  "answer": "B",
+  "explanation": "Metaphysics studies being as being, that is, the nature of reality and existence."
+ },
+ {
+  "id": "LIVE-ROW-31",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Philosophy grounds scientific activity through",
+  "options": {
+   "A": "None of the above",
+   "B": "Observation",
+   "C": "Experimentation",
+   "D": "Metaphysical paradigm"
+  },
+  "answer": "D",
+  "explanation": "Philosophy grounds science through a metaphysical paradigm: metaphysics, as first philosophy, provides the basic assumptions about reality that science builds on."
+ },
+ {
+  "id": "LIVE-ROW-32",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Metaphysics deals with an imaginary universe populated by imaginary and peculiarly mysterious entities, and the whole enterprise is a product of a misuse of language.",
+  "options": {
+   "A": "False",
+   "B": "None of the above",
+   "C": "I didn't read about this",
+   "D": "True"
+  },
+  "answer": "A",
+  "explanation": "False. That is the positivists' attack on metaphysics (for example A. J. Ayer). Metaphysics is a serious study of the ultimate nature of reality."
+ },
+ {
+  "id": "LIVE-ROW-33",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Realism is a branch of",
+  "options": {
+   "A": "Metaphysics",
+   "B": "Ethics",
+   "C": "Epistemology",
+   "D": "Aesthetics"
+  },
+  "answer": "A",
+  "explanation": "Realism, the view that things exist independently of the mind, is a metaphysical school."
+ },
+ {
+  "id": "LIVE-ROW-34",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "By metaphysics we mean a comprehensive account of experience, of the world, of the universe.",
+  "options": {
+   "A": "False",
+   "B": "I didn't read about this",
+   "C": "True",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "explanation": "True. Metaphysics gives a comprehensive account of experience, the world and the universe."
+ },
+ {
+  "id": "LIVE-ROW-35",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Which of these should metaphysics not be mistaken to be?",
+  "options": {
+   "A": "All of the above: voodoo, cultism and witchcraft",
+   "B": "Voodoo",
+   "C": "Cultism",
+   "D": "Witchcraft"
+  },
+  "answer": "A",
+  "explanation": "Metaphysics should not be mistaken for any of the three: voodoo, cultism or witchcraft. It is a comprehensive account of experience, of the world and of the universe."
+ },
+ {
+  "id": "LIVE-ROW-36",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Idealism is a branch of",
+  "options": {
+   "A": "Epistemology",
+   "B": "Metaphysics",
+   "C": "Ethics",
+   "D": "Aesthetics"
+  },
+  "answer": "B",
+  "explanation": "Idealism, the view that reality is mental or made of ideas, is a metaphysical school."
+ },
+ {
+  "id": "LIVE-ROW-37",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Metaphysics is a core area of philosophy and the ground of the",
+  "options": {
+   "A": "Positive sciences",
+   "B": "Functionality",
+   "C": "Philosophical world",
+   "D": "Arts and humanities"
+  },
+  "answer": "A",
+  "explanation": "Metaphysics is first philosophy and the ground of the positive (specialised) sciences, which rest on its assumptions about reality."
+ },
+ {
+  "id": "LIVE-ROW-38",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Etymologically, metaphysics was coined from the words",
+  "options": {
+   "A": "Meta-ta-phisika",
+   "B": "Meta-la-phikisa",
+   "C": "Meta-ta-physika",
+   "D": "Meta-din-logbon"
+  },
+  "answer": "C",
+  "explanation": "Metaphysics comes from meta ta physika, Greek for \"after the physics\", the title given to Aristotle's books placed after his Physics."
+ },
+ {
+  "id": "LIVE-ROW-39",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "The question \"Why is there something instead of nothing?\" is the concern of",
+  "options": {
+   "A": "Logic",
+   "B": "Epistemology",
+   "C": "Ethics",
+   "D": "Metaphysics"
+  },
+  "answer": "D",
+  "explanation": "\"Why is there something rather than nothing?\" is the basic metaphysical question (asked by Heidegger)."
+ },
+ {
+  "id": "LIVE-ROW-40",
+  "topic": "Metaphysics as a Branch of Philosophy",
+  "question": "Ontology is a special branch of metaphysics called",
+  "options": {
+   "A": "Metaphysica generalis",
+   "B": "Metaphysica specialis",
+   "C": "Dogmatic metaphysics",
+   "D": "Metaphysics specialist"
+  },
+  "answer": "A",
+  "explanation": "Ontology, the study of being in general, is metaphysica generalis. Metaphysica specialis refers to the specialised regional studies."
+ },
+ {
+  "id": "LIVE-ROW-41",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Knowledge can be differentiated from belief because knowledge entails belief, but belief cannot entail knowledge.",
+  "options": {
+   "A": "None of the above",
+   "B": "False",
+   "C": "True",
+   "D": "Maybe"
+  },
+  "answer": "C",
+  "explanation": "True. Knowledge includes belief, but a belief may be unjustified or false, so belief alone is not knowledge. Knowledge is justified belief."
+ },
+ {
+  "id": "LIVE-ROW-42",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "The opposite school of thought to rationalism is",
+  "options": {
+   "A": "Empiricism",
+   "B": "Pragmatism",
+   "C": "Scholasticism",
+   "D": "Idealism"
+  },
+  "answer": "A",
+  "explanation": "Empiricism, which says knowledge comes from sense experience, is the opposite of rationalism, which says knowledge comes from reason."
+ },
+ {
+  "id": "LIVE-ROW-43",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Aristotle defined knowledge as",
+  "options": {
+   "A": "Justified true belief",
+   "B": "Virtue",
+   "C": "Deductive logic",
+   "D": "None of the above: he defined it as knowing the cause of a thing and why it must be so"
+  },
+  "answer": "D",
+  "explanation": "For Aristotle, we have scientific knowledge of a thing when we know its cause and that it could not be otherwise, so none of the other options is his definition. Knowledge as virtue is Socrates' view. Justified true belief is the formula traditionally traced to Plato's dialogues, and deductive logic is a method of proof, not a definition of knowledge."
+ },
+ {
+  "id": "LIVE-ROW-44",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Knowledge for Socrates is virtue, and ignorance is the root of moral evil.",
+  "options": {
+   "A": "True",
+   "B": "False",
+   "C": "Contradictory",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "explanation": "True. Socrates taught that knowledge is virtue, and that people do wrong out of ignorance."
+ },
+ {
+  "id": "LIVE-ROW-45",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Socrates sees knowledge as",
+  "options": {
+   "A": "Philo",
+   "B": "Wealth",
+   "C": "Logic",
+   "D": "Virtue"
+  },
+  "answer": "D",
+  "explanation": "Socrates identified knowledge with virtue: to know the good is to do the good."
+ },
+ {
+  "id": "LIVE-ROW-46",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "________ is the branch of philosophy that deals with knowledge acquisition.",
+  "options": {
+   "A": "Aesthetics",
+   "B": "Ethics",
+   "C": "Cognitivism",
+   "D": "Epistemology"
+  },
+  "answer": "D",
+  "explanation": "Epistemology, the theory of knowledge, deals with the nature, sources and limits of knowledge."
+ },
+ {
+  "id": "LIVE-ROW-47",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "In epistemology, Descartes is a",
+  "options": {
+   "A": "Logician",
+   "B": "Scientist",
+   "C": "Rationalist",
+   "D": "Mathematician"
+  },
+  "answer": "C",
+  "explanation": "Descartes is a rationalist: he held that reason, not the senses, is the source of certain knowledge (\"I think, therefore I am\")."
+ },
+ {
+  "id": "LIVE-ROW-48",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Which of the following is not a school of thought in epistemology?",
+  "options": {
+   "A": "Scepticism",
+   "B": "Rationalism",
+   "C": "Existentialism",
+   "D": "Empiricism"
+  },
+  "answer": "C",
+  "explanation": "Existentialism is a philosophy of human existence, not a school of epistemology. Scepticism, rationalism and empiricism are epistemological schools."
+ },
+ {
+  "id": "LIVE-ROW-49",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Epistemology (theory of knowledge) studies the claims to knowledge. It evaluates whatever we claim to know and how we come to know.",
+  "options": {
+   "A": "I didn't read about this",
+   "B": "False",
+   "C": "True",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "explanation": "True. Epistemology examines our claims to knowledge and how we come to know."
+ },
+ {
+  "id": "LIVE-ROW-50",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Scepticism is a branch of",
+  "options": {
+   "A": "Epistemology",
+   "B": "Ethics",
+   "C": "Aesthetics",
+   "D": "Metaphysics"
+  },
+  "answer": "A",
+  "explanation": "Scepticism, which doubts whether certain knowledge is possible, is a school of epistemology."
+ },
+ {
+  "id": "LIVE-ROW-51",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Memory is the ________ of the mind.",
+  "options": {
+   "A": "Storehouse",
+   "B": "Recorder",
+   "C": "None of the above",
+   "D": "Length"
+  },
+  "answer": "A",
+  "explanation": "Memory is the storehouse of the mind: it keeps what has been learnt and not forgotten."
+ },
+ {
+  "id": "LIVE-ROW-52",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "Scepticism can serve as a tool to overhaul our stockpile of ignorance. Which of these philosophers was known to apply such a method?",
+  "options": {
+   "A": "Jon Snow",
+   "B": "Pyrrho Lannister",
+   "C": "Rene Descartes",
+   "D": "John Dewey"
+  },
+  "answer": "C",
+  "explanation": "Rene Descartes used methodic doubt (scepticism as a method) to clear away doubtful beliefs and reach certain knowledge."
+ },
+ {
+  "id": "LIVE-ROW-53",
+  "topic": "Epistemology as a Branch of Philosophy",
+  "question": "The critical search for knowledge is the interest of",
+  "options": {
+   "A": "Ethics",
+   "B": "Epistemology",
+   "C": "Phenomenology",
+   "D": "Metaphysics"
+  },
+  "answer": "B",
+  "explanation": "Epistemology is the critical search for knowledge: it asks what we can know and how."
+ },
+ {
+  "id": "LIVE-ROW-54",
+  "topic": "Ethics and Aesthetics",
+  "question": "The study of value is called",
+  "options": {
+   "A": "Value theory",
+   "B": "Axithology",
+   "C": "Value judgement",
+   "D": "Axiology"
+  },
+  "answer": "D",
+  "explanation": "Axiology is the name of the study of value. It covers ethics (moral value) and aesthetics (beauty). \"Value theory\" only describes what axiology is about, since axiology is the theory of value; the branch itself is called axiology."
+ },
+ {
+  "id": "LIVE-ROW-55",
+  "topic": "Ethics and Aesthetics",
+  "question": "Morality of human conduct is a discussion in",
+  "options": {
+   "A": "Epistemology",
+   "B": "Metaphysics",
+   "C": "Aesthetics",
+   "D": "Ethics"
+  },
+  "answer": "D",
+  "explanation": "Ethics is the branch of philosophy that studies the morality of human conduct."
+ },
+ {
+  "id": "LIVE-ROW-56",
+  "topic": "Ethics and Aesthetics",
+  "question": "Ethics is mostly known as the branch of philosophy which deals with the ________ of human actions and conduct.",
+  "options": {
+   "A": "Beauty",
+   "B": "Value",
+   "C": "Morality",
+   "D": "Maturity"
+  },
+  "answer": "C",
+  "explanation": "Ethics deals with the morality of human actions: what is right or wrong, good or bad."
+ },
+ {
+  "id": "LIVE-ROW-57",
+  "topic": "Ethics and Aesthetics",
+  "question": "The study of beauty is called",
+  "options": {
+   "A": "Axiology",
+   "B": "Beautification",
+   "C": "Aesthetics",
+   "D": "Ethics"
+  },
+  "answer": "C",
+  "explanation": "Aesthetics is the study of beauty and art."
+ },
+ {
+  "id": "LIVE-ROW-58",
+  "topic": "Ethics and Aesthetics",
+  "question": "The view that evil comes out of ignorance of its consequences was given by",
+  "options": {
+   "A": "Aristotle",
+   "B": "Heraclitus",
+   "C": "Thales",
+   "D": "Socrates"
+  },
+  "answer": "D",
+  "explanation": "Socrates held that people do evil out of ignorance; no one knowingly does wrong."
+ },
+ {
+  "id": "LIVE-ROW-59",
+  "topic": "Ethics and Aesthetics",
+  "question": "The issue of abortion can be discussed under",
+  "options": {
+   "A": "Metaphysics",
+   "B": "Ethics",
+   "C": "Aesthetics",
+   "D": "Epistemology"
+  },
+  "answer": "B",
+  "explanation": "Abortion is a question of right and wrong, so it belongs to ethics."
+ },
+ {
+  "id": "LIVE-ROW-60",
+  "topic": "Ethics and Aesthetics",
+  "question": "In the realm of human conduct, axiology branches off into",
+  "options": {
+   "A": "Aesthetics",
+   "B": "Metaphysics",
+   "C": "Ethics",
+   "D": "Epistemology"
+  },
+  "answer": "C",
+  "explanation": "In the realm of human conduct, axiology branches into ethics (moral philosophy); in the realm of art, it branches into aesthetics."
+ },
+ {
+  "id": "LIVE-ROW-61",
+  "topic": "Ethics and Aesthetics",
+  "question": "The medieval Christian philosopher whose moral philosophy borrows heavily from Platonism and Manicheanism is",
+  "options": {
+   "A": "Duns Scotus",
+   "B": "St Anselm",
+   "C": "St Augustine",
+   "D": "St Aquinas"
+  },
+  "answer": "C",
+  "explanation": "St Augustine's moral philosophy drew on Platonism and on Manicheanism, which he followed before his conversion."
+ },
+ {
+  "id": "LIVE-ROW-62",
+  "topic": "Ethics and Aesthetics",
+  "question": "Axiology is the theory of value. It deals with the value we can confer on human conduct.",
+  "options": {
+   "A": "False",
+   "B": "I didn't read about this",
+   "C": "None of the above",
+   "D": "True"
+  },
+  "answer": "D",
+  "explanation": "True. Axiology is the theory of value and deals with the value we attach to human conduct and to works of art."
+ },
+ {
+  "id": "LIVE-ROW-63",
+  "topic": "Ethics and Aesthetics",
+  "question": "Which statement is true about ethics? Ethics is also defined as",
+  "options": {
+   "A": "The philosophical study of morality",
+   "B": "The theory of knowledge",
+   "C": "The logical analysis of social constructs",
+   "D": "The study of beauty"
+  },
+  "answer": "A",
+  "explanation": "Ethics is the philosophical study of morality. The theory of knowledge is epistemology, and the study of beauty is aesthetics."
+ },
+ {
+  "id": "LIVE-ROW-64",
+  "topic": "Logic and Its Importance",
+  "question": "A definition that reports the meaning that the definiendum already has is a ________ definition.",
+  "options": {
+   "A": "Lexical",
+   "B": "Stipulative",
+   "C": "Theoretical",
+   "D": "Persuasive"
+  },
+  "answer": "A",
+  "explanation": "A lexical definition reports the meaning a word already has in common use, as a dictionary does. A stipulative definition gives a new meaning."
+ },
+ {
+  "id": "LIVE-ROW-65",
+  "topic": "Logic and Its Importance",
+  "question": "Arguments and sentences mean the same thing.",
+  "options": {
+   "A": "None of the above",
+   "B": "False",
+   "C": "Probably",
+   "D": "True"
+  },
+  "answer": "B",
+  "explanation": "False. A sentence is a single statement, while an argument is a group of statements in which premises support a conclusion."
+ },
+ {
+  "id": "LIVE-ROW-66",
+  "topic": "Logic and Its Importance",
+  "question": "Which is a tool of philosophy?",
+  "options": {
+   "A": "Science",
+   "B": "Epistemology",
+   "C": "Ethics",
+   "D": "Logic"
+  },
+  "answer": "D",
+  "explanation": "Logic is the indispensable tool of philosophy: philosophy works through critical, logical reasoning."
+ },
+ {
+  "id": "LIVE-ROW-67",
+  "topic": "Logic and Its Importance",
+  "question": "Which of the following has no business with logic?",
+  "options": {
+   "A": "Realism",
+   "B": "Induction",
+   "C": "Inference",
+   "D": "Deduction"
+  },
+  "answer": "A",
+  "explanation": "Realism is a metaphysical school. Induction, inference and deduction are all part of logic."
+ },
+ {
+  "id": "LIVE-ROW-68",
+  "topic": "Logic and Its Importance",
+  "question": "Which of these is not a major function of language according to Copi?",
+  "options": {
+   "A": "Relative",
+   "B": "Expressive",
+   "C": "Directive",
+   "D": "Informative"
+  },
+  "answer": "A",
+  "explanation": "Copi named three major functions of language: informative, expressive and directive. \"Relative\" is not one."
+ },
+ {
+  "id": "LIVE-ROW-69",
+  "topic": "Logic and Its Importance",
+  "question": "Which of these best describes an argument in logic?",
+  "options": {
+   "A": "Heated debates and angry discussions",
+   "B": "Discussions meant to arouse further discussion",
+   "C": "Simply disagreements among people",
+   "D": "One or more claims intended to support the truth of another claim"
+  },
+  "answer": "D",
+  "explanation": "In logic, an argument is a group of statements in which one or more (the premises) are claimed to support the truth of another (the conclusion). It is not a quarrel."
+ },
+ {
+  "id": "LIVE-ROW-70",
+  "topic": "Logic and Its Importance",
+  "question": "According to Copi, when we reason about any matter, we produce arguments to support our",
+  "options": {
+   "A": "Position",
+   "B": "Inference",
+   "C": "Stand",
+   "D": "Conclusion"
+  },
+  "answer": "D",
+  "explanation": "When we reason, we produce arguments in which premises support a conclusion."
+ },
+ {
+  "id": "LIVE-ROW-71",
+  "topic": "Logic and Its Importance",
+  "question": "The attributes shared by all and only the objects in the class that a given term denotes (the connotation of the term) is the",
+  "options": {
+   "A": "Connective",
+   "B": "Language",
+   "C": "Extension",
+   "D": "Intension"
+  },
+  "answer": "D",
+  "explanation": "Intension (connotation) is the set of attributes shared by all and only the members of the class a term names. Extension (denotation) is the members themselves."
+ },
+ {
+  "id": "LIVE-ROW-72",
+  "topic": "Logic and Its Importance",
+  "question": "\"Buhari is tall while Osinbajo is short\" is a",
+  "options": {
+   "A": "Bi-conditional",
+   "B": "Disjunction",
+   "C": "Implication",
+   "D": "Conjunction"
+  },
+  "answer": "D",
+  "explanation": "\"While\" joins two statements that are both asserted as true, so the sentence is a conjunction (p · q)."
+ },
+ {
+  "id": "LIVE-ROW-73",
+  "topic": "Logic and Its Importance",
+  "question": "P v Q is a",
+  "options": {
+   "A": "Conjunction",
+   "B": "Bi-conditional statement",
+   "C": "Disjunction",
+   "D": "Conditional statement"
+  },
+  "answer": "C",
+  "explanation": "The wedge (v) means \"or\", so P v Q is a disjunction."
+ },
+ {
+  "id": "LIVE-ROW-74",
+  "topic": "Logic and Its Importance",
+  "question": "Words that indicate logical connectives which can be changed to logical symbols include the following except",
+  "options": {
+   "A": "But",
+   "B": "If and only if",
+   "C": "Because",
+   "D": "If, then"
+  },
+  "answer": "C",
+  "explanation": "\"Because\" is not a truth-functional connective. \"But\" (conjunction), \"if and only if\" (bi-conditional) and \"if, then\" (implication) all have logical symbols."
+ },
+ {
+  "id": "LIVE-ROW-75",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "Based on the analogous nature of inductive arguments, we say inductive arguments are",
+  "options": {
+   "A": "Implicative",
+   "B": "Ampliative",
+   "C": "Subjective",
+   "D": "Objective"
+  },
+  "answer": "B",
+  "explanation": "Inductive arguments are ampliative: the conclusion goes beyond what the premises contain."
+ },
+ {
+  "id": "LIVE-ROW-76",
+  "topic": "Logic and Its Importance",
+  "question": "\"If Ade is a student, he is an activist\" is a",
+  "options": {
+   "A": "Disjunction",
+   "B": "Implication",
+   "C": "Conjunction",
+   "D": "Bi-conditional"
+  },
+  "answer": "B",
+  "explanation": "\"If ... then\" forms a conditional, also called an implication (p ⊃ q)."
+ },
+ {
+  "id": "LIVE-ROW-77",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "Inductive arguments yield some degree of",
+  "options": {
+   "A": "Possibility",
+   "B": "Validity",
+   "C": "Truth",
+   "D": "Probability"
+  },
+  "answer": "D",
+  "explanation": "Inductive arguments give conclusions that are only probable, never certain."
+ },
+ {
+  "id": "LIVE-ROW-78",
+  "topic": "Logic and Its Importance",
+  "question": "The wedge is the logical connective for",
+  "options": {
+   "A": "Conditionals",
+   "B": "Conjunction",
+   "C": "Disjunction",
+   "D": "Negation"
+  },
+  "answer": "C",
+  "explanation": "The wedge (v) is the symbol for disjunction (\"or\")."
+ },
+ {
+  "id": "LIVE-ROW-79",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "Analogy by deduction is ________, just as analogy by induction is ________.",
+  "options": {
+   "A": "Atomistic and molecular",
+   "B": "Holistic and atomistic",
+   "C": "Temperamental and inferential",
+   "D": "Atomistic and holistic"
+  },
+  "answer": "B",
+  "explanation": "Analogy by deduction is holistic: it reasons from the whole or general case. Analogy by induction is atomistic: it builds up from separate particular cases."
+ },
+ {
+  "id": "LIVE-ROW-80",
+  "topic": "Logic and Its Importance",
+  "question": "The ampersand is the logical connective for",
+  "options": {
+   "A": "Conjunction",
+   "B": "Disjunction",
+   "C": "Negation",
+   "D": "Implication"
+  },
+  "answer": "A",
+  "explanation": "The ampersand (&), like the dot, is a symbol for conjunction (\"and\")."
+ },
+ {
+  "id": "LIVE-ROW-81",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "The statement within an argument which provides support for asserting the conclusion is called the",
+  "options": {
+   "A": "Inference",
+   "B": "Premise",
+   "C": "Proposal",
+   "D": "Proposition"
+  },
+  "answer": "B",
+  "explanation": "A premise is a statement offered as support (a reason) for the conclusion of an argument."
+ },
+ {
+  "id": "LIVE-ROW-82",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "Since the truth of the premises of inductive arguments does not entail the truth of their conclusion, we say they are at best",
+  "options": {
+   "A": "Atomic",
+   "B": "Valid",
+   "C": "Probabilistic",
+   "D": "Invalid"
+  },
+  "answer": "C",
+  "explanation": "Because true premises do not guarantee an inductive conclusion, inductive arguments are at best probabilistic."
+ },
+ {
+  "id": "LIVE-ROW-83",
+  "topic": "Inference and Argument Types in Logic",
+  "question": "When the premises of an inductive and a deductive argument do not support the conclusion, we say the former is ________ and the latter is ________.",
+  "options": {
+   "A": "Invalid, inconclusive",
+   "B": "Invalid, incorrect",
+   "C": "Incorrect, invalid",
+   "D": "Inconclusive, incorrect"
+  },
+  "answer": "C",
+  "explanation": "An inductive argument whose premises fail to support its conclusion is called incorrect (weak); a deductive one is called invalid."
+ },
+ {
+  "id": "LIVE-ROW-84",
+  "topic": "Logic and Its Importance",
+  "question": "The tilde is the logical connective for",
+  "options": {
+   "A": "Conjunction",
+   "B": "Negation",
+   "C": "Obversion",
+   "D": "Disjunction"
+  },
+  "answer": "B",
+  "explanation": "The tilde (~) is the symbol for negation (\"not\")."
+ },
+ {
+  "id": "LIVE-ROW-85",
+  "topic": "Logic and Its Importance",
+  "question": "A proposition without any logical connective is a",
+  "options": {
+   "A": "Syllogism",
+   "B": "Complex proposition",
+   "C": "Simple proposition",
+   "D": "Compound proposition"
+  },
+  "answer": "C",
+  "explanation": "A simple proposition contains no logical connective; a compound proposition contains at least one."
+ },
+ {
+  "id": "LIVE-ROW-86",
+  "topic": "Logic and Its Importance",
+  "question": "A proposition with a negation but without a connective is a",
+  "options": {
+   "A": "Simple proposition",
+   "B": "Compound proposition",
+   "C": "Syllogism",
+   "D": "Complex proposition"
+  },
+  "answer": "A",
+  "explanation": "Negation does not join two statements, so a proposition with only a negation and no connective is still a simple proposition."
+ },
+ {
+  "id": "LIVE-ROW-87",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Which of the following rules of inference has only one premise?",
+  "options": {
+   "A": "Addition",
+   "B": "Existential import",
+   "C": "Multiplication",
+   "D": "Disjunctive Syllogism"
+  },
+  "answer": "A",
+  "explanation": "Addition has one premise: from p you may infer p v q. Disjunctive syllogism needs two premises."
+ },
+ {
+  "id": "LIVE-ROW-88",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "\"We should give him bail because he is the only child of his parents\" commits",
+  "options": {
+   "A": "Argumentum ad populum",
+   "B": "Argumentum ad hominem",
+   "C": "Argumentum ad baculum",
+   "D": "Argumentum ad misericordiam"
+  },
+  "answer": "D",
+  "explanation": "Appealing to sympathy (he is an only child) instead of the facts of the case is argumentum ad misericordiam, the appeal to pity."
+ },
+ {
+  "id": "LIVE-ROW-89",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Which fallacy is committed in: \"Eat your food. Think about the starving children in Africa\"?",
+  "options": {
+   "A": "Appeal to emotion",
+   "B": "Appeal to tradition",
+   "C": "Slippery slope",
+   "D": "Appeal to consequence"
+  },
+  "answer": "A",
+  "explanation": "It tries to move the listener by emotion (guilt about starving children) rather than give a relevant reason, so it is an appeal to emotion."
+ },
+ {
+  "id": "LIVE-ROW-90",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Which fallacy is committed in: \"This hotel room has bed bugs, therefore the whole hotel has bed bugs\"?",
+  "options": {
+   "A": "Equivocation",
+   "B": "Division",
+   "C": "False analogy",
+   "D": "Composition"
+  },
+  "answer": "D",
+  "explanation": "Composition wrongly reasons that what is true of a part (one room) must be true of the whole (the hotel). Division is the reverse."
+ },
+ {
+  "id": "LIVE-ROW-91",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "The main logical connective of the first premise of Modus Ponens is",
+  "options": {
+   "A": "The vee",
+   "B": "The horseshoe",
+   "C": "The three bars",
+   "D": "The dot"
+  },
+  "answer": "B",
+  "explanation": "Modus ponens is: p ⊃ q; p; therefore q. Its first premise is a conditional, whose connective is the horseshoe (⊃)."
+ },
+ {
+  "id": "LIVE-ROW-92",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Argumentum ad misericordiam is",
+  "options": {
+   "A": "Appeal to cordiality",
+   "B": "Appeal to series",
+   "C": "Appeal to misers",
+   "D": "Appeal to pity"
+  },
+  "answer": "D",
+  "explanation": "Argumentum ad misericordiam is the appeal to pity."
+ },
+ {
+  "id": "LIVE-ROW-93",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Which of the following is not one of the laws of thought?",
+  "options": {
+   "A": "Law of Identity",
+   "B": "Law of Exclusive Premises",
+   "C": "Law of Contradiction (Non-contradiction)",
+   "D": "Law of Excluded Middle"
+  },
+  "answer": "B",
+  "explanation": "The three laws of thought are identity, contradiction (non-contradiction) and excluded middle. \"Exclusive premises\" is a syllogism rule, not a law of thought."
+ },
+ {
+  "id": "LIVE-ROW-94",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Argumentum ad hominem can be expressed in terms of being ________ and ________.",
+  "options": {
+   "A": "Attacking and forgiving",
+   "B": "Emotional and abusive",
+   "C": "Insulting and emotional",
+   "D": "Abusive and circumstantial"
+  },
+  "answer": "D",
+  "explanation": "Argumentum ad hominem has two forms: abusive (insulting the person) and circumstantial (pointing to the person's circumstances)."
+ },
+ {
+  "id": "LIVE-ROW-95",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "The fallacy argumentum ad baculum refers to",
+  "options": {
+   "A": "Appeal to anger",
+   "B": "Appeal to relevance",
+   "C": "Appeal to will",
+   "D": "Appeal to force"
+  },
+  "answer": "D",
+  "explanation": "Argumentum ad baculum is the appeal to force or threat."
+ },
+ {
+  "id": "LIVE-ROW-96",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "\"If it is P then it is P\" exemplifies the",
+  "options": {
+   "A": "Law of excluded middle",
+   "B": "Law of identity",
+   "C": "Law of contradiction",
+   "D": "Law of De Morgan"
+  },
+  "answer": "B",
+  "explanation": "The law of identity says a thing is itself: if it is P, then it is P (A is A)."
+ },
+ {
+  "id": "LIVE-ROW-97",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Fallacies are",
+  "options": {
+   "A": "Sound arguments",
+   "B": "Erroneous arguments",
+   "C": "None of the above",
+   "D": "Valid arguments"
+  },
+  "answer": "B",
+  "explanation": "Fallacies are erroneous arguments: they look persuasive but do not give adequate grounds for their conclusions."
+ },
+ {
+  "id": "LIVE-ROW-98",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "How many rules of inference are there?",
+  "options": {
+   "A": "7",
+   "B": "9",
+   "C": "10",
+   "D": "8"
+  },
+  "answer": "B",
+  "explanation": "There are nine rules of inference: modus ponens, modus tollens, hypothetical syllogism, disjunctive syllogism, constructive dilemma, absorption, simplification, conjunction and addition."
+ },
+ {
+  "id": "LIVE-ROW-99",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Another name for the fallacy \"Appeal to Pity\" is",
+  "options": {
+   "A": "Argument of misery",
+   "B": "Argumentum ad misericordiam",
+   "C": "Argumentum ad miserisimus",
+   "D": "Argumentum ad misery"
+  },
+  "answer": "B",
+  "explanation": "Argumentum ad misericordiam is the Latin name for the appeal to pity."
+ },
+ {
+  "id": "LIVE-ROW-100",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "In a fallacious argument,",
+  "options": {
+   "A": "The conclusion does not support the premises",
+   "B": "The premises do not support the conclusion",
+   "C": "The premises support the conclusion",
+   "D": "The conclusion supports the premises"
+  },
+  "answer": "B",
+  "explanation": "In a fallacious argument, the premises do not properly support the conclusion."
+ },
+ {
+  "id": "LIVE-ROW-101",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "List the laws of thought.",
+  "options": {
+   "A": "Contradiction, Identity and Exclusive Premises",
+   "B": "Excluded Middle, Identity and Contradiction",
+   "C": "Identity, Commutation and Exclusion",
+   "D": "Excluded Middle, Commutation and Identity"
+  },
+  "answer": "B",
+  "explanation": "The laws of thought are the law of identity, the law of contradiction (non-contradiction) and the law of excluded middle."
+ },
+ {
+  "id": "LIVE-ROW-102",
+  "topic": "Laws of Thought, Rules of Inference and Fallacies",
+  "question": "Which of these is not a rule of replacement?",
+  "options": {
+   "A": "Addition",
+   "B": "Material implication",
+   "C": "Commutation",
+   "D": "Tautology"
+  },
+  "answer": "A",
+  "explanation": "Addition is a rule of inference, not a rule of replacement. Material implication, commutation and tautology are rules of replacement."
+ },
+ {
+  "id": "LIVE-ROW-103",
+  "topic": "The Philosophy of Other Disciplines",
+  "question": "The regional specialties (i.e. specialised disciplines) raise the question of the ground of their being.",
+  "options": {
+   "A": "False",
+   "B": "None of the above",
+   "C": "True",
+   "D": "I didn't read about this"
+  },
+  "answer": "C",
+  "explanation": "True. When specialised disciplines question the ground of their own being, they pass into the field of the philosopher."
+ },
+ {
+  "id": "LIVE-ROW-104",
+  "topic": "The Philosophy of Other Disciplines",
+  "question": "Philosophy interrogates other disciplines through",
+  "options": {
+   "A": "None of the above",
+   "B": "Philosophy of disciplines",
+   "C": "Philosophical discipline",
+   "D": "Interrogative discipline"
+  },
+  "answer": "B",
+  "explanation": "Philosophy interrogates other disciplines through the \"philosophy of\" those disciplines, such as philosophy of law, philosophy of science and philosophy of religion."
+ },
+ {
+  "id": "LIVE-ROW-105",
+  "topic": "The Philosophy of Other Disciplines",
+  "question": "Moral justification of law is the interest of",
+  "options": {
+   "A": "Philosophy of law",
+   "B": "None of the above",
+   "C": "Legal realism",
+   "D": "Positive law"
+  },
+  "answer": "A",
+  "explanation": "Philosophy of law moves from what the law says to whether the law is morally justified. Lawyers deal mainly with the validity of law."
+ },
+ {
+  "id": "LIVE-ROW-106",
+  "topic": "Socio-Political Philosophy",
+  "question": "Which philosopher wrote The Prince?",
+  "options": {
+   "A": "Friedrich Nietzsche",
+   "B": "Jean-Jacques Rousseau",
+   "C": "James Brown",
+   "D": "Niccolo Machiavelli"
+  },
+  "answer": "D",
+  "explanation": "Niccolo Machiavelli wrote The Prince, practical advice to rulers drawn from history."
+ },
+ {
+  "id": "LIVE-ROW-107",
+  "topic": "Socio-Political Philosophy",
+  "question": "Which philosopher described humans as political animals?",
+  "options": {
+   "A": "Galileo",
+   "B": "Cicero",
+   "C": "Aristotle",
+   "D": "Plotinus"
+  },
+  "answer": "C",
+  "explanation": "Aristotle, in his Politics, described man as a political animal who can only flourish in society."
+ },
+ {
+  "id": "LIVE-ROW-108",
+  "topic": "Socio-Political Philosophy",
+  "question": "Which of the following schools were influenced by Marxism?",
+  "options": {
+   "A": "Marxist jurisprudence",
+   "B": "All of the above: Marxist jurisprudence, socialist feminism and African socialism",
+   "C": "Socialist feminism",
+   "D": "African socialism"
+  },
+  "answer": "B",
+  "explanation": "Marxism influenced all three: Marxist jurisprudence, socialist feminism and African socialism. It also influenced Marxist criticism."
+ },
+ {
+  "id": "LIVE-ROW-109",
+  "topic": "Socio-Political Philosophy",
+  "question": "Through Marxism as a rallying ideology, workers around the world are mobilised against",
+  "options": {
+   "A": "Political leaders",
+   "B": "Capitalist oppressors",
+   "C": "Buharists",
+   "D": "The working class"
+  },
+  "answer": "B",
+  "explanation": "Marxism mobilises workers (the proletariat) against capitalist oppressors who own the means of production."
+ },
+ {
+  "id": "LIVE-ROW-110",
+  "topic": "Socio-Political Philosophy",
+  "question": "As an active movement for African societies, Marxist thought became the philosophy of ________ for revolting against imperialists and seeking political independence.",
+  "options": {
+   "A": "Liberation",
+   "B": "Revolution",
+   "C": "Decolonisation",
+   "D": "Soro soke"
+  },
+  "answer": "C",
+  "explanation": "Marxist thought became the philosophy of decolonisation, which many African societies used to resist imperialism and win independence."
+ },
+ {
+  "id": "LIVE-ROW-111",
+  "topic": "African Philosophy",
+  "question": "Who defined African philosophy as work dealing with specific African issues, formulated by an indigenous African thinker or one versed in African cultural and intellectual life?",
+  "options": {
+   "A": "J. S. Mbiti",
+   "B": "K. C. Anyanwu",
+   "C": "Odera Oruka",
+   "D": "C. S. Momoh"
+  },
+  "answer": "C",
+  "explanation": "This is Odera Oruka's definition, and it is the preferred one. Mbiti defined African philosophy as the understanding and logic behind how Africans think, act and speak, which is criticised as too general."
+ },
+ {
+  "id": "LIVE-ROW-112",
+  "topic": "African Philosophy",
+  "question": "Which is described as the most crucial problem in African philosophy, the one the others stem from?",
+  "options": {
+   "A": "The problem of documentation",
+   "B": "The problem of definition",
+   "C": "The problem of language",
+   "D": "The problem of methodology"
+  },
+  "answer": "B",
+  "explanation": "Definition is the most crucial problem of African philosophy, and the other problems stem from it. Documentation, language and methodology are also among the seven problems, but they are not the root one."
+ },
+ {
+  "id": "LIVE-ROW-113",
+  "topic": "African Philosophy",
+  "question": "In African thought, what is the primary axiom, playing the role \"being\" plays in Western thought?",
+  "options": {
+   "A": "Reason",
+   "B": "Matter",
+   "C": "Life force",
+   "D": "Individual freedom"
+  },
+  "answer": "C",
+  "explanation": "Life force is the primary axiom of African philosophy: \"what force is to Africans is what being is to the West\" (Placid Tempels, Bantu philosophy). Matter is the basic stuff of Western materialism, not the African primary axiom."
+ },
+ {
+  "id": "LIVE-ROW-114",
+  "topic": "African Philosophy",
+  "question": "Which of these is a character of African philosophy?",
+  "options": {
+   "A": "Conquest of nature rather than co-existence",
+   "B": "Collectivism rather than individualism",
+   "C": "Analysis rather than synthesis",
+   "D": "Atomism rather than holism"
+  },
+  "answer": "B",
+  "explanation": "African philosophy favours collectivism over individualism, co-existence with nature over conquest, holism over atomism, and synthesis over analysis. Each wrong option reverses one of these pairs."
+ },
+ {
+  "id": "LIVE-ROW-115",
+  "topic": "African Philosophy",
+  "question": "In the African hierarchy of forces, which force comes directly below God?",
+  "options": {
+   "A": "The ancestors",
+   "B": "Man",
+   "C": "The divinities",
+   "D": "The spirits"
+  },
+  "answer": "C",
+  "explanation": "The forces are ordered as God, divinities, ancestors, spirits, man, animals, plants and minerals. The ancestors come after the divinities, not directly below God."
+ },
+ {
+  "id": "LIVE-ROW-116",
+  "topic": "African Philosophy",
+  "question": "Why does the problem of evil not arise in African thought as it does in the West?",
+  "options": {
+   "A": "God is believed to be all-powerful, all-knowing and all-loving",
+   "B": "Evil is believed not to exist",
+   "C": "God is worshipped directly at shrines and temples",
+   "D": "God is inactive after creation, and evil comes from spiritual beings and forces between God and man"
+  },
+  "answer": "D",
+  "explanation": "In African thought, God is withdrawn after creation, and evil comes from witches, sorcerers and the many forces between God and man, so God and evil can coexist. Believing God is all-powerful, all-knowing and all-loving is what creates the problem in the West."
+ },
+ {
+  "id": "LIVE-ROW-117",
+  "topic": "African Philosophy",
+  "question": "What do Ori (Yoruba), Chi (Igbo) and Ehi (Esan) refer to?",
+  "options": {
+   "A": "The Supreme Being",
+   "B": "Destiny",
+   "C": "Reincarnation",
+   "D": "The ancestors"
+  },
+  "answer": "B",
+  "explanation": "Ori, Chi and Ehi are the African notions of destiny. Yet man is still free, because destiny can be altered by sacrifice, worship and one's own behaviour. The Supreme Being has other names, such as Olodumare and Chineke."
+ },
+ {
+  "id": "LIVE-ROW-118",
+  "topic": "African Philosophy",
+  "question": "Who first coined the term \"Negritude\"?",
+  "options": {
+   "A": "Léopold Senghor",
+   "B": "W. E. B. Du Bois",
+   "C": "Aimé Césaire",
+   "D": "Henry Sylvester Williams"
+  },
+  "answer": "C",
+  "explanation": "Aimé Césaire of Martinique first coined \"Negritude\" in 1937, in Return to My Native Land. Senghor is tempting because he popularised and politicised the idea, but he did not coin the term."
+ },
+ {
+  "id": "LIVE-ROW-119",
+  "topic": "African Philosophy",
+  "question": "In D. E. Idoniboye's account of the mind, what leaves the body during sleep, coma or absent-mindedness?",
+  "options": {
+   "A": "The quiescent counterpart",
+   "B": "The body's life force",
+   "C": "The ancestral spirit",
+   "D": "The active principle"
+  },
+  "answer": "D",
+  "explanation": "Idoniboye says the mind has an \"active principle\" and a \"quiescent counterpart\", and the active principle leaves the body in sleep, coma or absent-mindedness. The quiescent counterpart is the part that stays."
+ },
+ {
+  "id": "LIVE-ROW-120",
+  "topic": "African Philosophy",
+  "question": "How is God worshipped in traditional African religion?",
+  "options": {
+   "A": "Directly, at His own shrines and temples",
+   "B": "Through intermediaries, the lesser gods",
+   "C": "Only on special feast days set apart for Him",
+   "D": "Not at all, since He is unknown"
+  },
+  "answer": "B",
+  "explanation": "God is not worshipped directly: there are no shrines, temples, feast days or sacrifices to Him. Worship goes through intermediaries, the lesser gods, though God is the ultimate recipient of sacrifices and is called on in extreme distress."
+ },
+ {
+  "id": "LIVE-ROW-121",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "In which sense of science is every academic pursuit scientific?",
+  "options": {
+   "A": "Median sense",
+   "B": "General sense",
+   "C": "None of the above",
+   "D": "Narrow sense"
+  },
+  "answer": "B",
+  "explanation": "In the general sense, science means any organised body of knowledge, so every academic discipline can be called scientific."
+ },
+ {
+  "id": "LIVE-ROW-122",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "The following characteristics distinguish scientific knowledge from other knowledge except",
+  "options": {
+   "A": "Public opinion",
+   "B": "Experimentation",
+   "C": "Research",
+   "D": "Observation of facts"
+  },
+  "answer": "A",
+  "explanation": "Public opinion is not a feature of scientific knowledge. Science rests on observation of facts, experimentation and research."
+ },
+ {
+  "id": "LIVE-ROW-123",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "Scientific activities are mainly and primarily produced by hunches.",
+  "options": {
+   "A": "False",
+   "B": "None of the above",
+   "C": "True",
+   "D": "Not given"
+  },
+  "answer": "C",
+  "explanation": "True. What primarily and mainly produces scientific activity is a hunch: the feeling, on observing facts, that something might be the case. The hunch arouses curiosity, the urge to know, and research and experiment then follow."
+ },
+ {
+  "id": "LIVE-ROW-124",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "Philosophy of science is a critical discussion of developments in science.",
+  "options": {
+   "A": "Not given",
+   "B": "False",
+   "C": "None of the above",
+   "D": "True"
+  },
+  "answer": "D",
+  "explanation": "True. Philosophy of science critically examines developments, methods and assumptions in science."
+ },
+ {
+  "id": "LIVE-ROW-125",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "The following are distinguishable methods of presenting philosophy of science except",
+  "options": {
+   "A": "The critical method",
+   "B": "The pedestrian method",
+   "C": "The original philosophical method",
+   "D": "None of the above: all three are recognised methods"
+  },
+  "answer": "D",
+  "explanation": "All three are distinguishable methods of presenting philosophy of science, so none is an exception: the pedestrian (\"anything goes\") method, the critical method and the original philosophical method. The original method is the authentic one; the pedestrian method is rejected as barren."
+ },
+ {
+  "id": "LIVE-ROW-126",
+  "topic": "The Concept and Nature of Philosophy of Science",
+  "question": "The first condition for the emergence of scientific activities is",
+  "options": {
+   "A": "Boredom",
+   "B": "None of the above",
+   "C": "Interest",
+   "D": "Curiosity (the urge to know)"
+  },
+  "answer": "D",
+  "explanation": "The first condition for science is human beings driven by the urge to know, that is, curiosity."
+ },
+ {
+  "id": "LIVE-ROW-127",
+  "topic": "The History and Method of Science",
+  "question": "Which of the following were significant participants in Japan's contribution to science?",
+  "options": {
+   "A": "None of the above: they are cartoon characters, not scientists",
+   "B": "Eren Yeager",
+   "C": "Levi Ackerman",
+   "D": "Itachi Uchiha"
+  },
+  "answer": "A",
+  "explanation": "None of the three names is a scientist: they are fictional cartoon characters. In the history of science, Japan shut out Western influence in the early 17th century and then absorbed Western science in the late 19th century."
+ },
+ {
+  "id": "LIVE-ROW-128",
+  "topic": "The History and Method of Science",
+  "question": "Darwin's theory of evolution (1859) unified the disciplines of biology, philosophy and geology.",
+  "options": {
+   "A": "None of the above",
+   "B": "True",
+   "C": "Not given",
+   "D": "False"
+  },
+  "answer": "B",
+  "explanation": "True. Darwin's theory of evolution (1859) unified biology, philosophy and geology, though it clashed with theology."
+ },
+ {
+  "id": "LIVE-ROW-129",
+  "topic": "The History and Method of Science",
+  "question": "Whose theory of falling bodies discredited that of Aristotle?",
+  "options": {
+   "A": "Copernicus",
+   "B": "None of the above",
+   "C": "Galileo Galilei",
+   "D": "Plato"
+  },
+  "answer": "C",
+  "explanation": "Galileo Galilei studied falling bodies and discredited Aristotle's view that heavier objects fall faster."
+ },
+ {
+  "id": "LIVE-ROW-130",
+  "topic": "The History and Method of Science",
+  "question": "The special theory of relativity (1905) and the general theory of relativity (1916) were posited by",
+  "options": {
+   "A": "Francis Bacon",
+   "B": "Charles Darwin",
+   "C": "Albert Einstein",
+   "D": "Dimitri Mendeleev"
+  },
+  "answer": "C",
+  "explanation": "Albert Einstein posited the special (1905) and general (1916) theories of relativity."
+ },
+ {
+  "id": "LIVE-ROW-131",
+  "topic": "The History and Method of Science",
+  "question": "Landmarks in the development of science and technology include",
+  "options": {
+   "A": "Television",
+   "B": "Electricity",
+   "C": "All of the above: television, electricity and telephone",
+   "D": "Telephone"
+  },
+  "answer": "C",
+  "explanation": "Television, electricity and the telephone are all landmarks in the development of science and technology."
+ },
+ {
+  "id": "LIVE-ROW-132",
+  "topic": "The History and Method of Science",
+  "question": "The theory of natural selection is ascribed to",
+  "options": {
+   "A": "Dimitri Mendeleev",
+   "B": "Francis Bacon",
+   "C": "Charles Darwin",
+   "D": "Hans Christian Oersted"
+  },
+  "answer": "C",
+  "explanation": "Charles Darwin is credited with the theory of natural selection."
+ },
+ {
+  "id": "LIVE-ROW-133",
+  "topic": "The History and Method of Science",
+  "question": "Which of the following includes important original Chinese inventions that scholars such as Francis Bacon saw as crucial for the transformation of European society?",
+  "options": {
+   "A": "Printing press",
+   "B": "All of the above: printing press, magnetic compass and gunpowder",
+   "C": "Magnetic compass",
+   "D": "Gunpowder"
+  },
+  "answer": "B",
+  "explanation": "The printing press, magnetic compass and gunpowder all came from China, and Francis Bacon saw them as crucial for transforming Europe."
+ },
+ {
+  "id": "LIVE-ROW-134",
+  "topic": "Philosophy, Science and Technology",
+  "question": "Technology covers every aspect of human life.",
+  "options": {
+   "A": "True",
+   "B": "None of the above",
+   "C": "Not given",
+   "D": "False"
+  },
+  "answer": "A",
+  "explanation": "True. Technology touches every aspect of human life, from food and health to communication and transport."
+ },
+ {
+  "id": "LIVE-ROW-135",
+  "topic": "Philosophy, Science and Technology",
+  "question": "In how many ways can the term \"technology\" be interpreted?",
+  "options": {
+   "A": "4",
+   "B": "2",
+   "C": "3",
+   "D": "None of the above"
+  },
+  "answer": "B",
+  "explanation": "Technology can be interpreted in two ways: as the tools and artefacts people use, and as the knowledge or methods behind them."
+ },
+ {
+  "id": "LIVE-ROW-136",
+  "topic": "Philosophy, Science and Technology",
+  "question": "Technology is derived from the Greek words ________ and ________.",
+  "options": {
+   "A": "Tecne and logus",
+   "B": "Tachne and logos",
+   "C": "Tacne and logus",
+   "D": "Techne and logos"
+  },
+  "answer": "D",
+  "explanation": "Technology comes from the Greek techne (art, skill or craft) and logos (study or discourse)."
+ },
+ {
+  "id": "LIVE-ROW-137",
+  "topic": "Philosophy, Science and Technology",
+  "question": "Examples of weapons of mass destruction include",
+  "options": {
+   "A": "All of the above",
+   "B": "Time bombs",
+   "C": "Atomic bombs",
+   "D": "Social bombs"
+  },
+  "answer": "C",
+  "explanation": "Atomic (and hydrogen) bombs are weapons of mass destruction. Time bombs and \"social bombs\" are not."
+ },
+ {
+  "id": "LIVE-ROW-138",
+  "topic": "Philosophy, Science and Technology",
+  "question": "The age of the steam engine marked the beginning of the",
+  "options": {
+   "A": "Chemical revolution",
+   "B": "Economic revolution",
+   "C": "Industrial revolution",
+   "D": "Green revolution"
+  },
+  "answer": "C",
+  "explanation": "The age of the steam engine marked the beginning of the Industrial Revolution."
+ },
+ {
+  "id": "LIVE-ROW-139",
+  "topic": "Philosophy, Science and Technology",
+  "question": "By mid-century, technology was defined by such phrases as the means or activity by which human beings seek to change or manipulate their environment.",
+  "options": {
+   "A": "None of the above",
+   "B": "False",
+   "C": "Not given",
+   "D": "True"
+  },
+  "answer": "D",
+  "explanation": "True. By the mid-20th century, technology was defined as the means or activity by which humans change or manipulate their environment."
+ },
+ {
+  "id": "LIVE-ROW-140",
+  "topic": "Philosophy, Science and Technology",
+  "question": "________ described technology as the branch of knowledge dealing with scientific and industrial methods and their practical use in industry; practical science.",
+  "options": {
+   "A": "Procter",
+   "B": "Possum",
+   "C": "Posner",
+   "D": "Polongne"
+  },
+  "answer": "A",
+  "explanation": "Procter (Longman Dictionary) described technology as the branch of knowledge dealing with scientific and industrial methods and their practical use in industry."
+ },
+ {
+  "id": "LIVE-ROW-141",
+  "topic": "Philosophy, Science and Technology",
+  "question": "All the effects of science and technology are based upon developments in the",
+  "options": {
+   "A": "Natural sciences",
+   "B": "Social sciences",
+   "C": "Arts",
+   "D": "Humanities"
+  },
+  "answer": "A",
+  "explanation": "The effects of science and technology rest on developments in the natural sciences, such as physics, chemistry and biology."
+ },
+ {
+  "id": "LIVE-ROW-142",
+  "topic": "Philosophy and Its Relevance to Society",
+  "question": "Which of the following is not a relevant aspect of philosophy and society?",
+  "options": {
+   "A": "Ethics",
+   "B": "Existentialism",
+   "C": "Political philosophy",
+   "D": "Rhetorical sequence"
+  },
+  "answer": "D",
+  "explanation": "Ethics, existentialism and political philosophy are aspects of philosophy's relevance to society. \"Rhetorical sequence\" is not."
+ },
+ {
+  "id": "LIVE-ROW-143",
+  "topic": "Philosophy and Its Relevance to Society",
+  "question": "Analysis of death is part of the concerns of philosophy.",
+  "options": {
+   "A": "True",
+   "B": "None of the above",
+   "C": "Not given",
+   "D": "False"
+  },
+  "answer": "A",
+  "explanation": "True. Death is a central concern of philosophy, especially existentialism, which asks about the meaning of life and death."
+ },
+ {
+  "id": "LIVE-ROW-144",
+  "topic": "Philosophy and Its Relevance to Society",
+  "question": "One of the focus discussions in existentialism can be traced to",
+  "options": {
+   "A": "The feelings of people",
+   "B": "The existence of intentions",
+   "C": "The human condition",
+   "D": "The thoughts of people"
+  },
+  "answer": "C",
+  "explanation": "Existentialism takes the human condition, man's existence, freedom and struggles, as its main focus."
+ }
+]

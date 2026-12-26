@@ -1,0 +1,557 @@
+[
+ {
+  "id": "Financial Ratio Analysis questions (69): FIN-0332, FIN-0333, FIN-0334, FIN-0335, FIN-0339, FIN-0071, FIN-0072, FIN-0073, FIN-0074, FIN-0075, FIN-0076, FIN-0077, FIN-0078, FIN-0079, FIN-0080, FIN-0081, FIN-0082, FIN-0083, FIN-0084, FIN-0110, FIN-0116, FIN-0142, FIN-0170, FIN-0171, FIN-0175, FIN-0205, FIN-0207, FIN-0219, FIN-0220, FIN-0225, FIN101-095, FIN101-096, FIN101-099, FIN101-100, FIN101-101, FIN101-102, FIN101-103, FIN101-104, FIN101-105, FIN101-106, FIN101-109, FIN101-110, FIN101-111, FIN101-112, FIN101-113, FIN101-114, FIN101-115, FIN101-116, FIN101-117, FIN101-118, FIN101-119, FIN101-120, FIN101-122, FIN101-C051, FIN101-C052, FIN101-C053, FIN101-C054, FIN101-C055, FIN101-C056, FIN101-C057, FIN101-C058, FIN101-C059, FIN101-C060, FIN101-C061, FIN101-C062, FIN101-C063, FIN101-C064, FIN101-C065, FIN101-C066",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Financial Ratio Analysis",
+  "new": "Financial Statement Analysis",
+  "finding_severity": "rule",
+  "source": "Guide Topic 5 (Lessons 5.2-5.6) teaches ratios; official work plan has 7 topics"
+ },
+ {
+  "id": "Package questions FIN101-C001 to FIN101-C074",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label: number prefix removed (e.g. \"4. Foundation to Financial Mathematics\" -> \"Foundation to Financial Mathematics\")",
+  "old": "numbered labels",
+  "new": "live topic names",
+  "finding_severity": "rule",
+  "source": "Live topic names in the platform export"
+ },
+ {
+  "id": "FIN-0102",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN-0109",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN-0129",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN-0145",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN-0306",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN101-145",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN101-155",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Forms of a Business Firm",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.5 Sources of finance"
+ },
+ {
+  "id": "FIN-0114",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Overview of Finance",
+  "new": "Introduction to Financial Market",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 6.1 (financial asset)"
+ },
+ {
+  "id": "FIN-0126",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "topic label",
+  "old": "Overview of Finance",
+  "new": "Financial Statement Analysis",
+  "finding_severity": "rule",
+  "source": "Guide Lesson 5.1 (leverage)"
+ },
+ {
+  "id": "FIN-0090",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Limited liability is an advantage, while \"Simple and quick setup process\" and \"Ownership by a single individual\" are wrong because forming a corporation is not simple and its ownership is spread among shareholders.",
+  "new": "Limited liability is an advantage, \"Simple and quick setup process\" is wrong because forming a corporation is not simple, and \"Ownership by a single individual\" is not a disadvantage of a corporation.",
+  "finding_severity": "wrong fact",
+  "source": "CAMA 2020 s.18(2) (one person may form a private company); guide Lesson 7.3"
+ },
+ {
+  "id": "FIN-0226",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "options C",
+  "old": "Financial decision",
+  "new": "Financing decision",
+  "finding_severity": "typo",
+  "source": "Guide Lesson 1.3; the explanation already says financing decision"
+ },
+ {
+  "id": "FIN-0220",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "options B",
+  "old": "Time interest earned",
+  "new": "Times interest earned",
+  "finding_severity": "typo",
+  "source": "Guide Lesson 5.5"
+ },
+ {
+  "id": "FIN-0220",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "options C",
+  "old": "Earning yield",
+  "new": "Earnings yield",
+  "finding_severity": "typo",
+  "source": "Guide Lesson 5.5"
+ },
+ {
+  "id": "FIN-0207",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The ideal minimum ratio for current ratio",
+  "new": "The ideal minimum ratio for current ratio is",
+  "finding_severity": "typo",
+  "source": "Unfinished stem"
+ },
+ {
+  "id": "FIN-0159",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "What is the expected value of Security X",
+  "new": "What is the expected value of Security X?",
+  "finding_severity": "typo",
+  "source": "Missing question mark"
+ },
+ {
+  "id": "FIN-0157",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "in savings account",
+  "new": "in a savings account",
+  "finding_severity": "typo",
+  "source": "Class exercise wording has \"a savings account\""
+ },
+ {
+  "id": "FIN101-146",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "This is the definition of a partnership taught in this course. Partners",
+  "new": "A partnership is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all. Partners",
+  "finding_severity": "rule",
+  "source": "Explanation must explain the answer, not refer to the course; guide Lesson 7.2"
+ },
+ {
+  "id": "FIN-0341",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "options C",
+  "old": "NICOM",
+  "new": "NAICOM",
+  "finding_severity": "typo",
+  "source": "National Insurance Commission; guide Lesson 6.4"
+ },
+ {
+  "id": "FIN-0341",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "NDIC insures bank deposits, and NICOM is not the capital market regulator.",
+  "new": "NDIC insures bank deposits, and NAICOM regulates insurance, not the capital market.",
+  "finding_severity": "typo",
+  "source": "Guide Lesson 6.4"
+ },
+ {
+  "id": "FIN-0355",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "options D",
+  "old": "N603,407.17",
+  "new": "N603,407.16",
+  "finding_severity": "typo",
+  "source": "Python: 300000*1.15**5 = 603,407.156"
+ },
+ {
+  "id": "FIN-0355",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "\"N603,407.17\"",
+  "new": "\"N603,407.16\"",
+  "finding_severity": "typo",
+  "source": "Python: 300000*1.15**5 = 603,407.156"
+ },
+ {
+  "id": "FIN101-C010",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Using the same returns, what is the standard deviation?",
+  "new": "Returns are ₦8,000 (0.2), ₦12,000 (0.5) and ₦16,000 (0.3). What is the standard deviation?",
+  "finding_severity": "unclear",
+  "source": "Data written into the question"
+ },
+ {
+  "id": "FIN101-C010",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 1: √7,840,000 = ₦2,800.00.",
+  "new": "Step 1: ER = ₦12,400; Variance = Σ P(R − ER)² = 7,840,000.\nStep 2: √7,840,000 = ₦2,800.00.",
+  "finding_severity": "unclear",
+  "source": "Explanation matched to the restated data; Python check"
+ },
+ {
+  "id": "FIN101-C011",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Using the same returns, what is the coefficient of variation?",
+  "new": "Returns are ₦8,000 (0.2), ₦12,000 (0.5) and ₦16,000 (0.3). What is the coefficient of variation?",
+  "finding_severity": "unclear",
+  "source": "Data written into the question"
+ },
+ {
+  "id": "FIN101-C011",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 1: 2,800.00 ÷ 12,400 × 100 = 22.58%.",
+  "new": "Step 1: ER = ₦12,400; SD = √7,840,000 = ₦2,800.00.\nStep 2: 2,800.00 ÷ 12,400 × 100 = 22.58%.",
+  "finding_severity": "unclear",
+  "source": "Explanation matched to the restated data; Python check"
+ },
+ {
+  "id": "FIN101-C048",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Using the same figures, what is the most Ada could consume next year?",
+  "new": "Ada earns ₦400,000 now and ₦550,000 next year, and can borrow or lend at 10%. What is the most she could consume next year?",
+  "finding_severity": "unclear",
+  "source": "Data written into the question"
+ },
+ {
+  "id": "FIN101-C048",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 1: ₦900,000 × 1.10 = ₦990,000.",
+  "new": "Step 1: W₀ = 400,000 + 550,000 ÷ 1.10 = ₦900,000.\nStep 2: ₦900,000 × 1.10 = ₦990,000.",
+  "finding_severity": "unclear",
+  "source": "Explanation matched to the restated data; Python check"
+ },
+ {
+  "id": "FIN101-C052",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Using the same figures, what is the quick (acid-test) ratio?",
+  "new": "Inventory ₦240,000; receivables ₦180,000; cash ₦80,000; current liabilities ₦250,000. What is the quick (acid-test) ratio?",
+  "finding_severity": "unclear",
+  "source": "Data written into the question"
+ },
+ {
+  "id": "FIN101-C052",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 1: (500,000 − 240,000)",
+  "new": "Step 1: Current assets = 240,000 + 180,000 + 80,000 = ₦500,000.\nStep 2: (500,000 − 240,000)",
+  "finding_severity": "unclear",
+  "source": "Explanation matched to the restated data; Python check"
+ },
+ {
+  "id": "FIN101-C039",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 1: (1.10)⁻⁴ = 0.683013; 1 − 0.683013 = 0.316987.\nStep 2: 100,000 ÷ 0.316987 = ₦315,470.80.",
+  "new": "Step 1: (1.10)⁻⁴ = 0.6830135; 1 − 0.6830135 = 0.3169865.\nStep 2: Loan × r = 1,000,000 × 0.10 = 100,000; 100,000 ÷ 0.3169865 = ₦315,470.80.",
+  "finding_severity": "unclear",
+  "source": "Python: 1e6*0.1/(1-1.1**-4) = 315,470.80"
+ },
+ {
+  "id": "FIN101-C070",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The factor advances 80% and charges a 2.5% fee. How much does the firm receive now, and what is the fee?",
+  "new": "The factor advances 80% at once and charges a 2.5% fee on the total receivables. How much is the advance, and what is the fee?",
+  "finding_severity": "unclear",
+  "source": "Guide worked example 6.5B wording; Python: 0.8*3e6 = 2,400,000; 0.025*3e6 = 75,000"
+ },
+ {
+  "id": "FIN101-C070",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The firm receives ₦2,400,000 now; the fee is ₦75,000.",
+  "new": "The advance is ₦2,400,000; the fee is ₦75,000.",
+  "finding_severity": "unclear",
+  "source": "Matched to the reworded question"
+ },
+ {
+  "id": "T0 title block",
+  "file": "FIN101_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text",
+  "old": "First Semester · 3 Units",
+  "new": "First Semester · 2 Units",
+  "finding_severity": "wrong fact",
+  "source": "Official teaching work plan for FIN101 (2024/2025): Course Units: 2 Units"
+ },
+ {
+  "id": "T0 How you are assessed",
+  "file": "FIN101_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text",
+  "old": "- The exam is objective (CBT), with some theory questions. Expect definitions, lists, calculations and Nigerian institutions.\n- Calculations come from Topics 3, 4 and 5. Practise the formulas until you can do them quickly.",
+  "new": "- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.\n- Calculations can come from any topic, mostly Topics 3, 4 and 5. Practise the formulas until you can do them quickly.",
+  "finding_severity": "rule",
+  "source": "Owner decision 8; official work plan states no exam format"
+ },
+ {
+  "id": "T3 Lesson 3.4 Further example 1",
+  "file": "FIN101_Study_Guide_Platform_Files/T3.md",
+  "what_changed": "guide text",
+  "old": "11.01% (about 11%)",
+  "new": "11.00% (about 11%)",
+  "finding_severity": "typo",
+  "source": "Python: sqrt(560000)/6800*100 = 11.0049"
+ },
+ {
+  "id": "T4 Lesson 4.2 Example (quarterly)",
+  "file": "FIN101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "guide text",
+  "old": "20,000,000 × 3.2071 = **₦64,142,709** (to the nearest naira).",
+  "new": "20,000,000 × 3.207135 = **₦64,142,709** (to the nearest naira). If you round the factor to 3.2071 first, as in class, you get ₦64,142,000.",
+  "finding_severity": "class material differs",
+  "source": "Class slide Illustration 2 gives N64,142,000 with the factor rounded to 3.2071; Python: 20e6*1.06**20 = 64,142,709.44"
+ },
+ {
+  "id": "T5 Lesson 5.2 Limitations of financial statement analysis",
+  "file": "FIN101_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "are left out; window dressing; inflation.",
+  "new": "are left out; window dressing (manipulating figures to present a more favourable financial picture); inflation.",
+  "finding_severity": "guide coverage",
+  "source": "Needed to answer bank question FIN101-093"
+ },
+ {
+  "id": "All 36 theory questions",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed",
+  "old": "numbered labels",
+  "new": "live topic names",
+  "finding_severity": "rule",
+  "source": "Live topic names"
+ },
+ {
+  "id": "FIN-CM101-T016, FIN-CM101-T017, FIN-CM101-T018, FIN101-T010",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "topic label",
+  "old": "Financial Ratio Analysis",
+  "new": "Financial Statement Analysis",
+  "finding_severity": "rule",
+  "source": "Guide Topic 5; official work plan has 7 topics"
+ },
+ {
+  "id": "FIN-CM101-T021",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "question",
+  "old": " in the Nigerian stock market, and state the law under which the SEC regulates the market. (4 marks)",
+  "new": " in the Nigerian stock market. (4 marks)",
+  "finding_severity": "guide coverage",
+  "source": "Owner decision 9: not taught in the guide or class notes"
+ },
+ {
+  "id": "FIN-CM101-T021",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- The **SEC regulates** the Nigerian stock market, under the **Investments and Securities Act 2025** (which replaced the ISA 2007).",
+  "new": "- The **SEC regulates** the Nigerian stock market.",
+  "finding_severity": "guide coverage",
+  "source": "Owner decision 9"
+ },
+ {
+  "id": "FIN-CM101-T021",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "marking_points",
+  "old": "(c) Investments and Securities Act 2025 (1 mark)",
+  "new": "(c) Major role of a stock exchange: to facilitate the trading of securities (1 mark)",
+  "finding_severity": "guide coverage",
+  "source": "Keeps part (c) at 4 marks; point is already in the model answer"
+ },
+ {
+  "id": "FIN-CM101-T023",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "debentures, retained earnings, bank loans and leasing.\n\nDisadvantages:",
+  "new": "debentures, retained earnings, bank loans and leasing.\n\nAlso accepted: many business expenses can be written off as deductions; less record-keeping than a corporation.\n\nDisadvantages:",
+  "finding_severity": "class material differs",
+  "source": "Class slide on forms of business firm (advantages of LLC); guide Lesson 7.3"
+ },
+ {
+  "id": "FIN-CM101-T023",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "or responsibilities may be misunderstood.\n\n**(c)",
+  "new": "or responsibilities may be misunderstood.\n\nAlso accepted (class list): it may have to be dissolved on the death or bankruptcy of a member; members may pay self-employment taxes under pass-through taxation; penalties for failing to make agreed capital contributions.\n\n**(c)",
+  "finding_severity": "class material differs",
+  "source": "Class slide on forms of business firm (disadvantages of LLC); guide Lesson 7.3"
+ },
+ {
+  "id": "FIN101-T001",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- **Finance** is the provision and management of money: how",
+  "new": "- **Finance** is the management of money and money claims: the management of money and the process of acquiring the needed funds to achieve a set objective. It is about how",
+  "finding_severity": "class material differs",
+  "source": "Class slides on overview of finance; guide Lesson 1.1"
+ },
+ {
+  "id": "FIN101-T001",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "- **Financial management** is the part of business management that plans, raises, uses and controls the funds of a firm",
+  "new": "- **Financial management** is the management of the finances of individuals, business or government in order to achieve set objectives; in business (corporate) finance it is the study of how firms make their investment and financing decisions. It plans, raises, uses and controls the funds of a firm",
+  "finding_severity": "class material differs",
+  "source": "Class note on overview of finance; guide Lesson 1.2"
+ },
+ {
+  "id": "FIN101-T002",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "4. **Short-termism:** managers may cut research, training or maintenance to raise this year's profit.\n5. **Ignores social responsibility** and the interests of other stakeholders.",
+  "new": "4. **Ignores quality:** it does not consider the quality aspect of the firm's future activities.\n5. **Other interest groups:** it does not give all participants (customers, creditors, shareholders, government, employees, competitors) a satisfactory return for their inputs or efforts.\n6. **Short-termism:** managers may cut research, training or maintenance to raise this year's profit.",
+  "finding_severity": "class material differs",
+  "source": "Class slide on objectives of a firm (five criticisms); guide Lesson 2.1"
+ },
+ {
+  "id": "FIN101-T003",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "**(c) Coefficient of variation: CV = σ ÷ E(R)**\n\n- CV_A = 10.44 ÷ 14 = **0.75**\n- CV_B = 3.5 ÷ 10.5 = **0.33**",
+  "new": "**(c) Coefficient of variation: CV = σ ÷ E(R) × 100**\n\n- CV_A = 10.44 ÷ 14 × 100 = **74.57%**\n- CV_B = 3.5 ÷ 10.5 × 100 = **33.33%**",
+  "finding_severity": "unclear",
+  "source": "Class slide and guide Lesson 3.3 state CV as a percentage; Python check"
+ },
+ {
+  "id": "FIN101-T003",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "marking_points",
+  "old": "(c) CV_A = 0.75, CV_B = 0.33 and choice of B with reason (3 marks)",
+  "new": "(c) CV_A = 74.57%, CV_B = 33.33% and choice of B with reason (3 marks)",
+  "finding_severity": "unclear",
+  "source": "As above"
+ },
+ {
+  "id": "FIN101-T006",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "question",
+  "old": "(source line naming the textbook author, who is a course lecturer)",
+  "new": "*Questions (a) and (b) are adapted from the recommended course textbook.*",
+  "finding_severity": "rule",
+  "source": "No lecturer names"
+ },
+ {
+  "id": "FIN101-T008",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "question",
+  "old": "(source line naming the textbook author, who is a course lecturer)",
+  "new": "*Question (a) is adapted from the recommended course textbook.*",
+  "finding_severity": "rule",
+  "source": "No lecturer names"
+ },
+ {
+  "id": "FIN101-T009",
+  "file": "FIN101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "6. Year-end figures may be **window-dressed**.",
+  "new": "6. Year-end figures may be **window-dressed**.\n7. Ratios are **easily misinterpreted**.\n8. **Problems of definition:** terms such as profit or debt are defined differently by different users.",
+  "finding_severity": "class material differs",
+  "source": "Class slide on financial ratio analysis (disadvantages); guide Lesson 5.2"
+ },
+ {
+  "id": "FIN-0323",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "Shared ID (also in BUA216): options, explanation set to the single merged version used in both FIN101 and BUA216. BUA216 fix kept: option A N614,456 -> N614,457 (Python 614,456.71); explanation quote updated to match. Answer letter unchanged (B). Topic label kept as this course's live topic.",
+  "old": "{\"options\": {\"A\": \"N614,456\", \"B\": \"N507,815\", \"C\": \"N492,185\", \"D\": \"N641,456\"}, \"explanation\": \"This is a deferred annuity. At retirement (year 2) the 10 payments are worth 100,000 x [1 - 1.1^-10] / 0.1 = N614,457; discounting that back 2 years gives 614,457 / 1.21 = N507,815. \\\"N614,456\\\" stops at the value on the retirement date and forgets to discount the last two years. \\\"N492,185\\\" and \\\"N641,456\\\" do not match the calculation.\"}",
+  "new": "{\"options\": {\"A\": \"N614,457\", \"B\": \"N507,815\", \"C\": \"N492,185\", \"D\": \"N641,456\"}, \"explanation\": \"This is a deferred annuity. At retirement (year 2) the 10 payments are worth 100,000 x [1 - 1.1^-10] / 0.1 = N614,457; discounting that back 2 years gives 614,457 / 1.21 = N507,815. \\\"N614,457\\\" stops at the value on the retirement date and forgets to discount the last two years. \\\"N492,185\\\" and \\\"N641,456\\\" do not match the calculation.\"}",
+  "finding_severity": "shared-ID reconciliation",
+  "source": "30 Nov 2026 FIN101 bank text (newer revision of the 28 Nov text BUA216 carried) plus every fix from both courses' CHANGES.json; figures recomputed in Python"
+ },
+ {
+  "id": "FIN-0156",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "Shared ID (also in BUA216): question set to the single merged version used in both FIN101 and BUA216. BUA216 fix kept: stem drops redundant 'from now'. Answer letter unchanged (A). Topic label kept as this course's live topic.",
+  "old": "{\"question\": \"Goodluck Plc has been offered an opportunity to receive N350,000 in 6 years' time from now. If the firm can earn 10% on its money, how much is it worth today?\"}",
+  "new": "{\"question\": \"Goodluck Plc has been offered an opportunity to receive N350,000 in 6 years' time. If the firm can earn 10% on its money, how much is it worth today?\"}",
+  "finding_severity": "shared-ID reconciliation",
+  "source": "30 Nov 2026 FIN101 bank text (newer revision of the 28 Nov text BUA216 carried) plus every fix from both courses' CHANGES.json; figures recomputed in Python"
+ },
+ {
+  "id": "FIN-0201",
+  "file": "FIN101_Question_Bank.json",
+  "what_changed": "Shared ID (also in BUA216): options set to the single merged version used in both FIN101 and BUA216. BUA216 fix kept: option capitals 'Central Bank of Nigeria', 'Nigerian Stock Exchange'. Answer letter unchanged (A). Topic label kept as this course's live topic.",
+  "old": "{\"options\": {\"A\": \"Central bank of Nigeria\", \"B\": \"Nigeria stock exchange\", \"C\": \"Issuing Houses\", \"D\": \"Securities and Exchange Commission\"}}",
+  "new": "{\"options\": {\"A\": \"Central Bank of Nigeria\", \"B\": \"Nigerian Stock Exchange\", \"C\": \"Issuing Houses\", \"D\": \"Securities and Exchange Commission\"}}",
+  "finding_severity": "shared-ID reconciliation",
+  "source": "30 Nov 2026 FIN101 bank text (newer revision of the 28 Nov text BUA216 carried) plus every fix from both courses' CHANGES.json; figures recomputed in Python"
+ },
+ {
+  "id": "Study guide (whole)",
+  "file": "FIN101_Study_Guide_Platform_Files/",
+  "what_changed": "The package guide replaces the live guide in full by owner decision (full replacement guide chosen by the owner); the live guide is not merged block by block.",
+  "old": "live study guide (all topics)",
+  "new": "package T-files (all topics)",
+  "finding_severity": "rule",
+  "source": "Owner decision; final_checks section 1 (whole guide replaced, no CHANGES entry)"
+ },
+ {
+  "held": [
+   {
+    "id": "FIN101-C024, C025, C027, C028, C029, C034, C038",
+    "why": "Stems end with '(textbook question)'. Not an error; the guide uses the same tag. Left unchanged; owner question raised."
+   },
+   {
+    "id": "Guide T5 Lesson 5.5 debt ratio example and bank FIN101-109",
+    "why": "Guide and bank give 21.9% (19,050 / 87,000), which is correct. The class slide sets out the same working but prints 13.65%, an arithmetic slip. Correct figure kept (owner decision 3); owner question raised in case the lecturer's key uses 13.65%."
+   }
+  ]
+ },
+ {
+  "rejected": [
+   {
+    "id": "Topic label spellings (three checker findings)",
+    "why": "Part of the fix rejected: checkers proposed the guide's spellings ('Foundation of Financial Mathematics', 'Introduction to Financial Markets', 'Forms of Business Firm', 'Analysis of Risk in Financial Decisions'). The live topic names are kept exactly, as instructed; only 'Financial Ratio Analysis' is folded into 'Financial Statement Analysis'."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide T4 Lesson 4.2 Example (quarterly)",
+    "note": "Class slide rounds the factor to 3.2071 and gives N64,142,000; guide gives the full-precision N64,142,709. Full-precision answer kept; the printed factor was corrected to 3.207135 and one line giving the class figure was added so both are shown. Other full-precision examples in Lessons 4.2-4.3 left as they are."
+   }
+  ]
+ },
+ {
+  "id": "Formulas (all)",
+  "file": "FIN101_Formulas.json",
+  "what_changed": "Number prefixes removed from 57 formula topic labels so they equal the live topic names."
+ }
+]

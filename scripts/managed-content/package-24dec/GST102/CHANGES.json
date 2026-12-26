@@ -1,0 +1,222 @@
+{
+ "course": "GST102",
+ "changes": [
+  {
+   "id": "T0.md, How you are assessed",
+   "file": "GST102_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "exam-format claim removed (owner rule 8)",
+   "old": "- GST exams are multiple choice, and past questions repeat often.\n- Your lecturer has the final say on the format.",
+   "new": "- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+   "finding_severity": "rule",
+   "source": "OWNER_DECISIONS rule 8; BUILD_RULES standard wording; no official GST102 outline in Drive"
+  },
+  {
+   "id": "T2.md, Lesson 2.7",
+   "file": "GST102_Study_Guide_Platform_Files/T2.md",
+   "what_changed": "stray leftover text removed",
+   "old": "critical excess. (neo-metaphysicism.)",
+   "new": "critical excess.",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T2.md, Lesson 2.8",
+   "file": "GST102_Study_Guide_Platform_Files/T2.md",
+   "what_changed": "clause removed: it contradicted Lesson 2.3, the class note and the key of LIVE-ROW-13",
+   "old": "(general metaphysics); the special branches (rational psychology, cosmology, natural theology) are *metaphysica specialis*.",
+   "new": "(general metaphysics).",
+   "finding_severity": "unclear",
+   "source": "Drive class note Study Session 3 (file id 1APaKWgd18VAM22z2CpRJ_jtH686rIgpY): \"The sciences are specialized metaphysics or regional ontologies. They are what have been traditionally labelled as metaphysica specialis\" (re-opened and confirmed)"
+  },
+  {
+   "id": "T3.md, Lesson 3.1",
+   "file": "GST102_Study_Guide_Platform_Files/T3.md",
+   "what_changed": "stray leftover text removed",
+   "old": "limits and reliability. (the subject matter is *knowledge*.) It asks",
+   "new": "limits and reliability. It asks",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T5.md, Lesson 5.3",
+   "file": "GST102_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "coverage line added for LIVE-ROW-37 (Marx, historical materialism)",
+   "old": "**Rousseau, Kant, Hegel, Marx** treat the collective as more real than the individual. |",
+   "new": "**Rousseau, Kant, Hegel, Marx** treat the collective as more real than the individual. **Karl Marx** (1818–1883) developed dialectical and **historical materialism** and proposed **socialism** as the alternative to capitalism. |",
+   "finding_severity": "guide coverage",
+   "source": "Stanford Encyclopedia of Philosophy, \"Karl Marx\" (born 1818, died 1883; historical materialism); bank LIVE-ROW-37"
+  },
+  {
+   "id": "T5.md, Lesson 5.6",
+   "file": "GST102_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "\"both\" used for three people changed to \"all three\"",
+   "old": "communal past; both reject capitalism.",
+   "new": "communal past; all three reject capitalism.",
+   "finding_severity": "typo",
+   "source": "Drive class note Study Session 10 (file id 17zd0e6uNmNiYyO4dczFSIbvMAXphCI6Y): Nyerere and Senghor \"both reject capitalism\"; \"Toure rejects capitalism\" (re-opened and confirmed)"
+  },
+  {
+   "id": "T6.md, Lesson 6.4",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "sentence start capitalised",
+   "old": "- logic does not differ by discipline",
+   "new": "- Logic does not differ by discipline",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T6.md, Lesson 6.8",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "sentence start capitalised",
+   "old": "subject matter of logic. an argument is",
+   "new": "subject matter of logic. An argument is",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T6.md, Lesson 6.10",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "sentence start capitalised",
+   "old": "- a deductive argument is one whose",
+   "new": "- A deductive argument is one whose",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T6.md, Lesson 6.10",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "coverage line added for LIVE-ROW-39 (what a syllogism is)",
+   "old": "therefore Amadi is mortal.* General to general:",
+   "new": "therefore Amadi is mortal.* A deductive argument like this, with two premises and a conclusion, is called a **syllogism**. General to general:",
+   "finding_severity": "guide coverage",
+   "source": "Copi & Cohen, Introduction to Logic (a syllogism is a deductive argument in which a conclusion is inferred from two premises); bank LIVE-ROW-39"
+  },
+  {
+   "id": "T6.md, Lesson 6.12",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "sentence start capitalised",
+   "old": "- an inductive argument is one whose",
+   "new": "- An inductive argument is one whose",
+   "finding_severity": "typo",
+   "source": "guide text"
+  },
+  {
+   "id": "T6.md, Lesson 6.14",
+   "file": "GST102_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "broken bold markers repaired and labels capitalised (wording kept)",
+   "old": "- **valid deductive: ** its premises offer conclusive evidence for the conclusion. **correct inductive: ** its premises, if true, justify the inductive claim. **sound: ** a deductive argument",
+   "new": "- **Valid deductive:** its premises offer conclusive evidence for the conclusion. **Correct inductive:** its premises, if true, justify the inductive claim. **Sound:** a deductive argument",
+   "finding_severity": "typo",
+   "source": "CommonMark emphasis rule"
+  },
+  {
+   "id": "T7.md, Lesson 7.6",
+   "file": "GST102_Study_Guide_Platform_Files/T7.md",
+   "what_changed": "sentence start capitalised",
+   "old": "appeal to pity = *argumentum ad misericordiam*",
+   "new": "Appeal to pity = *argumentum ad misericordiam*",
+   "finding_severity": "typo",
+   "source": "guide text"
+  }
+ ],
+ "held": [],
+ "rejected": [
+  {
+   "id": "T6.md Lesson 6.7 (simple proposition)",
+   "why": "Checker proposed rewording to Copi's definition and said no course material has the sentence. It does: Q14 of 'GST 212 merged CA.pdf' in Drive keys 'a proposition with a negation but without a connector' as a simple proposition. Left unchanged and listed under kept_as_class_material."
+  }
+ ],
+ "kept_as_class_material": [
+  {
+   "id": "LIVE-ROW-13 and T2.md Lesson 2.3",
+   "why": "metaphysica specialis = the specialised sciences (regional ontologies). This is the class note's wording (Study Session 3); the outside-textbook meaning (rational psychology, cosmology, natural theology) differs. Question, key and Lesson 2.3 unchanged."
+  },
+  {
+   "id": "T3.md Lesson 3.5",
+   "why": "Sextus Empiricus listed among the Academic sceptics, as in the class note (Study Session 4). Outside sources call him a Pyrrhonian."
+  },
+  {
+   "id": "T3.md Lessons 3.3 and 3.7",
+   "why": "'Knowledge is justified belief' and 'a priori' as Kant's term follow the class note (Study Session 4)."
+  },
+  {
+   "id": "T4.md Lesson 4.2",
+   "why": "'teleos' and virtue ethics listed under deontological theories follow the class note (Study Session 5)."
+  },
+  {
+   "id": "T4.md Lesson 4.3",
+   "why": "'20th-century impressionists' and the play theory credited to Kant follow the class note (Study Session 5)."
+  },
+  {
+   "id": "T7.md Lesson 7.6",
+   "why": "Hasty generalisation labelled 'dicto simpliciter' and the grouping of fallacies under relevance follow the class note (Study Session 8)."
+  },
+  {
+   "id": "T7.md Lesson 7.2",
+   "why": "Law of contradiction shown as p · ~p, 'always false', as in the class note (Study Session 8). The status is right for the formula shown."
+  },
+  {
+   "id": "T6.md Lessons 6.11 and 6.13",
+   "why": "Truth tables and Venn diagrams 'from Aristotle', and induction and deduction 'both conjectural, analogous and probabilistic', follow the class note (Study Session 7)."
+  },
+  {
+   "id": "T6.md Lesson 6.7 (simple proposition)",
+   "why": "'Simple proposition: has no connective (it may contain a negation)' matches a continuous-assessment question in Drive ('GST 212 merged CA.pdf', file id 1MJ8WLq3xj4v1aXrhTDPIJZNc35zk-4Rw, Q14: 'A proposition with a negation but without a connector is a: Simple proposition'). Copi treats ~p as compound, but the course's own test material wins (owner rule 1)."
+  }
+ ],
+ "second_review": [
+  {
+   "finding": "T0 exam-format claim",
+   "decision": "agree"
+  },
+  {
+   "finding": "T6 6.14 broken bold",
+   "decision": "agree with a better fix (markers and capitals only; no words added)"
+  },
+  {
+   "finding": "T2 2.7 stray text",
+   "decision": "agree"
+  },
+  {
+   "finding": "T3 3.1 stray text",
+   "decision": "agree"
+  },
+  {
+   "finding": "T6/T7 lower-case sentence starts (5 places)",
+   "decision": "agree"
+  },
+  {
+   "finding": "T5 5.6 'both'",
+   "decision": "agree"
+  },
+  {
+   "finding": "T2 2.8 metaphysica specialis",
+   "decision": "agree"
+  },
+  {
+   "finding": "T6 6.7 simple proposition",
+   "decision": "reject (class material)"
+  },
+  {
+   "finding": "7 guide 'class material differs' entries",
+   "decision": "kept as class material"
+  },
+  {
+   "finding": "LIVE-ROW-37 guide coverage",
+   "decision": "agree with a better fix (line placed inside the Lesson 5.3 table row)"
+  },
+  {
+   "finding": "LIVE-ROW-39 guide coverage",
+   "decision": "agree"
+  },
+  {
+   "finding": "LIVE-ROW-13 class material differs",
+   "decision": "kept as class material"
+  }
+ ],
+ "notes": [
+  "Question bank: no question, option, key, explanation or topic label changed. 55 questions, all live; real platform IDs unknown, placeholders LIVE-ROW-1 to LIVE-ROW-55 kept (match by question text). The 'origin' field of the work file was dropped so the schema is id, topic, question, options, answer, explanation.",
+  "No theory set (GST course, multiple choice only). No real past theory question for this course exists in Drive, so nothing was added.",
+  "guide_platform.html from the source folder is not included: it was not regenerated."
+ ]
+}

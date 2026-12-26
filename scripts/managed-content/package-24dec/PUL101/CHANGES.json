@@ -1,0 +1,428 @@
+[
+ {
+  "id": "All 651 questions",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Topic label: number prefix from the source file removed so each label equals the live topic name exactly (the live platform already uses these names). No other field touched by this step.",
+  "old": "e.g. \"1. Law in Social Context\"",
+  "new": "e.g. \"Law in Social Context\"",
+  "finding_severity": "rule",
+  "source": "Owner decision on topic labels; live topic names from work/PUL101/bank_all.json"
+ },
+ {
+  "id": "LEG-098",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Question: last sentence changed from not knowing the duty (a mistake of law, which is no excuse) to an honest mistake of fact. Options, answer A and explanation unchanged.",
+  "old": "A trader who honestly could not have known of the duty is charged.",
+  "new": "A trader is charged although he honestly believed, because his agent had told him so, that the business name had already been registered.",
+  "finding_severity": "unclear",
+  "source": "findings_bank01.json; guide Lesson 5.4 (ignorantia juris non excusat) and Lesson 7.6 (presumption against liability without fault); Criminal Code s.22 (ignorance of the law no excuse)"
+ },
+ {
+  "id": "LAW-035",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Explanation: class list of Bentham's four utilities now leads and the 'departmental text' reference is removed. Answer D unchanged.",
+  "old": "Bentham's four ends of legislation are subsistence, abundance, equality and security (the departmental text lists them as security, equality, liberty and abundance).",
+  "new": "Bentham's four ends (utilities) of legislation are security, equality, liberty and abundance, with security first (other writers, following his Principles of the Civil Code, list subsistence, abundance, equality and security).",
+  "finding_severity": "rule",
+  "source": "findings_bank01.json (better fix: class version leads, as in the guide); INTRODUCTION TO NIGERIA LEGAL METHOD (departmental text): \"security, equality, liberty and abundance\"; owner decision 1"
+ },
+ {
+  "id": "LAW-058",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Explanation: Pareto figure now gives the class version (10% own and control 90%) first and the reference to 'the departmental text' is removed. Answer C unchanged.",
+  "old": "a small minority (about 20 per cent; the departmental text says 10 per cent) holds most resources (about 80 per cent; the text says 90)",
+  "new": "a small minority (about 10 per cent of the people) owns and controls most of the resources (about 90 per cent); the general 80/20 form puts it at about 20 per cent holding about 80 per cent",
+  "finding_severity": "rule",
+  "source": "findings_bank01.json (better fix: class version leads, as in the guide); departmental text, conflict model; owner decision 1"
+ },
+ {
+  "id": "LAW-016",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Option C: removed the repeated article (the stem already ends 'is the').",
+  "old": "the historical school",
+  "new": "historical school",
+  "finding_severity": "typo",
+  "source": "findings_bank01.json; text check"
+ },
+ {
+  "id": "PUL101-042",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Question: the goods are now a car (motor vehicle). The Act's three-fifths figure applies to motor vehicles (s.9(4)); for other goods the figure is one-half, and the Act covers other goods only where the hire-purchase price does not exceed ₦2,000 (s.1), so a ₦2,000,000 non-vehicle item would fall outside it. Answer C unchanged.",
+  "old": "Goods on hire purchase cost ₦2,000,000 and the hirer has paid ₦1,300,000. Under section 9 of the Hire Purchase Act, the owner may now recover the goods:",
+  "new": "A car on hire purchase has a hire-purchase price of ₦2,000,000 and the hirer has paid ₦1,300,000. Under section 9 of the Hire Purchase Act, the owner may now recover the car:",
+  "finding_severity": "wrong fact",
+  "source": "findings_bank02.json (better fix); Hire Purchase Act Cap H4 LFN 2004 ss.1, 9(1), 9(4) (lawcarenigeria.com/hire-purchase-act/); departmental text (3/5, motor-vehicle cases); Python: 2,000,000 x 3/5 = 1,200,000; 1,300,000 / 2,000,000 = 0.65"
+ },
+ {
+  "id": "PUL101-042",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Option B: 'them' changed to 'it' to match 'the car'.",
+  "old": "By seizing them at any time without notice",
+  "new": "By seizing it at any time without notice",
+  "finding_severity": "wrong fact",
+  "source": "follows the PUL101-042 question change"
+ },
+ {
+  "id": "PUL101-042",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Explanation: opens with the s.9 rule for a motor vehicle; figures rechecked; wrong options B and D explained.",
+  "old": "Three-fifths of ₦2,000,000 is ₦1,200,000. The hirer has paid ₦1,300,000 (65%), which is more than three-fifths, so the owner can recover the goods only by an action in court.",
+  "new": "Under section 9 of the Hire Purchase Act, once three-fifths of the hire-purchase price of a motor vehicle has been paid, the owner can recover it only by an action in court. Three-fifths of ₦2,000,000 is ₦1,200,000. The hirer has paid ₦1,300,000 (65%), which is more than three-fifths, so the owner must sue. Seizing the car without notice reflects the old common-law position, and ownership has not passed because the full price has not been paid.",
+  "finding_severity": "wrong fact",
+  "source": "Hire Purchase Act s.9; Python recomputation"
+ },
+ {
+  "id": "REA-004",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Question: the list of courts in s.6(5) is no longer presented as complete; the National Industrial Court and the FCT High Court added. Answer C unchanged.",
+  "old": "lists them one by one: the Supreme Court, the Court of Appeal, the Federal High Court, a State High Court, a Sharia Court of Appeal and a Customary Court of Appeal.",
+  "new": "lists them one by one, including the Supreme Court, the Court of Appeal, the Federal High Court, the National Industrial Court, the High Court of the Federal Capital Territory, a State High Court, a Sharia Court of Appeal and a Customary Court of Appeal.",
+  "finding_severity": "wrong fact",
+  "source": "findings_bank02.json; Constitution of the Federal Republic of Nigeria 1999 (as altered) s.6(5)(a)-(i), including (cc) National Industrial Court (Third Alteration Act 2010) and (d) High Court of the FCT"
+ },
+ {
+  "id": "OBJ-011",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Explanation: now opens by naming and defining judicial activism (the answer) and covers every wrong option. Answer C unchanged.",
+  "old": "Substantive justice allows a judge to consider extra-judicial factors where strict application would produce manifest absurdity or injustice, and this attitude also led to the development of equity. Formal justice is the opposite approach. Judicial precedent is about following earlier decisions, not liberal interpretation.",
+  "new": "Judicial activism is the practice of judges interpreting the law liberally to advance substantive justice, taking extra-judicial factors into account where strict application would produce manifest absurdity or injustice; this attitude also led to the development of equity. Formal justice is the opposite approach, the literal rule reads words in their ordinary meaning, and judicial precedent is about following earlier decisions.",
+  "finding_severity": "unclear",
+  "source": "findings_bank02.json; guide Lesson 2.3 (judicial activism produced equity)"
+ },
+ {
+  "id": "SRC-048",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Question: case name spelling corrected to Eshugbayi Eleko.",
+  "old": "In Esugbayi Eleko",
+  "new": "In Eshugbayi Eleko",
+  "finding_severity": "typo",
+  "source": "findings_bank03.json; Eshugbayi Eleko v Officer Administering the Government of Nigeria [1931] AC 662; guide Lesson 8.4"
+ },
+ {
+  "id": "SRC-017",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Option C: statute name corrected (Trustee Act 1888).",
+  "old": "The Trustees Act 1888",
+  "new": "The Trustee Act 1888",
+  "finding_severity": "typo",
+  "source": "findings_bank03.json; guide Lesson 8.2"
+ },
+ {
+  "id": "SRC-018",
+  "file": "PUL101_Question_Bank.json",
+  "what_changed": "Option A: statute name corrected (Infants Relief Act 1874).",
+  "old": "The Infant Relief Act 1874",
+  "new": "The Infants Relief Act 1874",
+  "finding_severity": "typo",
+  "source": "findings_bank03.json; guide Lesson 8.2"
+ },
+ {
+  "id": "T1.md Lesson 1.4 (Utilitarian school)",
+  "file": "PUL101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "Class version of Bentham's four utilities now leads (security, equality, liberty, abundance; security first, liberty second); the Principles of the Civil Code list kept as a short alternative. The 'departmental text' reference is gone.",
+  "old": "**Bentham's four ends of legislation** (*Principles of the Civil Code*): **subsistence, abundance, equality and security**. **Security is the principal end**, and Bentham treats **liberty as a branch of security**. (The departmental text lists the four as security, equality, liberty and abundance, with security first and liberty second. If a question uses that list, the answer on priority is the same: security comes first.)",
+  "new": "Bentham identifies **four main utilities (ends of legislation): security, equality, liberty and abundance**. He gives **priority to security**, puts **liberty second** and the other two last. (Other writers, following Bentham's *Principles of the Civil Code*, list the four ends as subsistence, abundance, equality and security, with liberty treated as a branch of security; on that list too, security comes first.)",
+  "finding_severity": "class material differs",
+  "source": "findings_guide.json; INTRODUCTION TO NIGERIA LEGAL METHOD (departmental text in the course Drive folder), utilitarian school: \"Bentham identifies four main utilities, viz: security, equality, liberty and abundance, and gives priority to security among the four, puts liberty second and the other two last.\" Owner decision 1."
+ },
+ {
+  "id": "T1.md Lesson 1.5 (table of theories, conflict/pluralist criticism)",
+  "file": "PUL101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "Pareto figure: the class version (10% own and control 90%) now leads; the 80/20 form kept as a short alternative. The 'departmental text' reference is gone.",
+  "old": "(Pareto principle: Pareto found about 20% held about 80%; the departmental text puts it as 10% owning 90%)",
+  "new": "(Pareto principle: about **10% of the people own and control 90%** of the resources; the general 80/20 form says about 20% hold about 80%)",
+  "finding_severity": "class material differs",
+  "source": "findings_guide.json; INTRODUCTION TO NIGERIA LEGAL METHOD (departmental text in the course Drive folder), conflict model: \"ten per cent of the people in the society own and control ninety per cent of the resources\". Owner decision 1."
+ },
+ {
+  "id": "T4.md Lesson 4.2 (alternatives to the penal system, 4. Compounding)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Restored the live guide's note (added on the platform after 30 November) that compounding a felony is itself an offence under s.127 Criminal Code Act. Wording as live.",
+  "old": "4. **Compounding:** receiving property or other consideration in return for an agreement **not to prosecute**. It needs a **compromise between offender and complainant**.",
+  "new": "4. **Compounding:** receiving property or other consideration in return for an agreement **not to prosecute**. It needs a **compromise between offender and complainant**. Note that **compounding a felony is itself an offence**: anyone who asks for or takes any benefit in return for not prosecuting a felony, or for concealing it or withholding evidence of it, commits an offence (**s.127 Criminal Code Act**). So it describes what happens in practice; it is not a lawful option for felonies.",
+  "finding_severity": "live content restored",
+  "source": "Live guide (platform, 22 Dec 2026) Lesson 4.2; live_loss.py; Criminal Code Act s.127 (jurist.ng/criminal_code_act/sec-127): asking for or taking any benefit on an agreement to compound or conceal a felony, or to abstain from or discontinue a prosecution, is an offence."
+ },
+ {
+  "id": "T4.md Lesson 4.2 (Explain more, compounding examples)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Restored the live guide's s.127 reminder in the compounding examples. Wording as live.",
+  "old": "- Compounding examples: relatives of an accident victim",
+  "new": "- Compounding examples (remember **s.127 Criminal Code Act**: taking a benefit for not prosecuting a felony is an offence): relatives of an accident victim",
+  "finding_severity": "live content restored",
+  "source": "Live guide (platform, 22 Dec 2026) Lesson 4.2 Explain more; Criminal Code Act s.127."
+ },
+ {
+  "id": "T4.md One-minute recap (penal alternatives)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Restored the live recap wording on compounding (s.127 Criminal Code Act).",
+  "old": "- Penal alternatives: non-intervention (*Aoko v Fagbemi*), warning, self-help, compounding (*FCSC v Laoye*).",
+  "new": "- Penal alternatives: non-intervention (*Aoko v Fagbemi*), warning, self-help, compounding (*FCSC v Laoye*; compounding a felony is itself an offence, s.127 Criminal Code Act).",
+  "finding_severity": "live content restored",
+  "source": "Live guide (platform, 22 Dec 2026) Topic 4 one-minute recap."
+ },
+ {
+  "id": "T4.md Lesson 4.4 (Government intervention in private arranging)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "(1) 'Child Rights Act' corrected to 'Child's Rights Act'. (2) Hire Purchase Act s.9: restored the live guide's wording (three-fifths for a motor vehicle, as in the class text and its motor-vehicle cases; one-half for other goods; s.1 coverage). Atere and Sanyaolu sentence unchanged.",
+  "old": "- **Government intervention in private arranging:** Child Rights Act 2003; sale of goods; **Land Use Act** (Governor's consent to assign or mortgage a right of occupancy); **Hire Purchase Act 1965, s.9**: once **three-fifths (3/5)** of the hire-purchase price is paid, the owner can recover the goods **only by court action**. Under the old common-law position,",
+  "new": "- **Government intervention in private arranging:** Child's Rights Act 2003; sale of goods; **Land Use Act** (Governor's consent to assign or mortgage a right of occupancy); **Hire Purchase Act 1965, s.9**: once the **relevant proportion** of the hire-purchase price is paid, the owner can recover the goods **only by court action**. The relevant proportion is **three-fifths (3/5) for a motor vehicle** and one-half for other goods (s.9(4)). The Act covers hire-purchase agreements for motor vehicles whatever the price, but for other goods only where the hire-purchase price does not exceed ₦2,000 (s.1). Under the old common-law position,",
+  "finding_severity": "typo; class material differs (live content restored)",
+  "source": "findings_guide.json; Hire Purchase Act Cap H4 LFN 2004 ss.1, 9(1), 9(4) (lawcarenigeria.com/hire-purchase-act/); INTRODUCTION TO NIGERIA LEGAL METHOD (departmental text in the course Drive folder) (3/5, motor-vehicle cases Atere v Amao and Sanyaolu v Bentworth Finance); live guide Lesson 4.4; Child's Rights Act 2003 (Act No. 26 of 2003)."
+ },
+ {
+  "id": "T4.md Lesson 4.4 (Worked example)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Worked example now says the goods are a car (motor vehicle), as in the live guide; figures unchanged and rechecked (2,600,000 ÷ 4,000,000 = 0.65; 4,000,000 × 3 ÷ 5 = 2,400,000).",
+  "old": "**Worked example (the 3/5 rule):** price ₦4,000,000; paid ₦2,600,000. Fraction paid = 2,600,000 ÷ 4,000,000 = 0.65 (65%). Threshold = 3/5 × 4,000,000 = ₦2,400,000 (60%). 65% is more than 60%, so the owner may recover only by **court action**. Method: divide amount paid by total price and compare with 0.6. In",
+  "new": "**Worked example (the three-fifths rule for a motor vehicle):** a car on hire purchase; hire-purchase price ₦4,000,000; paid ₦2,600,000. Fraction paid = 2,600,000 ÷ 4,000,000 = 0.65 (65%). Threshold = 4,000,000 × 3 ÷ 5 = ₦2,400,000 (60%). 65% is more than 60%, so the owner may recover the car only by **court action**. Method: divide amount paid by total price and compare with 0.6 (0.5 for goods other than motor vehicles, where the Act covers them). In",
+  "finding_severity": "class material differs (live content restored)",
+  "source": "findings_guide.json; live guide Lesson 4.4; Python recomputation."
+ },
+ {
+  "id": "T4.md One-minute recap (private arranging)",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Recap line on the Hire Purchase Act restored to the live wording.",
+  "old": "- Private arranging (wills, marriage; HP Act 3/5); constitutive (*Salomon*).",
+  "new": "- Private arranging (wills, marriage; HP Act s.9: three-fifths for motor vehicles, one-half for other goods); constitutive (*Salomon*).",
+  "finding_severity": "class material differs (live content restored)",
+  "source": "Live guide Topic 4 one-minute recap; Hire Purchase Act s.9(4)."
+ },
+ {
+  "id": "T5.md Lesson 5.2 (adversarial disadvantages, 3)",
+  "file": "PUL101_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "Restored the live guide's fuller statement of Whitehouse v Jordan. Wording as live.",
+  "old": "3. Temptation to **manufacture evidence** (*Whitehouse v Jordan*, 1980: experts' evidence \"doctored\").",
+  "new": "3. Temptation to **manufacture evidence** (*Whitehouse v Jordan*, 1980: the House of Lords criticised a joint expert report that counsel had \"settled\"; Lord Wilberforce said expert evidence must be \"the independent product of the expert, uninfluenced as to form or content by the exigencies of litigation\").",
+  "finding_severity": "live content restored",
+  "source": "Live guide Lesson 5.2; Whitehouse v Jordan [1981] 1 WLR 246 (HL, judgment December 1980), Lord Wilberforce."
+ },
+ {
+  "id": "T0.md The law in this guide",
+  "file": "PUL101_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "'The law in this guide' now also names the Criminal Code Act and the Hire Purchase Act 1965, which the corrected Topic 4 relies on (s.127; s.9).",
+  "old": "mainly: **Constitution of the Federal Republic of Nigeria 1999 (as amended)**; **Evidence Act 2011 (as amended)**.",
+  "new": "mainly: **Constitution of the Federal Republic of Nigeria 1999 (as amended)**; **Evidence Act 2011 (as amended)**; **Criminal Code Act**; **Hire Purchase Act 1965**.",
+  "finding_severity": "rule",
+  "source": "BUILD_RULES: the law note must name the laws the guide relies on."
+ },
+ {
+  "id": "LIVE-Q01 to LIVE-Q33",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "Theory file built from the live platform export (Questions 1 to 33). Words, figures and marks are as live; bold headings, lists and the 10 tables were rebuilt from the export layout. IDs are placeholders (live theory IDs are not in the export). No live theory question was changed.",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "work/PUL101/theory_live_export.txt; word-by-word comparison script (only table cell order differs from the export text)"
+ },
+ {
+  "id": "PUL101-T034",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Law in Social Context.",
+  "old": "",
+  "new": "\"Law is like the proverbial elephant; you can only describe or explain it from the perspective you choose or wish.\" Discuss the meaning and nature of Law from any three (3) philosophical viewpoints. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 1 past question 4 (2016/17, 2018/19); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T035",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Law in Social Context.",
+  "old": "",
+  "new": "\"Even though 'law' is not a legal concept, students of legal studies have always faced the task of attempting to define it, though it is true that the definition of law has no serious legal significance.\" What then is Law? (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 1 past question 6 (2018/19); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T036",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Law in Social Context.",
+  "old": "",
+  "new": "Critically examine the nature of law in a society. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 1 past question 1 (2021/22); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T037",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Law in Social Context.",
+  "old": "",
+  "new": "Critically examine the relationship between Law and Morality in a developing society. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 2 past question 3 (2018/19); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T038",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Methods of Social Control through Law.",
+  "old": "",
+  "new": "List and discuss the methods of social control through law, giving examples. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 4 past question 1 (2021/22); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T039",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Methods of Social Control through Law.",
+  "old": "",
+  "new": "Analysing the fundamental role of law as an instrument of Social Control, discuss intelligently any four (4) methods of social control through law. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 4 past question 2 (2016/17); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "PUL101-T040",
+  "file": "PUL101_Theory_Questions.json",
+  "what_changed": "New theory question added: real past exam question, fully solved from the study guide, 17.5 marks with marking points that add up to 17.5. Topic: Legislation.",
+  "old": "",
+  "new": "Ambiguities and Vagueness pose diverse problems in the legislative drafting process. Discuss. (17.5 marks)",
+  "finding_severity": "rule",
+  "source": "Drive: GANI_s Legal Methods I Note Series (1).pdf (file id 1aoLUjoqPpgW3DUEJT9VFSnAYHBx2Sgqw), opened and read directly, Chapter 7 past question 4 (2018/19); owner decision 7; findings_guide.json"
+ },
+ {
+  "id": "guide T1.md",
+  "file": "PUL101_Study_Guide_Platform_Files/T1.md",
+  "what_changed": "Lesson on Kelsen: source citation (\"the departmental text says\") removed; the point is stated directly",
+  "old": "Kelsen rejected Austin's command theory (the departmental text says he described it as nonsensical).",
+  "new": "Kelsen rejected Austin's command theory, describing it as nonsensical.",
+  "finding_severity": "rule",
+  "source": "final_checks section 3 (source-citing phrase in student-facing text)"
+ },
+ {
+  "id": "guide T4.md",
+  "file": "PUL101_Study_Guide_Platform_Files/T4.md",
+  "what_changed": "Salomon facts: source citation (\"the departmental text misprints\") removed; the correct figure and the misprint warning are stated directly",
+  "old": "He held 20,001 of the 20,007 shares (the departmental text misprints this as 2,001 of 2,007).",
+  "new": "He held 20,001 of the 20,007 shares (not 2,001 of 2,007, a common misprint).",
+  "finding_severity": "rule",
+  "source": "final_checks section 3 (source-citing phrase in student-facing text)"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": [
+   {
+    "id": "SRC-049",
+    "why": "The explanation is right as it stands. Dawodu v Danmole: the Lagos trial court (Jibowu J) ordered the estate shared in nine parts per capita (ori-ojori), treating the four-branch idi-igi division as wrong; the Federal Supreme Court ((1958) 3 FSC 46) held idi-igi to be the Yoruba customary rule and not repugnant to natural justice, equity and good conscience; the Privy Council ([1962] 1 WLR 1053) dismissed the further appeal and upheld idi-igi. So 'the trial judge's view, which was overturned' and 'rejected Jibowu J's view' are accurate. Sources: Lambo J in Administrator-General v Olubamiwo [1971] NGHC 13 (nigerialii.org), quoting the FSC holding; summary of the trial judgment and FSC holding in 'Law of succession: towards a single system of law in Western Nigeria' (cyberleninka.ru); 'The Privy Council overruled the decision of Jibowu, J' (djetlawyer.com, Nigerian Legal Method II); Jibowu was Chief Justice of the Lagos High Courts from 1957 (Wikipedia). The checker's suspicion that Jibowu sat in the Federal Supreme Court is not supported."
+   },
+   {
+    "id": "SRC-050",
+    "why": "Same as SRC-049: the trial judge did prefer per capita (ori-ojori) distribution; the explanation is accurate."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "T4 Lesson 4.4, PUL101-042, SOC-041, theory Q13(b) (Hire Purchase Act s.9)",
+    "class_material": "Departmental text: once the hirer has paid 3/5 of the hire-purchase price the owner can recover only by court action (cases on motor vehicles).",
+    "our_text": "Three-fifths for a motor vehicle (class figure, leads); one-half for other goods covered by the Act (s.9(4)); s.1 coverage. Live wording kept.",
+    "source": "Drive: INTRODUCTION TO NIGERIA LEGAL METHOD.pdf (file id 1juvSyuqJopz8NJ7RqBz75UCiXX-8ogug); Hire Purchase Act Cap H4 LFN 2004"
+   },
+   {
+    "id": "T1 Lessons 1.4 and 1.5; LAW-035; LAW-058",
+    "class_material": "Bentham's four utilities: security, equality, liberty, abundance (security first, liberty second). Pareto: 10% own and control 90%.",
+    "our_text": "Class version now leads; outside version kept as a short alternative.",
+    "source": "Drive: INTRODUCTION TO NIGERIA LEGAL METHOD.pdf"
+   }
+  ]
+ },
+ {
+  "review_of_findings": [
+   {
+    "id": "LEG-098",
+    "decision": "AGREE",
+    "note": "Not knowing a legal duty is ignorance of law (no excuse); the scenario now uses an honest mistake of fact. Key A stands."
+   },
+   {
+    "id": "LAW-035",
+    "decision": "AGREE WITH A BETTER FIX",
+    "note": "'Departmental text' reference removed; the class list (security, equality, liberty, abundance) now leads, as owner decision 1 requires, with the Civil Code list as the alternative. Key D stands."
+   },
+   {
+    "id": "LAW-058",
+    "decision": "AGREE WITH A BETTER FIX",
+    "note": "Reference removed; the class figure (10% own 90%) now leads, 80/20 given as the general form. Key C stands."
+   },
+   {
+    "id": "LAW-016",
+    "decision": "AGREE",
+    "note": "Option C \"the historical school\" -> \"historical school\"."
+   },
+   {
+    "id": "PUL101-042",
+    "decision": "AGREE WITH A BETTER FIX",
+    "note": "Checked the Hire Purchase Act (Cap H4 LFN 2004): s.9(4) one-half for goods other than motor vehicles, three-fifths for motor vehicles; s.1 covers other goods only up to a hire-purchase price of N2,000. A N2,000,000 non-vehicle item would fall outside the Act, so the checker's explanation-only fix would still be wrong. The goods are now a car, matching the class text (3/5, motor-vehicle cases). Python: 2,000,000 x 3/5 = 1,200,000; 1,300,000/2,000,000 = 0.65. Key C stands."
+   },
+   {
+    "id": "REA-004",
+    "decision": "AGREE",
+    "note": "s.6(5) also lists the National Industrial Court (cc) and the FCT High Court (d); list now introduced with \"including\". Key C stands."
+   },
+   {
+    "id": "OBJ-011",
+    "decision": "AGREE",
+    "note": "Explanation now opens by defining judicial activism."
+   },
+   {
+    "id": "SRC-048",
+    "decision": "AGREE",
+    "note": "Eshugbayi Eleko."
+   },
+   {
+    "id": "SRC-017",
+    "decision": "AGREE",
+    "note": "Trustee Act 1888."
+   },
+   {
+    "id": "SRC-018",
+    "decision": "AGREE",
+    "note": "Infants Relief Act 1874."
+   },
+   {
+    "id": "SRC-049",
+    "decision": "REJECT",
+    "note": "See rejected list."
+   },
+   {
+    "id": "SRC-050",
+    "decision": "REJECT",
+    "note": "See rejected list."
+   },
+   {
+    "id": "guide T4 Lesson 4.4 Hire Purchase Act s.9 (and theory Q13(b))",
+    "decision": "AGREE (class material differs; live wording restored)",
+    "note": "The live guide was already corrected on the platform to \"three-fifths for a motor vehicle, one-half for other goods\" with the s.1 coverage rule. That wording leads with the class figure (3/5, motor vehicles, as in the class cases Atere v Amao and Sanyaolu) and is correct statute law, so it was restored as live. No \"Update:\" line was added because the one-half figure is not a recent change: it has been in s.9(4) since the 1965 Act. Theory Q13(b) already says the same and is unchanged."
+   },
+   {
+    "id": "guide T1 Lesson 1.4 Bentham",
+    "decision": "AGREE",
+    "note": "Class version leads (owner decision 1)."
+   },
+   {
+    "id": "guide T1 Lesson 1.5 Pareto",
+    "decision": "AGREE",
+    "note": "Class version leads (owner decision 1)."
+   },
+   {
+    "id": "guide T4 Lesson 4.4 Child's Rights Act",
+    "decision": "AGREE",
+    "note": "Corrected to Child's Rights Act 2003."
+   },
+   {
+    "id": "theory: 7 missing past questions (GANI note Ch.1 Q1, Q4, Q6; Ch.2 Q3; Ch.4 Q1, Q2; Ch.7 Q4)",
+    "decision": "AGREE",
+    "note": "Opened the Drive file myself; question wording is typed text (not a scan) and read with certainty; no student names. Added as PUL101-T034 to PUL101-T040, fully solved from the guide."
+   }
+  ]
+ },
+ {
+  "case_lookup": {
+   "checked": "Every case named in the bank, guide and theory (about 85) was listed by script and checked for parties, year, court and principle. Web-checked in this review: Dawodu v Danmole (see rejected), Lawal v Younan (Fatal Accidents Acts 1846 and 1864 are statutes of general application, 1961; lawcarenigeria.com), A.-G. Federation v Guardian Newspapers Ltd (Supreme Court, 28 May 1999, Uwaifo JSC; judy.legal), Abdulkarim v Incar (Nigeria) Ltd (Supreme Court, 24 July 1992; Nnaemeka-Agu JSC: the Court \"will not hesitate to over-rule any previous decision of its own which it is satisfied was reached on wrong principles\", overruling R. Lauwers Import-Export v Jozebson; lawcarenigeria.com), Criminal Code Act s.127 (jurist.ng), Hire Purchase Act ss.1 and 9 (lawcarenigeria.com). The rest match the standard reports and textbooks (e.g. Salomon [1897] AC 22, 20,001 of 20,007 shares; Eshugbayi Eleko [1931] AC 662; Shaw v DPP [1962]; Knuller [1973]; Young v Bristol Aeroplane 1944; Smith v Selwyn [1914] 3 KB 98; FCSC v Laoye [1989] 2 NWLR (Pt 106) 652; Re Effiong Okon Atta (1930); Guri v Hadejia NA (1959); Cole v Akinyele (1960); Young v Abina (1940); Braithwaite v Folarin (1938); Holman v Johnson (1775); Lewis v Bankole (1908); Whitehouse v Jordan (HL, 1980)). No case error was found that needed a change.",
+   "not_confirmed": "See QUESTIONS.json: Marina Nominees page number; Bronik Motors v Wema Bank (1983) as an authority for the Supreme Court overruling itself; the \"16 years\" in Ajani v Giwa; State v Keji Amusan as the source of \"suspicion, no matter how grave\"; Sanyaolu v Bentworth Finance [1972] UILR 431 citation; FBIR v Nasr [1964] 1 All NLR 408 citation; Dede v African Association (judge's name); Larbi v Kwasi (1950), Panthinsan v Edet (1968), Taylor v Taylor (1934) years."
+  }
+ },
+ {
+  "live_content_check": "live_loss.py PUL101 run after the fixes: the only live lines not found are the intended Bentham and Pareto rewording (class version now leads) and layout noise (page footers, split table rows, the export title). Restored from the live guide: s.127 Criminal Code note on compounding (3 places in T4), Hire Purchase Act wording (3 places in T4), Whitehouse v Jordan detail (T5)."
+ }
+]

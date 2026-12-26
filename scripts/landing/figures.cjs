@@ -37,6 +37,7 @@ const CATALOGUE_MIGRATIONS = {
   '20261215103000_institutional_catalogue_new_courses_13dec.sql': 'four catalogue rows and six applicability rows; the bank imports supply the content links',
   '20261218100000_institutional_catalogue_13dec_a.sql': 'one catalogue row, four applicability rows added and two removed; the bank imports supply the content links',
   '20261225150000_package_24dec_engine.sql': 'the package publisher only; each new course is counted from the package config',
+  '20261226060000_package_24dec_retire.sql': 'the same publisher, able to take a guide topic off the site; no course changes',
 }
 const CATALOGUE_COURSES = ['20260923160000_institutional_course_catalogue.sql', '20260930100000_master_course_catalog_v1_1.sql',
   '20261020100000_bua_300l_catalogue_correction.sql', '20261129102000_institutional_catalogue_300_level.sql',
@@ -126,9 +127,10 @@ function readyCourses() {
     if (entry.expected.bank > 0) ready.push({ key: entry.contentKey, questions: entry.expected.bank })
   }
   // The owner's package of 24 Dec 2026 (scripts/managed-content/package-24dec-config.cjs): a new course's own migration adds its
-  // catalogue row, link and bank; a changed course publishes its count there. A copy adds neither, as above.
+  // catalogue row, link and bank; a changed course publishes its count there. A copy adds neither, as above, and a course
+  // with no practice questions (ACC121) is not one of these.
   for (const { contentKey, copyOf, catalogue, expected } of PACKAGE_COURSES) {
-    if (copyOf) continue
+    if (copyOf || !expected.questions) continue
     const known = ready.find(course => course.key === contentKey)
     assert.equal(Boolean(known), !catalogue, `${contentKey}: a new course of the package, or one already counted`)
     if (known) known.questions = expected.questions

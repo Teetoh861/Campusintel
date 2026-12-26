@@ -1,0 +1,224 @@
+[
+ {
+  "id": "PSY-CM101-T001",
+  "topic": "Meaning, Aims and Goals of Psychology",
+  "question": "Lateness to 8 a.m. lectures has become common in a 100-level class. The course adviser says: \"We don't need research. Everybody knows students come late because they are lazy.\"\n\n(a) Define psychology and show, with one example each from this case, the difference between *behaviour* and *mental processes*. (4 marks)\n\n(b) Apply the FOUR goals of psychology to the lateness problem, showing what a psychologist would do at each goal. (8 marks)\n\n(c) Evaluate the adviser's statement. Why is empirical evidence preferred to common sense in psychology? (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Definition and the two subject areas**\n\n- **Psychology** is the scientific study of behaviour and mental processes. The word comes from the Greek *psyche* (mind, soul) and *logos* (study).\n- **Behaviour** is what can be observed directly. Here: arriving at 8:25 a.m., walking in during the lecture, missing the first ten minutes.\n- **Mental processes** are internal and cannot be seen directly; they are inferred. Here: the student's belief that \"nothing important happens in the first 30 minutes\", his motivation, or his feeling of tiredness.\n\n**(b) The four goals applied**\n\n| Goal | What the psychologist does in this case |\n|---|---|\n| **Describe** | Observe and record *what* happens: how many students come late, how late, on which days, in which courses. Accurate description comes first. |\n| **Explain** | Ask *why* it happens and test possible causes: distance from hostel, late-night reading, transport, poor motivation, the lecturer's own lateness. |\n| **Predict** | Use the explanation to forecast *when* lateness will occur: e.g. students who sleep after 2 a.m. or live off campus are most likely to be late on Monday mornings. |\n| **Control** | Use the knowledge to *change* the behaviour: e.g. a short quiz in the first five minutes, earlier hostel shuttles, or a sleep-hygiene talk; then check whether lateness falls. |\n\nThe goals build on each other: you cannot explain what you have not described, and you cannot control what you cannot predict.\n\n**(c) Evaluation of \"everybody knows\"**\n\n- The statement is **common sense**: a belief that feels true but has not been tested. \"Laziness\" is a label, not a tested cause.\n- Common sense is often contradictory and is shaped by bias; it can lead to the wrong remedy (punishing \"lazy\" students when the real cause is transport).\n- **Empirical evidence** comes from systematic observation and measurement. It can be checked by others and may show that the real causes are quite different.\n- So psychology relies on evidence, not on what \"everybody knows\".",
+  "marking_points": [
+   "(a) Definition of psychology with psyche/logos (1 mark)",
+   "(a) Behaviour vs mental processes, each illustrated from the case (3 marks)",
+   "(b) Describe applied correctly (2 marks)",
+   "(b) Explain applied correctly (2 marks)",
+   "(b) Predict applied correctly (2 marks)",
+   "(b) Control applied correctly (2 marks)",
+   "(c) Statement identified as untested common sense (2 marks)",
+   "(c) Why empirical evidence is preferred (testable, checkable, avoids wrong remedy) (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T002",
+  "topic": "Historical Roots of Psychology",
+  "question": "\"Psychology has a long past but only a short history.\"\n\n(a) Explain this statement, showing the contribution of the philosophers Plato, Aristotle, Descartes and John Locke to the \"long past\". (8 marks)\n\n(b) Explain why the year 1879 is taken as the start of the \"short history\", and describe the method Wilhelm Wundt used. (6 marks)\n\n(c) State ONE contribution each of G. Stanley Hall and William James to the growth of the discipline. (2 marks)",
+  "marks": 16,
+  "model_answer": "**(a) The long past (philosophy)**\n\nThe questions psychology asks (what is the mind, how do we know things) were discussed for over 2,000 years. Philosophers answered them by reasoning, not by experiment. That is the \"long past\".\n\n- **Plato:** a **dualist**; he saw the mind (soul) and the body as separate.\n- **Aristotle** (b. 384 BC, Plato's student): often called the \"originator\" of psychology. His *De Anima* (On the Soul) treated the *psyche* as the essence of life (breath).\n- **René Descartes** (1596–1650): a **dualist**. Mind and body are separate but interact. Some ideas are **innate** (we are born with them). Under dualism, the body can be studied scientifically but the mind cannot.\n- **John Locke:** the mind at birth is a **tabula rasa** (blank slate); knowledge comes from experience. This is **empiricism**, a root of the later nature–nurture debate and of behaviourism.\n\n**(b) The short history (science)**\n\n- In **1879**, **Wilhelm Wundt** (1832–1920) set up the first psychology laboratory at **Leipzig**, Germany. Psychology became a separate experimental science, so its history as a science is short.\n- He also wrote *Principles of Physiological Psychology* (1874) and started the first psychology journal (1881).\n- **Method:** he studied **conscious experience** using **introspection**: trained observers looked inward and reported their sensations and feelings under controlled conditions. He also measured **reaction time**, for example how quickly a person responded after hearing a bell.\n- His approach led to **structuralism**.\n\n**(c) Hall and James**\n\n- **G. Stanley Hall:** opened a psychology laboratory at **Johns Hopkins** (1883), started the first American psychology journal and was the founder and first president of the **American Psychological Association (APA)**.\n- **William James:** wrote *Principles of Psychology* (1890) and is linked with **functionalism**.",
+  "marking_points": [
+   "(a) Meaning of long past vs short history (2 marks)",
+   "(a) Plato and Aristotle contributions (2 marks)",
+   "(a) Descartes: dualism, innate ideas (2 marks)",
+   "(a) Locke: tabula rasa, empiricism (2 marks)",
+   "(b) 1879 Leipzig lab: psychology becomes experimental science (3 marks)",
+   "(b) Introspection and reaction time described (3 marks)",
+   "(c) Hall and James, one contribution each (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T003",
+  "topic": "Early Schools of Psychology",
+  "question": "Two students argue. Tolu says: \"Wundt and Titchener were right: to understand the mind you must break it into its elements.\" Emeka replies: \"No, the Gestalt school proved that is wrong, and William James asked the better question anyway.\"\n\n(a) Explain the aims and method of structuralism and state THREE weaknesses of introspection. (7 marks)\n\n(b) Explain how functionalism differed from structuralism in its main question, influences and areas of application. (5 marks)\n\n(c) Explain the Gestalt objection to structuralism, with the phi phenomenon as an example. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Structuralism**\n\n- Founded by **Wundt** and developed by **Edward Titchener** (1867–1927).\n- **Aim:** to find the **structure** of conscious experience by breaking it into its basic **elements**: **sensations, feelings and images**, and to see how they combine.\n- **Method:** **introspection** by **trained** subjects, who reported their inner experience of a stimulus in detail.\n- **Weaknesses of introspection:**\n  1. It is **subjective**: reports cannot be checked by another observer.\n  2. Different observers gave **different** reports of the same stimulus, so results were not reliable.\n  3. It cannot study **unconscious** processes, children, animals or people with mental disorders.\n  4. The act of looking inward may **change** the experience being studied.\n\n**(b) Functionalism versus structuralism**\n\n| | Structuralism | Functionalism |\n|---|---|---|\n| Main question | What is the mind made of? | What is the mind **for**? How does it help us **adapt**? |\n| Leading figures | Wundt, Titchener | **William James** (1890), **John Dewey**, **James Angell** |\n| Influence | Physiology, chemistry (\"elements\") | **Darwin**: purpose and adaptation |\n| Application | Laboratory only | **Practical** settings: education, work, child development |\n\n**(c) The Gestalt objection**\n\n- Gestalt psychology (**Wertheimer, Köhler, Koffka**, about **1912**) argued that \"**the whole is greater than the sum of its parts**\". Breaking experience into elements destroys what we actually perceive.\n- **Phi phenomenon:** two lights flashed one after the other at the right speed are seen as **one light moving**. The movement is not in either element; it exists only in the whole pattern. So structuralism's element-by-element approach misses real experience.",
+  "marking_points": [
+   "(a) Founders, aim and elements of structuralism (3 marks)",
+   "(a) Three weaknesses of introspection (3 marks)",
+   "(a) Trained introspection method (1 mark)",
+   "(b) Different main question (purpose/adaptation) (2 marks)",
+   "(b) Figures and Darwin's influence (2 marks)",
+   "(b) Practical applications (1 mark)",
+   "(c) Whole greater than sum; Gestalt founders (2 marks)",
+   "(c) Phi phenomenon explained as evidence (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T004",
+  "topic": "Early Schools of Psychology",
+  "question": "A five-year-old cries and refuses to enter the classroom every morning. His father, who has heard of John B. Watson and Sigmund Freud, wants to know how each would explain and treat the problem.\n\n(a) Explain how a behaviourist would account for the child's behaviour and how the behaviour could be changed, using classical and operant conditioning. (8 marks)\n\n(b) Explain how Freud's psychoanalysis would account for the same behaviour and the methods it would use. (6 marks)\n\n(c) Give ONE major criticism of each school. (2 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Behaviourist account**\n\n- **Watson (1913)** held that psychology should study only **observable behaviour**, explained by **stimulus–response (S–R)** links. Inner states are not needed.\n- **Classical conditioning (Pavlov):** a neutral stimulus paired with an unpleasant one comes to produce the same response. The classroom may have been paired with a frightening event (a harsh teacher, being bullied), so the classroom itself now triggers fear and crying.\n- **Operant conditioning (Skinner):** behaviour followed by **reinforcement** is repeated. If crying leads to the father taking the child home, or extra cuddles, crying is **reinforced**.\n- **Treatment (behaviour modification):** stop rewarding crying; **reinforce** each calm entry (praise, a sticker); pair the classroom with pleasant experiences so the fear response weakens.\n\n**(b) Psychoanalytic account**\n\n- **Freud** (1856–1939, Vienna) held that behaviour is driven by the **unconscious**: wishes, fears and conflicts the person is not aware of.\n- The crying may express hidden anxiety, for example fear of separation from a parent, pushed out of awareness. Personality is shaped by conflict between the **id** (pleasure-seeking), **ego** (reality) and **superego** (conscience).\n- **Methods:** **free association**, **dream interpretation**, and attention to **slips of the tongue**, memory blocks and humour as windows into the unconscious, worked out through clinical case work.\n\n**(c) Criticisms**\n\n- **Behaviourism:** ignores thoughts and feelings; treats people too much like animals or machines.\n- **Psychoanalysis:** its ideas (the unconscious, id, ego) are hard to **test scientifically**; it was based on clinical cases rather than controlled research.",
+  "marking_points": [
+   "(a) Watson's S-R view of observable behaviour (2 marks)",
+   "(a) Classical conditioning applied (2 marks)",
+   "(a) Operant conditioning/reinforcement applied (2 marks)",
+   "(a) Behaviour modification treatment (2 marks)",
+   "(b) Unconscious and id/ego/superego applied (3 marks)",
+   "(b) Free association, dream interpretation, slips (3 marks)",
+   "(c) One criticism of each (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T005",
+  "topic": "Modern Perspectives in Psychology",
+  "question": "Adaeze, a 200-level student, became aggressive and shouted at an invigilator after being caught with her phone during an examination.\n\n(a) Explain what is meant by a \"perspective\" in psychology and why many psychologists adopt an eclectic approach. (3 marks)\n\n(b) Explain how FIVE modern perspectives would each account for Adaeze's aggression. (10 marks)\n\n(c) Which perspective would recommend client-centred therapy, and what would it aim to do for Adaeze? (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Perspective and eclecticism**\n\n- A **perspective** is a particular way of looking at behaviour: a set of assumptions about what causes it and how to study it.\n- No single perspective explains everything. An **eclectic** psychologist draws on several perspectives and chooses what best fits the problem.\n\n**(b) Five perspectives on the aggression** (any five, 2 marks each)\n\n| Perspective | Explanation of Adaeze's aggression |\n|---|---|\n| **Psychodynamic** | Unconscious frustration or anxiety, blocked by the threat of failure, burst out as hostility. |\n| **Behavioural** | Aggression has been reinforced in the past (shouting made people back down), so it is repeated. |\n| **Humanistic** | Her **self-concept** (\"I am a good student\") was threatened; the outburst protects her self-esteem. |\n| **Cognitive** | Her **thinking**: she interpreted the invigilator's action as unfair or as a personal attack. |\n| **Biological** | Arousal of the nervous system and stress **hormones** in a high-pressure moment; possible genetic tendency to aggression. |\n| **Evolutionary** | Aggression in the face of threat to status or resources may have helped ancestors survive. |\n| **Social/socio-cultural** | Group norms, how aggression is viewed in her culture or peer group, and being shamed in public. |\n\n**(c) Client-centred therapy**\n\n- The **humanistic** perspective (**Carl Rogers**). It would offer warmth and acceptance so Adaeze can understand herself, build a realistic self-concept and grow towards **self-actualisation**, rather than being labelled or punished.",
+  "marking_points": [
+   "(a) Meaning of perspective (1 mark)",
+   "(a) Eclectic approach explained (2 marks)",
+   "(b) Five perspectives correctly applied (2 marks each) (10 marks)",
+   "(c) Humanistic/Rogers and its aim (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T006",
+  "topic": "Modern Perspectives in Psychology",
+  "question": "(a) Explain the humanistic perspective, including why it is called the \"third force\" and the place of Maslow's hierarchy of needs. (6 marks)\n\n(b) Explain Darwin's theory of natural selection by its FOUR components, and use it to explain why many people fear snakes. (7 marks)\n\n(c) Contrast the cognitive and the biological perspectives in what they study. (3 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Humanistic perspective**\n\n- Led by **Carl Rogers** and **Abraham Maslow**. It stresses human **free will**, personal growth and the **self-concept**.\n- Called the **\"third force\"** because it arose as an alternative to the two dominant forces: **psychoanalysis** (people driven by unconscious urges) and **behaviourism** (people shaped by the environment).\n- **Maslow's hierarchy of needs:** people satisfy needs in order, from basic physiological needs, through safety, belonging and esteem, up to **self-actualisation**, the full use of one's potential.\n- Rogers developed **client-centred therapy**.\n\n**(b) Natural selection and fear of snakes**\n\nDarwin (*On the Origin of Species*, 1859, after his voyage on the *Beagle*). Four components:\n\n1. **Variation:** members of a species differ in their traits.\n2. **Inheritance:** some of these traits are passed from parents to offspring.\n3. **High rate of population growth:** more offspring are born than can survive.\n4. **Differential survival and reproduction:** those whose traits suit the environment survive and reproduce more, so the traits spread.\n\n**Fear of snakes:** ancestors who were wary of snakes were less likely to be bitten and die, so they had more children. A readiness to fear snakes was passed on and became common.\n\n**(c) Cognitive versus biological**\n\n- **Cognitive:** studies mental processes such as **perception, memory and thinking**; often uses the **computer analogy** (input, processing, output). It grew from the cognitive revolution.\n- **Biological:** explains behaviour through the **brain, nervous system, hormones and genes**; includes psychopharmacology and behavioural genetics.",
+  "marking_points": [
+   "(a) Rogers/Maslow, free will, self-concept (2 marks)",
+   "(a) Third force explained (2 marks)",
+   "(a) Hierarchy of needs and self-actualisation (2 marks)",
+   "(b) Four components of natural selection (4 marks)",
+   "(b) Fear of snakes explained by natural selection (3 marks)",
+   "(c) Cognitive vs biological contrasted (3 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T007",
+  "topic": "Fields of Psychology",
+  "question": "(a) Advise each of the following people which kind of professional or field of psychology fits their situation, giving reasons:\n\n(i) A woman who hears voices and has been diagnosed with a severe mental disorder needing medication.\n\n(ii) A final-year student unsure whether to choose a career in banking or teaching.\n\n(iii) A bank that wants a fair test for selecting new cashiers.\n\n(iv) A court that needs an assessment of whether a suspect understood the charges against him.\n\n(v) A primary school with pupils struggling to read.\n\n(vi) A football club whose players lose concentration during penalty shoot-outs.\n\n(12 marks)\n\n(b) Distinguish between basic and applied research, with one example of each. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Advice** (2 marks each)\n\n| Case | Professional / field | Reason |\n|---|---|---|\n| (i) | **Psychiatrist** (with a **clinical psychologist**) | A psychiatrist is a **medical doctor** who can **prescribe** drugs. A clinical psychologist assesses and treats severe disorders by psychological methods but does not prescribe. |\n| (ii) | **Counselling psychologist** | Helps people with everyday adjustment problems, choices and career decisions, not severe disorders. |\n| (iii) | **Industrial/organisational (I/O) psychologist** | Deals with people at work: selection, training, motivation, performance. |\n| (iv) | **Forensic psychologist** | Applies psychology to law and the courts: assessing suspects, witnesses and offenders. |\n| (v) | **School** (or **educational**) **psychologist** | School psychologists assess and help pupils with learning and behaviour problems; educational psychologists study how people learn and teaching methods. |\n| (vi) | **Sport psychologist** | Helps athletes with concentration, motivation and anxiety in performance. |\n\n**(b) Basic versus applied research**\n\n- **Basic research** seeks knowledge for its own sake, to understand how behaviour and the mind work. Example: an experimental psychologist studying how memory fades over time.\n- **Applied research** uses psychological knowledge to solve practical problems. Example: designing a study programme to improve students' exam recall.",
+  "marking_points": [
+   "(a) Six cases correctly matched with reasons (2 marks each) (12 marks)",
+   "(b) Basic research defined with example (2 marks)",
+   "(b) Applied research defined with example (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T008",
+  "topic": "Psychology as a Science",
+  "question": "A popular radio presenter says: \"Psychology is not a real science like chemistry. You cannot put the mind in a test tube.\"\n\n(a) Explain SIX features that make a discipline a science. (6 marks)\n\n(b) Present the arguments that support the presenter's view. (5 marks)\n\n(c) Defend psychology's claim to be a science, and explain what is meant by saying its predictions are \"probabilistic\". (5 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Features of science**\n\n1. **Empirical:** based on observation and measurement, not opinion.\n2. **Systematic:** follows orderly, planned procedures.\n3. **Objective:** results do not depend on the personal feelings of the researcher.\n4. **Testable:** claims are stated so that they can be tested and shown false.\n5. **Replicable:** other researchers can repeat the study and get the same results.\n6. **Public:** methods and results are published and open to checking.\n\n**(b) Arguments for the presenter's view**\n\n- Many mental processes are **private**; they cannot be seen directly and must be inferred.\n- **Observer effect:** people change their behaviour when they know they are being watched.\n- Behaviour has **many causes** acting together, so it is hard to isolate one.\n- **Ethics** forbid many experiments on humans (you cannot deliberately harm people to study the effect).\n- Predictions are less exact than in physics or chemistry.\n\n**(c) Defence**\n\n- Psychology uses the **scientific method**: it states hypotheses, defines variables **operationally** so they can be measured, collects data systematically, and publishes results for **replication**.\n- The mind is studied through **observable behaviour** and measurable responses (reaction times, test scores), as other sciences study things they cannot see directly.\n- **Probabilistic predictions:** psychology predicts what is **likely** for a group, not what will certainly happen to each person (e.g. students who sleep less are *more likely* to perform poorly). Weather forecasting and medicine work the same way; a probabilistic science is still a science.",
+  "marking_points": [
+   "(a) Six features of science (6 marks)",
+   "(b) Arguments: private processes, observer effect, many causes, ethics (5 marks)",
+   "(c) Use of scientific method, operational definitions, replication (3 marks)",
+   "(c) Probabilistic predictions explained (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T009",
+  "topic": "Psychology as a Science",
+  "question": "A student believes that \"students who sleep less than five hours before an exam score lower.\"\n\n(a) Explain the stages that lead from a problem to a scientific law (problem, hypothesis, theory, law). (4 marks)\n\n(b) Show how this belief would be tested using the steps of the scientific method. Include an operational definition of each variable. (8 marks)\n\n(c) A classmate replies: \"My cousin slept two hours and got an A, so the idea is false.\" Evaluate this reply using the elements of scientific thinking. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Problem → law**\n\n- **Problem:** a question noticed from observation (do sleep and exam scores go together?).\n- **Hypothesis:** a testable prediction about the relationship between variables.\n- **Theory:** a set of related, tested ideas that explains many findings.\n- **Law:** a statement that has been confirmed so consistently that it is accepted as a general rule.\n\n**(b) Testing the belief**\n\n1. **Identify the problem:** does sleep before an exam affect exam performance?\n2. **Form a hypothesis:** \"Students who sleep less than five hours the night before an exam score lower than students who sleep seven hours or more.\"\n3. **Operational definitions:**\n   - *Sleep:* hours of sleep the night before the exam, recorded by a sleep diary or a sleep-tracking device.\n   - *Exam performance:* the percentage score on the same standard test.\n4. **Design and collect data:** choose a sample of students, measure (or, in an experiment, assign) sleep, and record scores under the same conditions.\n5. **Analyse the results:** compare the average scores of the groups.\n6. **Draw conclusions and report:** accept or reject the hypothesis, publish the method so others can **replicate** it.\n\n**(c) Evaluating the cousin argument**\n\n- This is **anecdotal evidence**: a single case. Scientific thinking requires **systematic** evidence from many cases.\n- One exception does not disprove a **probabilistic** claim; the hypothesis concerns averages for groups.\n- The cousin may differ in other ways (ability, preparation), so other explanations must be considered.\n- A scientific thinker asks for the evidence, considers alternative explanations and stays sceptical of single stories.",
+  "marking_points": [
+   "(a) Problem, hypothesis, theory, law correctly explained (4 marks)",
+   "(b) Steps of the scientific method in order (4 marks)",
+   "(b) Clear testable hypothesis (1 mark)",
+   "(b) Operational definitions of both variables (2 marks)",
+   "(b) Replication/reporting (1 mark)",
+   "(c) Anecdotal evidence identified and rejected (2 marks)",
+   "(c) Probabilistic claim, alternative explanations (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T010",
+  "topic": "Research Methods and Ethics in Psychology",
+  "question": "A lecturer believes that playing soft background music while students study improves how much they remember.\n\n(a) Design an experiment to test this belief. Your answer should state the hypothesis, the independent and dependent variables, the experimental and control groups, and how participants are assigned. (8 marks)\n\n(b) Identify TWO possible confounding variables and explain how you would control them. (4 marks)\n\n(c) Explain how placebo effects and experimenter bias could affect the results, and how a double-blind procedure would help. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Design**\n\n- **Hypothesis:** \"Students who study with soft background music will recall more words than students who study in silence.\"\n- **Independent variable (IV):** what the researcher manipulates: music versus no music while studying.\n- **Dependent variable (DV):** what is measured: the number of words correctly recalled on a test after the study period.\n- **Experimental group:** studies a word list with soft music.\n- **Control group:** studies the same list for the same time in silence. It gives a baseline for comparison.\n- **Random assignment:** each participant has an equal chance of being placed in either group (e.g. by drawing lots), so the groups are similar in ability and other traits before the study begins.\n- Keep everything else the same: same list, same time, same room, same test.\n\n**(b) Confounding variables** (any two)\n\n- **Prior ability or memory skill:** controlled by **random assignment**.\n- **Time of day / tiredness:** test both groups at the same time of day.\n- **Room conditions (noise, light, temperature):** use the same room for both groups.\n- **Familiarity with the words:** use a new list unknown to all.\n\n**(c) Placebo, bias and double-blind**\n\n- **Placebo effect:** participants may remember more simply because they **expect** music to help.\n- **Experimenter bias:** a researcher who expects the music group to do better may (unknowingly) encourage them or score them more kindly.\n- **Single-blind:** participants do not know the hypothesis or which condition is meant to help.\n- **Double-blind:** **neither** the participants **nor** the researcher who deals with them knows which condition is expected to do better. Here the participants are not told the hypothesis, and the person who marks the recall tests does not know which group each paper came from. This reduces both expectation effects.",
+  "marking_points": [
+   "(a) Testable hypothesis (1 mark)",
+   "(a) IV and DV correctly identified (2 marks)",
+   "(a) Experimental and control groups (2 marks)",
+   "(a) Random assignment explained (2 marks)",
+   "(a) Holding other conditions constant (1 mark)",
+   "(b) Two confounding variables with controls (2 marks each) (4 marks)",
+   "(c) Placebo and experimenter bias explained (2 marks)",
+   "(c) Double-blind procedure explained (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T011",
+  "topic": "Research Methods and Ethics in Psychology",
+  "question": "A newspaper reports: \"Study shows that ice cream sales and drowning deaths rise together. Government should ban ice cream to save lives.\" The study was based on an online survey of readers of one magazine.\n\n(a) Explain what a correlation is, the meaning of a coefficient of +0.85, −0.70 and 0.00, and why the newspaper's conclusion does not follow. (8 marks)\n\n(b) Identify TWO problems with the sample used and explain how a better survey would be conducted. (4 marks)\n\n(c) Distinguish between naturalistic observation and a case study, giving one strength and one weakness of each. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Correlation**\n\n- A **correlation** measures how strongly two variables move together. The coefficient runs from **−1 to +1**.\n- **+0.85:** a **strong positive** correlation; as one variable rises, the other rises.\n- **−0.70:** a **fairly strong negative** correlation; as one rises, the other falls.\n- **0.00:** **no** relationship.\n- **Why the conclusion fails:** **correlation does not prove causation**. A **third variable**, hot weather, increases both ice cream sales and swimming (hence drowning). Ice cream does not cause drowning, so banning it would not save lives. Only an **experiment** can establish cause and effect.\n\n**(b) Sample problems**\n\n- The sample is **not representative**: readers of one magazine who chose to answer online differ from the general population.\n- It is **self-selected**, not random, and answers may be **dishonest** or careless.\n- **Better survey:** define the **population**, draw a **random sample** so every member has an equal chance of selection, use clear questions, and keep answers anonymous to reduce dishonesty.\n\n**(c) Naturalistic observation versus case study**\n\n| | Naturalistic observation | Case study |\n|---|---|---|\n| Meaning | Watching behaviour in its **natural setting** without interfering | **In-depth study of one person** or a few people (e.g. **Phineas Gage**, 1848) |\n| Strength | Behaviour is natural and real | Rich, detailed information on rare cases |\n| Weakness | **Observer effect** and **observer bias**; cannot show cause | Cannot be generalised to others; may rely on memory |",
+  "marking_points": [
+   "(a) Meaning and range of correlation (2 marks)",
+   "(a) Interpretation of the three coefficients (3 marks)",
+   "(a) Correlation is not causation; third variable (weather) (3 marks)",
+   "(b) Two sample problems (2 marks)",
+   "(b) Random sampling and better survey method (2 marks)",
+   "(c) Observation vs case study: meanings, strength, weakness (4 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T012",
+  "topic": "Research Methods and Ethics in Psychology",
+  "question": "A researcher told 40 students they were taking a \"general knowledge quiz\". In fact she was studying how they reacted to being told, falsely, that they had failed. Several students cried. They were not told the truth afterwards, their names and scores were posted on a notice board, and one student who asked to leave was told she must finish.\n\n(a) Identify and explain FIVE ethical principles broken in this study. (10 marks)\n\n(b) Under what conditions may deception be used in psychological research? (3 marks)\n\n(c) State TWO further ethical requirements: one for research that uses animals and one that applies to every study. (2 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Principles broken** (any five, 2 marks each)\n\n1. **Protection from harm:** participants suffered distress (crying). Research must not cause physical or psychological harm beyond everyday levels.\n2. **Informed consent:** they did not know the real purpose, so they could not truly agree to take part.\n3. **Confidentiality:** names and scores were posted publicly. Data must be kept private and anonymous.\n4. **Debriefing:** they were never told the truth afterwards. Participants must be told the true purpose and any distress must be addressed.\n5. **Right to withdraw:** the student who asked to leave was forced to continue. Participants may stop at any time without penalty.\n6. **Unjustified deception:** the deception was not shown to be necessary and caused harm.\n\n**(b) Conditions for deception**\n\n- The study must be important and could not be done any other way (no non-deceptive alternative).\n- The deception must not cause serious harm or distress.\n- Participants must be fully **debriefed** as soon as possible afterwards.\n\n**(c) Other requirements**\n\n- **Humane treatment of animals:** minimise pain and use animals only when justified.\n- Approval of the study and respect for participants' dignity; participants are told they can withdraw.",
+  "marking_points": [
+   "(a) Five ethical principles identified and linked to the case (2 marks each) (10 marks)",
+   "(b) Conditions for justified deception (3 marks)",
+   "(c) Two further requirements (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T013",
+  "topic": "Psychology, Other Disciplines and the Great Debates",
+  "question": "Identical twins Taiwo and Kehinde were separated at birth. Taiwo grew up in a well-fed home in Lagos; Kehinde grew up in a poor rural home with little food. As adults, both score similarly on intelligence tests, but Taiwo is 8 cm taller.\n\n(a) Explain the nature–nurture debate, linking each side to the philosophers and schools that supported it. (5 marks)\n\n(b) Explain how twin studies and adoption studies are used to separate the effects of heredity and environment. (6 marks)\n\n(c) Use the twins' case and the height example to explain why most psychologists now speak of interaction rather than \"nature OR nurture\". (5 marks)",
+  "marks": 16,
+  "model_answer": "**(a) The debate**\n\n- **Nature (nativism):** behaviour and abilities are mainly **inherited**, present from birth. Linked to **Descartes'** innate ideas and to biological approaches.\n- **Nurture (empiricism):** behaviour and abilities come mainly from **experience** and learning. Linked to **John Locke** (tabula rasa) and to **behaviourism** (Watson, Skinner), which stresses the environment.\n- The debate asks how much of a trait is due to heredity and how much to environment.\n\n**(b) Twin and adoption studies**\n\n- **Twin studies:** compare **identical (monozygotic, MZ)** twins, who share all their genes, with **fraternal (dizygotic, DZ)** twins, who share about half. If MZ twins are much more alike than DZ twins on a trait, heredity is likely important.\n- MZ twins **reared apart** are especially useful: similarity despite different environments suggests genetic influence; differences point to environment.\n- **Adoption studies:** compare adopted children with their **biological** parents (shared genes) and their **adoptive** parents (shared environment). Greater similarity to biological parents suggests heredity; to adoptive parents, environment.\n\n**(c) Interaction**\n\n- Taiwo and Kehinde share the same genes, yet differ in height. Genes set a **potential** range for height; **nutrition** (environment) decides how much of that potential is reached.\n- Their similar test scores suggest heredity matters for intelligence, but their shared genes still work through the environment they each grew up in.\n- So heredity and environment **interact**: neither acts alone. The useful question is *how* they work together, not *which one* wins.",
+  "marking_points": [
+   "(a) Nature/nativism with supporters (2 marks)",
+   "(a) Nurture/empiricism with Locke and behaviourism (3 marks)",
+   "(b) Twin studies: MZ vs DZ logic, reared apart (3 marks)",
+   "(b) Adoption studies logic (3 marks)",
+   "(c) Height/nutrition and the twins' case applied (3 marks)",
+   "(c) Interaction conclusion (2 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T014",
+  "topic": "Psychology, Other Disciplines and the Great Debates",
+  "question": "Adaeze, a 200-level student, shouted at an invigilator after being caught with her phone during an examination.\n\n(a) \"Skinner and Freud would say Adaeze had no real choice; Rogers and Maslow would say she did.\" Discuss the free will versus determinism debate in the light of this statement. (8 marks)\n\n(b) Explain the mind–body problem, contrasting dualism with monism, and use the example of exam stress causing stomach upset to show why psychologists treat mind and body as interconnected. (6 marks)",
+  "marks": 14,
+  "model_answer": "**(a) Free will versus determinism**\n\n- **Determinism:** behaviour is caused by forces outside the person's conscious control, so it can in principle be predicted.\n  - **Skinner (behaviourism):** behaviour is determined by the **environment**: past reinforcement and punishment. Free will is an illusion (*Beyond Freedom and Dignity*).\n  - **Freud (psychoanalysis):** behaviour is determined by **unconscious** forces and early experience.\n- **Free will:** people can **choose** their actions and are responsible for them.\n  - **Humanists (Rogers, Maslow)** stress personal choice, responsibility and growth towards self-actualisation.\n- **Discussion:** determinism supports scientific prediction but can seem to excuse wrongdoing; free will supports responsibility (e.g. exam misconduct is punished because students chose it) but is harder to test. Many psychologists hold that behaviour is influenced by causes yet people still make choices within those limits.\n\n**(b) Mind–body problem**\n\n- The question of how the mind (thoughts, feelings) relates to the body (brain, physical processes).\n- **Dualism (Descartes):** mind and body are **separate** but **interact**.\n- **Monism:** mind and body are **one**; mental events are brain/body events.\n- **Exam stress example:** worry (a mental event) triggers bodily changes (stress hormones, stomach upset), and bodily discomfort in turn increases worry. This two-way link shows mind and body are **interconnected**, which is why psychology studies both together (e.g. health psychology).",
+  "marking_points": [
+   "(a) Determinism defined (1 mark)",
+   "(a) Skinner's environmental determinism (2 marks)",
+   "(a) Freud's unconscious determinism (1 mark)",
+   "(a) Humanist free will (2 marks)",
+   "(a) Balanced discussion/conclusion (2 marks)",
+   "(b) Mind-body problem stated (1 mark)",
+   "(b) Dualism vs monism (2 marks)",
+   "(b) Stress example showing interconnection (3 marks)"
+  ]
+ },
+ {
+  "id": "PSY-CM101-T015",
+  "topic": "Psychology, Other Disciplines and the Great Debates",
+  "question": "A management consultant says: \"An accounting firm needs accountants, not psychologists.\"\n\n(a) Explain how psychology is related to FOUR other disciplines, including the role of social psychology as a bridge to sociology. (8 marks)\n\n(b) Using an accounting or business firm as your setting, show FOUR ways psychological knowledge could improve how the firm works. (8 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Psychology and other disciplines** (any four, 2 marks each)\n\n- **Philosophy:** psychology grew out of philosophy and still shares questions about mind, knowledge and free will.\n- **Biology:** studies the body and brain that underlie behaviour; biological psychology bridges the two.\n- **Medicine/psychiatry:** psychiatry treats mental disorders medically; psychology contributes assessment and therapy.\n- **Sociology:** studies groups and society; **social psychology** is the **bridge**, studying how individuals are influenced by groups (conformity, attitudes, prejudice).\n- **Economics:** decisions about spending, saving and risk involve perception and motivation.\n- **Education:** learning, memory and motivation shape teaching methods.\n- **Management:** motivation, leadership, selection and job satisfaction at work.\n- **Law:** witness testimony, criminal behaviour, the assessment of offenders.\n\n**(b) Psychology in an accounting firm** (any four, 2 marks each)\n\n1. **Selection:** valid tests of ability and personality to choose staff (industrial/organisational psychology).\n2. **Motivation:** understanding needs (e.g. Maslow) and reinforcement to design rewards that keep staff committed during busy audit seasons.\n3. **Stress and health:** managing deadline pressure to reduce burnout, errors and illness.\n4. **Decision-making and bias:** training staff to recognise errors in judgement, e.g. overconfidence or seeing what they expect when reviewing accounts.\n5. **Client relations and communication:** understanding attitudes and persuasion when presenting reports or handling difficult clients.\n6. **Group work:** managing teams, conformity and conflict in audit teams.\n\nSo psychology does not replace accounting; it helps accountants work, decide and relate better.",
+  "marking_points": [
+   "(a) Four disciplines related to psychology (2 marks each, including social psychology bridge) (8 marks)",
+   "(b) Four practical applications in a firm (2 marks each) (8 marks)"
+  ]
+ }
+]

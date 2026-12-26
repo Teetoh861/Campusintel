@@ -1,0 +1,248 @@
+[
+ {
+  "id": "LIVE-ROW-217",
+  "file": "PSY-CM101_Question_Bank.json",
+  "what_changed": "question stem (now stands on its own; options, answer A and explanation unchanged)",
+  "old": "In the same music and memory study, the dependent variable is:",
+  "new": "A study tests whether music improves memory. The dependent variable is:",
+  "finding_severity": "unclear",
+  "source": "owner rule: a question that refers to \"the same\" study must carry the study itself; wording taken from LIVE-ROW-216 and guide Lesson 7.5"
+ },
+ {
+  "id": "Guide T2.md, Lesson 2.2 (Descartes bullet)",
+  "file": "PSY-CM101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "Descartes is now linked with the Renaissance, as in the class note, instead of \"the period after the Renaissance\". His dates (1596 to 1650) are unchanged.",
+  "old": "a French philosopher of the period after the Renaissance, was",
+  "new": "a French philosopher linked with the Renaissance (the \"rebirth\" of science in Europe), was",
+  "finding_severity": "class material differs",
+  "source": "Class note in Drive (Introduction to Psychology Lecture notes.doc, section \"Major influences\"), read again by the second reviewer"
+ },
+ {
+  "id": "Guide T2.md, Lesson 2.4 Explain more (1870s bullet)",
+  "file": "PSY-CM101_Study_Guide_Platform_Files/T2.md",
+  "what_changed": "added the class note's reason (\"the ideas of the industrial revolution\"); the 1870s date is unchanged",
+  "old": "when the methods of the natural sciences were applied to questions from philosophy and physiology.",
+  "new": "when the ideas of the industrial revolution and the methods of the natural sciences were applied to questions from philosophy and physiology.",
+  "finding_severity": "class material differs",
+  "source": "Class note in Drive (Introduction to Psychology Lecture notes.doc), read again by the second reviewer"
+ },
+ {
+  "id": "PSY-CM101-T001",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "1. Meaning, Aims and Goals of Psychology",
+  "new": "Meaning, Aims and Goals of Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T001",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "model answer (c): \"pseudo-psychology\" removed; the guide treats common sense and pseudo-psychology (astrology, palm-reading) as two different things",
+  "old": "The statement is **common sense (pseudo-psychology)**: a belief",
+  "new": "The statement is **common sense**: a belief",
+  "finding_severity": "unclear",
+  "source": "guide Lesson 1.4; bank LIVE-ROW-17"
+ },
+ {
+  "id": "PSY-CM101-T001",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "marking point (c) brought into line with the model answer",
+  "old": "(c) Statement identified as untested common sense/pseudo-psychology (2 marks)",
+  "new": "(c) Statement identified as untested common sense (2 marks)",
+  "finding_severity": "unclear",
+  "source": "guide Lesson 1.4"
+ },
+ {
+  "id": "PSY-CM101-T002",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "2. Historical Roots of Psychology",
+  "new": "Historical Roots of Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T003",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "3. Early Schools of Psychology",
+  "new": "Early Schools of Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T004",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "3. Early Schools of Psychology",
+  "new": "Early Schools of Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T005",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "4. Modern Perspectives in Psychology",
+  "new": "Modern Perspectives in Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T006",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "4. Modern Perspectives in Psychology",
+  "new": "Modern Perspectives in Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T007",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "5. Fields of Psychology",
+  "new": "Fields of Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T007",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "part label \"(a)\" added to the first part (the question already had a part (b), and the answer and marking points refer to (a))",
+  "old": "Advise each of the following people which kind of professional",
+  "new": "(a) Advise each of the following people which kind of professional",
+  "finding_severity": "typo",
+  "source": "question compared with its model answer and marking points"
+ },
+ {
+  "id": "PSY-CM101-T008",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "6. Psychology as a Science",
+  "new": "Psychology as a Science",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T009",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "6. Psychology as a Science",
+  "new": "Psychology as a Science",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T010",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "7. Research Methods and Ethics in Psychology",
+  "new": "Research Methods and Ethics in Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T010",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "model answer (c), double-blind bullet: reworded so it fits this design (people can hear whether music is playing, so what is hidden is the hypothesis and, at marking, the group each paper came from)",
+  "old": "- **Double-blind:** **neither** the participants **nor** the person running the session and scoring the tests knows who is in which group. This removes both expectation effects.",
+  "new": "- **Double-blind:** **neither** the participants **nor** the researcher who deals with them knows which condition is expected to do better. Here the participants are not told the hypothesis, and the person who marks the recall tests does not know which group each paper came from. This reduces both expectation effects.",
+  "finding_severity": "unclear",
+  "source": "guide Lesson 7.5 (single-blind and double-blind)"
+ },
+ {
+  "id": "PSY-CM101-T011",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "7. Research Methods and Ethics in Psychology",
+  "new": "Research Methods and Ethics in Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T012",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "7. Research Methods and Ethics in Psychology",
+  "new": "Research Methods and Ethics in Psychology",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T012",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "part (c) reworded (the sentence was garbled); model answer and marks unchanged",
+  "old": "(c) State TWO ethical requirements for research using animals or that apply to every study. (2 marks)",
+  "new": "(c) State TWO further ethical requirements: one for research that uses animals and one that applies to every study. (2 marks)",
+  "finding_severity": "unclear",
+  "source": "question compared with its model answer"
+ },
+ {
+  "id": "PSY-CM101-T013",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "8. Psychology, Other Disciplines and the Great Debates",
+  "new": "Psychology, Other Disciplines and the Great Debates",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T014",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "8. Psychology, Other Disciplines and the Great Debates",
+  "new": "Psychology, Other Disciplines and the Great Debates",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "id": "PSY-CM101-T014",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "one-line scenario added at the start so the question stands on its own (Adaeze was introduced only in PSY-CM101-T005)",
+  "old": "(a) \"Skinner and Freud would say Adaeze had no real choice",
+  "new": "Adaeze, a 200-level student, shouted at an invigilator after being caught with her phone during an examination.\n\n(a) \"Skinner and Freud would say Adaeze had no real choice",
+  "finding_severity": "unclear",
+  "source": "PSY-CM101-T005 and PSY-CM101-T014"
+ },
+ {
+  "id": "PSY-CM101-T015",
+  "file": "PSY-CM101_Theory_Questions.json",
+  "what_changed": "topic label: number prefix removed so it equals the live topic name",
+  "old": "8. Psychology, Other Disciplines and the Great Debates",
+  "new": "Psychology, Other Disciplines and the Great Debates",
+  "finding_severity": "rule",
+  "source": "owner rule: topic labels must equal the live topic names"
+ },
+ {
+  "held": [
+   {
+    "id": "LIVE-ROW-38 and guide T2.md Lesson 2.3 (century in which psychology emerged as a science)",
+    "why": "The class note says \"18th century\"; the guide and LIVE-ROW-38 say 19th century, which is the historically accurate one (Wundt 1879). The correct fact conflicts with the class note, so nothing was changed. Owner question 1."
+   },
+   {
+    "id": "LIVE-ROW-1 to LIVE-ROW-260 (answer letters run A, B, C, D in a repeating cycle)",
+    "why": "Confirmed in code: the first 260 keys are exactly ABCD x 65 (the last two are A, B). No question is wrong. These are live questions whose real IDs are not known here, so option positions were not moved. Whether a change is needed depends on whether the platform shuffles questions or options. Owner question 2."
+   }
+  ]
+ },
+ {
+  "rejected": [
+   {
+    "id": "Guide T0.md course outline, T5.md, T8.md; theory PSY-CM101-T007, T013, T014(b), T015 (Topics 5 and 8 not in the class note or the old PSY 111 outline)",
+    "why": "No removal and no re-ordering. The national CCMAS course contents for PSY 101 Introduction to Psychology list \"Fields of psychology\", \"Relationship between psychology and other disciplines\" and \"Current issues - mind and body, Nature and Nurture controversies\" (checked in a Nigerian university's published CCMAS B.Sc. Psychology curriculum, gouni.edu.ng BSC-PSYCHOLOGY.pdf). So Topics 5 and 8 are official course content, 55 live questions already test them, and the theory questions on them stay. Topic order is left as it is because the live topic numbers and names depend on it. Listed as owner question 3 for confirmation only."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "G. Stanley Hall dates 1844 to 1924 (guide Topic 2; LIVE-ROW-45 explanation)",
+    "class_material": "Class note: \"Granville Stanley Hall (1844-1924)\"",
+    "other_version": "Some references give 1846 as his year of birth",
+    "action": "left unchanged"
+   }
+  ]
+ }
+]

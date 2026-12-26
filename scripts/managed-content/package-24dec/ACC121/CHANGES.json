@@ -1,0 +1,101 @@
+[
+ {
+  "id": "Guide Lesson 2.6, Must know (conversion cost)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Bracket qualified so it no longer contradicts the lesson's worked example.",
+  "old": "(= Factory cost − Direct materials)",
+  "new": "(= Factory cost − Direct materials, before any work-in-progress adjustment)",
+  "finding_severity": "unclear",
+  "source": "Python: 600,000 − 290,000 = 310,000 vs 180,000 + 30,000 + 120,000 = 330,000"
+ },
+ {
+  "id": "Guide Lesson 4.3, Worked example 2, steps 3 and 4",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Balance now carried as stock value less the issue, so issue + balance = N60,800. Final average N46.30 unchanged.",
+  "old": "900 × ₦43.428571 = ₦39,085.71; ₦74,085.71 ÷ 1,600 = ₦46.30",
+  "new": "₦60,800 − ₦21,715 = ₦39,085; ₦74,085 ÷ 1,600 = ₦46.30",
+  "finding_severity": "unclear",
+  "source": "Python: 500 × 43.43 = 21,715; 60,800 − 21,715 = 39,085; 74,085 ÷ 1,600 = 46.303"
+ },
+ {
+  "id": "Guide Lesson 4.4, Must know (lead time)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "One-line definition of lead time added.",
+  "old": "",
+  "new": "Lead time (re-order period): the time between placing an order and receiving the goods into store.",
+  "finding_severity": "guide coverage",
+  "source": "ACC 220 2013/2014 exam, Section B Q1(c) (Drive file id 1AqO7FJaAhBsp5Sm6JCyorWpAoAWoK2Iv)"
+ },
+ {
+  "id": "Guide Topics 1 to 11, end-of-topic Theory question",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Worked answer supplied for each of the 11 questions (to add if the platform shows none).",
+  "old": "(no answer in the live export)",
+  "new": "see GUIDE_FIX_LIST.md item 4",
+  "finding_severity": "unclear",
+  "source": "All figures recomputed in Python (/tmp/ACC121-fix/calc.py); methods follow the guide's own lessons"
+ },
+ {
+  "id": "Guide, all topics, opening box",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Listed as a check on the platform: title the opening box 'What you must know' if it has no title.",
+  "old": "(untitled summary paragraph in the export)",
+  "new": "What you must know",
+  "finding_severity": "rule",
+  "source": "grep of the export: 0 hits for 'What you must know'; may be the export dropping the box title"
+ },
+ {
+  "id": "ACC121-T001",
+  "file": "ACC121_Theory_Questions.json",
+  "what_changed": "New item: real past theory question added, fully solved (20 marks).",
+  "old": "",
+  "new": "ACC 220 2013/2014 exam, Section B Question 1",
+  "finding_severity": "guide coverage",
+  "source": "Drive 'cost accounting past questions .pdf' id 1AqO7FJaAhBsp5Sm6JCyorWpAoAWoK2Iv, opened by the fixer; answers follow guide Lessons 2.3, 2.6, 3.1, 4.4, 9.4, 10.2"
+ },
+ {
+  "id": "ACC121-T002",
+  "file": "ACC121_Theory_Questions.json",
+  "what_changed": "New item: real past theory question added, fully solved (20 marks).",
+  "old": "",
+  "new": "ACC 220 2013/2014 exam, Section B Question 2 (Olu Industry Ltd)",
+  "finding_severity": "guide coverage",
+  "source": "Same Drive file; all figures recomputed in Python"
+ },
+ {
+  "held": [
+   {
+    "id": "Continuous assessment 'Test questions_.jpg' / 'Test questions_(1).jpg' (RBF Manufacturing Limited, 20 marks)",
+    "why": "Not added. The fixer opened both scans: the left edge of the table is cut off, two figures are smudged (factory rent, administrative expenses) and rows may be missing between the two photographed pages. Owner decision 7 says skip where figures cannot be read with certainty. See QUESTIONS.json."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide Lesson 5.1, time saved example",
+    "class_version": "Class pre-exam: 'Standard Output of a product is 0.75 unit per hour ... 30 hours producing 60 units', intended answer 15 hours",
+    "guide_version": "standard time 0.75 hour per unit; time saved 15 hours",
+    "note": "Guide gives the class answer. No change."
+   },
+   {
+    "id": "Guide home page, 'How you're assessed'",
+    "class_version": "Official outline: 'Examination questions may consist of multiple choices, short and long problems.'",
+    "guide_version": "Questions may be multiple choice, short problems and long problems.",
+    "note": "Format statement comes from the official outline (owner decision 8), re-opened by the fixer. No change."
+   }
+  ]
+ },
+ {
+  "rejected": []
+ },
+ {
+  "id": "Guide, whole study guide (T0 to T11)",
+  "file": "ACC121_Study_Guide_Platform_Files/",
+  "what_changed": "Full guide provided as platform files: T0 (course home) and T1 to T11 (11 topics, 55 lessons), transcribed word for word from the live guide, with every GUIDE_FIX_LIST.md edit already made (3 text edits, 11 theory answers, 'What you must know' box titles). Replace the live guide with these files.",
+  "old": "Guide only on the platform; edits listed in GUIDE_FIX_LIST.md for hand editing",
+  "new": "ACC121_Study_Guide_Platform_Files/T0.md to T11.md",
+  "finding_severity": "rule",
+  "source": "Live guide PDF (platform, 22 Dec 2026), checked word for word against the transcription"
+ }
+]

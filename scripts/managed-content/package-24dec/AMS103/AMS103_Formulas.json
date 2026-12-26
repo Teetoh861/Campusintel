@@ -1,0 +1,114 @@
+[
+  {
+    "id": "AMS103-F001",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Units of storage",
+    "formula": "1 byte = 8 bits; nibble = 4 bits; 1 KB = 1,024 bytes; 1 MB = 1,024 × 1,024 bytes"
+  },
+  {
+    "id": "AMS103-F002",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Any base → decimal",
+    "formula": "Σ digit × base^position (positions 0, 1, 2 … from the right)"
+  },
+  {
+    "id": "AMS103-F003",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Decimal → any base",
+    "formula": "Divide by the base repeatedly; read remainders from bottom to top"
+  },
+  {
+    "id": "AMS103-F004",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Binary ↔ octal / hex",
+    "formula": "Group bits in 3s (octal) or 4s (hex) from the right"
+  },
+  {
+    "id": "AMS103-F005",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Decimal fraction → binary",
+    "formula": "Multiply by 2 repeatedly; read integer parts from top to bottom"
+  },
+  {
+    "id": "AMS103-F006",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Binary fraction → decimal",
+    "formula": "Places after the point are worth ½, ¼, ⅛, 1/16 …"
+  },
+  {
+    "id": "AMS103-F007",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Binary addition",
+    "formula": "0+0 = 0; 0+1 = 1; 1+1 = 10; 1+1+1 = 11"
+  },
+  {
+    "id": "AMS103-F008",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Complements",
+    "formula": "1's = flip every bit; 2's = 1's + 1; 9's = 9 − each digit; 10's = 9's + 1"
+  },
+  {
+    "id": "AMS103-F009",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "n-bit 2's complement range",
+    "formula": "−2ⁿ⁻¹ to +2ⁿ⁻¹ − 1 (8 bits: −128 to +127)"
+  },
+  {
+    "id": "AMS103-F010",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Transfer time",
+    "formula": "Time = data in bits ÷ speed in bits per second (1 Mbit/s = 1,000,000 bits/s)"
+  },
+  {
+    "id": "AMS103-F011",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Information Representation and Number Systems",
+    "name": "Data transferred",
+    "formula": "Data = speed × time; bits ÷ 8 = bytes"
+  },
+  {
+    "id": "AMS103-F012",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Introduction to Programming and Visual Basic",
+    "name": "VB operator precedence",
+    "formula": "^ → negation → * and / → \\ → Mod → + and − → & → comparison → logical"
+  },
+  {
+    "id": "AMS103-F013",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Introduction to Programming and Visual Basic",
+    "name": "Integer division and remainder",
+    "formula": "a \\ b = whole-number quotient; a Mod b = remainder"
+  },
+  {
+    "id": "AMS103-F014",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Control Structures in Visual Basic",
+    "name": "For...Next passes",
+    "formula": "Number of passes = whole-number part of (end − start) ÷ step, plus 1 (0 if start is already past end)"
+  },
+  {
+    "id": "AMS103-F015",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Computer Applications and the Computing Discipline",
+    "name": "Spreadsheet functions",
+    "formula": "=SUM(range); =AVERAGE(range); =cell*rate%"
+  },
+  {
+    "id": "AMS103-F016",
+    "course": "AMS103 Introduction to Computer",
+    "topic": "Computer Applications and the Computing Discipline",
+    "name": "Round Robin",
+    "formula": "Each process runs for at most one quantum in turn until it finishes"
+  }
+]

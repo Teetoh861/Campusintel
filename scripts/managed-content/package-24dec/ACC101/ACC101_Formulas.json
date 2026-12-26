@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ACC101-F001",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Accounting equation",
+    "formula": "Assets = Capital + Liabilities"
+  },
+  {
+    "id": "ACC101-F002",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Capital",
+    "formula": "Capital = Assets − Liabilities"
+  },
+  {
+    "id": "ACC101-F003",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Expanded equation",
+    "formula": "Assets + Expenses + Drawings = Capital + Revenue + Liabilities"
+  },
+  {
+    "id": "ACC101-F004",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Closing capital",
+    "formula": "Closing capital = Opening capital + Net profit + Further capital − Drawings"
+  },
+  {
+    "id": "ACC101-F005",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Profit from capital change",
+    "formula": "Profit = Closing capital − Opening capital + Drawings − Further capital"
+  },
+  {
+    "id": "ACC101-F006",
+    "course": "ACC101",
+    "topic": "Double entry and the accounting equation",
+    "name": "Account balance",
+    "formula": "Balance = Larger side total − Smaller side total"
+  },
+  {
+    "id": "ACC101-F007",
+    "course": "ACC101",
+    "topic": "The accounting process",
+    "name": "Trade discount",
+    "formula": "Invoice amount = List price × (1 − Trade discount rate)"
+  },
+  {
+    "id": "ACC101-F008",
+    "course": "ACC101",
+    "topic": "The accounting process",
+    "name": "Cash discount",
+    "formula": "Cash discount = Rate × Invoice amount (after trade discount)"
+  },
+  {
+    "id": "ACC101-F009",
+    "course": "ACC101",
+    "topic": "The accounting process",
+    "name": "Amount paid",
+    "formula": "Amount paid = Invoice amount − Cash discount"
+  },
+  {
+    "id": "ACC101-F010",
+    "course": "ACC101",
+    "topic": "The accounting process",
+    "name": "Net sales",
+    "formula": "Net sales = Sales − Returns inwards"
+  },
+  {
+    "id": "ACC101-F011",
+    "course": "ACC101",
+    "topic": "Accounting Concepts, Conventions and Limitations",
+    "name": "Cost concept",
+    "formula": "Asset value = Historical cost"
+  },
+  {
+    "id": "ACC101-F012",
+    "course": "ACC101",
+    "topic": "Accounting Concepts, Conventions and Limitations",
+    "name": "Time apportionment",
+    "formula": "Expense for the period = Amount × Months used ÷ Total months"
+  },
+  {
+    "id": "ACC101-F013",
+    "course": "ACC101",
+    "topic": "Accounting Concepts, Conventions and Limitations",
+    "name": "Stock valuation",
+    "formula": "Stock = Lower of cost and net realisable value (item by item)"
+  },
+  {
+    "id": "ACC101-F014",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "Cash book balance",
+    "formula": "Balance = Debit side total − Credit side total"
+  },
+  {
+    "id": "ACC101-F015",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "Petty cash reimbursement",
+    "formula": "Reimbursement = Amount spent − Amount received"
+  },
+  {
+    "id": "ACC101-F016",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "Petty cash in hand",
+    "formula": "Cash in hand = Imprest − Amount spent + Amount received"
+  },
+  {
+    "id": "ACC101-F017",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "Adjusted cash book",
+    "formula": "Adjusted balance = Cash book + Direct credits − Bank charges − Standing orders − Dishonoured cheques ± Cash book errors"
+  },
+  {
+    "id": "ACC101-F018",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "BRS (from cash book)",
+    "formula": "Bank statement = Adjusted cash book + Unpresented cheques − Uncredited lodgements ± Bank errors"
+  },
+  {
+    "id": "ACC101-F019",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "BRS (from statement)",
+    "formula": "Adjusted cash book = Bank statement − Unpresented cheques + Uncredited lodgements ± Bank errors"
+  },
+  {
+    "id": "ACC101-F020",
+    "course": "ACC101",
+    "topic": "Cash book and bank reconciliation",
+    "name": "Overdraft",
+    "formula": "Treat an overdraft as a negative balance"
+  },
+  {
+    "id": "ACC101-F021",
+    "course": "ACC101",
+    "topic": "The Trial Balance and Correction of Errors",
+    "name": "Trial balance",
+    "formula": "Total debit balances = Total credit balances"
+  },
+  {
+    "id": "ACC101-F022",
+    "course": "ACC101",
+    "topic": "The Trial Balance and Correction of Errors",
+    "name": "Suspense account",
+    "formula": "Suspense = Difference, placed on the smaller side"
+  },
+  {
+    "id": "ACC101-F023",
+    "course": "ACC101",
+    "topic": "The Trial Balance and Correction of Errors",
+    "name": "Corrected profit",
+    "formula": "Corrected profit = Draft profit + Expenses wrongly charged − Expenses left out ± Income errors"
+  },
+  {
+    "id": "ACC101-F024",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Expense charged",
+    "formula": "Expense = Paid − Opening accrual + Closing accrual + Opening prepayment − Closing prepayment"
+  },
+  {
+    "id": "ACC101-F025",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Income credited",
+    "formula": "Income = Received − Opening accrued + Closing accrued + Opening in advance − Closing in advance"
+  },
+  {
+    "id": "ACC101-F026",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Straight-line",
+    "formula": "Annual depreciation = (Cost − Residual value) ÷ Useful life"
+  },
+  {
+    "id": "ACC101-F027",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Reducing balance",
+    "formula": "Depreciation = Rate × Opening net book value"
+  },
+  {
+    "id": "ACC101-F028",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Reducing balance rate",
+    "formula": "Rate = 1 − (Residual value ÷ Cost)^(1/n)"
+  },
+  {
+    "id": "ACC101-F029",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Sum of the years' digits",
+    "formula": "Sum = n(n + 1) ÷ 2; Charge = (Remaining years ÷ Sum) × (Cost − Residual)"
+  },
+  {
+    "id": "ACC101-F030",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Net book value",
+    "formula": "NBV = Cost − Accumulated depreciation"
+  },
+  {
+    "id": "ACC101-F031",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Disposal",
+    "formula": "Profit/(loss) = Proceeds − NBV at disposal"
+  },
+  {
+    "id": "ACC101-F032",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Doubtful-debts provision",
+    "formula": "Provision = Rate × (Debtors − Bad debts)"
+  },
+  {
+    "id": "ACC101-F033",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Bad debts charge",
+    "formula": "P&L charge = Bad debts + (New provision − Old provision)"
+  },
+  {
+    "id": "ACC101-F034",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Discount provision",
+    "formula": "Discount provision = Rate × (Debtors − Doubtful-debts provision)"
+  },
+  {
+    "id": "ACC101-F035",
+    "course": "ACC101",
+    "topic": "End-of-Year Adjustments",
+    "name": "Net debtors",
+    "formula": "Net debtors = Debtors − Bad debts − Provisions"
+  },
+  {
+    "id": "ACC101-F036",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Net purchases",
+    "formula": "Net purchases = Purchases + Carriage inwards − Returns outwards"
+  },
+  {
+    "id": "ACC101-F037",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Cost of sales",
+    "formula": "Cost of sales = Opening stock + Net purchases − Closing stock"
+  },
+  {
+    "id": "ACC101-F038",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Goods available for sale",
+    "formula": "Goods available = Opening stock + Net purchases"
+  },
+  {
+    "id": "ACC101-F039",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Gross profit",
+    "formula": "Gross profit = Net sales − Cost of sales"
+  },
+  {
+    "id": "ACC101-F040",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Net profit",
+    "formula": "Net profit = Gross profit + Other income − Expenses"
+  },
+  {
+    "id": "ACC101-F041",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Margin",
+    "formula": "Margin % = Gross profit ÷ Sales × 100"
+  },
+  {
+    "id": "ACC101-F042",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Mark-up",
+    "formula": "Mark-up % = Gross profit ÷ Cost of sales × 100"
+  },
+  {
+    "id": "ACC101-F043",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Margin to mark-up",
+    "formula": "Mark-up = Margin ÷ (1 − Margin)"
+  },
+  {
+    "id": "ACC101-F044",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Working capital",
+    "formula": "Working capital = Current assets − Current liabilities"
+  },
+  {
+    "id": "ACC101-F045",
+    "course": "ACC101",
+    "topic": "Final accounts of a sole trader",
+    "name": "Balance check",
+    "formula": "Net assets = Closing capital"
+  }
+]

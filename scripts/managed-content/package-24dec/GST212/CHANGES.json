@@ -1,0 +1,1721 @@
+{
+ "course": "GST212",
+ "changes": [
+  {
+   "id": "LIVE-ROW-123",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Answer key changed from A (False) to C (True); explanation rewritten.",
+   "old": {
+    "answer": "A",
+    "explanation": "False. A hunch may spark curiosity, but scientific activity rests on systematic observation, experiment and verification."
+   },
+   "new": {
+    "answer": "C",
+    "explanation": "True. What primarily and mainly produces scientific activity is a hunch: the feeling, on observing facts, that something might be the case. The hunch arouses curiosity, the urge to know, and research and experiment then follow."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Drive STUDY SESSION 12 (id 1_chrZ-C54bmBU6wWmfzjaIc5UYKpI1zv), section 12.6 and In-Text Answer 12.6.2",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-54",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Explanation now shows why \"Value theory\" is not the best answer. Options kept as in the past paper.",
+   "old": {
+    "explanation": "Axiology is the study of value. It covers ethics (moral value) and aesthetics (beauty)."
+   },
+   "new": {
+    "explanation": "Axiology is the name of the study of value. It covers ethics (moral value) and aesthetics (beauty). \"Value theory\" only describes what axiology is about, since axiology is the theory of value; the branch itself is called axiology."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Drive STUDY SESSION 3 (id 1217t1qfwI2IDbrFtWRuXBTuQONcKfRmT): \"Axiology is the theory of value\"; options match the CA portal question in GST 212 test questions_.pdf",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-47",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Stem now says which field is meant, so only one option fits.",
+   "old": {
+    "question": "Descartes is a"
+   },
+   "new": {
+    "question": "In epistemology, Descartes is a"
+   },
+   "finding_severity": "unclear",
+   "source": "Guide Topic 4 (Descartes, father of modern rationalism)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-58",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Option B \"Plato\" replaced: the class note credits the view to Socrates and Plato together, so two options were right.",
+   "old": {
+    "options": {
+     "B": "Plato"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "Heraclitus"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "Drive STUDY SESSION 4, section 4.5 (\"Socrates and Plato will proffer that ignorance is the cause of wrongdoing\")",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-43",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" now states the answer; explanation no longer calls justified true belief Plato's own definition.",
+   "old": {
+    "options": {
+     "D": "None of the above"
+    },
+    "explanation": "\"Justified true belief\" is Plato's definition, and virtue is Socrates' view, so neither is Aristotle's: the answer is none of the above."
+   },
+   "new": {
+    "options": {
+     "D": "None of the above: he defined it as knowing the cause of a thing and why it must be so"
+    },
+    "explanation": "For Aristotle, we have scientific knowledge of a thing when we know its cause and that it could not be otherwise, so none of the other options is his definition. Knowledge as virtue is Socrates' view. Justified true belief is the formula traditionally traced to Plato's dialogues, and deductive logic is a method of proof, not a definition of knowledge."
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); https://iep.utm.edu/aristotle-epistemology/ and https://faculty.washington.edu/smcohen/433/anpost.htm (scientific knowledge is causal and of what cannot be otherwise); guide Topic 4 (Theaetetus)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-125",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" now states the answer; explanation no longer says all three methods are valid.",
+   "old": {
+    "options": {
+     "D": "None of the above"
+    },
+    "explanation": "The three methods are the pedestrian (\"anything goes\") method, the critical method and the original philosophical method. All three are valid, so the answer is none of the above."
+   },
+   "new": {
+    "options": {
+     "D": "None of the above: all three are recognised methods"
+    },
+    "explanation": "All three are distinguishable methods of presenting philosophy of science, so none is an exception: the pedestrian (\"anything goes\") method, the critical method and the original philosophical method. The original method is the authentic one; the pedestrian method is rejected as barren."
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 12, section 12.7",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-35",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" now states the answer.",
+   "old": {
+    "options": {
+     "A": "All of the above"
+    },
+    "explanation": "Metaphysics is often wrongly confused with voodoo, cultism and witchcraft. It is none of these, so the answer is all of the above."
+   },
+   "new": {
+    "options": {
+     "A": "All of the above: voodoo, cultism and witchcraft"
+    },
+    "explanation": "Metaphysics should not be mistaken for any of the three: voodoo, cultism or witchcraft. It is a comprehensive account of experience, of the world and of the universe."
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 3",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-108",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" now states the answer.",
+   "old": {
+    "options": {
+     "B": "All of the above"
+    },
+    "explanation": "Marxism influenced Marxist jurisprudence, socialist feminism and African socialism, so all of the above."
+   },
+   "new": {
+    "options": {
+     "B": "All of the above: Marxist jurisprudence, socialist feminism and African socialism"
+    },
+    "explanation": "Marxism influenced all three: Marxist jurisprudence, socialist feminism and African socialism. It also influenced Marxist criticism."
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 15 (Socialist Feminism, Marxist criticism, Marxist jurisprudence, African Socialism)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-131",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" now states the answer.",
+   "old": {
+    "options": {
+     "C": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "All of the above: television, electricity and telephone"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 14, section 14.5",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-133",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" now states the answer.",
+   "old": {
+    "options": {
+     "B": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "All of the above: printing press, magnetic compass and gunpowder"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 13, In-Text Answer 13.6.2",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-127",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" now states the answer; explanation now teaches Japan's part in the history of science.",
+   "old": {
+    "options": {
+     "A": "None of the above"
+    },
+    "explanation": "The names given are fictional cartoon characters, not scientists, so none of the above."
+   },
+   "new": {
+    "options": {
+     "A": "None of the above: they are cartoon characters, not scientists"
+    },
+    "explanation": "None of the three names is a scientist: they are fictional cartoon characters. In the history of science, Japan shut out Western influence in the early 17th century and then absorbed Western science in the late 19th century."
+   },
+   "finding_severity": "rule",
+   "source": "Owner decision on all/none answers (BUILD_RULES); Drive STUDY SESSION 13, section 13.6",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-79",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Explanation now explains instead of only citing the course.",
+   "old": {
+    "explanation": "The course states that analogy by deduction is holistic, just as analogy by induction is atomistic."
+   },
+   "new": {
+    "explanation": "Analogy by deduction is holistic: it reasons from the whole or general case. Analogy by induction is atomistic: it builds up from separate particular cases."
+   },
+   "finding_severity": "rule",
+   "source": "Drive STUDY SESSION 7, section 7.7 and its In-Text Answer",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-4",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Stem and explanation no longer refer to \"the course\".",
+   "old": {
+    "question": "Which of these is a definition of philosophy given in the course?",
+    "explanation": "Philosophy as the search for reality is a definition given in the course: philosophers seek the ultimate reality behind ordinary experience, as Thales did when he named water as the basic stuff of all things. The other options are not definitions of philosophy."
+   },
+   "new": {
+    "question": "Which of these is a definition of philosophy?",
+    "explanation": "Philosophy can be defined as the search for reality: philosophers seek the ultimate reality behind ordinary experience, as Thales did when he named water as the basic stuff of all things. The other options are not definitions of philosophy."
+   },
+   "finding_severity": "rule",
+   "source": "Drive STUDY SESSION 1, section 1.2",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-32",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the course\".",
+   "old": {
+    "explanation": "False. That is the positivists' attack on metaphysics, which the course rejects. Metaphysics is a serious study of the ultimate nature of reality."
+   },
+   "new": {
+    "explanation": "False. That is the positivists' attack on metaphysics (for example A. J. Ayer). Metaphysics is a serious study of the ultimate nature of reality."
+   },
+   "finding_severity": "rule",
+   "source": "Drive STUDY SESSION 3",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-72",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-73",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-74",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-76",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-78",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-80",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-84",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-85",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-86",
+   "file": "GST212_Question_Bank.json",
+   "what_changed": "Topic label moved to the topic where the guide teaches connectives and simple/compound propositions.",
+   "old": {
+    "topic": "Inference and Argument Types in Logic"
+   },
+   "new": {
+    "topic": "Logic and Its Importance"
+   },
+   "finding_severity": "rule",
+   "source": "Guide Topic 6, \"logical symbols and basic terms\"",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "Guide item 1: Home page, \"About this course\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "GST exams are multiple choice, and past questions repeat often.",
+   "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+   "finding_severity": "rule",
+   "source": "OWNER_DECISIONS rule 8",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 2: Topic 3, \"Metaphysics as the ground question\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "The text rejects this.",
+   "new": "This view is rejected here.",
+   "finding_severity": "unclear",
+   "source": "guide line 372",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 3: Topic 3, \"Traditional metaphysical thinking and its limits\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "The text argues such rigidity breeds conflict and its own downfall: extremism begets extremism.",
+   "new": "Such rigidity breeds conflict and its own downfall: extremism begets extremism.",
+   "finding_severity": "unclear",
+   "source": "guide line 436",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 4: Topic 5, table \"What makes an action right or wrong?\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "Moral universalism (preferred in the text)",
+   "new": "Moral universalism (preferred view)",
+   "finding_severity": "unclear",
+   "source": "guide line 714",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 5: Topic 11, opening points",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "This session's definition: the reflection of an African or non-African",
+   "new": "A working definition: the reflection of an African or non-African",
+   "finding_severity": "unclear",
+   "source": "guide line 1484",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 6: Topic 11, \"Relevance of African philosophy\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "The text proposes restructuring Nigeria towards confederation or regionalism, and reviving ideologies:",
+   "new": "One proposal is to restructure Nigeria towards confederation or regionalism, and to revive ideologies:",
+   "finding_severity": "unclear",
+   "source": "guide line 1592",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 7: Topic 10, line under the socialism table",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "Shared by Nyerere, Senghor and Touré: African socialism rooted in the traditional communal past; both reject capitalism.",
+   "new": "Shared by Nyerere, Senghor and Touré: African socialism rooted in the traditional communal past; all three reject capitalism.",
+   "finding_severity": "typo",
+   "source": "Drive STUDY SESSION 10 (id 1megZ0-p96LoBuG0Vb2hyKqtQ6njeGWKi)",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 8: Topic 3, \"Also know\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "Ontology is the branch called metaphysica generalis (general metaphysics); the special branches (rational psychology, cosmology, natural theology) are metaphysica specialis.",
+   "new": "Ontology is the branch called metaphysica generalis (general metaphysics).",
+   "finding_severity": "unclear",
+   "source": "Drive STUDY SESSION 3, section 3.3",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 9: Topic 6, \"Also know: logical symbols and basic terms\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Text corrected",
+   "old": "Simple proposition: has no connective (it may contain a negation);",
+   "new": "Simple proposition: has no connective joining two statements (it may contain a negation, because negation acts on one statement only);",
+   "finding_severity": "unclear",
+   "source": "LIVE-ROW-86; GST 212 merged CA.pdf Q14",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 10: Topic 1, \"Metaphysical problem\", schools of thought",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Realism: things exist independently of the mind.",
+   "finding_severity": "guide coverage",
+   "source": "standard meaning",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 11: Topic 2, Heraclitus",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "He said you cannot step twice into the same river, because everything is always changing.",
+   "finding_severity": "guide coverage",
+   "source": "LIVE-ROW-24",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 12: Topic 2, Aristotle",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "He was the tutor of Alexander the Great.",
+   "finding_severity": "guide coverage",
+   "source": "LIVE-ROW-11",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 13: Topic 2, St Augustine",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "His moral philosophy borrows from Platonism and Manicheanism, which he followed before his conversion.",
+   "finding_severity": "guide coverage",
+   "source": "https://plato.stanford.edu/entries/augustine/",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 14: Topic 3, \"Also know\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Metaphysical schools: materialism (matter is ultimate), idealism (mind or ideas are ultimate), realism (things exist independently of the mind).",
+   "finding_severity": "guide coverage",
+   "source": "LIVE-ROW-33",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 15: Topic 4, \"Also know\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Aristotle: to know a thing scientifically is to know its cause and that it could not be otherwise.",
+   "finding_severity": "guide coverage",
+   "source": "Aristotle, Posterior Analytics I.2",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 16: Topic 8, \"Also know\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Appeal to emotion: stirring feelings such as guilt or fear instead of giving a relevant reason (\"Eat your food. Think about the starving children in Africa\"). Appeal to pity is one form of it.",
+   "finding_severity": "guide coverage",
+   "source": "LIVE-ROW-89; Drive STUDY SESSION 8 (fallacies of pathos)",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 17: Topic 13, \"History of science by epoch\", 19th century",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Darwin's theory of evolution (1859) unified the disciplines of biology, philosophy and geology.",
+   "finding_severity": "guide coverage",
+   "source": "Drive STUDY SESSION 13 (same sentence), id 1Z4z-4jqPNcm44IpaFncs_I4NdOblBv43",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 18: Topic 14, \"Thinkers\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "Stanley Honer (a person seeking the pattern of meaning in experience; more than technical analysis of words)",
+   "new": "Stanley Honer (philosophy is an activity undertaken by human beings who are deeply concerned about who they are and what everything means; the philosopher seeks the pattern of meaning in experience; more than technical analysis of words)",
+   "finding_severity": "guide coverage",
+   "source": "Drive STUDY SESSION 14 (same sentence)",
+   "review": "improved",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 19: Topic 14, \"Technology\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "Procter (Longman Dictionary): technology is the branch of knowledge dealing with scientific and industrial methods and their practical use in industry; practical science.",
+   "finding_severity": "guide coverage",
+   "source": "Drive STUDY SESSION 14",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 20: Topic 15, Albert Camus row",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "(nothing: add this)",
+   "new": "He said there is but one truly philosophical problem, and that is suicide: judging whether life is worth living.",
+   "finding_severity": "guide coverage",
+   "source": "Drive STUDY SESSION 15",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 21: Topic 15, Marxism row",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short point added",
+   "old": "fed Socialist Feminism, Marxist criticism, African socialism;",
+   "new": "fed Socialist Feminism, Marxist criticism, Marxist jurisprudence, African socialism;",
+   "finding_severity": "guide coverage",
+   "source": "Drive STUDY SESSION 15",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 22: label ITA",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Unexplained label removed in all 86 places",
+   "old": "ITA",
+   "new": "(see table in the fix list)",
+   "finding_severity": "unclear",
+   "source": "count in code",
+   "review": "agree",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 23: layout",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Platform headings, and a one-minute recap written for each of the 15 topics from existing guide text; repeated opening paragraph to be checked on the live page",
+   "old": "",
+   "new": "(see fix list)",
+   "finding_severity": "rule",
+   "source": "counts in code",
+   "review": "improved",
+   "group": "guide"
+  },
+  {
+   "id": "Guide item 24: optional points",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Points needed only if the extra past questions are uploaded",
+   "old": "",
+   "new": "(see fix list)",
+   "finding_severity": "guide coverage",
+   "source": "Drive study sessions; standard references for Pythagoras, Aquinas and pantheism",
+   "review": "improved",
+   "group": "guide"
+  },
+  {
+   "id": "GST212-NEW-080",
+   "file": "GST212_Extra_Past_Questions.json",
+   "what_changed": "Marked \"All of the above\" replaced: option A now states the answer (all three areas) and the single-area options say \"only\", so exactly one option is right. Answer letter unchanged.",
+   "old": {
+    "options": {
+     "A": "All of the above",
+     "B": "Communication",
+     "C": "Agriculture",
+     "D": "Health"
+    },
+    "explanation": "Science and technology have had an impact on all three: communication, agriculture and health. Transportation is another."
+   },
+   "new": {
+    "options": {
+     "A": "Communication, agriculture and health",
+     "B": "Communication only; agriculture and health were not affected",
+     "C": "Agriculture only; communication and health were not affected",
+     "D": "Health only; communication and agriculture were not affected"
+    },
+    "explanation": "Science and technology have had an impact on all three: communication, agriculture and health. Transportation is another. Each of the other options wrongly says only one of these areas was affected."
+   },
+   "finding_severity": "rule",
+   "source": "final_checks section 3 (marked all-of-the-above); guide Philosophy, Science and Technology, Merits of science and technology: areas impacted include agriculture, communication, health, transportation"
+  },
+  {
+   "id": "GST212-NEW-081",
+   "file": "GST212_Extra_Past_Questions.json",
+   "what_changed": "Marked \"None of the above\" replaced: the question now asks which area, if any, was unaffected, and D states the answer (all three were affected). Answer letter unchanged.",
+   "old": {
+    "question": "The following are areas of human endeavour that science and technology impacted on except",
+    "options": {
+     "D": "None of the above"
+    },
+    "explanation": "None of the three is an exception: health, agriculture and communication have all been affected by science and technology."
+   },
+   "new": {
+    "question": "Science and technology impacted on several areas of human endeavour. Which of health, agriculture and communication, if any, was left unaffected?",
+    "options": {
+     "D": "No area was left out: all three were affected"
+    },
+    "explanation": "No area was left out: health, agriculture and communication have all been affected by science and technology (transportation is another such area). So none of health, agriculture or communication is an exception."
+   },
+   "finding_severity": "rule",
+   "source": "final_checks section 3 (marked none-of-the-above); guide Philosophy, Science and Technology, Merits of science and technology: areas impacted include agriculture, communication, health, transportation"
+  },
+  {
+   "id": "GST212-NEW-086",
+   "file": "GST212_Extra_Past_Questions.json",
+   "what_changed": "Marked \"All of the above\" replaced: option A now states the answer (all three schools) and the single-school options say \"only\", so exactly one option is right. Answer letter unchanged.",
+   "old": {
+    "options": {
+     "A": "All of the above",
+     "B": "African Socialism",
+     "C": "Socialist Feminism",
+     "D": "Marxist jurisprudence"
+    },
+    "explanation": "Marxism prompted all three: African socialism, socialist feminism and Marxist jurisprudence."
+   },
+   "new": {
+    "options": {
+     "A": "African socialism, socialist feminism and Marxist jurisprudence",
+     "B": "African socialism only; not socialist feminism or Marxist jurisprudence",
+     "C": "Socialist feminism only; not African socialism or Marxist jurisprudence",
+     "D": "Marxist jurisprudence only; not African socialism or socialist feminism"
+    },
+    "explanation": "Marxism prompted all three schools: African socialism, socialist feminism and Marxist jurisprudence. It also fed Marxist criticism. Each of the other options wrongly says Marxism prompted only one of them."
+   },
+   "finding_severity": "rule",
+   "source": "final_checks section 3 (marked all-of-the-above); guide Philosophy and Its Relevance to Society, Marxism row (Socialist Feminism, Marxist criticism, African socialism) plus GUIDE_FIX_LIST adding Marxist jurisprudence; class note Study Session 15"
+  },
+  {
+   "id": "guide T0-T15",
+   "file": "GST212_Study_Guide_Platform_Files/T0.md to T15.md",
+   "what_changed": "The study guide is now provided as full platform files: home page T0 and one file per topic T1 to T15 (15 topics, 75 lessons), transcribed word for word from the live guide (platform export of 22 Dec 2026) in the platform layout (What you must know, numbered lessons each opening with Must know, Quick check, One-minute recap, practice nudge). The repeated opening paragraph of each topic is printed once. All GUIDE_FIX_LIST.md items 1 to 23 are already applied in these files: 9 corrections, 12 short additions, the label \"ITA\" removed everywhere, the Topic 3 \"Quick check (in-text answers)\" heading shortened, and the 15 one-minute recaps. Item 24 (points for the extra past questions) is NOT applied, because the extra past questions file is still waiting for the owner's decision.",
+   "old": "Guide only on the platform (live PDF); edits listed in GUIDE_FIX_LIST.md for manual editing.",
+   "new": "Replace the whole live guide with GST212_Study_Guide_Platform_Files T0 to T15.",
+   "finding_severity": "layout",
+   "source": "Live guide export 22 Dec 2026 (Study guide.pdf, 51 pages); GUIDE_FIX_LIST.md",
+   "group": "guide"
+  }
+ ],
+ "held": [],
+ "rejected": [],
+ "kept_as_class_material": [
+  {
+   "id": "LIVE-ROW-118 and guide Topic 11",
+   "class_version": "Negritude first coined by Césaire in 1937 in Return to My Native Land (class note, Study Session 11)",
+   "outside_version": "Outside sources: the word appears in his 1935 journal article; the poem was first published in 1939",
+   "action": "No change"
+  },
+  {
+   "id": "LIVE-ROW-86 and guide Topic 6",
+   "class_version": "A proposition with a negation but no connective is simple (keyed so in the CA compilation; Study Sessions 6 to 8 do not discuss it)",
+   "outside_version": "Symbolic logic textbooks usually treat ~p as compound",
+   "action": "No change"
+  },
+  {
+   "id": "LIVE-ROW-128",
+   "class_version": "Darwin's theory unified biology, philosophy and geology (class note, Study Session 13, same sentence)",
+   "outside_version": "No outside source uses this wording",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 4",
+   "class_version": "Sextus Empiricus listed among the Academic sceptics",
+   "outside_version": "Outside sources: a Pyrrhonist",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 4",
+   "class_version": "Knowledge is justified belief; a priori is Kant's term",
+   "outside_version": "Outside sources: usually justified true belief; the term is older than Kant",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 5",
+   "class_version": "Virtue ethics is deontological; 20th-century 'impressionists'; play theory is Kant's",
+   "outside_version": "Outside sources: virtue ethics is a separate family; the movement is expressionism; play theory is usually credited to Schiller and Spencer",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 7",
+   "class_version": "Truth tables come from Aristotle's classical logic; deduction and induction are both probabilistic",
+   "outside_version": "Outside sources: truth tables are modern; valid deduction is not probabilistic",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 8",
+   "class_version": "Law of contradiction shown as p · ~p; hasty generalisation called dicto simpliciter",
+   "outside_version": "Outside sources: the law is ~(p · ~p); dicto simpliciter is the fallacy of accident",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 11",
+   "class_version": "Pan-Africanism launched in London in 1893; F. W. Abraham",
+   "outside_version": "Outside sources: African Association 1897, first conference 1900; W. E. Abraham",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topic 13",
+   "class_version": "Jabir and Geber as two people; Michelson-Morley 1886; force proportional to masses",
+   "outside_version": "Outside sources: Geber is the Latin form of Jabir; 1887; product of the masses",
+   "action": "No change"
+  },
+  {
+   "id": "Guide Topics 2 and 13",
+   "class_version": "Plato born 427 BC in one and 429 BC in the other; Anaximenes the teacher of Anaxagoras",
+   "outside_version": "The two class notes differ in the same way; the dates make the teacher claim impossible",
+   "action": "No change"
+  }
+ ],
+ "extra_past_questions": [
+  {
+   "id": "GST212-NEW-001",
+   "compilation_number": "merged Q53",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-002",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S1"
+  },
+  {
+   "id": "GST212-NEW-003",
+   "compilation_number": "merged Q64",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-004",
+   "compilation_number": "merged Q82",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-005",
+   "compilation_number": "merged Q84",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-006",
+   "compilation_number": "merged Q86",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-007",
+   "compilation_number": "merged Q95",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-008",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-009",
+   "compilation_number": "merged Q112",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2 for the movements"
+  },
+  {
+   "id": "GST212-NEW-010",
+   "compilation_number": "merged Q134",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-011",
+   "compilation_number": "merged Q163",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-012",
+   "compilation_number": "merged Q164",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-013",
+   "compilation_number": "merged Q184",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-014",
+   "compilation_number": "merged Q189",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-015",
+   "compilation_number": "merged Q200",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2 (in-text answer)"
+  },
+  {
+   "id": "GST212-NEW-016",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S2"
+  },
+  {
+   "id": "GST212-NEW-017",
+   "compilation_number": "merged Q36",
+   "options_from": "gst test questions.pdf",
+   "answer_settled_by": "class note S2 and S13"
+  },
+  {
+   "id": "GST212-NEW-018",
+   "compilation_number": "merged Q24",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S3"
+  },
+  {
+   "id": "GST212-NEW-019",
+   "compilation_number": "merged Q28",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-020",
+   "compilation_number": "merged Q70",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S3"
+  },
+  {
+   "id": "GST212-NEW-021",
+   "compilation_number": "merged Q81",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S3"
+  },
+  {
+   "id": "GST212-NEW-022",
+   "compilation_number": "merged Q108",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S3"
+  },
+  {
+   "id": "GST212-NEW-023",
+   "compilation_number": "merged Q116",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-024",
+   "compilation_number": "merged Q168",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-025",
+   "compilation_number": "merged Q180",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S3"
+  },
+  {
+   "id": "GST212-NEW-026",
+   "compilation_number": "merged Q33",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4 (the compiled key says Beliefs)"
+  },
+  {
+   "id": "GST212-NEW-027",
+   "compilation_number": "merged Q44",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4 (the compiled key says Immediate and Mediate)"
+  },
+  {
+   "id": "GST212-NEW-028",
+   "compilation_number": "merged Q83",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-029",
+   "compilation_number": "merged Q96",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-030",
+   "compilation_number": "merged Q100",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-031",
+   "compilation_number": "merged Q103",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-032",
+   "compilation_number": "merged Q113",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-033",
+   "compilation_number": "merged Q145",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4 names the groups; meaning is standard"
+  },
+  {
+   "id": "GST212-NEW-034",
+   "compilation_number": "merged Q153",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-035",
+   "compilation_number": "merged Q160",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-036",
+   "compilation_number": "merged Q177",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-037",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-038",
+   "compilation_number": "merged Q192",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8 (Aristotle is called an empiricist)"
+  },
+  {
+   "id": "GST212-NEW-039",
+   "compilation_number": "merged Q194",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-040",
+   "compilation_number": "merged Q197",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S4"
+  },
+  {
+   "id": "GST212-NEW-041",
+   "compilation_number": "merged Q115",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S5"
+  },
+  {
+   "id": "GST212-NEW-042",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S5"
+  },
+  {
+   "id": "GST212-NEW-043",
+   "compilation_number": "merged Q195",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S5"
+  },
+  {
+   "id": "GST212-NEW-044",
+   "compilation_number": "merged Q98",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-045",
+   "compilation_number": "merged Q92",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-046",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-047",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-048",
+   "compilation_number": "merged Q117",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-049",
+   "compilation_number": "merged Q119",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-050",
+   "compilation_number": "merged Q144",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-051",
+   "compilation_number": "merged Q149",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "guide and standard reference (class note silent)"
+  },
+  {
+   "id": "GST212-NEW-052",
+   "compilation_number": "merged Q183",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-053",
+   "compilation_number": "merged Q185",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-054",
+   "compilation_number": "merged Q109",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S7"
+  },
+  {
+   "id": "GST212-NEW-055",
+   "compilation_number": "merged Q150",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S7"
+  },
+  {
+   "id": "GST212-NEW-056",
+   "compilation_number": "merged Q179",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S7"
+  },
+  {
+   "id": "GST212-NEW-057",
+   "compilation_number": "merged Q39",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-058",
+   "compilation_number": "merged Q91",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-059",
+   "compilation_number": "merged Q97",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-060",
+   "compilation_number": "merged Q105",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-061",
+   "compilation_number": "merged Q118",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-062",
+   "compilation_number": "merged Q122",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-063",
+   "compilation_number": "merged Q123",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-064",
+   "compilation_number": "merged Q138",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-065",
+   "compilation_number": "merged Q142",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-066",
+   "compilation_number": "merged Q155",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8 (the compiled key says the dot)"
+  },
+  {
+   "id": "GST212-NEW-067",
+   "compilation_number": "merged Q165",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-068",
+   "compilation_number": "merged Q181",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-069",
+   "compilation_number": "merged Q182",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-070",
+   "compilation_number": "merged Q199",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "logic (checked against the guide)"
+  },
+  {
+   "id": "GST212-NEW-071",
+   "compilation_number": "merged Q201",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S8"
+  },
+  {
+   "id": "GST212-NEW-072",
+   "compilation_number": "merged Q16",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S11"
+  },
+  {
+   "id": "GST212-NEW-073",
+   "compilation_number": "merged Q30",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S12 in-text answer (the compiled key says Inquiry)"
+  },
+  {
+   "id": "GST212-NEW-074",
+   "compilation_number": "merged Q99",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S12"
+  },
+  {
+   "id": "GST212-NEW-075",
+   "compilation_number": "merged Q125",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-076",
+   "compilation_number": "merged Q190",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-077",
+   "compilation_number": "merged Q198",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-078",
+   "compilation_number": "merged Q202",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S13"
+  },
+  {
+   "id": "GST212-NEW-079",
+   "compilation_number": "merged Q104",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S14"
+  },
+  {
+   "id": "GST212-NEW-080",
+   "compilation_number": "merged Q107",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S14"
+  },
+  {
+   "id": "GST212-NEW-081",
+   "compilation_number": "screenshots",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S14"
+  },
+  {
+   "id": "GST212-NEW-082",
+   "compilation_number": "merged Q187",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S14"
+  },
+  {
+   "id": "GST212-NEW-083",
+   "compilation_number": "merged Q21",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S15"
+  },
+  {
+   "id": "GST212-NEW-084",
+   "compilation_number": "merged Q90",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S15"
+  },
+  {
+   "id": "GST212-NEW-085",
+   "compilation_number": "merged Q110",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S15"
+  },
+  {
+   "id": "GST212-NEW-086",
+   "compilation_number": "merged Q131",
+   "options_from": "GST 212 test questions_.pdf",
+   "answer_settled_by": "class note S15"
+  },
+  {
+   "id": "GST212-NEW-087",
+   "compilation_number": "merged Q186",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S15"
+  },
+  {
+   "id": "GST212-NEW-088",
+   "compilation_number": "merged Q188",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S2 and S15"
+  },
+  {
+   "id": "GST212-NEW-089",
+   "compilation_number": "merged Q191",
+   "options_from": "GST 212 merged CA.pdf",
+   "answer_settled_by": "class note S15"
+  }
+ ],
+ "extra_past_questions_left_out": [
+  {
+   "ref": "merged Q3",
+   "question": "Who thought change is an illusion and so everything is permanent?",
+   "why": "The class note gives this view to Parmenides, but the portal options are Pharoah, Pythagoras, Protagoras and Plotinus. No option is right."
+  },
+  {
+   "ref": "merged Q7",
+   "question": "Positivists subscribe to",
+   "why": "Two options are both defensible (synthetic a posteriori knowledge; a posteriori knowledge) and the class note does not settle it."
+  },
+  {
+   "ref": "merged Q85",
+   "question": "Idealism is an ___ school of thought",
+   "why": "The original options are not recorded (the compilation merged two into one). LIVE-ROW-36 already tests the point."
+  },
+  {
+   "ref": "merged Q88",
+   "question": "Which Ancient philosopher defined Ethics as the search for truth?",
+   "why": "Not in the class notes; no reliable source found for the wording."
+  },
+  {
+   "ref": "merged Q94",
+   "question": "Neoplatonism was a popular philosophy in the",
+   "why": "Class note places its birth after the Socratic period and its use in the medieval period, so Ancient and Medieval are both defensible."
+  },
+  {
+   "ref": "merged Q106",
+   "question": "A valid attempt to train one on reasoning is done through / ___ attempts to train you on how to think through your problems",
+   "why": "The class note's answer is philosophy, but that option is not visible in the screenshot and is missing from the compilation (which keys Dialectics)."
+  },
+  {
+   "ref": "merged Q114",
+   "question": "Discovering conditions that determine events using experimentation and observation is a concern of",
+   "why": "The class note says this of science itself, which is not an option."
+  },
+  {
+   "ref": "merged Q120",
+   "question": "Who examines philosophy as an activity of analysis?",
+   "why": "The class note's answer is A. J. Ayer, who is not among the recorded options."
+  },
+  {
+   "ref": "merged Q124",
+   "question": "Who distinguished between intuitive, everyday morality and critical level morality?",
+   "why": "Answer is settled (Peter Singer), but the screenshot shows the same wrong option twice, and the compilation's options add R. M. Hare, who is also defensible. Needs one clean set of options."
+  },
+  {
+   "ref": "merged Q193",
+   "question": "Deductive arguments move from",
+   "why": "The class note says deduction can go general to particular, general to general or particular to particular, so two options are defensible."
+  },
+  {
+   "ref": "merged Q196",
+   "question": "The theory of the \"Ideal world\" can also be known as",
+   "why": "Not in the class notes."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Which of the following are demerits of science and technology? (gene mutation, global warming, pollution, all of the above)",
+   "why": "None of these is in the class note's list of demerits, so the notes do not settle it (All of the above is the likely key)."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Meta-ta-physika and meta-ta-etika both mean the same theory",
+   "why": "\"Meta-ta-etika\" is not in the class notes."
+  },
+  {
+   "ref": "screenshots",
+   "question": "The philosophy of science and the logic of science are the same thing",
+   "why": "Not in the class notes."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Logic has no relationship with one of the following (Psychology, None of the above, Mathematics, Ethics)",
+   "why": "Class note links logic to psychology, mathematics and morality, which points to None of the above, but Ethics may have been the intended key."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Examples of political philosophers include",
+   "why": "Options garbled (\"B and C\", \"Bertrand Hegel\")."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Political philosophy contributes to the progress of the human society through",
+   "why": "One option unreadable."
+  },
+  {
+   "ref": "screenshots",
+   "question": "Philosophers from the ancient time to the present have been concerned with critically examining the",
+   "why": "Only the first option is visible."
+  },
+  {
+   "ref": "screenshots",
+   "question": "___ also defines philosophy as a form of critical inquiry",
+   "why": "Stem partly unreadable. Class note's answer is C. B. Okolo."
+  },
+  {
+   "ref": "screenshots",
+   "question": "One question about the course instructors",
+   "why": "Not course content, and it names lecturers."
+  }
+ ],
+ "review_of_findings": [
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-123",
+   "severity": "wrong answer",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-54",
+   "severity": "wrong answer",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-47",
+   "severity": "unclear",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-58",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-43",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-125",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-35",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-108",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-131",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-133",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-127",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-118",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-86",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-11",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-24",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-33",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-6",
+   "severity": "guide coverage",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-89",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-128",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-140",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-79",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-4",
+   "severity": "rule",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-32",
+   "severity": "rule",
+   "decision": "agree"
+  },
+  {
+   "checker": "bank01",
+   "id": "LIVE-ROW-72, 73, 74, 76, 78, 80, 84, 85, 86",
+   "severity": "rule",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Home page: About this course",
+   "severity": "rule",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "All topics except 1 and 2: label \"ITA\"",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Topics 3, 5, 11: references to \"the text\" / \"this session\"",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 10: line under the socialism table",
+   "severity": "typo",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 3: \"Also know\" versus \"Metaphysics as the ground question\"",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 6: \"Simple proposition\" bullet versus the connectives table",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "LIVE-ROW-123 (contradicts guide Topic 12 and the class note)",
+   "severity": "wrong answer",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Bank facts missing from the guide (LIVE-ROW-3, 11, 61, 128, 140)",
+   "severity": "guide coverage",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Real past multiple-choice questions in Drive not in the live bank",
+   "severity": "guide coverage",
+   "decision": "improved"
+  },
+  {
+   "checker": "guide",
+   "id": "All 15 topics: layout",
+   "severity": "rule",
+   "decision": "improved"
+  },
+  {
+   "checker": "guide",
+   "id": "All 15 topics: opening paragraph",
+   "severity": "unclear",
+   "decision": "agree"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 4: Academic sceptics",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 4: knowledge and a priori",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 5: deontology, 20th-century \"impressionists\", play theory",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 7: truth tables; deduction as probabilistic",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 8: contradiction symbol; dicto simpliciter",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 11: Pan-Africanism 1893; Negritude 1937; F. W. Abraham",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 13: Jabir and Geber; Michelson-Morley 1886; gravitation",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  },
+  {
+   "checker": "guide",
+   "id": "Topic 2 versus Topic 13: Plato's birth year; Anaximenes and Anaxagoras",
+   "severity": "class material differs",
+   "decision": "kept as class material"
+  }
+ ],
+ "review_totals": {
+  "agree": 20,
+  "improved": 13,
+  "kept as class material": 10,
+  "rejected": 0
+ },
+ "notes": [
+  "LIVE-ROW-n ids are placeholders; the real platform IDs are unknown.",
+  "The origin field of the work file was dropped from the bank.",
+  "GST 212 test questions_.pdf is over the 10 MB connector limit, so its page images could not be opened; its text layer was used. Obvious scanning and spelling slips in the extra questions (for example \"Medate\", \"wellbeng\", \"the wee\") were corrected; wording and option order were otherwise kept.",
+  "GST 212 merged CA.pdf is a student compilation and its options often differ from the portal, so portal options were used wherever readable. Its answer key was not relied on."
+ ]
+}
