@@ -590,6 +590,61 @@ test('verification distinguishes an unavailable DB service from failed SQL tests
   assert.equal(interrupted.rows.find(row => row.name === 'Database tests').status, 'BLOCKED')
 })
 
+test('verification names every failing SQL test file with its failed tests, or the error that stopped it', t => {
+  const f = fixture(t)
+  fs.mkdirSync(path.join(f.root, 'supabase', 'tests'), { recursive: true })
+  fs.writeFileSync(path.join(f.root, 'supabase', 'tests', 'new.test.sql'), '-- fixture\n')
+  const at = '/home/runner/work/Campusintel/Campusintel/supabase/tests'
+  // What `supabase test db` prints (pg_prove 3.36): failed tests on stdout, psql's messages on stderr.
+  const stdout = [
+    `${at}/bad.test.sql ....... `,
+    '# Failed test 2: "the sum is right"', '#         have: 3', '#         want: 4',
+    '# Failed test 7: "a student is refused"', '#       caught: no exception', '#       wanted: 42501',
+    `# Failed test 9: "the whole course"`, `#         have: ${'x'.repeat(5_000)}`, '#         want: y',
+    '# Looks like you failed 3 tests of 9', 'Failed 3/9 subtests ',
+    `${at}/crash.test.sql ..... `, 'Dubious, test returned 3 (wstat 768, 0x300)', 'All 1 subtests passed ',
+    `${at}/good.test.sql ...... ok`,
+    `${at}/unplanned.test.sql . `, 'All 4 subtests passed ',
+    '', 'Test Summary Report', '-------------------',
+    `${at}/bad.test.sql     (Wstat: 0 Tests: 9 Failed: 3)`, '  Failed tests:  2, 7, 9',
+    `${at}/crash.test.sql   (Wstat: 768 (exited 3) Tests: 1 Failed: 0)`, '  Non-zero exit status: 3',
+    '  Parse errors: No plan found in TAP output',
+    `${at}/unplanned.test.sql (Wstat: 0 Tests: 4 Failed: 0)`, '  Parse errors: No plan found in TAP output',
+    'Files=4, Tests=16,  2 wallclock secs ( 1.02 usr  0.54 sys +  0.01 cusr  0.03 csys =  1.60 CPU)', 'Result: FAIL', '',
+  ].join('\n')
+  const stderr = [
+    'Connecting to local database...',
+    `psql:${at}/good.test.sql:196: NOTICE:  truncate cascades to table "x"`,
+    `psql:${at}/crash.test.sql:12: ERROR:  relation "private.gone" does not exist`, 'LINE 1: select * from private.gone',
+    'error running container: exit 1', '',
+  ].join('\n')
+  const verify = result => runVerification(repository(f.root), { execute: mockExecute((program, args) =>
+    program === 'supabase' && args[0] === 'test' ? result : { status: 0, stdout: '', stderr: '' }) })
+
+  const failed = verify({ status: 1, stdout, stderr })
+  assert.equal(failed.exitCode, 1)
+  assert.match(failed.output, /FAIL\s+Database tests — exit 1/)
+  assert.ok(failed.output.includes([
+    'Database tests failures:',
+    '  supabase/tests/bad.test.sql',
+    '    Failed test 2: "the sum is right"', '      have: 3', '      want: 4',
+    '    Failed test 7: "a student is refused"', '      caught: no exception', '      wanted: 42501',
+    '    Failed test 9: "the whole course"',
+  ].join('\n')), failed.output)
+  assert.ok(failed.output.includes([
+    '  supabase/tests/crash.test.sql', '    line 12: ERROR:  relation "private.gone" does not exist',
+    '  supabase/tests/unplanned.test.sql', '    Parse errors: No plan found in TAP output', '', 'Result: FAIL',
+  ].join('\n')), failed.output)
+  assert.doesNotMatch(failed.output, /good\.test\.sql|NOTICE|Looks like|x{300}/)
+
+  const unstarted = verify({ status: 1, stdout: '', stderr: 'Connecting to local database...\nfailed to pull pg_prove: denied\n' })
+  assert.match(unstarted.output, /Database tests failures:\n {2}Connecting to local database\.\.\.\n {2}failed to pull pg_prove: denied\n/)
+
+  const passed = verify({ status: 0, stdout: `${at}/good.test.sql .. ok\nAll tests successful.\nResult: PASS\n`, stderr })
+  assert.equal(passed.rows.find(row => row.name === 'Database tests').status, 'PASS')
+  assert.doesNotMatch(passed.output, /failures:/)
+})
+
 test('cleanup from an unrelated worktree leaves unmerged work intact', t => {
   const f = fixture(t)
   const target = path.join(f.home, 'unmerged-worktree')

@@ -6,6 +6,8 @@ const { base, branch, changed, git, lines0, sha } = require('./repo.cjs')
 const TEST_RUNNER = path.join(__dirname, 'run-tests.cjs')
 const APPLICATION_TEST_LOADER = './lib/auth/test-loader.cjs'
 const TEST_ERROR_LINE_LIMIT = 4
+// A have/want line can hold a whole course; its start is enough to find it.
+const SQL_ERROR_LINE_WIDTH = 300
 // Reads what `pnpm build` wrote, so it runs only after a build that finished.
 const LANDING_BUILD_CHECK = 'scripts/landing/static-check.cjs'
 
@@ -65,6 +67,39 @@ function testFailures(output) {
   })
 }
 
+/** Name each failing SQL test file, with its failed tests and their first lines, or the SQL error that stopped it.
+ * pg_prove prints a file's failed tests under its name (stdout); psql prints an error with the file and line (stderr);
+ * the closing report lists every file that failed, so one that printed neither is still named, with the reason there.
+ */
+function sqlTestFailures(stdout, stderr) {
+  const [run, report = ''] = stdout.split(/^Test Summary Report\r?$/m)
+  const name = file => file.replace(/^.*?(?=supabase\/tests\/)/, '')
+  const short = line => line.length > SQL_ERROR_LINE_WIDTH ? `${line.slice(0, SQL_ERROR_LINE_WIDTH)}…` : line
+  const files = new Map()
+  const linesOf = file => files.get(name(file)) ?? files.set(name(file), []).get(name(file))
+  let file = null
+  let left = 0
+  for (const line of run.split(/\r?\n/)) {
+    const header = /^(\S.*\.(?:sql|pg)) \.\.+/.exec(line)
+    if (header) [file, left] = [header[1], 0]
+    else if (file && /^# Failed test /.test(line)) {
+      linesOf(file).push(short(line.slice(2)))
+      left = TEST_ERROR_LINE_LIMIT
+    } else if (left > 0 && /^# {2,}\S/.test(line)) {
+      linesOf(file).push(short(`  ${line.slice(1).trim()}`))
+      left -= 1
+    } else left = 0
+  }
+  for (const [, at, number, error] of stderr.matchAll(/^psql:(.+?):(\d+): ((?:ERROR|FATAL|PANIC):[^\r\n]*)/gm)) {
+    linesOf(at).push(short(`line ${number}: ${error}`))
+  }
+  for (const [, failed, reasons] of report.matchAll(/^(\S.*\.(?:sql|pg)) +\(Wstat: .*\)\r?\n((?: {2}.*(?:\r?\n|$))*)/gm)) {
+    const lines = linesOf(failed)
+    if (!lines.length) lines.push(...reasons.trim().split(/\r?\n/).slice(0, TEST_ERROR_LINE_LIMIT).map(line => short(line.trim())))
+  }
+  return [...files].map(([failed, lines]) => [`  ${failed}`, ...lines.map(line => `    ${line}`)].join('\n'))
+}
+
 function pnpmCommand() {
   const probe = spawnSync('pnpm', ['--version'], { encoding: 'utf8' })
   return probe.error?.code === 'ENOENT'
@@ -86,7 +121,7 @@ function runVerification(repo, options = {}) {
   const environment = { ...process.env, DO_NOT_TRACK: '1' }
   const pnpm = pnpmCommand()
 
-  function check(name, program, args, detail, { expectTests = false, explain = false } = {}) {
+  function check(name, program, args, detail, { expectTests = false, expectSqlTests = false, explain = false } = {}) {
     const result = execute(program, args, {
       cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024, env: environment,
     })
@@ -118,6 +153,14 @@ function runVerification(repo, options = {}) {
       const stuck = output.match(/^run-tests: .* the batch was stopped$/gm) ?? []
       const failures = [...stuck.map(line => `  ${line}`), ...testFailures(output)]
       if (failures.length) failureDetails.push(`${name} failures:\n${failures.join('\n')}`)
+    }
+    if (expectSqlTests && status === 'FAIL') {
+      // Without a file to name, the command's last lines say why (an image it could not pull, for one).
+      const failures = sqlTestFailures(result.stdout || '', result.stderr || '')
+      const last = output.trim().split(/\r?\n/).filter(Boolean).slice(-TEST_ERROR_LINE_LIMIT).map(line => `  ${line}`)
+      if (failures.length || last.length) {
+        failureDetails.push(`${name} failures:\n${(failures.length ? failures : last).join('\n')}`)
+      }
     }
   }
 
@@ -174,7 +217,7 @@ function runVerification(repo, options = {}) {
       rows.push({ name: 'Database tests', status: 'BLOCKED',
         detail: 'local Supabase service unavailable; run supabase start' })
     } else {
-      check('Database tests', 'supabase', ['test', 'db', '--local'], 'supabase test db --local')
+      check('Database tests', 'supabase', ['test', 'db', '--local'], 'supabase test db --local', { expectSqlTests: true })
     }
   } else {
     rows.push({ name: 'Database tests', status: 'SKIP', detail: 'no database/Supabase paths changed' })

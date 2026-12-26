@@ -225,7 +225,7 @@ insert into fixture select 'doc_lease', (public.create_ai_practice_document('a11
 insert into outcome values ('crashed', public.claim_ai_practice_extraction('a1111111-1111-4111-8111-111111111111',
   (select value from fixture where key = 'doc_lease')));
 reset role;
-select ok((select extraction_claimed_until between now() + interval '119 seconds' and now() + interval '121 seconds'
+select ok((select extraction_claimed_until between now() + interval '120 seconds' and clock_timestamp() + interval '120 seconds'
   from public.ai_practice_documents where id = (select value from fixture where key = 'doc_lease')),
   'the lease runs for the policy duration (120 s)');
 update public.ai_practice_documents set extraction_claimed_until = now() - interval '1 second'
