@@ -9,7 +9,7 @@ import { AUTH_PATHS } from '@/lib/auth/constants'
 import { profileSelectionHref } from '@/lib/profile/paths'
 import { STUDENT_DESTINATIONS } from '@/lib/product/student-navigation'
 import { SelfAssessment } from './SelfAssessment'
-import { theoryQuestionHref, theoryTextarea } from './presentation'
+import { theoryDraft, theoryQuestionHref, theoryTextarea } from './presentation'
 import type { FormEvent } from 'react'
 import type { TheoryFeedback, TheoryQuestion, TheorySubmitResult } from '@/lib/theory-practice/contract'
 
@@ -79,7 +79,7 @@ export function TheoryAttempt({ question, courseSlug, continuityToken }: {
       <div>
         <label htmlFor={`${id}-answer`} className="mb-2 block font-semibold text-student-text-primary">Your answer</label>
         <textarea id={`${id}-answer`} ref={answerField} className={theoryTextarea} rows={9}
-          maxLength={THEORY_ANSWER_MAX_LENGTH} value={answer} disabled={busy}
+          maxLength={THEORY_ANSWER_MAX_LENGTH} value={answer} disabled={busy} {...theoryDraft(answer)}
           // Editing the answer is something else: the last message goes.
           aria-describedby={`${id}-count`} onChange={event => { setAnswer(event.currentTarget.value); setError(null) }} />
         <p id={`${id}-count`} className="student-meta mt-2">{answer.length} / {THEORY_ANSWER_MAX_LENGTH} characters</p>

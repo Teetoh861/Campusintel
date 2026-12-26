@@ -8,6 +8,8 @@ import { readAuthRequest } from './request'
 import { codeSchema, confirmSchema, emailRequestSchema, loginSchema, recoveryVerificationSchema,
   registerSchema, resetSchema } from './schemas'
 import { DEFAULT_AUTH_REDIRECT } from './constants'
+import { checkoutHref } from '../payments/paths'
+import { PROMO_CODE, typedPromoCode } from '../payments/promo'
 
 // Executed in Node with the test-only server-only shim; no provider calls or real secrets.
 test('redirects reject external, encoded, control, privileged and looping destinations', () => {
@@ -37,6 +39,35 @@ test('only five return paths keep a query string, each with one strictly shaped 
     '/courses/x/quiz?mode=instant', '/courses/x/quiz?mode=exam&next=//evil.test', '/courses/x/quiz?mode=exam#x',
     '/courses/x/quiz?mode=', '/courses/x/theory?mode=exam', '/admin/quiz?mode=exam', '//evil.test/courses/x/quiz?mode=exam',
     '/courses/X/quiz?mode=exam']) {
+    assert.equal(getSafeReturnPath(path), DEFAULT_AUTH_REDIRECT, path)
+  }
+})
+
+test('signing in from Confirm courses keeps the promo code: exactly the address that page writes, and nothing else', () => {
+  const plans = ['standard_semester', 'standard_session', 'plus_semester', 'plus_session'] as const
+  for (const plan of plans) {
+    assert.equal(getSafeReturnPath(`/access/checkout?plan=${plan}&code=LEGACY500`), `/access/checkout?plan=${plan}&code=LEGACY500`)
+  }
+  // Whatever the page makes of a typed code, sign-in keeps it exactly when the page would (PROMO_CODE).
+  for (const typed of ['LEGACY500', ' legacy500 ', 'A1B', 'AB', 'A'.repeat(32), 'A'.repeat(33), 'LEGACY-500', 'LEGACY 500', 'ÉCOLE', '//evil.test']) {
+    const code = typedPromoCode(typed)
+    const page = checkoutHref('plus_session', code)
+    assert.equal(getSafeReturnPath(page), code !== null && PROMO_CODE.test(code) ? page : DEFAULT_AUTH_REDIRECT, typed)
+  }
+  const checkout = '/access/checkout?plan=standard_semester'
+  for (const path of [
+    // A code that isn't one.
+    `${checkout}&code=`, `${checkout}&code=AB`, `${checkout}&code=${'A'.repeat(33)}`, `${checkout}&code=legacy500`,
+    `${checkout}&code=LEGACY-500`, `${checkout}&code=LEGACY%20500`, `${checkout}&code=LEGACY500%26next%3D//evil.test`,
+    `${checkout}&code=<script>`, `${checkout}&code=LEGACY500\n`,
+    // Anything more than the plan and the code, or in another order.
+    `${checkout}&code=LEGACY500&next=//evil.test`, `${checkout}&code=LEGACY500&status=signed-out`,
+    `${checkout}&code=LEGACY500&code=LEGACY500`, `${checkout}&code=LEGACY500#promo`, `${checkout}&status=signed-out&code=LEGACY500`,
+    '/access/checkout?code=LEGACY500&plan=standard_semester', '/access/checkout?code=LEGACY500',
+    // Another plan, page or site.
+    '/access/checkout?plan=gold_semester&code=LEGACY500', '/access/checkout?plan=&code=LEGACY500', '/access?plan=standard_semester&code=LEGACY500',
+    '/access/checkout/return?plan=standard_semester&code=LEGACY500', `//evil.test${checkout}&code=LEGACY500`,
+    `https://evil.test${checkout}&code=LEGACY500`, `/\\evil.test${checkout}&code=LEGACY500`]) {
     assert.equal(getSafeReturnPath(path), DEFAULT_AUTH_REDIRECT, path)
   }
 })
