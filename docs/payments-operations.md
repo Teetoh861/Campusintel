@@ -125,6 +125,8 @@ node -r ./lib/auth/test-loader.cjs scripts/entitlements/ops.cjs <command> --proj
 | --- | --- |
 | `payment-status --project production --order <uuid>` or `--user <uuid>` | Orders, events, payments, refunds and grants. |
 | `payments-health --project production` | Orders pending over 30 minutes, orders needing support (mismatch, duplicate, unfulfilled, refund failed, any flag except `overpaid`), bank-transfer and OPay overpayments whose excess is not yet refunded (`overpaid_excess_due`), card overpayments to raise with Bachs (`card_excess_contact_bachs_support`: contact Bachs support; a payment already refunded in full is not listed), pending refunds, refunds a person must act on (`refunds_need_person`: card refunds routed by hand, and refused or failed refunds not yet renewed, with Bachs' status, code and words), alerts not yet sent (`alerts_unsent`), orders due or failing for more than 6 hours (`checks_overdue_6h`), orders whose checks stopped for review (`checks_stopped_for_review`), paid grants still unbound after 7 days. |
+| `payments-unmatched --project production [--state open\|closed]` | Payments at Bachs that our records don't account for (see Unmatched payments): the open cases, oldest first, or the 50 closed last. Shows whether the daily check is on and the last day it completed. |
+| `payments-unmatched-close --project production --case <uuid> --as matched\|returned\|returned-by-bachs\|nothing-due --actor --reason [--manual-reference <transfer ref> --account-last4 <4 digits>]` | Closes one case, once. `returned` needs our transfer reference and the account's last four digits; nothing else takes them. |
 | `payment-verify --project production --order <uuid> --actor --reason` | Asks Bachs now and fulfils if it confirms the payment. The normal fix. Asks Bachs. |
 | `payment-fulfil --project production --order <uuid> --provider-ref <checkout id> --actor --reason` | The same, for an order whose checkout id we never stored. Bachs must still confirm a payment whose checkout reference is this order. Asks Bachs. |
 | `refund --project production --order <uuid> --class standard\|our-fault\|duplicate\|excess --actor --reason [--requested-at <ISO>] [--payment <uuid>]` | Dry run: what the database would decide, with every count. For a card payment's first plan refund it also asks Bachs whether the card can take a refund (`card`: `bachs_will_refund` true, false or `unknown`, with what happens next). Nothing changes. |
@@ -482,6 +484,34 @@ The app and the migration can be released, or the app rolled back, in either ord
 alerts; payment alerts wait in `alerts_unsent`. Until the database has the migration, or if queueing fails, the run logs
 `payments: payment cases not queued`, answers `payment_cases` as `unavailable`, and still checks orders, adds plans and
 sends refund alerts.
+
+**Unmatched payments.** A daily check will compare Bachs' payments with our records and list each one we can't account for
+as a case (`20261226055628_payments_unmatched.sql`). **It is off**: the check itself isn't released yet, so
+`payments-unmatched --project production` answers `daily_check: off` with no cases. The check never records a payment or
+gives a plan.
+
+| Case | What it means |
+| --- | --- |
+| `no-order` | Money that names no order of ours. |
+| `not-recorded` | Money that names one of our orders, but we have no record of that payment. |
+| `amount-changed` | A payment we recorded, for which Bachs now shows more (`recorded_kobo` is what we had). |
+| `stuck` | A payment Bachs has been processing for over a day. |
+| `unknown-status` | Bachs gave a status we don't know. |
+
+Look the payment up in the Bachs dashboard by its `provider_payment_id`, settle it, then close the case with
+`payments-unmatched-close`:
+
+- `--as matched`: our records now hold the payment. The list shows `recorded_now: true`; until then it is refused
+  (`not-recorded`).
+- `--as returned`: we sent the money back. Send it only to the account Bachs shows as the sender, then give our transfer
+  reference and that account's last four digits.
+- `--as returned-by-bachs`: Bachs sent it back itself.
+- `--as nothing-due`: there is nothing to return, such as our own test, or a payment that never completed.
+
+Every closing needs `--actor` and `--reason`. Never put a name, an email address or an account number in the reason: an
+email address or a number of seven digits or more is refused. Closing a case again the same way changes nothing
+(`unchanged`); another way is refused (`already-closed`). A closed case can't be reopened. If Bachs later shows a different
+amount for the same payment, that is a new case.
 
 **What to give Bachs in a dispute.** The payment reference (the order id's first ten letters and digits, in capitals),
 Bachs' own payment and refund ids from `payment-status --project production`, and the dates. Never the student's email or bank details, and never the

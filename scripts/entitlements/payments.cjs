@@ -231,6 +231,23 @@ function paymentCommand(command, opts, ctx) {
       return async () => ctx.rpc('admin_payment_status', { p_user_id: user, p_order_id: order })
     }
     case 'payments-health': return async () => ctx.rpc('admin_payments_health', {})
+    // Payments at Bachs that our records don't account for (20261226055628_payments_unmatched.sql). The daily check that
+    // finds them is off, so the list is empty until it is released and switched on.
+    case 'payments-unmatched': {
+      const state = opts.state === undefined ? 'open' : required(opts, 'state', /^(open|closed)$/)
+      return async () => ctx.rpc('admin_unmatched_payments', { p_state: state })
+    }
+    case 'payments-unmatched-close': {
+      const resolution = required(opts, 'as', /^(matched|returned|returned-by-bachs|nothing-due)$/)
+      const returned = resolution === 'returned'
+      if (!returned && (opts['manual-reference'] !== undefined || opts['account-last4'] !== undefined)) {
+        throw new Error('--manual-reference and --account-last4 go with --as returned')
+      }
+      const body = { p_case_id: required(opts, 'case', UUID), p_resolution: resolution,
+        p_manual_reference: returned ? required(opts, 'manual-reference') : null,
+        p_account_last4: returned ? required(opts, 'account-last4', /^[0-9]{4}$/) : null, ...note() }
+      return async () => ctx.rpc('admin_close_unmatched_payment', body, operatorWrite())
+    }
     case 'open-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: true, ...note() })
     case 'close-sales': return async () => ctx.rpc('admin_set_sales_open', { p_open: false, ...note() })
     // OPay at checkout, off until switched on for the site (20261223140000_opay_switch.sql). A change applies to the next
