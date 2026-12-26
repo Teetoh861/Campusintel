@@ -1,0 +1,107 @@
+[
+ {
+  "id": "EHR301-153",
+  "file": "EHR301_Question_Bank.json",
+  "what_changed": "question (removed \"described in the notes\")",
+  "old": "Lack of adequate training in the art of collective bargaining is described in the notes as a constraint especially on the side of:",
+  "new": "Lack of adequate training in the art of collective bargaining is a constraint especially on the side of:",
+  "finding_severity": "rule",
+  "source": "findings_bank02; lead note on \"the notes\" wording; guide Lesson 10.1 item 7"
+ },
+ {
+  "id": "EHR301-164",
+  "file": "EHR301_Question_Bank.json",
+  "what_changed": "option A (was the same concept as option C)",
+  "old": "Anchor",
+  "new": "Zone of possible agreement (ZOPA)",
+  "finding_severity": "unclear",
+  "source": "findings_bank02; guide Lesson 11.3 (opening offer anchors; ZOPA defined)"
+ },
+ {
+  "id": "EHR301-T020",
+  "file": "EHR301_Theory_Questions.json",
+  "what_changed": "question (context sentence from the real 2021/22 paper put back)",
+  "old": "over the Federal Government's failure to implement the 2009 FGN/ASUU Agreement.",
+  "new": "over the Federal Government's failure to implement the 2009 FGN/ASUU Agreement. The conflict shows government insincerity in honouring agreements and domestic factors such as low wages and conditions of service, poor and erratic funding, rising student population and weak institutional autonomy.",
+  "finding_severity": "unclear",
+  "source": "findings_guide; Drive 'Past questions IRP 320 2021-22.jpg' Q6"
+ },
+ {
+  "id": "Guide T0.md How you are assessed, bullet 3",
+  "file": "EHR301_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text",
+  "old": "ask you to answer four questions, often with one compulsory question.",
+  "new": "ask you to answer four questions, sometimes with one compulsory question or at least one question from each section.",
+  "finding_severity": "unclear",
+  "source": "findings_guide; Drive IRP 320 papers 2018/19 (one from each section), 2021/22 (Q1 compulsory), 2023/24 (any four)"
+ },
+ {
+  "id": "Guide T0.md The law in this guide, bullet 1",
+  "file": "EHR301_Study_Guide_Platform_Files/T0.md",
+  "what_changed": "guide text",
+  "old": "collective bargaining in Nigeria under the laws your notes teach: the",
+  "new": "collective bargaining in Nigeria under these laws: the",
+  "finding_severity": "rule",
+  "source": "lead note on \"the notes\" wording"
+ },
+ {
+  "id": "Guide T5.md Lesson 5.1, bullet 3",
+  "file": "EHR301_Study_Guide_Platform_Files/T5.md",
+  "what_changed": "guide text",
+  "old": "The notes name four (level, unit, form and scope); a fifth commonly added is the **bargaining agents** (the parties who negotiate). Together these are the five features.",
+  "new": "Four core features are its **level, unit, form and scope**; a fifth commonly added is the **bargaining agents** (the parties who negotiate). Together these are the five features.",
+  "finding_severity": "rule",
+  "source": "findings_guide (improved wording); lead note; Drive 'Types and Structures of CB.pdf' lists the four"
+ },
+ {
+  "id": "Guide T6.md Lesson 6.4, new bullet",
+  "file": "EHR301_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "- Success or failure of bargaining depends on the **bargaining strength** of the parties and on **joint authorship** of the rules.\n",
+  "new": "- Success or failure of bargaining depends on the **bargaining strength** of the parties and on **joint authorship** of the rules.\n- Flanders also named **key elements of collective bargaining**: **good faith**; **strong, independent unions**; **industry-wide (sectoral) bargaining** rather than piecemeal firm-level bargaining; and a **system of collective agreements** setting wages, hours and other benefits.\n",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide; Drive 'Note - Elements of CB and Dunlop IR system.pdf'"
+ },
+ {
+  "id": "Guide T6.md Lesson 6.5, new bullet",
+  "file": "EHR301_Study_Guide_Platform_Files/T6.md",
+  "what_changed": "guide text",
+  "old": "depends on factors such as the strength of the economy, alternative jobs and the legal framework.\n",
+  "new": "depends on factors such as the strength of the economy, alternative jobs and the legal framework.\n- He also stressed the role of the **state** and the **legal and institutional framework** in shaping bargaining and its outcomes.\n",
+  "finding_severity": "guide coverage",
+  "source": "findings_guide; Drive 'Note - Elements of CB and Dunlop IR system.pdf'"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": []
+ },
+ {
+  "kept_as_class_material": []
+ },
+ {
+  "topic_labels": {
+   "bank_questions_relabelled": 218,
+   "theory_questions_relabelled": 24,
+   "what": "number prefix removed (e.g. '6. Theories of Collective Bargaining' -> 'Theories of Collective Bargaining'); every label now equals a guide topic name; no question moved topic"
+  }
+ },
+ {
+  "lead_note_phrase_count": {
+   "found_and_cleared": 3,
+   "items": [
+    "EHR301-153 question ('described in the notes')",
+    "Guide T5 Lesson 5.1 ('The notes name four')",
+    "Guide T0 The law in this guide ('the laws your notes teach')"
+   ],
+   "searched": "'the notes', 'the course notes', 'the guide', 'as taught', 'in class', 'class note', 'lecture', 'slides' in bank (218), theory (24) and guide T0-T14; the remaining 'lecturer' lines are the standard T0 law/assessment note and name nobody"
+  }
+ },
+ {
+  "backup_changes_json": "None exists for EHR301 (new course, no earlier audit package); nothing to carry over."
+ },
+ {
+  "past_theory_added": "None. The Drive check found three IRP 320 papers (2018/19, 2021/22, 2023/24); all 18 questions are already in the theory set, solved."
+ }
+]

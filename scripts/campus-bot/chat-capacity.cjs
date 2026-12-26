@@ -47,15 +47,15 @@ function publishedTopics() {
   const layers = contentLayers()
   const { plans: banks, copies, later, guides, guideCopies, laterGuides } = layers
   // After every layer: the 8 Dec handoff, part A of the rest of the 13 Dec update (its revised topics and LAG-PRM109's copy),
-  // then the calculations update of 20 Dec 2026.
-  const after = require('../managed-content/calc-20dec.cjs').publishedAfterAll(layers)
+  // then the calculations update of 20 Dec 2026 and the owner's package of 24 Dec 2026.
+  const after = require('../managed-content/package-24dec.cjs').publishedAfterAll(layers)
   const catalogue = loadSource().courses
   return after.courses.flatMap(course => {
     const repository = catalogue.find(row => row.contentKey === course.contentKey)
     const imported = [...banks, ...copies, ...later, ...guides, ...guideCopies, ...laterGuides]
       .find(row => row.courseId === course.courseId)
     return course.kinds.note.map(note => ({ itemId: note.itemId, courseId: course.courseId,
-      code: imported?.code ?? repository?.code ?? course.slug,
+      code: imported?.code ?? repository?.code ?? course.code ?? course.slug,
       courseTitle: repository?.title ?? imported?.course?.title ?? course.title ?? course.slug,
       payload: note.payload, passages: passages(note.payload) }))
   })

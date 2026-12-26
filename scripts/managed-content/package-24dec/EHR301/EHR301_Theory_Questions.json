@@ -1,0 +1,380 @@
+[
+ {
+  "id": "EHR301-T001",
+  "topic": "Collective Bargaining: Concept and Definition",
+  "question": "**Past exam 2018/19, Q5.**\n\nWrite an essay on the legal framework of collective bargaining in Nigeria.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining is the process by which an employer (or employers' association) and a trade union negotiate the terms and conditions of employment and the rules that govern their relationship. In Nigeria it operates within a framework of the Constitution, ratified ILO Conventions, statutes and institutions. This framework gives the parties the right to organise, recognises unions as bargaining agents, and provides machinery for settling disputes and enforcing agreements.\n\n**1. The 1999 Constitution, section 40**\n\nSection 40 guarantees every person the right to assemble freely and associate with others, and in particular to form or belong to a trade union. This freedom of association is the foundation of collective bargaining: without it, workers cannot organise into a party able to bargain.\n\n**2. ILO Conventions 87 and 98**\n\nNigeria has ratified ILO Convention No. 87 (1948) on freedom of association and protection of the right to organise, and Convention No. 98 (1949) on the right to organise and collective bargaining. Convention 98 commits the state to encourage and promote voluntary negotiation between employers and workers' organisations.\n\n**3. The Trade Unions Act (Cap T14, LFN 2004, as amended in 2005)**\n\nThe Act provides for the registration of trade unions. A registered union is recognised by the employer for the purpose of collective bargaining. The Trade Union (Amendment) Act 2005 made union membership voluntary and regulated strikes.\n\n**4. The Labour Act (Cap L1, LFN 2004)**\n\nThe Labour Act governs contracts of employment, the protection of wages and general conditions of work. It sets the floor of rights on which collective agreements build.\n\n**5. The Trade Disputes Act (Cap T8, LFN 2004)**\n\nThe Act sets out how trade disputes are settled: first through the parties' internal (agreed) machinery, then mediation; if these fail, the dispute is reported to the Minister of Labour, who may refer it to conciliation, the Industrial Arbitration Panel (IAP) and the National Industrial Court (NIC). It also requires collective agreements to be deposited with the Minister, who may make an agreement binding by order.\n\n**6. The National Industrial Court**\n\nFirst set up in 1976, the NIC became a superior court of record with jurisdiction over labour matters under the Constitution (Third Alteration) Act 2010 (section 254C). This includes the interpretation and application of collective agreements, which has strengthened their force.\n\n**Other parts of the framework**\n\nThe National Minimum Wage Act sets the national minimum wage (₦30,000 under the 2019 Act, raised to ₦70,000 by the 2024 amendment). The institutions include the Federal Ministry of Labour and Employment, the NLC and TUC, NECA, the IAP and the NIC.\n\n**Conclusion**\n\nA collective agreement in Nigeria is mainly binding in honour between the parties. It becomes enforceable by an individual worker when its terms are incorporated into the contract of employment, or when the Minister makes it binding by order. The legal framework therefore protects the right to bargain, recognises the parties and provides the machinery for resolving deadlocks.",
+  "marking_points": [
+   "Introduction: meaning of collective bargaining and why a legal framework is needed (2.5 marks)",
+   "Constitution s.40: freedom of association and the right to form or join a trade union (2.5 marks)",
+   "ILO Conventions 87 and 98 ratified by Nigeria; duty to promote voluntary negotiation (2.5 marks)",
+   "Trade Unions Act: registration and recognition of unions; 2005 amendment (voluntary membership, strikes) (2.5 marks)",
+   "Labour Act: contracts of employment, wage protection and conditions of work (2 marks)",
+   "Trade Disputes Act: dispute machinery (internal, mediation, conciliation, IAP, NIC) and deposit of agreements with the Minister (3 marks)",
+   "National Industrial Court: Third Alteration Act 2010, s.254C, jurisdiction over collective agreements (2.5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T002",
+  "topic": "Phases of Collective Bargaining",
+  "question": "The workers of Kemta Foods Limited, a unionised food-processing company, have just submitted a fresh charter of demands. Using this company as your example, explain the four phases that the collective bargaining process will pass through, stating what each party does at each phase. Briefly show how Clegg's description of the process differs from Flanders'.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining is a process, not a single meeting. Following Flanders, it moves through four phases: pre-negotiation, negotiation, agreement and implementation. When the agreement expires (commonly after about two years) the cycle begins again.\n\n**1. Pre-negotiation (preparation) phase**\n\n- **Union:** collects members' grievances and prepares the charter of demands (for example, a wage increase, transport allowance and safety equipment), selects its negotiating team and gets a mandate from members (intra-organisational bargaining).\n- **Management of Kemta Foods:** studies the demands and prepares a counter-offer.\n- **Both sides:** gather information (the company's financial position, inflation, wages in similar firms, past agreements, labour laws), choose a chief negotiator and experts (HR manager, accountant, lawyer), obtain mandates with lower and upper limits, and agree ground rules (venue, date, agenda, team size, minutes).\n\n**2. Negotiation phase**\n\nThe actual bargaining at the table. The union presents and justifies its demands; management responds with its offer. They exchange offers and counter-offers and make concessions until they reach a figure inside the range of practical bargaining. If they cannot agree, a deadlock occurs and they may use mediation, conciliation or arbitration under the Trade Disputes Act, or the union may resort to lawful industrial action.\n\n**3. Agreement phase**\n\nThe agreed terms are written down as a memorandum of understanding or collective agreement. The union team reports back to members and management to its board for ratification, and both sides sign. The agreement contains substantive rules (wages, allowances, hours, leave) and procedural rules (grievance and disputes procedure, review of the agreement).\n\n**4. Implementation (administration) phase**\n\nThe agreement is put into effect at Kemta Foods (for example, the new wage appears in the next payroll) and both sides monitor compliance. Disputes over its meaning go through the grievance procedure or the dispute machinery. Failure to implement agreements is a major cause of strikes in Nigeria.\n\n**Clegg's view**\n\nClegg describes a similar sequence but begins with **mobilisation**: the union first mobilises its members to build a strong bargaining position, before negotiation, agreement and implementation. Flanders' first phase is preparation (pre-negotiation).",
+  "marking_points": [
+   "Introduction: collective bargaining as a process; four phases named (1.5 marks)",
+   "Pre-negotiation: charter of demands, counter-offer, information, team, mandate and ground rules (3.5 marks)",
+   "Negotiation: demands and offers, concessions, deadlock and third-party help (3.5 marks)",
+   "Agreement: writing, ratification, signing; substantive and procedural rules (3.5 marks)",
+   "Implementation: putting into effect, monitoring, grievance procedure (3.5 marks)",
+   "Clegg begins with mobilisation of workers, unlike Flanders' preparation phase (2 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T003",
+  "topic": "Elements of Collective Bargaining",
+  "question": "**Past exam 2018/19, Q2.**\n\nOutline and discuss any FIVE elements that are pre-requisites for effective collective bargaining.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nThe elements of collective bargaining are the pre-requisite conditions that must be present for collective bargaining to be healthy and effective. The International Labour Organisation (ILO) listed these conditions in 1960. When they are missing, they become constraints to collective bargaining.\n\n**1. Freedom of association**\n\nWorkers must be free to form and join trade unions, and employers free to form associations, without interference. In Nigeria this is guaranteed by section 40 of the 1999 Constitution and ILO Conventions 87 and 98. Without it there is no organised party to bargain with.\n\n**2. Recognition of trade unions**\n\nThe employer must recognise the union as the legitimate representative of the workers and be willing to bargain with it. An employer that refuses recognition shuts the door to collective bargaining.\n\n**3. Stability of workers' organisations**\n\nThe union must be strong, united and well organised, with stable leadership and membership. Factions and intra-union conflict weaken the union and its ability to bargain and to commit its members.\n\n**4. Balanced power relationship**\n\nThe parties should be roughly equal in strength. Where one side is far stronger, it dictates terms rather than bargains.\n\n**5. Joint authorship of rules**\n\nThe terms and conditions must be made jointly by both parties, not imposed by one. Because both sides contributed, both feel ownership and are more likely to obey and implement the rules.\n\n**Other elements that may be discussed:** favourable political and economic environment; willingness to give and take (negotiating in good faith); willingness to strike a bargain; ability of the parties to negotiate skilfully; avoidance of unfair labour practices; ability to reach agreement and honour it.\n\n**Conclusion**\n\nCollective bargaining can only be effective where these conditions exist. For example, a government that keeps refusing to implement agreements it signed destroys trust and makes later bargaining fail.",
+  "marking_points": [
+   "Introduction: meaning of elements as pre-requisites; ILO (1960) (2.5 marks)",
+   "First element correctly named and discussed with an example (3 marks)",
+   "Second element correctly named and discussed with an example (3 marks)",
+   "Third element correctly named and discussed with an example (3 marks)",
+   "Fourth element correctly named and discussed with an example (3 marks)",
+   "Fifth element correctly named and discussed with an example (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T004",
+  "topic": "Elements of Collective Bargaining",
+  "question": "**Past exam 2021/22, Q2.**\n\nThe International Labour Organisation (ILO) in 1960 identified certain conditions as necessary for the promotion of healthy collective bargaining. Identify and discuss any THREE of these conditions.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nIn 1960 the ILO listed conditions (the elements of collective bargaining) that must be present for collective bargaining to be healthy and effective. They include freedom of association, a favourable political and economic environment, stability of workers' organisations, recognition of unions, a balanced power relationship, joint authorship of rules, willingness to give and take, willingness to strike a bargain, skilful negotiators, avoidance of unfair labour practices, and the ability to reach and honour agreements. Three are discussed below.\n\n**1. Freedom of association**\n\nWorkers must be free to form and join unions, and employers to form associations, without interference. In Nigeria, section 40 of the 1999 Constitution guarantees this right, and Nigeria has ratified ILO Conventions 87 and 98. Freedom of association creates the organised parties that bargain; where unions are banned or workers are victimised for joining them, collective bargaining cannot exist.\n\n**2. Recognition of trade unions**\n\nThe employer must accept the union as the legitimate representative of its workers and agree to negotiate with it. Under the Trade Unions Act, a registered union is recognised by the employer for collective bargaining. Without recognition, the union has no seat at the table and the employer fixes terms alone.\n\n**3. Willingness to give and take (negotiating in good faith)**\n\nBoth sides must be ready to make concessions and genuinely seek agreement, rather than merely pretending to negotiate. Bargaining is a give-and-take process: the union comes down from its demand and management goes up from its offer until they meet. Parties who refuse to shift ground or attend talks only to delay cause deadlock.\n\n**Conclusion**\n\nThese conditions make collective bargaining work; their absence becomes a constraint to effective bargaining.",
+  "marking_points": [
+   "Introduction: ILO (1960) conditions for healthy collective bargaining explained (2.5 marks)",
+   "First condition identified and fully discussed with an example (5 marks)",
+   "Second condition identified and fully discussed with an example (5 marks)",
+   "Third condition identified and fully discussed with an example (5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T005",
+  "topic": "Elements of Collective Bargaining",
+  "question": "**Past exam 2023/24, Q1.**\n\nAccording to the ILO (1960), certain conditions are pre-requisites for effective collective bargaining. Explain the following:\n\n(a) Favourable political and economic environment\n\n(b) Joint authorship\n\n(c) Willingness to strike a bargain",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nThe ILO in 1960 identified conditions (elements) that must exist for collective bargaining to be effective. Three of them are explained below.\n\n**(a) Favourable political and economic environment**\n\nCollective bargaining needs a political system that respects workers' rights and allows unions to organise, bargain and (within the law) strike, and an economy strong enough for employers to grant improvements. Under military regimes in Nigeria, unions were sometimes proscribed and wages fixed by decree, so genuine bargaining was not possible. In a recession, employers may be unable to pay, so bargaining yields little. Political stability and a healthy economy therefore make bargaining meaningful.\n\n**(b) Joint authorship of rules**\n\nThe rules (terms and conditions) must be written jointly by the union and management, not imposed by one side. Because both sides contributed, both feel ownership and are more likely to obey and implement the agreement. Flanders regarded joint authorship as what makes the process a success. Where one side imposes rules (for example, a government imposing a payment system on a union), resistance and disputes follow.\n\n**(c) Willingness to strike a bargain**\n\nBoth sides must come to the table intending to reach an agreement, ready to compromise and to sign. If either side only wants to delay, show strength or score points, no bargain is struck and a deadlock follows. Willingness to strike a bargain is shown by realistic offers, concessions and readiness to commit to the agreed terms.\n\n**Conclusion**\n\nThese three conditions, together with the other ILO elements, make collective bargaining healthy; their absence makes it a constraint.",
+  "marking_points": [
+   "Introduction: ILO (1960) pre-requisites for effective collective bargaining (2.5 marks)",
+   "(a) Favourable political and economic environment explained with an example (5 marks)",
+   "(b) Joint authorship of rules explained: rules made jointly, ownership and implementation (5 marks)",
+   "(c) Willingness to strike a bargain explained: intention to agree, compromise and commit (5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T006",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "**Past exam 2018/19, Q1.**\n\nAdamson Oil and Gas Plc is negotiating housing allowance per annum with its junior staff union. Management's mandate: lower limit ₦20,000, upper limit ₦60,000. The union's mandate: lower limit ₦40,000, upper limit ₦80,000.\n\n(a) Present a graphical illustration of the positions of the parties.\n\n(b) Determine the range of practical bargaining.\n\n(c) At what point can the union register disagreement (impasse)?",
+  "marks": 17.5,
+  "model_answer": "**(a) Graphical illustration**\n\n- Put the housing allowance (₦) on the **vertical axis** and the rounds (course) of negotiation on the **horizontal axis**.\n- The **union's line** starts at its initial demand of **₦80,000** and slopes **down** to its minimum (resistance point) of **₦40,000**.\n- **Management's line** starts at its initial offer of **₦20,000** and slopes **up** to its maximum (resistance point) of **₦60,000**.\n- Draw horizontal dotted lines at ₦40,000 (union's minimum) and ₦60,000 (management's maximum) and shade the band between them.\n\n| Party | Opening position | Resistance point |\n| --- | --- | --- |\n| Management | Offers ₦20,000 | Will pay up to ₦60,000 |\n| Union | Demands ₦80,000 | Will accept no less than ₦40,000 |\n\nShade the band between the two dotted lines (₦40,000 to ₦60,000): this overlap is the range of practical bargaining.\n\n**(b) Range of practical bargaining**\n\nThe range of practical bargaining (settlement range) is the overlap between the union's minimum and management's maximum. Management's maximum (₦60,000) is higher than the union's minimum (₦40,000), so the range is positive.\n\nRange of practical bargaining = **₦40,000 to ₦60,000** (a band of ₦20,000). Agreement is possible anywhere in this band.\n\n**(c) Impasse point**\n\nThe union registers disagreement (declares a deadlock) at its **resistance point**. If management's final offer remains **below ₦40,000**, the union will not accept and an impasse occurs. In the same way, management will refuse any settlement above ₦60,000.",
+  "marking_points": [
+   "Correct axes: housing allowance (₦) on vertical axis, rounds of negotiation on horizontal axis (2 marks)",
+   "Union line from ₦80,000 down to ₦40,000 and management line from ₦20,000 up to ₦60,000, correctly labelled (3.5 marks)",
+   "Resistance points shown as dotted lines and the overlap shaded (2 marks)",
+   "Range of practical bargaining defined as the overlap between union minimum and management maximum (2 marks)",
+   "Range correctly stated as ₦40,000 to ₦60,000 (3 marks)",
+   "Impasse explained: the union deadlocks at its resistance point (2 marks)",
+   "Impasse if management's offer stays below ₦40,000; management refuses any figure above ₦60,000 (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T007",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "**Past exam 2021/22, Q1.**\n\nManagement of a company intends to pay ₦200 per hour as overtime rate but will go up to ₦400 when pressured. The union is demanding ₦800 but will not accept less than ₦600.\n\n(a) Present a graphical illustration of the positions of the parties.\n\n(b) Interpret the likely outcome of the negotiation.",
+  "marks": 17.5,
+  "model_answer": "**(a) Graphical illustration**\n\n- Vertical axis: overtime rate (₦ per hour). Horizontal axis: rounds of negotiation.\n- **Union's line:** starts at its demand of **₦800** and slopes down to its minimum of **₦600**.\n- **Management's line:** starts at its offer of **₦200** and slopes up to its maximum of **₦400**.\n- Dotted horizontal lines at ₦600 and ₦400 show the two resistance points. The lines do **not** cross; the space between them is a gap.\n\n| Point on the graph | Value |\n| --- | --- |\n| Union line: start (demand) | ₦800 |\n| Union line: end (resistance point) | ₦600 |\n| Management line: start (offer) | ₦200 |\n| Management line: end (resistance point) | ₦400 |\n| Space between ₦400 and ₦600 | Gap of ₦200 (no overlap to shade) |\n\n**(b) Interpretation**\n\nThe range of practical bargaining is the overlap between the union's minimum and management's maximum. Here management's maximum (**₦400**) is **lower** than the union's minimum (**₦600**). The two ranges do not overlap; the gap is ₦600 − ₦400 = **₦200**.\n\nThere is **no range of practical bargaining** (a negative settlement range). On the present mandates the negotiation will end in a **deadlock (impasse)**: any figure management can pay is below what the union will accept.\n\nThe deadlock can be broken only if:\n\n- one or both parties go back to their principals for a **fresh mandate** (the union lowers its minimum or management raises its maximum);\n- a **third party** intervenes through mediation, conciliation, arbitration by the Industrial Arbitration Panel or adjudication by the National Industrial Court under the Trade Disputes Act; or\n- the union takes lawful **industrial action** to raise management's cost of disagreeing.",
+  "marking_points": [
+   "Correct axes: overtime rate (₦) and rounds of negotiation (2 marks)",
+   "Union line ₦800 down to ₦600 and management line ₦200 up to ₦400, correctly labelled (3.5 marks)",
+   "Resistance points marked with dotted lines showing a gap, not an overlap (3 marks)",
+   "Management's maximum (₦400) is below the union's minimum (₦600): no range of practical bargaining, gap of ₦200 (4 marks)",
+   "Outcome: deadlock (impasse) on the present mandates (2 marks)",
+   "Ways out: fresh mandates, mediation/conciliation/arbitration/NIC, or lawful industrial action (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T008",
+  "topic": "Practical Aspects of Collective Bargaining",
+  "question": "**Past exam 2023/24, Q2.**\n\nIn a negotiation, the union demanded ₦800 per hour as overtime rate, but its members will accept not less than ₦500. Management offers ₦300 per hour but is prepared to pay up to ₦500.\n\n(i) Using a graph, show the range of practical bargaining.\n\n(ii) What is the settlement range?",
+  "marks": 17.5,
+  "model_answer": "**(i) Graph**\n\n- Vertical axis: overtime rate (₦ per hour). Horizontal axis: rounds of negotiation.\n- **Union's line:** from its demand of **₦800** sloping down to its minimum of **₦500**.\n- **Management's line:** from its offer of **₦300** sloping up to its maximum of **₦500**.\n- The two lines **meet at ₦500**; mark this point.\n\n| Point on the graph | Value |\n| --- | --- |\n| Union line: start (demand) | ₦800 |\n| Union line: end (resistance point) | ₦500 |\n| Management line: start (offer) | ₦300 |\n| Management line: end (resistance point) | ₦500 |\n| Meeting point (settlement) | ₦500 |\n\nThe range of practical bargaining is the overlap between the union's minimum and management's maximum. Here both resistance points are **₦500**, so the \"range\" shrinks to a single point.\n\n**(ii) Settlement range**\n\nManagement's maximum (₦500) **equals** the union's minimum (₦500). The settlement range is therefore a **single point: ₦500 per hour**.\n\n- Any figure **below ₦500** will be rejected by the union.\n- Any figure **above ₦500** will be rejected by management.\n\nAgreement is possible only at exactly ₦500 per hour, so the parties have no room for manoeuvre and must settle at that figure or deadlock.",
+  "marking_points": [
+   "Correct axes: overtime rate (₦) and rounds of negotiation (2 marks)",
+   "Union line from ₦800 down to ₦500 correctly drawn (3 marks)",
+   "Management line from ₦300 up to ₦500 correctly drawn (3 marks)",
+   "Meeting point at ₦500 clearly marked (1.5 marks)",
+   "Range of practical bargaining defined as the overlap of the resistance points (2 marks)",
+   "Settlement range correctly stated as a single point of ₦500 per hour (4 marks)",
+   "Interpretation: below ₦500 rejected by union, above ₦500 rejected by management (2 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T009",
+  "topic": "Structure of Collective Bargaining",
+  "question": "**Past exam 2021/22, Q3.**\n\n(a) Every bargaining structure comprises five distinct features. List and explain them.\n\n(b) Identify the situations that are favourable to the distributive and integrative bargaining strategies.",
+  "marks": 17.5,
+  "model_answer": "**(a) Features of bargaining structure**\n\n**Bargaining structure** refers to the regularised patterns of union–management interaction: the framework that guides negotiation between employers and trade unions. It has five distinct features:\n\n1. **Bargaining level:** the level at which bargaining takes place: national (for example, the national minimum wage, involving the NLC, TUC, government and employers), state, industry (through the National Joint Industrial Council or Joint Negotiating Council) or enterprise (company or plant). Bargaining at national or industry level is **centralised**; at enterprise level it is **decentralised**. *How it functions:* it decides **where** issues are negotiated; in Nigeria's private sector, major items (wages, main fringe benefits, hours) go to industry level and company-specific items (canteen, shifts, housing schemes) to plant level.\n2. **Bargaining unit:** the specific group of employees covered by a bargaining arrangement and its agreement, for example junior staff in one unit and senior staff in another, each with its own union. *How it functions:* it decides **who is covered** by the agreement.\n3. **Bargaining form:** whether agreements are **formal** (written, signed and implemented) or **informal** (unwritten understandings). *How it functions:* it decides **how binding** the result is; informal talks usually come first to narrow the areas of disagreement before formal bargaining.\n4. **Bargaining scope:** the range of subjects covered: wages, allowances, bonuses, fringe benefits and leave, and also job security, productivity, changes in work practices, discipline, promotion, health and safety, pensions, mergers and contract workers. *How it functions:* it decides **what is discussed**.\n5. **Bargaining agents (parties):** the representatives who negotiate on each side: the union's negotiating team (or industrial union or labour centre at higher levels) and the employer's team (or employers' association, or the government's official side in the public sector). *How it functions:* it decides **who speaks** for each side.\n\n**(b) Situations favourable to each strategy**\n\n**Distributive bargaining** (win-lose bargaining over a fixed pie) is favourable when:\n\n- your bargaining position is **strong**;\n- the resource is **limited or fixed** (for example, a fixed sum available for a wage increase);\n- the deal is **one-off** and no continuing relationship needs protecting;\n- the parties have little trust and the issue is purely about sharing money.\n*Why:* when the pie cannot grow and the relationship does not matter, each side simply tries to claim as much as possible; a strong party gains most.\n\n**Integrative bargaining** (win-win problem-solving bargaining) is favourable when:\n\n- your position is **not strong** but you still want to gain something;\n- the resources **can be expanded** (for example, through higher productivity);\n- there is a **long-term relationship** to protect, as between a union and its employer;\n- the issues involve **shared problems**, such as productivity, the survival of the firm in a recession, or safety.\n*Why:* both sides gain more by solving the problem together, sharing information and expanding the pie, and the relationship is preserved for future rounds.",
+  "marking_points": [
+   "Bargaining level explained (national, state, industry, enterprise; centralised vs decentralised) (2 marks)",
+   "Bargaining unit explained (group of employees covered) (2 marks)",
+   "Bargaining form explained (formal vs informal) (2 marks)",
+   "Bargaining scope explained (range of issues) (2 marks)",
+   "Bargaining agents explained (who negotiates for each side) (2 marks)",
+   "Situations favourable to distributive bargaining: strong position, fixed resource, one-off deal (3.5 marks)",
+   "Situations favourable to integrative bargaining: weaker position, expandable resources, long-term relationship, shared problems (4 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T010",
+  "topic": "Structure of Collective Bargaining",
+  "question": "**Past exam 2023/24, Q3.**\n\n(a) Every bargaining structure comprises five distinct features. List and explain them, showing how each functions within the structure.\n\n(b) Identify the situations best suited to the distributive and integrative bargaining strategies, and explain why.",
+  "marks": 17.5,
+  "model_answer": "**(a) Features of bargaining structure and how they function**\n\n**Bargaining structure** refers to the regularised patterns of union–management interaction: the framework that guides negotiation between employers and trade unions. It has five distinct features:\n\n1. **Bargaining level:** the level at which bargaining takes place: national (for example, the national minimum wage, involving the NLC, TUC, government and employers), state, industry (through the National Joint Industrial Council or Joint Negotiating Council) or enterprise (company or plant). Bargaining at national or industry level is **centralised**; at enterprise level it is **decentralised**. *How it functions:* it decides **where** issues are negotiated; in Nigeria's private sector, major items (wages, main fringe benefits, hours) go to industry level and company-specific items (canteen, shifts, housing schemes) to plant level.\n2. **Bargaining unit:** the specific group of employees covered by a bargaining arrangement and its agreement, for example junior staff in one unit and senior staff in another, each with its own union. *How it functions:* it decides **who is covered** by the agreement.\n3. **Bargaining form:** whether agreements are **formal** (written, signed and implemented) or **informal** (unwritten understandings). *How it functions:* it decides **how binding** the result is; informal talks usually come first to narrow the areas of disagreement before formal bargaining.\n4. **Bargaining scope:** the range of subjects covered: wages, allowances, bonuses, fringe benefits and leave, and also job security, productivity, changes in work practices, discipline, promotion, health and safety, pensions, mergers and contract workers. *How it functions:* it decides **what is discussed**.\n5. **Bargaining agents (parties):** the representatives who negotiate on each side: the union's negotiating team (or industrial union or labour centre at higher levels) and the employer's team (or employers' association, or the government's official side in the public sector). *How it functions:* it decides **who speaks** for each side.\n\nTogether, the level decides where negotiation happens, the unit who is covered, the form how binding the result is, the scope what is discussed, and the agents who negotiates.\n\n**(b) Situations favourable to each strategy**\n\n**Distributive bargaining** (win-lose bargaining over a fixed pie) is favourable when:\n\n- your bargaining position is **strong**;\n- the resource is **limited or fixed** (for example, a fixed sum available for a wage increase);\n- the deal is **one-off** and no continuing relationship needs protecting;\n- the parties have little trust and the issue is purely about sharing money.\n*Why:* when the pie cannot grow and the relationship does not matter, each side simply tries to claim as much as possible; a strong party gains most.\n\n**Integrative bargaining** (win-win problem-solving bargaining) is favourable when:\n\n- your position is **not strong** but you still want to gain something;\n- the resources **can be expanded** (for example, through higher productivity);\n- there is a **long-term relationship** to protect, as between a union and its employer;\n- the issues involve **shared problems**, such as productivity, the survival of the firm in a recession, or safety.\n*Why:* both sides gain more by solving the problem together, sharing information and expanding the pie, and the relationship is preserved for future rounds.",
+  "marking_points": [
+   "Bargaining level and how it functions (where bargaining takes place) (2 marks)",
+   "Bargaining unit and how it functions (who is covered) (2 marks)",
+   "Bargaining form and how it functions (how binding) (2 marks)",
+   "Bargaining scope and how it functions (what issues) (2 marks)",
+   "Bargaining agents and how it functions (who negotiates) (2 marks)",
+   "Distributive: suitable situations with reasons (3.5 marks)",
+   "Integrative: suitable situations with reasons (4 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T011",
+  "topic": "Theories of Collective Bargaining",
+  "question": "**Past exam 2018/19, Q4.**\n\nBriefly discuss any THREE theories of collective bargaining.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nTheories of collective bargaining help us understand and explain how the actors (unions, employers and the state) behave in bargaining. Three are discussed below. (Other acceptable theories: the governmental and managerial theories of Chamberlain and Kuhn, Flanders' theory and Clegg's theory.)\n\n**1. Chamberlain and Kuhn's marketing theory (1965)**\n\nChamberlain and Kuhn grouped the theories into three: marketing, governmental and managerial. Under the **marketing theory**, collective bargaining is a process by which labour is bought and sold in the market place; it is an exchange or commercial relationship. The collective agreement replaces the individual labour contract and covers both present and future employees. It determines the terms on which labour is supplied and demanded. (Under the **governmental** theory, the union shares sovereignty with management in making the rules, as a legislature does for the nation; under the **managerial** theory, the union shares managerial functions, with some matters left as management prerogative.)\n\n**2. The Webbs' theory (1897)**\n\nSidney and Beatrice Webb saw collective bargaining as one of three methods unions use to improve members' working lives: **mutual insurance** (cash benefits for sickness, injury, retirement or death), **collective bargaining**, and **legal enactment** (lobbying for favourable laws). Collective bargaining is an alternative to individual bargaining and an economic institution, with the union acting like a labour cartel. Terms of employment can be set unilaterally by the employer, the workers or the state, or by **joint determination** of all three; the Webbs regarded joint determination as the most satisfying and best for industrial peace.\n\n**3. Dunlop's systems theory (1958)**\n\nJohn Dunlop saw collective bargaining as rule-making in an industrial relations system with three components: **actors** (management and their organisations, workers and their organisations, government agencies), **contexts** (technology, market or budgetary constraints, and the distribution of power in society) and an **ideology** that binds the system together. The output is a web of **substantive and procedural rules**. Collective bargaining is effective only to the extent that the environment allows.\n\n**Conclusion**\n\nEach theory explains a different side of collective bargaining: economic exchange, union methods and joint determination, or rule-making within a system.",
+  "marking_points": [
+   "Introduction: purpose of theories of collective bargaining (2.5 marks)",
+   "First theory correctly named, attributed and discussed (5 marks)",
+   "Second theory correctly named, attributed and discussed (5 marks)",
+   "Third theory correctly named, attributed and discussed (5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T012",
+  "topic": "Theories of Collective Bargaining",
+  "question": "**Past exam 2021/22, Q4.**\n\nBriefly discuss Dunlop's and Allan Flanders' theories of collective bargaining.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nDunlop and Flanders both treat collective bargaining as a process of **rule-making**, but Dunlop stresses the system and its environment, while Flanders stresses politics and power.\n\n**Dunlop's theory (Systems Theory, *Industrial Relations Systems*, 1958)**\n\n- Collective bargaining is **rule-making** that regulates and governs the workplace.\n- The industrial relations system has three components:\n    - **Actors:** managers and their organisations; workers and their organisations; government and its specialised agencies.\n    - **Contexts (environment):** technological characteristics; market or budgetary constraints; the locus and distribution of power in the larger society.\n    - **Ideology:** shared beliefs that bind the system together.\n- Inputs (actors, contexts, ideology) pass through processes (collective bargaining, mediation, conciliation, arbitration) to produce outputs: a **web of rules**, both **substantive** (terms and conditions) and **procedural** (how rules are made and disputes settled), with feedback into the system.\n- Collective bargaining can only be effective **to the extent that the environment allows**.\n\n**Allan Flanders' theory (1970)**\n\n- Collective bargaining is a **social process that continually turns disagreements into agreements in an orderly fashion**. It is **more political than economic**: a process of rule-making and power relationships.\n- It is an **institution for job regulation**. It works only where there is reasonable **unionisation**, and its key is acceptance of **freedom of association**, entrenched in laws and policies.\n- Rules come from collective agreements, arbitration awards, custom and practice, and management decisions; they are **substantive** or **procedural**.\n- Success depends on the **bargaining strength** of the parties and on **joint authorship** of the rules.\n- Collective rules define rights and obligations, preventing **discrimination, victimisation and favouritism**; collective bargaining has become an institution for promoting **lawful employment relations**.\n\n**Conclusion**\n\nBoth see collective bargaining as producing substantive and procedural rules; Dunlop explains it through the system and environment, Flanders through power, politics and joint authorship.",
+  "marking_points": [
+   "Introduction linking both theories to rule-making (1.5 marks)",
+   "Dunlop: actors (management, workers and unions, government agencies) (2 marks)",
+   "Dunlop: contexts (technology, market/budget, distribution of power) (2 marks)",
+   "Dunlop: ideology binding the system (1.5 marks)",
+   "Dunlop: web of substantive and procedural rules as output (1.5 marks)",
+   "Dunlop: effective only as far as the environment allows (1 mark)",
+   "Flanders: definition; political process of rule-making and power (2 marks)",
+   "Flanders: institution for job regulation; unionisation and freedom of association (2 marks)",
+   "Flanders: sources and types of rules (1.5 marks)",
+   "Flanders: bargaining strength and joint authorship determine success (1.5 marks)",
+   "Flanders: prevents discrimination and promotes lawful employment relations (1 mark)"
+  ]
+ },
+ {
+  "id": "EHR301-T013",
+  "topic": "Types of Collective Bargaining",
+  "question": "**Past exam 2018/19, Q3.**\n\nDistinguish between distributive and integrative bargaining strategies. What factors influence the strategy to adopt?",
+  "marks": 17.5,
+  "model_answer": "**Meaning**\n\n- **Distributive bargaining** (identified by Walton and McKersie, 1965) is bargaining over a **fixed amount of resources** (a fixed pie), usually money. What one side gains, the other loses: a zero-sum, **win-lose** situation, also called hard bargaining.\n- **Integrative bargaining** is **problem-solving** bargaining that seeks a **win-win** outcome. The parties focus on their needs and interests, share information and try to expand the pie so both can gain.\n\n**Distinctions**\n\n| Point | Distributive | Integrative |\n| --- | --- | --- |\n| Outcome | Win-lose (zero-sum) | Win-win |\n| Resources | Fixed pie | Pie can be expanded |\n| Relationship | Adversaries, competitive | Partners, collaborative |\n| Focus | Positions; maximising own share | Interests and shared problems |\n| Information | Hidden | Shared openly |\n| Time horizon | Current deal only | Long-term relationship |\n| Effect on conflict | Tends to intensify conflict | Manages conflict |\n\nSteps also differ: distributive bargaining moves from defining limits, obtaining information, making an opening offer and concessions to closing the deal; integrative bargaining moves from identifying the problem, understanding it and surfacing interests, generating alternatives, to evaluating and selecting the best solution.\n\n**Factors that influence the strategy to adopt**\n\n1. **Relative bargaining power:** a strong party may choose distributive bargaining; a weaker party gains more from integrative bargaining.\n2. **Whether the resource is fixed or expandable:** a fixed sum favours distributive bargaining; expandable resources favour integrative bargaining.\n3. **Importance of the future relationship:** a continuing union–employer relationship favours integrative bargaining.\n4. **Trust and attitudes between the parties:** high trust supports integrative bargaining; suspicion pushes towards distributive bargaining.\n5. **Nature of the issues:** pure money issues tend to be distributive; shared problems (productivity, survival, safety) are integrative.\n6. **The economic situation** and **pressure from constituents** (members) also shape the choice.",
+  "marking_points": [
+   "Distributive bargaining correctly defined (fixed pie, win-lose) (1.5 marks)",
+   "Integrative bargaining correctly defined (problem solving, win-win) (1.5 marks)",
+   "At least five valid distinctions clearly drawn (7 marks)",
+   "First factor influencing the choice explained (1.5 marks)",
+   "Second factor explained (1.5 marks)",
+   "Third factor explained (1.5 marks)",
+   "Fourth factor explained (1.5 marks)",
+   "Fifth factor explained (1.5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T014",
+  "topic": "Types of Collective Bargaining",
+  "question": "Apart from distributive and integrative bargaining, Walton and McKersie and later writers identified other forms of bargaining. Explain productivity, composite and concessionary bargaining, giving a workplace example of each, and discuss the role of attitudinal structuring and intra-organisational bargaining in collective negotiations.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nWalton and McKersie (1965) described collective negotiation as made up of sub-processes, including distributive and integrative bargaining, attitudinal structuring and intra-organisational bargaining. Other forms such as productivity, composite and concessionary bargaining are also common.\n\n**1. Productivity bargaining**\n\nWages and benefits are linked to **productivity**: labour improves efficiency and management increases rewards, so pay rises or falls with a productivity index. *Example:* a bottling company agrees to raise production bonuses for each extra thousand crates produced per shift. It is win-win and moves the relationship from confrontation to co-operation.\n\n**2. Composite bargaining**\n\nBesides wages, workers bargain over **wider issues** such as working conditions, recruitment and training policies, environmental issues, mergers and pricing policies, to protect their interests. *Example:* a union negotiates training and redeployment terms before its company merges with a rival.\n\n**3. Concessionary bargaining**\n\nThe union **gives back** some of what it gained earlier. *Example:* during a recession, workers accept a pay cut in return for a guarantee that there will be no redundancies.\n\n**4. Attitudinal structuring**\n\nThis is the shaping of **attitudes and the relationship** between the parties: trust, respect and co-operation. \"You get what you give\": if management creates trust, the union responds co-operatively. The success or failure of negotiation can be predetermined by how attitudes are shaped before and during talks.\n\n**5. Intra-organisational bargaining**\n\nThis is bargaining **within each side** to reach internal consensus before and during negotiation: the union reconciles the demands of its different groups, and management agrees its limits with the board. For the union it ensures demands reflect all interest groups; failure can lead to **factionalisation (balkanisation)** of the union and weakens its position at the table.",
+  "marking_points": [
+   "Introduction: other forms and sub-processes of bargaining (1.5 marks)",
+   "Productivity bargaining explained with an example (3 marks)",
+   "Composite bargaining explained with an example (3 marks)",
+   "Concessionary bargaining explained with an example (3 marks)",
+   "Attitudinal structuring explained and its role in negotiation (3.5 marks)",
+   "Intra-organisational bargaining explained, including risk of factionalisation (3.5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T015",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "**Past exam 2021/22, Q5.**\n\nCollective bargaining is very important to the state. Discuss.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining is the negotiation of terms and conditions of employment between employers and trade unions. Beyond the workplace, it serves the wider interests of the state, which is responsible for peace, justice and economic growth.\n\n**1. Social and economic stability (industrial peace)**\n\nCollective bargaining provides an orderly way of resolving conflict between labour and management, reducing strikes, lock-outs and unrest that disrupt production, services and public order.\n\n**2. Fairness, equity and social justice**\n\nIt gives workers a voice and a fairer share of output, reduces inequality and helps the state appear just to its citizens.\n\n**3. Improved living standards**\n\nFair wages and benefits won through bargaining raise the living standards of workers and their families, giving a healthier and more prosperous society.\n\n**4. Economic growth**\n\nWorkers with fair wages spend more, which stimulates demand, production and jobs, and increases government revenue.\n\n**5. Strengthened democracy and civic engagement**\n\nUnions give workers a say in policies that affect them (for example, protests over fuel prices, or ASUU's push for better funding of public universities), spreading power more evenly in society.\n\n**Other points:** collectively agreed rules are co-created by the stakeholders and are more **flexible** than state regulation; disputes settled by the parties themselves **reduce the burden on government**; the ILO Committee on Freedom of Association prefers collective agreements to individual contracts.\n\n**Conclusion**\n\nBy promoting peace, justice, growth and democracy, collective bargaining serves the state as well as employers and workers.",
+  "marking_points": [
+   "Introduction: meaning of collective bargaining and the state's interest (2.5 marks)",
+   "First importance to the state explained (3 marks)",
+   "Second importance explained (3 marks)",
+   "Third importance explained (3 marks)",
+   "Fourth importance explained (3 marks)",
+   "Fifth importance explained (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T016",
+  "topic": "Importance of Collective Bargaining to the State, Employers and Employees",
+  "question": "**Past exam 2023/24, Q4.**\n\nCollective bargaining is beneficial to employees and their trade unions. Explain.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining gives employees a collective voice and changes the balance of power that exists when each worker bargains alone with the employer. Its benefits to employees and their unions include the following.\n\n**1. Improved wages and benefits**\n\nBy bargaining together, workers obtain better pay, allowances, health and pension benefits than most could get individually.\n\n**2. Job security**\n\nAgreements protect workers against unfair layoffs and dismissal. In a financial crisis, workers can negotiate alternatives such as pay cuts across the board instead of job losses.\n\n**3. Health and safety**\n\nSafer working conditions, protective equipment and training can be negotiated and written into the agreement.\n\n**4. Legal protection**\n\nWorkers are protected against unfair labour practices, discrimination and harassment, and the agreement can be enforced through the dispute machinery and the National Industrial Court.\n\n**5. Employee voice and participation**\n\nWorkers take part in decisions about their working lives instead of having terms imposed on them.\n\n**Other benefits:** reduced inequality, because groups often paid less (such as women or minorities) benefit from standard agreed rates; **workplace guidance**, because the agreement sets out rights, obligations and grievance procedures and reduces arbitrariness; and a **stronger union**, because successful bargaining builds membership and influence.\n\n**Conclusion**\n\nCollective bargaining therefore improves employees' terms, security and dignity at work and strengthens their unions.",
+  "marking_points": [
+   "Introduction: collective voice and balance of power (2.5 marks)",
+   "First benefit to employees or unions explained (3 marks)",
+   "Second benefit explained (3 marks)",
+   "Third benefit explained (3 marks)",
+   "Fourth benefit explained (3 marks)",
+   "Fifth benefit explained (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T017",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "**Past exam 2018/19, Q6.**\n\nDescribe collective bargaining in the public sector in Nigeria.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nThe public sector consists of government as employer at federal, state and local government levels, together with parastatals, universities and state-owned companies. It is the largest employer of labour in Nigeria. Its aim is service, not profit.\n\n**1. Origin**\n\nWorldwide, collective bargaining began in the private sector, but in Nigeria it took root in the **public sector**, because there was hardly any private sector early in the 20th century. Damachi and Fashoyin (1986) trace trade unionism and labour relations to the **civil service in 1912**.\n\n**2. Wage determination by commissions and fiat**\n\nGovernments have often set aside collective bargaining and fixed wages through **ad hoc wage commissions** or awards, even though Nigeria ratified ILO Convention 98. Examples include the Morgan (1964), Adebo (1971) and Udoji (1974) commissions. Critics describe this as unilateral and undemocratic, because it negates industrial democracy. Years of military rule reinforced fixing wages by decree. There were tripartite moments: in 1981 after the NLC general strike, and the 2019 (₦30,000) and 2024 (₦70,000) minimum wages followed tripartite committees.\n\n**3. The machinery: National Public Service Negotiating Councils (NPSNC)**\n\n- **Council I:** the official side and the Association of Senior Civil Servants of Nigeria (ASCSN), for grade levels 07–14.\n- **Council II:** the official side and the Nigeria Civil Service Union (NCSU) and the typists' and stenographers' union, for clerical, secretarial and executive cadres on grade levels 01–06.\n- **Council III:** the official side and technical, printing, nursing and medical/health workers' unions.\n\n**4. The state as employer and regulator**\n\nThe Presidential Committee on the Consolidation of Emoluments in the Public Sector (2006) addressed the constitution and mandate of the management side, the dual role of the state as both **regulator and employer**, and **fiscal federalism** in public sector bargaining.\n\n**5. Problems**\n\nBargaining is shaped by politics and budgets; agreements are often not implemented, leading to long strikes (for example, ASUU's 2022 strike over the 2009 Agreement); the state can change the rules because it is also the law-maker.\n\n**Conclusion**\n\nPublic sector collective bargaining in Nigeria exists through the NPSNC, but genuine bargaining is limited by commissions, politics and non-implementation.",
+  "marking_points": [
+   "Introduction: meaning of the public sector and its features (2.5 marks)",
+   "Origin: collective bargaining took root in the public sector; civil service 1912 (2.5 marks)",
+   "Wage determination by commissions and fiat, with examples and criticism (3.5 marks)",
+   "NPSNC machinery: Councils I, II and III correctly described (4 marks)",
+   "State as employer and regulator; 2006 Presidential Committee; fiscal federalism (2.5 marks)",
+   "Problems such as non-implementation and political influence (2.5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T018",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "**Past exam 2023/24, Q5.**\n\nThe management of Olojuede Nigeria Limited has invited you to present a seminar paper to its staff on the scope of negotiations and the challenges of collective bargaining in the private sector. Write the paper.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nThe private sector is the part of the economy not owned by government, run by companies and entrepreneurs who seek profit. In the private sector, collective bargaining is used to conclude collective agreements, settle disputes and reach a common understanding between management and the union.\n\n**Levels of bargaining in the private sector**\n\n1. **Organisational (enterprise) level:** between the management of a company such as Olojuede Nigeria Limited and the union branch, on matters peculiar to the company (canteen, shift arrangements, home ownership schemes).\n2. **Industry level:** through the **National Joint Industrial Council (NJIC)** or **Joint Negotiating Council (JNC)**, between the industrial union and the employers' association, on major items (wages, main fringe benefits, hours).\n\nThe relative bargaining strength of the parties decides which items are for negotiation and which only for discussion; a union that fears its branches are weak insists on central negotiation.\n\n**Scope of negotiations**\n\n1. **Wages and benefits:** basic pay, allowances, bonuses, fringe benefits and leave.\n2. **Working conditions:** hours of work, overtime, health and safety.\n3. **Job security:** redundancy and severance terms, protection against unfair dismissal.\n4. **Training and development** of staff.\n\nThe scope may also extend to productivity, changes in work practices, discipline, promotion, pensions and the use of contract workers.\n\n**Challenges of collective bargaining in the private sector**\n\n1. **Economic instability:** inflation, exchange-rate swings and recession limit what employers can pay.\n2. **Global competition:** pressure to cut costs makes employers resist wage increases.\n3. **Employer resistance to unionisation:** some employers discourage workers from joining unions or refuse recognition.\n4. **Casualisation and outsourcing of labour:** many workers are on contract or casual terms and are outside the bargaining unit.\n\n**Conclusion**\n\nEffective bargaining at Olojuede requires mutual recognition, good faith, adequate information and timely implementation of agreements.",
+  "marking_points": [
+   "Introduction: meaning of the private sector and purpose of bargaining (2.5 marks)",
+   "Levels: enterprise level and NJIC/JNC, with the role of bargaining strength (3 marks)",
+   "Scope: at least four areas of negotiation explained (6 marks)",
+   "Challenges: at least four private-sector challenges explained (6 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T019",
+  "topic": "Collective Bargaining in the Public and Private Sectors",
+  "question": "**Past exam 2023/24, Q6.**\n\nYou have been invited to a training programme organised by the National Union of Banks, Insurance and Financial Institutions Employees (NUBIFIE) to educate its members on the distinction between collective bargaining in the public sector and in the private sector. What would you tell them?",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining is the negotiation of terms and conditions of employment between employers and trade unions. The **public sector** is government as employer (ministries, parastatals, universities, state-owned companies), whose aim is service. The **private sector** is owned and run by private persons for profit, as in the banking and insurance industry.\n\n**Distinctions**\n\n1. **Employer:** in the public sector the employer is government, which is also the **regulator and law-maker**; in the private sector the employer is private owners or shareholders.\n2. **Goal:** public sector bargaining is **service- and budget-driven**; private sector bargaining is **profit- and market-driven**.\n3. **Wage determination:** in the public sector, wages are often fixed by **commissions, fiat and political decisions**; in the private sector, by **negotiation** at enterprise or industry level.\n4. **Machinery:** the public sector uses the **National Public Service Negotiating Councils (I, II and III)**; the private sector uses **enterprise bargaining and the NJIC/JNC**.\n5. **Scope:** narrower in the public sector, limited by budget and policy; broader in the private sector, set by bargaining strength and profitability.\n6. **Influences:** politics, public opinion and fiscal federalism in the public sector; market forces, competition and profitability in the private sector.\n7. **Implementation:** public sector agreements are often not implemented, leading to strikes (for example, ASUU); private sector agreements are generally better implemented and enforceable through the courts.\n\nUnion density is also generally higher in the public sector than in the private sector.\n\n**Relevance to NUBIFIE**\n\nBanking and insurance are in the private sector, so NUBIFIE bargains at enterprise level with each bank or insurer and at industry level with the employers' association. Its strength depends on membership, unity and good information rather than political pressure.",
+  "marking_points": [
+   "Introduction: definitions of collective bargaining, public sector and private sector (2.5 marks)",
+   "Employer distinction (government as employer and regulator vs private owners) (2 marks)",
+   "Goal distinction (service/budget vs profit/market) (2 marks)",
+   "Wage determination distinction (commissions and fiat vs negotiation) (2 marks)",
+   "Machinery distinction (NPSNC vs enterprise and NJIC/JNC) (2 marks)",
+   "Scope distinction (2 marks)",
+   "Influences distinction (politics vs market forces) (2 marks)",
+   "Implementation distinction (2 marks)",
+   "Application to NUBIFIE and the banking sector (1 mark)"
+  ]
+ },
+ {
+  "id": "EHR301-T020",
+  "topic": "Constraints to Effective Collective Bargaining",
+  "question": "**Past exam 2021/22, Q6.**\n\nIn 2022, the Academic Staff Union of Universities (ASUU) embarked on an eight-month strike over the Federal Government's failure to implement the 2009 FGN/ASUU Agreement. The conflict shows government insincerity in honouring agreements and domestic factors such as low wages and conditions of service, poor and erratic funding, rising student population and weak institutional autonomy. Several meetings between the two parties yielded no result. List and discuss the factors that might have hindered the effectiveness of collective bargaining between the parties.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nCollective bargaining is the negotiation of terms and conditions of employment between employers and unions. Constraints are the factors that hinder its effectiveness; many are simply the absence of the ILO elements. The ASUU–FGN dispute shows several of them.\n\n**1. Non-implementation of agreements (government insincerity)**\n\nThe strike arose because the Federal Government failed to implement the 2009 Agreement and later memoranda it signed. When agreements are not honoured, the union loses trust and every new round of talks is met with suspicion.\n\n**2. Negotiating in bad faith and unwillingness to shift ground**\n\nMeetings that yield nothing suggest parties attending without a real intention to agree or refusing to make concessions, contrary to the give-and-take nature of bargaining.\n\n**3. Unbalanced power relationship: government as employer and regulator**\n\nGovernment is both the employer and the law-maker. It can change rules, invoke \"no work, no pay\" or use the law against the union, so it can dictate rather than bargain.\n\n**4. Economic and budget constraints**\n\nPoor and erratic funding of universities, a rising student population and pressure on the budget limit what government is willing to commit, and wages depend on budget and political considerations.\n\n**5. Lack of joint authorship of rules**\n\nGovernment sought to impose its own salary platform and payment system instead of agreeing one jointly with the union, which made the union reject it.\n\n**Other factors:** suspicion, prejudice and bias between the parties; political influence; weak institutional autonomy of universities; changes in negotiating teams; late or ineffective use of third-party machinery.\n\n**Conclusion**\n\nEffective bargaining requires good faith, timely implementation of agreements, joint authorship and a more balanced relationship between the parties.",
+  "marking_points": [
+   "Introduction: meaning of collective bargaining and constraints; context of the ASUU strike (2.5 marks)",
+   "First hindrance identified and discussed with reference to the case (3 marks)",
+   "Second hindrance identified and discussed (3 marks)",
+   "Third hindrance identified and discussed (3 marks)",
+   "Fourth hindrance identified and discussed (3 marks)",
+   "Fifth hindrance identified and discussed (3 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T021",
+  "topic": "The Negotiation Process and Preparation",
+  "question": "The negotiating team of the union at Kemta Foods Limited is preparing for wage talks. The union will open by demanding a 25% wage increase but will accept no less than 12%. Management is prepared to grant up to 18%.\n\n(a) Explain the five stages of the negotiation process the team will go through.\n\n(b) Explain the terms target point, resistance point, BATNA and zone of possible agreement (ZOPA), and state the ZOPA in this negotiation.",
+  "marks": 17.5,
+  "model_answer": "**(a) Stages of the negotiation process**\n\n1. **Preparation and planning:** the team studies the issues, sets its goals and limits, estimates management's interests and limits, identifies its alternatives and plans its strategy and concessions. Most negotiations are won or lost here.\n2. **Definition of ground rules:** the parties agree who will negotiate, where, when, the agenda, time limits and what happens if talks stall.\n3. **Clarification and justification:** each side presents its position and supports it with facts (for example, the union cites inflation and wages in comparable firms).\n4. **Bargaining and problem solving:** the give and take: offers, counter-offers, concessions and a search for creative solutions.\n5. **Closure and implementation:** the agreement is written down, ratified and signed, and procedures are set to implement and monitor it.\n\n**(b) Key concepts**\n\n- **Target (aspiration) point:** the outcome a party realistically hopes to achieve.\n- **Resistance (reservation) point:** the least favourable deal a party will accept; beyond it, the party walks away. Here the union's resistance point is **12%** and management's is **18%**.\n- **BATNA (Best Alternative To a Negotiated Agreement):** the best thing a party can do if the negotiation fails (Fisher and Ury, *Getting to Yes*, 1981). A strong BATNA gives power because the party needs the deal less; the resistance point should be set with the BATNA in mind.\n- **Zone of possible agreement (ZOPA):** the overlap between the two parties' resistance points; it is the same idea as the range of practical bargaining.\n\n**ZOPA in this negotiation:** the union will accept no less than 12% and management will grant up to 18%, so the ZOPA is **12% to 18%**. Agreement is possible anywhere in this range; the union's opening demand of 25% is outside it.",
+  "marking_points": [
+   "Preparation and planning explained (2 marks)",
+   "Definition of ground rules explained (2 marks)",
+   "Clarification and justification explained (2 marks)",
+   "Bargaining and problem solving explained (2 marks)",
+   "Closure and implementation explained (2 marks)",
+   "Target point explained (1.5 marks)",
+   "Resistance point explained (1.5 marks)",
+   "BATNA explained (Fisher and Ury) (1.5 marks)",
+   "ZOPA explained as overlap of resistance points (1.5 marks)",
+   "ZOPA correctly stated as 12% to 18% (1.5 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T022",
+  "topic": "Negotiation Strategies and Tactics",
+  "question": "(a) Discuss the four principles of principled negotiation and show how a union could apply each of them in a wage negotiation.\n\n(b) Explain THREE negotiation tactics a union may meet at the bargaining table and how it should counter each.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nPrincipled (interest-based) negotiation was set out by Roger Fisher and William Ury in *Getting to Yes* (1981). It supports integrative bargaining and protects long-term union–management relationships.\n\n**(a) The four principles and their application**\n\n1. **Separate the people from the problem:** deal with emotions and relationships separately from the substance; be soft on people, hard on the problem. *Application:* the union keeps talks respectful even when members are angry about past delays, and attacks the issue rather than individual managers.\n2. **Focus on interests, not positions:** a position is what a party says it wants (for example, a 30% increase); an interest is why it wants it (coping with inflation). *Application:* the union explains that its interest is protecting real wages, which can be met in several ways.\n3. **Invent options for mutual gain:** brainstorm several solutions before deciding. *Application:* the union proposes a phased increase, a productivity bonus or a transport allowance instead of one fixed figure.\n4. **Insist on objective criteria:** judge proposals by fair standards such as market rates, inflation figures, the law and precedent. *Application:* the union backs its claim with official inflation data and the rates paid in comparable firms.\n\n**(b) Tactics and counter-tactics**\n\n1. **Anchoring (high opening):** management opens with a very low offer to pull the outcome towards it. *Counter:* prepare your own figures, do not treat the anchor as the starting point, and respond with your own justified figure.\n2. **Nibbling:** asking for small extra concessions after the deal seems settled. *Counter:* ask for something in return for every extra concession.\n3. **Take it or leave it (Boulwarism):** one \"final\" offer with a refusal to bargain. *Counter:* test it, point to the duty to negotiate in good faith, and use your BATNA or third-party help.\n\n(Other acceptable tactics: good cop / bad cop, deadline pressure, salami tactics, package deals and logrolling, threats, silence.)",
+  "marking_points": [
+   "Introduction: principled negotiation, Fisher and Ury (1.5 marks)",
+   "Separate the people from the problem, explained and applied (2.5 marks)",
+   "Interests, not positions, explained and applied (2.5 marks)",
+   "Options for mutual gain, explained and applied (2.5 marks)",
+   "Objective criteria, explained and applied (2.5 marks)",
+   "First tactic and its counter (2 marks)",
+   "Second tactic and its counter (2 marks)",
+   "Third tactic and its counter (2 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T023",
+  "topic": "Bargaining Power",
+  "question": "The union at a cement company demands a wage increase that would cost the company ₦20 million a year. Management estimates that a strike would cost it ₦15 million in lost production and customers.\n\n(a) Using Chamberlain's concept, calculate the union's bargaining power and interpret the result.\n\n(b) Explain two ways the union could increase its bargaining power under Chamberlain's concept.\n\n(c) Discuss FOUR other factors that determine the bargaining power of a trade union.",
+  "marks": 17.5,
+  "model_answer": "**(a) Union's bargaining power**\n\nBargaining power is the ability of one party to obtain an agreement on its own terms. Neil Chamberlain measured it in terms of costs:\n\nUnion's bargaining power = management's cost of **disagreeing** ÷ management's cost of **agreeing**.\n\nSolution: ₦15 million ÷ ₦20 million = **0.75**.\n\nInterpretation: the ratio is **less than 1**. For management, disagreeing (bearing a strike) costs less than agreeing to the demand, so management is **likely to resist** the union's demand.\n\n**(b) Ways to increase the union's power**\n\n1. **Raise management's cost of disagreeing:** for example, a credible threat of a strike timed for the peak season, when lost production would cost the company more.\n2. **Lower management's cost of agreeing:** for example, phasing the increase over two years or linking it to productivity, so that accepting it costs management less.\n\nEither change pushes the ratio towards or above 1, making management more likely to agree.\n\n**(c) Other factors that determine union bargaining power**\n\n1. **Union density and unity:** a high proportion of workers in the union, acting together, makes a strike more damaging.\n2. **Essential or skilled nature of the work:** workers who are hard to replace have more power; high unemployment and available replacement labour weaken the union.\n3. **Strike fund and members' ability to bear a strike:** under \"no work, no pay\", members who can survive a strike strengthen the union.\n4. **Support from the labour centres and public opinion:** backing from the NLC or TUC and public sympathy raise pressure on the employer.\n\n(Also acceptable: timing, legal protection of union rights, skilled negotiators and good information, the state of the economy and the firm's profitability.)",
+  "marking_points": [
+   "Formula: management's cost of disagreeing ÷ management's cost of agreeing (2 marks)",
+   "Calculation: ₦15m ÷ ₦20m = 0.75 (2 marks)",
+   "Interpretation: below 1, management likely to resist (2.5 marks)",
+   "Two ways: raise management's cost of disagreeing; lower its cost of agreeing (3 marks)",
+   "First factor determining union power explained (2 marks)",
+   "Second factor explained (2 marks)",
+   "Third factor explained (2 marks)",
+   "Fourth factor explained (2 marks)"
+  ]
+ },
+ {
+  "id": "EHR301-T024",
+  "topic": "Negotiation Skills",
+  "question": "A trade union has invited you as a consultant to a training programme to improve its officials' negotiation skills. Discuss FIVE negotiation skills you would teach them and THREE common mistakes they should avoid at the bargaining table.",
+  "marks": 17.5,
+  "model_answer": "**Introduction**\n\nNegotiation skills are the abilities that help a negotiator reach a good agreement while keeping the relationship intact. Union officials need them because collective bargaining is a continuing relationship with the employer.\n\n**Five skills**\n\n1. **Preparation and research:** knowing the issues, the law, the employer's finances, inflation and comparable wages, and setting targets, resistance points and a BATNA before talks begin.\n2. **Active listening and questioning:** giving full attention and checking understanding; using open questions to draw out management's interests, closed questions to confirm commitments, and probing questions to dig deeper; summarising to avoid misunderstanding.\n3. **Persuasion:** convincing management by logic (facts, data, objective criteria), credibility and appeal to shared interests such as the survival of the company.\n4. **Emotional control (emotional intelligence) and patience:** managing anger and panic, staying calm under deadlines and provocative tactics, and being assertive without being aggressive.\n5. **Teamwork:** clear roles (spokesperson, note-taker, analyst, observer), one voice at the table and discipline within the team; using a caucus to consult before conceding.\n\n(Also acceptable: reading non-verbal signals, building rapport and trust, flexibility, problem solving, integrity.)\n\n**Three mistakes to avoid**\n\n1. **Revealing the resistance point too early:** it removes the union's room to bargain.\n2. **Making one-way concessions:** every concession should be traded for something in return.\n3. **Failing to write down and confirm what has been agreed:** this leads to disputes over the meaning of the agreement later.\n\n(Also acceptable: going in unprepared, focusing on positions instead of interests, letting emotions take over, ignoring the other side's need to save face, signing agreements that cannot be implemented.)",
+  "marking_points": [
+   "Introduction: meaning and importance of negotiation skills (1.5 marks)",
+   "First skill explained (2 marks)",
+   "Second skill explained (2 marks)",
+   "Third skill explained (2 marks)",
+   "Fourth skill explained (2 marks)",
+   "Fifth skill explained (2 marks)",
+   "First mistake explained (2 marks)",
+   "Second mistake explained (2 marks)",
+   "Third mistake explained (2 marks)"
+  ]
+ }
+]

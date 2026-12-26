@@ -1,0 +1,184 @@
+[
+ {
+  "id": "EHR305-F001",
+  "course": "EHR305",
+  "topic": "Components of Compensation and Factors Affecting Compensation",
+  "name": "Gross pay",
+  "formula": "Gross pay = Basic pay + Allowances"
+ },
+ {
+  "id": "EHR305-F002",
+  "course": "EHR305",
+  "topic": "Components of Compensation and Factors Affecting Compensation",
+  "name": "Net pay",
+  "formula": "Net pay = Gross pay − Deductions (pension, loans, tax, NHF)"
+ },
+ {
+  "id": "EHR305-F003",
+  "course": "EHR305",
+  "topic": "Benefits and Perquisites",
+  "name": "Pensionable (monthly) emoluments",
+  "formula": "Monthly emoluments = Basic + Housing + Transport"
+ },
+ {
+  "id": "EHR305-F004",
+  "course": "EHR305",
+  "topic": "Benefits and Perquisites",
+  "name": "Pension contributions (Pension Reform Act 2014)",
+  "formula": "Employee = 8% × Monthly emoluments; Employer = 10% × Monthly emoluments (minimum rates)"
+ },
+ {
+  "id": "EHR305-F005",
+  "course": "EHR305",
+  "topic": "Benefits and Perquisites",
+  "name": "National Housing Fund",
+  "formula": "NHF = 2.5% × Monthly basic salary"
+ },
+ {
+  "id": "EHR305-F006",
+  "course": "EHR305",
+  "topic": "Benefits and Perquisites",
+  "name": "Employee Compensation contribution (ECA 2010)",
+  "formula": "ECA = 1% × Total monthly payroll (minimum, paid to NSITF)"
+ },
+ {
+  "id": "EHR305-F007",
+  "course": "EHR305",
+  "topic": "Benefits and Perquisites",
+  "name": "Industrial Training Fund levy",
+  "formula": "ITF = 1% × Annual payroll (5+ employees or turnover ₦50m+)"
+ },
+ {
+  "id": "EHR305-F008",
+  "course": "EHR305",
+  "topic": "Job Analysis and Job Evaluation",
+  "name": "Paired comparison",
+  "formula": "Number of pairs = n(n − 1) ÷ 2"
+ },
+ {
+  "id": "EHR305-F009",
+  "course": "EHR305",
+  "topic": "Job Analysis and Job Evaluation",
+  "name": "Point plan",
+  "formula": "Job points = Σ points for the degree awarded on each factor; Pay = Points × Rate per point"
+ },
+ {
+  "id": "EHR305-F010",
+  "course": "EHR305",
+  "topic": "Job Analysis and Job Evaluation",
+  "name": "Weighted factor plan",
+  "formula": "Score = Σ (Factor weight × Total points × Rating)"
+ },
+ {
+  "id": "EHR305-F011",
+  "course": "EHR305",
+  "topic": "Market-Based Compensation",
+  "name": "Compa-ratio",
+  "formula": "Compa-ratio = Actual pay ÷ Range midpoint × 100%"
+ },
+ {
+  "id": "EHR305-F012",
+  "course": "EHR305",
+  "topic": "Market-Based Compensation",
+  "name": "Market lead or lag",
+  "formula": "Pay = Market rate × (1 ± Lead or lag %)"
+ },
+ {
+  "id": "EHR305-F013",
+  "course": "EHR305",
+  "topic": "Performance-Based Compensation and Incentive Plans",
+  "name": "Merit increase",
+  "formula": "New pay = Old pay × (1 + Merit %)"
+ },
+ {
+  "id": "EHR305-F014",
+  "course": "EHR305",
+  "topic": "Performance-Based Compensation and Incentive Plans",
+  "name": "Profit share per employee",
+  "formula": "Share = Profit-sharing % × Net profit ÷ Number of employees"
+ },
+ {
+  "id": "EHR305-F015",
+  "course": "EHR305",
+  "topic": "Performance-Based Compensation and Incentive Plans",
+  "name": "Halsey plan",
+  "formula": "Earnings = T × R + 50% × (S − T) × R  (33⅓% where standards come from past experience); S = standard time, T = time taken, R = hourly rate"
+ },
+ {
+  "id": "EHR305-F016",
+  "course": "EHR305",
+  "topic": "Performance-Based Compensation and Incentive Plans",
+  "name": "Rowan plan",
+  "formula": "Earnings = T × R + [(S − T) ÷ S] × T × R"
+ },
+ {
+  "id": "EHR305-F017",
+  "course": "EHR305",
+  "topic": "Performance-Based Compensation and Incentive Plans",
+  "name": "Taylor differential piece rate",
+  "formula": "Pay = Units × Low rate if below standard; Units × High rate if at or above standard"
+ },
+ {
+  "id": "EHR305-F018",
+  "course": "EHR305",
+  "topic": "International Compensation",
+  "name": "Balance-sheet package",
+  "formula": "Package = Base + COLA + Housing + Hardship + Foreign service premium (+ other allowances)"
+ },
+ {
+  "id": "EHR305-F019",
+  "course": "EHR305",
+  "topic": "Wages, Wage Differentials and Theories of Compensation",
+  "name": "Expectancy theory (Vroom)",
+  "formula": "Motivation M = Expectancy × Instrumentality × Valence"
+ },
+ {
+  "id": "EHR305-F020",
+  "course": "EHR305",
+  "topic": "Wages, Wage Differentials and Theories of Compensation",
+  "name": "Wage fund theory",
+  "formula": "Average wage = Wage fund ÷ Number of workers"
+ },
+ {
+  "id": "EHR305-F021",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "Range spread (naira)",
+  "formula": "Span = Maximum − Minimum"
+ },
+ {
+  "id": "EHR305-F022",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "Range spread (%)",
+  "formula": "Spread % = (Maximum − Minimum) ÷ Minimum × 100%"
+ },
+ {
+  "id": "EHR305-F023",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "Midpoint",
+  "formula": "Midpoint = (Minimum + Maximum) ÷ 2"
+ },
+ {
+  "id": "EHR305-F024",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "Next step",
+  "formula": "Next step = Previous step × (1 + Step %)"
+ },
+ {
+  "id": "EHR305-F025",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "New grade (from last step)",
+  "formula": "Grade g+1, Step 1 = Grade g, last step × (1 + Inter-grade %)"
+ },
+ {
+  "id": "EHR305-F026",
+  "course": "EHR305",
+  "topic": "Wage and Salary Structures and the Clean Wage",
+  "name": "New grade (from grade minimum)",
+  "formula": "Grade g+1, Step 1 = Grade g, Step 1 × (1 + Inter-grade %)"
+ }
+]

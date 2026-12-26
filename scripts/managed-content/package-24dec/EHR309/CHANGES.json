@@ -1,0 +1,434 @@
+{
+ "course": "EHR309",
+ "changes": [
+  {
+   "id": "EHR309-001 to EHR309-200 (all 200)",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Topic labels written exactly as the guide's topic names, without number prefixes. No question moved topic.",
+   "old": "e.g. \"13. Employability and Labour Market Analysis\"",
+   "new": "e.g. \"Employability Skills and Labour Market Analysis in Nigeria\"",
+   "finding_severity": "rule",
+   "source": "Task rule: topic labels equal to the guide's topic names, no number prefixes"
+  },
+  {
+   "id": "EHR309-131",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Data written into the question (it relied on the question before it). Options and answer C unchanged.",
+   "old": {
+    "question": "Using the same figures (0, 8, 20, 36, 50, 55, 57), what is the marginal product of the 5th worker?"
+   },
+   "new": {
+    "question": "Total product for 0–6 workers is 0, 8, 20, 36, 50, 55, 57. What is the marginal product of the 5th worker?"
+   },
+   "finding_severity": "unclear",
+   "source": "findings_bank02; Python: 55 − 50 = 5"
+  },
+  {
+   "id": "EHR309-142",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Option C changed from 0.5 (same elasticity as a size) to −0.25 so only B is correct. Answer B unchanged.",
+   "old": {
+    "options.C": "0.5"
+   },
+   "new": {
+    "options.C": "−0.25"
+   },
+   "finding_severity": "unclear",
+   "source": "findings_bank02; Python: −10% ÷ 20% = −0.5; guide Lesson 10.2 says we usually look at the size, so 0.5 was also defensible"
+  },
+  {
+   "id": "EHR309-145",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Thousands separator added. Answer A unchanged.",
+   "old": {
+    "options.B": "1200"
+   },
+   "new": {
+    "options.B": "1,200"
+   },
+   "finding_severity": "typo",
+   "source": "findings_bank02"
+  },
+  {
+   "id": "EHR309-154",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Explanation no longer treats hoteling and hot desking as the same. Answer B unchanged.",
+   "old": {
+    "explanation": "Hoteling (hot desking) means workers book shared desks as needed."
+   },
+   "new": {
+    "explanation": "Hoteling: employees reserve (book) a shared workspace in advance instead of having permanent desks. Hot desking is similar but without booking: workers take any free desk on arrival."
+   },
+   "finding_severity": "wrong fact",
+   "source": "findings_bank02; guide Lesson 11.2"
+  },
+  {
+   "id": "EHR309-177",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Awkward stem reworded; options and answer A unchanged. Guide line added (see T12).",
+   "old": {
+    "question": "Workers' contribution to performance-related pay is mainly assessed through:"
+   },
+   "new": {
+    "question": "Under performance-related pay, a worker's reward mainly depends on an assessment of his or her:"
+   },
+   "finding_severity": "guide coverage",
+   "source": "findings_bank02; guide Lesson 12.1 (line added)"
+  },
+  {
+   "id": "EHR309-189",
+   "file": "EHR309_Question_Bank.json",
+   "what_changed": "Explanation now states the base the guide teaches and names the old base in one line. Answer A unchanged; guide, formula sheet and worked example 13.1A changed to the same base, so D (12.0%) is no longer the guide figure.",
+   "old": {
+    "explanation": "12.5%: rate = 9 ÷ 72 × 100 = 12.5%.\nFormula: Underemployment rate = Underemployed ÷ Employed × 100."
+   },
+   "new": {
+    "explanation": "12.5%: rate = 9 ÷ 72 × 100 = 12.5%. The current NBS method (in line with ILO standards) divides the time-related underemployed by the employed; before 2023 the NBS divided by the labour force.\nFormula: Underemployment rate = Underemployed ÷ Employed × 100."
+   },
+   "finding_severity": "wrong fact",
+   "source": "NBS NLFS FAQ (nigerianstat.gov.ng/page/nlfs-faq): underemployment rate = proportion of employed individuals that is underemployed; NBS Q4 2020 report: 15,915,639 ÷ 69,675,468 labour force = 22.8% (old base); Python 9/72 = 12.5"
+  },
+  {
+   "id": "EHR309-T001 to EHR309-T018 (all 18)",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Topic labels written exactly as the guide's topic names, without number prefixes.",
+   "old": "e.g. \"8. Demand for Labour: MRP\"",
+   "new": "e.g. \"Demand for Labour: Marginal Revenue Product and Determinants\"",
+   "finding_severity": "rule",
+   "source": "Task rule"
+  },
+  {
+   "id": "EHR309-T016",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Impossible data fixed: the 12 million (more than the 10 million under 40 hours) became 6 million of the 10 million.",
+   "old": {
+    "question": [
+     "and 12 million work fewer than 20 hours a week and are actively looking for more work."
+    ]
+   },
+   "new": {
+    "question": [
+     "and of these 10 million, 6 million work fewer than 20 hours a week and are actively looking for more work."
+    ]
+   },
+   "finding_severity": "unclear",
+   "source": "findings_guide (logic: the under-20-hours group must be inside the under-40-hours group)"
+  },
+  {
+   "id": "EHR309-T016",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Part (b) recomputed for the corrected data. Marks unchanged.",
+   "old": {
+    "model_answer": [
+     "the 12 million who work under 20 hours",
+     "(4 + 12) ÷ 84 × 100 = 16 ÷ 84 × 100 = **19.05%**",
+     "4.76% or 19.05%"
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "the 6 million who work under 20 hours",
+     "(4 + 6) ÷ 84 × 100 = 10 ÷ 84 × 100 = **11.90%**",
+     "4.76% or 11.90%"
+    ]
+   },
+   "finding_severity": "unclear",
+   "source": "Python: 10/84 = 11.905%"
+  },
+  {
+   "id": "EHR309-T006",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Past exam question restored to its real wording (it is the HR officer, not the employees, who has just finished NYSC).",
+   "old": {
+    "question": [
+     "Kalakuta Limited is an HR consulting firm. Many of its employees, who joined after their NYSC, complain of burnout from long daily commuting in traffic. As the HR manager, which work arrangements would you employ to maximise productivity, and why? (17.5 marks)"
+    ]
+   },
+   "new": {
+    "question": [
+     "Assuming you have just been engaged as the Human Resource Officer in Kalakuta Limited, which is an HR consulting firm, upon the completion of your mandatory NYSC scheme. On assumption of office, the employees approached you to complain of burnout from commuting daily to work, which is also affecting their productivity. Which work arrangements would you employ to solve the problem to maximise employees' productivity and why? (17.5 marks)"
+    ]
+   },
+   "finding_severity": "unclear",
+   "source": "Drive: IRP 314 exam 2023/24, Q6 (as quoted by the guide checker; matches guide T11 theory practice)"
+  },
+  {
+   "id": "EHR309-T006",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Model answer no longer relies on the misquote (employees are not new graduates); hoteling and hot desking separated as in the guide.",
+   "old": {
+    "model_answer": [
+     "keeps collaboration and mentoring for young graduates while",
+     "5. **Hoteling / hot desking.** Shared desks booked as needed.",
+     "to keep culture and train new graduates"
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "keeps collaboration and mentoring while",
+     "5. **Hoteling or hot desking.** Shared desks, booked in advance (hoteling) or taken when free (hot desking).",
+     "to keep culture and train new staff"
+    ]
+   },
+   "finding_severity": "unclear",
+   "source": "Real Q6 wording; guide Lesson 11.2 (hoteling vs hot desking)"
+  },
+  {
+   "id": "EHR309-T008",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Reference to \"the course notes\" removed.",
+   "old": {
+    "question": [
+     "*Case study from the course notes (Human Capital Theory).*"
+    ]
+   },
+   "new": {
+    "question": [
+     "*Case study (Human Capital Theory).*"
+    ]
+   },
+   "finding_severity": "rule",
+   "source": "Lead note: items must stand on their own"
+  },
+  {
+   "id": "EHR309-T009",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Reference to \"the course notes\" removed.",
+   "old": {
+    "question": [
+     "*Case study from the course notes (Human Capital Theory).*"
+    ]
+   },
+   "new": {
+    "question": [
+     "*Case study (Human Capital Theory).*"
+    ]
+   },
+   "finding_severity": "rule",
+   "source": "Lead note: items must stand on their own"
+  },
+  {
+   "id": "EHR309-T011",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Part (a) brought into line with the class note: its six assumptions replace the list that left out closed economy, wage = total compensation, homogeneous firms and two factors. Marks unchanged (any five, 1.5 each).",
+   "old": {
+    "model_answer": [
+     "**(a) Assumptions of labour demand analysis**\n\n1. **Profit maximisation.** The firm's sole objective is to maximise profit, so it hires up to MRP = wage.\n2. **Perfect competition in the product market.** The firm is a price taker; MR = price, so MRP = MPP × P.\n3. **Perfect competition in the labour market.** The firm can hire as many workers as it wants at the going wage; it cannot influence the wage.\n4. **Homogeneous labour.** All workers are equally skilled and productive, so they are interchangeable.\n5. **Perfect knowledge.** The firm knows the productivity of each worker and the prices of its product and inputs.\n6. **Short-run fixed capital.** Capital is fixed and labour is the only variable factor, so diminishing returns apply.\n7. **Labour is perfectly divisible and mobile.** Workers (or hours) can be adjusted freely without cost.\n\n"
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "**(a) Assumptions of labour demand analysis**\n\n1. **All workers have identical abilities (homogeneous labour).** Workers are interchangeable, so one wage and one MRP schedule apply to every worker.\n2. **The wage rate represents total compensation.** The wage stands for all pay and benefits, so the firm compares a single cost of labour with MRP.\n3. **The economy is closed.** There is no migration, so labour supply is limited to workers within the economy.\n4. **Firms are homogeneous and produce one commodity.** Every firm uses the same technology and sells one product, so firms' demand curves can be added up to give the market demand for labour.\n5. **Perfect competition in product and factor markets.** Firms are price takers when selling output and hiring labour, and there are no unions or monopsony, so the firm hires where MRP = wage.\n6. **Firms use only two factors of production, labour and capital.** The firm's only choice is between labour and capital, which keeps the analysis of substitution simple.\n\n"
+    ]
+   },
+   "finding_severity": "class material differs",
+   "source": "Drive class note \"Firm Demand for Labour\" (IRP 314); guide T8 Explain more"
+  },
+  {
+   "id": "EHR309-T005",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Part (a) now leads with the class note's criticisms: productivity measurement, teamwork and the self-employed (missing before); the other points stay as extras. Marks unchanged.",
+   "old": {
+    "model_answer": [
+     "1. **Difficulty of measuring marginal product.** In team production, services, management and the public sector, the output of one extra worker cannot be separated.\n2. **Imperfect competition.** Firms facing a downward-sloping product demand, or monopsony employers, do not hire where the competitive rule holds.\n3. **Wages are not set by the market alone.** Collective bargaining, minimum wage law, government pay scales and custom fix wages.\n4. **Labour is not homogeneous.** Workers differ in skill, effort and experience.\n5. **Objectives other than profit.** Public bodies, NGOs and some private firms pursue welfare, political or social goals.\n6. **Imperfect information.** Firms do not know each worker's exact MRP in advance.\n7. **Labour is not perfectly divisible or mobile.** Workers cannot be hired in fractions; hiring and firing costs make adjustment slow.\n8. **Hiring by connection.**"
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "1. **Productivity measurement.** In many jobs output has no price or cannot be measured (teachers, civil servants, nurses), so MRP cannot be calculated.\n2. **Teamwork.** Where output is produced by teams, an individual worker's contribution cannot be separated.\n3. **Self-employment.** The self-employed pay themselves what they consider necessary, not their MRP.\n4. **Imperfect competition.** Firms facing a downward-sloping product demand, or monopsony employers, do not hire where the competitive rule holds.\n5. **Wages are not set by the market alone.** Trade union agitation, collective bargaining, minimum wage law, government pay scales and custom fix wages.\n6. **Labour is not homogeneous.** Workers differ in skill, effort and experience.\n7. **Objectives other than profit.** Public bodies, NGOs and some private firms pursue welfare, political or social goals.\n8. **Imperfect information.** Firms do not know each worker's exact MRP in advance.\n9. **Labour is not perfectly divisible or mobile.** Workers cannot be hired in fractions; hiring and firing costs make adjustment slow.\n10. **Hiring by connection.**"
+    ]
+   },
+   "finding_severity": "class material differs",
+   "source": "Drive class note \"Firm Demand for Labour\" (IRP 314); guide Lesson 8.2"
+  },
+  {
+   "id": "EHR309-T004",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Two class-note reasons added (lack of satisfaction with the primary job; to acquire experience rather than stay idle). Marks unchanged.",
+   "old": {
+    "model_answer": [
+     "8. **Personal fulfilment and interest.** A second job may provide satisfaction the main job lacks.",
+     "11. **No overtime pay for senior staff.** Workers excluded from overtime look for other ways to raise income."
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "8. **Lack of satisfaction with the primary job.** A second job provides the interest, recognition or fulfilment the main job lacks.",
+     "11. **No overtime pay for senior staff.** Workers excluded from overtime look for other ways to raise income.\n12. **To acquire more experience rather than stay idle.** Workers use a second job to build skills and their CV."
+    ]
+   },
+   "finding_severity": "class material differs",
+   "source": "Drive class note \"Multiple Job Holding\" (IRP 314); guide Lesson 7.2"
+  },
+  {
+   "id": "EHR309-T002",
+   "file": "EHR309_Theory_Questions.json",
+   "what_changed": "Phase labels made the same as the guide; not every trough is a depression.",
+   "old": {
+    "model_answer": [
+     "2. **Peak (boom).**",
+     "3. **Contraction (recession).** Demand and output fall; firms cut hours, freeze hiring and lay off staff; profits fall.",
+     "4. **Trough (depression).**"
+    ]
+   },
+   "new": {
+    "model_answer": [
+     "2. **Peak.**",
+     "3. **Contraction (recession).** Demand and output fall; firms cut hours, freeze hiring and lay off staff; profits fall. A deep and prolonged contraction is called a depression.",
+     "4. **Trough.**"
+    ]
+   },
+   "finding_severity": "unclear",
+   "source": "Guide Lesson 2.3 (expansion = recovery/boom; depression = severe, prolonged contraction)"
+  },
+  {
+   "id": "EHR309-F029",
+   "file": "EHR309_Formulas.json and EHR309_Formulas.md",
+   "what_changed": "Underemployment base changed to the employed (current NBS/ILO method), old base named. Topic labels of all 29 formulas written as the guide's topic names.",
+   "old": {
+    "name": "Underemployment rate",
+    "formula": "Underemployment rate = Underemployed ÷ Labour force × 100"
+   },
+   "new": {
+    "name": "Time-related underemployment rate",
+    "formula": "Underemployment rate = Underemployed ÷ Employed × 100 (current NBS method; before 2023 the NBS divided by the labour force)"
+   },
+   "finding_severity": "wrong fact",
+   "source": "NBS NLFS FAQ; NBS Q4 2020 report (22.8% = underemployed ÷ labour force)"
+  },
+  {
+   "id": "T9.md, Lesson 9.3 Must know",
+   "file": "EHR309_Study_Guide_Platform_Files/T9.md",
+   "what_changed": "One bullet added defining increasing, constant and decreasing returns to scale (needed for EHR309-129).",
+   "old": "",
+   "new": "- **Returns to scale** describe what happens to output when **all** inputs are increased in the same proportion: increasing, constant and decreasing returns; for Cobb-Douglas α + β > 1, = 1, < 1.",
+   "finding_severity": "guide coverage",
+   "source": "findings_bank01 (EHR309-129)"
+  },
+  {
+   "id": "T12.md, Lesson 12.3 Must know",
+   "file": "EHR309_Study_Guide_Platform_Files/T12.md",
+   "what_changed": "Term \"compensating differential\" named under cause (3).",
+   "old": [
+    "(3) **job requirements and risk** (pilots vs teachers);"
+   ],
+   "new": [
+    "(3) **job requirements and risk** (pilots vs teachers): higher pay that makes up for risky or unpleasant work is called a **compensating differential**;"
+   ],
+   "finding_severity": "guide coverage",
+   "source": "findings_bank02 (EHR309-175)"
+  },
+  {
+   "id": "T12.md, Lesson 12.1 Must know",
+   "file": "EHR309_Study_Guide_Platform_Files/T12.md",
+   "what_changed": "Line added on performance-related pay.",
+   "old": [
+    "  - **Living wage:** above the fair wage; provides **reasonable comfort beyond mere subsistence**, taking account of the cost of living.\n"
+   ],
+   "new": [
+    "  - **Living wage:** above the fair wage; provides **reasonable comfort beyond mere subsistence**, taking account of the cost of living.\n  - **Performance-related pay:** part of pay depends on an assessment of the individual's **job performance** (job evaluation, by contrast, rates the job, not the person).\n"
+   ],
+   "finding_severity": "guide coverage",
+   "source": "findings_bank02 (EHR309-177)"
+  },
+  {
+   "id": "T12.md, Lesson 12.2 Must know",
+   "file": "EHR309_Study_Guide_Platform_Files/T12.md",
+   "what_changed": "PAYE named.",
+   "old": [
+    "Other effects: higher tax for workers under a **progressive tax system**,"
+   ],
+   "new": [
+    "Other effects: higher tax for workers under a **progressive tax system** (workers' income tax is deducted from pay by the employer under **PAYE**, Pay As You Earn),"
+   ],
+   "finding_severity": "guide coverage",
+   "source": "findings_bank02 (EHR309-178)"
+  },
+  {
+   "id": "T13.md, Lesson 13.1, Worked example 13.1A and recap",
+   "file": "EHR309_Study_Guide_Platform_Files/T13.md",
+   "what_changed": "Underemployment rate taught on the employed base (current NBS/ILO), old labour-force base named in one line; 13.1A now 9 ÷ 72 = 12.5%.",
+   "old": [
+    "  - Underemployment rate = Underemployed ÷ Labour force × 100.",
+    "Underemployment rate = Underemployed ÷ LF\n",
+    "Underemployment rate = 9 ÷ 75 = **12.0%**.",
+    "underemployment 12.0%.**",
+    "- UR = U ÷ LF; LFPR = LF ÷ working-age population."
+   ],
+   "new": [
+    "  - Time-related underemployment rate = Underemployed ÷ **Employed** × 100 (current NBS method, in line with ILO standards). Before 2023 the NBS divided by the labour force instead (for example 22.8% in Q4 2020).",
+    "Underemployment rate = Underemployed ÷ Employed\n",
+    "Underemployment rate = 9 ÷ 72 = **12.5%**.",
+    "underemployment 12.5%.**",
+    "- UR = U ÷ LF; LFPR = LF ÷ working-age population; underemployment rate = underemployed ÷ employed."
+   ],
+   "finding_severity": "wrong fact",
+   "source": "NBS NLFS FAQ (rate = share of employed); NBS Q4 2020 report (15,915,639 ÷ 69,675,468 = 22.8%, labour-force base); no EHR309/IRP 314 class note covers underemployment (Drive searched); Python 9/72 = 12.5%"
+  },
+  {
+   "id": "T0.md, Formula sheet",
+   "file": "EHR309_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "Formula sheet row matches Lesson 13.1.",
+   "old": [
+    "| 13. Labour Market Analysis in Nigeria | Underemployment rate: Underemployment rate = Underemployed ÷ Labour force × 100 |"
+   ],
+   "new": [
+    "| 13. Labour Market Analysis in Nigeria | Time-related underemployment rate: Underemployment rate = Underemployed ÷ Employed × 100 (before 2023 the NBS divided by the labour force) |"
+   ],
+   "finding_severity": "wrong fact",
+   "source": "as T13"
+  },
+  {
+   "id": "READ ME FIRST - Notes for Eniola.txt",
+   "file": "READ ME FIRST - Notes for Eniola.txt",
+   "what_changed": "Unit value removed (\"2 units\" could not be confirmed; the old IRP 314 workplan shows 3); topic-label note corrected (labels now equal the guide's topic names, no numbers); audit section and CampusIntell signature added.",
+   "old": "EHR309 is taken by ... first semester, 2 units.",
+   "new": "EHR309 is taken by ... first semester.",
+   "finding_severity": "doubtful",
+   "source": "findings_guide; Drive IRP 314 Teaching workplan 2023-24"
+  }
+ ],
+ "self_reference_phrases_cleared": {
+  "count": 2,
+  "items": [
+   "EHR309-T008 question (\"Case study from the course notes\")",
+   "EHR309-T009 question (same)"
+  ],
+  "note": "grep of bank, theory, formulas and guide for 'course notes', 'the notes', 'class notes', 'the guide', 'as taught', 'in class', 'lecture/lecturer', 'slides': only these two were self-references. Remaining hits are a distractor ('Relying only on class notes', EHR309-193), 'lecturer' as an example job in moonlighting items, and the home page's standard 'About this guide' text."
+ },
+ "held": [],
+ "kept_as_class_material": [],
+ "rejected": [],
+ "findings_decisions": {
+  "agreed": [
+   "EHR309-129",
+   "EHR309-131",
+   "EHR309-142",
+   "EHR309-145",
+   "EHR309-175",
+   "EHR309-177",
+   "EHR309-178",
+   "EHR309-T016",
+   "EHR309-T011(a)",
+   "EHR309-T004",
+   "EHR309-T002(b)",
+   "README unit value"
+  ],
+  "agreed_with_better_fix": [
+   "EHR309-154 (explanation now also says what hot desking is)",
+   "Underemployment base (guide 13.1, 13.1A, T0 formula sheet, F029, EHR309-189: employed base taught plus one line naming the pre-2023 labour-force base, as the lead note asked)",
+   "EHR309-T006 (also fixed model-answer lines that relied on the misquote, and hoteling vs hot desking)",
+   "EHR309-T005(a) (class-note points first, other points kept as extras, union agitation named)"
+  ],
+  "rejected": []
+ },
+ "to_be_rebuilt": [
+  "EHR309_Study_Guide_by_CampusIntell.pdf (30 pp)",
+  "guide_platform.html (not included; rebuild from the T files)",
+  "EHR 309 Questions by CampusIntell.pdf",
+  "EHR 309 Answers and Explanations by CampusIntell.pdf",
+  "EHR 309 Formula Sheet by CampusIntell.pdf",
+  "EHR 309 Theory Questions by CampusIntell.pdf",
+  "EHR 309 Theory Model Answers by CampusIntell.pdf"
+ ]
+}

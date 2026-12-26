@@ -7,6 +7,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { IMPORTS } = require('../managed-content/official-banks/imports.cjs')
 const { PRACTICE_RETIRED } = require('../managed-content/owner-rule.cjs')
+const { COURSES: PACKAGE_COURSES } = require('../managed-content/package-24dec-config.cjs')
 
 const ROOT = path.resolve(__dirname, '../..')
 const MIGRATIONS = 'supabase/migrations'
@@ -35,6 +36,7 @@ const CATALOGUE_MIGRATIONS = {
   '20261203100000_finance_200_level_acs213.sql': 'one Finance applicability row only: no course, content link or bank changes',
   '20261215103000_institutional_catalogue_new_courses_13dec.sql': 'four catalogue rows and six applicability rows; the bank imports supply the content links',
   '20261218100000_institutional_catalogue_13dec_a.sql': 'one catalogue row, four applicability rows added and two removed; the bank imports supply the content links',
+  '20261225150000_package_24dec_engine.sql': 'the package publisher only; each new course is counted from the package config',
 }
 const CATALOGUE_COURSES = ['20260923160000_institutional_course_catalogue.sql', '20260930100000_master_course_catalog_v1_1.sql',
   '20261020100000_bua_300l_catalogue_correction.sql', '20261129102000_institutional_catalogue_300_level.sql',
@@ -122,6 +124,15 @@ function readyCourses() {
     assert.equal(IMPORTS.find(row => !row.copyOf && row.contentKey === entry.contentKey).newCourse, true,
       `${entry.contentKey} has no seeded course`)
     if (entry.expected.bank > 0) ready.push({ key: entry.contentKey, questions: entry.expected.bank })
+  }
+  // The owner's package of 24 Dec 2026 (scripts/managed-content/package-24dec-config.cjs): a new course's own migration adds its
+  // catalogue row, link and bank; a changed course publishes its count there. A copy adds neither, as above.
+  for (const { contentKey, copyOf, catalogue, expected } of PACKAGE_COURSES) {
+    if (copyOf) continue
+    const known = ready.find(course => course.key === contentKey)
+    assert.equal(Boolean(known), !catalogue, `${contentKey}: a new course of the package, or one already counted`)
+    if (known) known.questions = expected.questions
+    else ready.push({ key: contentKey, questions: expected.questions })
   }
   return ready.sort((a, b) => (a.key < b.key ? -1 : 1))
 }

@@ -1,0 +1,2602 @@
+[
+ {
+  "id": "EHR309-001",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Economics is best described as the study of how people:",
+  "options": {
+   "A": "Use scarce resources to satisfy unlimited wants",
+   "B": "Make laws to regulate trade",
+   "C": "Keep financial records of business transactions",
+   "D": "Earn the highest possible wages"
+  },
+  "answer": "A",
+  "explanation": "Use scarce resources to satisfy unlimited wants: economics is about choice under scarcity. Wages, records and laws are only parts of economic life."
+ },
+ {
+  "id": "EHR309-002",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "The basic economic problem arises because:",
+  "options": {
+   "A": "Prices keep rising",
+   "B": "Resources are scarce relative to wants",
+   "C": "Governments control production",
+   "D": "Money is not evenly distributed among people"
+  },
+  "answer": "B",
+  "explanation": "Resources are scarce relative to wants, so people must choose. Inequality, inflation and government control are consequences or features, not the basic problem."
+ },
+ {
+  "id": "EHR309-003",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Opportunity cost is:",
+  "options": {
+   "A": "The total cost of all alternatives",
+   "B": "The cost of production per unit",
+   "C": "The next best alternative given up when a choice is made",
+   "D": "The money price of a good"
+  },
+  "answer": "C",
+  "explanation": "The next best alternative forgone is the opportunity cost. A student's forgone salary while studying is an example."
+ },
+ {
+  "id": "EHR309-004",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "A list of wants arranged in order of importance is called a:",
+  "options": {
+   "A": "Demand schedule",
+   "B": "Production possibility curve",
+   "C": "Budget line",
+   "D": "Scale of preference"
+  },
+  "answer": "D",
+  "explanation": "Scale of preference ranks wants so the most pressing are satisfied first."
+ },
+ {
+  "id": "EHR309-005",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Which statement is normative?",
+  "options": {
+   "A": "The minimum wage should be raised to protect workers",
+   "B": "Raising the minimum wage reduced hiring in small firms",
+   "C": "Unemployment rose last year",
+   "D": "Wages in Lagos are higher than in rural areas"
+  },
+  "answer": "A",
+  "explanation": "'Should be raised' is a value judgement, so it is normative. The others describe facts that can be tested (positive economics)."
+ },
+ {
+  "id": "EHR309-006",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Microeconomics studies:",
+  "options": {
+   "A": "National income and the general price level",
+   "B": "The behaviour of individual units such as a worker, a firm or a single market",
+   "C": "Government budgets and the balance of payments",
+   "D": "The economy as a whole"
+  },
+  "answer": "B",
+  "explanation": "Individual units and single markets are the subject of microeconomics. The other options are macroeconomic aggregates."
+ },
+ {
+  "id": "EHR309-007",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Microeconomics is also known as:",
+  "options": {
+   "A": "Income and employment theory",
+   "B": "Public finance",
+   "C": "Price theory",
+   "D": "Development economics"
+  },
+  "answer": "C",
+  "explanation": "Price theory: it explains how prices (including wages) are determined in individual markets. Income and employment theory is macroeconomics."
+ },
+ {
+  "id": "EHR309-008",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Which of these is a macroeconomic issue?",
+  "options": {
+   "A": "The price of bread in one market",
+   "B": "The wage a bank pays its tellers",
+   "C": "The hours a nurse chooses to work each week",
+   "D": "Nigeria's national unemployment rate"
+  },
+  "answer": "D",
+  "explanation": "The national unemployment rate is an aggregate for the whole economy, so it is macroeconomic."
+ },
+ {
+  "id": "EHR309-009",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "The 'fallacy of composition' as a limitation of macroeconomics means that:",
+  "options": {
+   "A": "What is true for the whole may not be true for each part",
+   "B": "Individual behaviour alone determines the level of national income",
+   "C": "Aggregates are always accurate",
+   "D": "Economic theories cannot be tested"
+  },
+  "answer": "A",
+  "explanation": "What is true for the whole may not hold for each part, so aggregates can hide what happens to individuals or sectors."
+ },
+ {
+  "id": "EHR309-010",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Which of the following is an importance of macroeconomics?",
+  "options": {
+   "A": "It determines the exact wage of an individual worker",
+   "B": "It helps government design monetary and fiscal policy",
+   "C": "It measures the satisfaction of one consumer",
+   "D": "It explains how one firm decides its output"
+  },
+  "answer": "B",
+  "explanation": "It helps design monetary and fiscal policy by explaining aggregates such as unemployment, inflation and growth."
+ },
+ {
+  "id": "EHR309-011",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "The reward for labour as a factor of production is:",
+  "options": {
+   "A": "Interest",
+   "B": "Rent",
+   "C": "Wages and salaries",
+   "D": "Profit (normal profit)"
+  },
+  "answer": "C",
+  "explanation": "Wages and salaries reward labour; rent rewards land, interest rewards capital and profit rewards the entrepreneur."
+ },
+ {
+  "id": "EHR309-012",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "The institution that lends to countries with balance-of-payments problems is the:",
+  "options": {
+   "A": "Central Bank of Nigeria",
+   "B": "World Bank",
+   "C": "African Development Bank (AfDB) group",
+   "D": "International Monetary Fund"
+  },
+  "answer": "D",
+  "explanation": "The International Monetary Fund promotes monetary cooperation and lends to countries with balance-of-payments difficulties. The World Bank mainly funds development projects."
+ },
+ {
+  "id": "EHR309-013",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "A fall in the value of the naira is most likely to:",
+  "options": {
+   "A": "Raise the naira cost of imported inputs and the cost of living",
+   "B": "Make foreign goods cheaper in Nigeria",
+   "C": "Reduce the cost of imported machinery",
+   "D": "Lower wage demands by workers"
+  },
+  "answer": "A",
+  "explanation": "A weaker naira raises the naira cost of imports, which raises production costs and the cost of living and fuels wage demands."
+ },
+ {
+  "id": "EHR309-014",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Lionel Robbins defined economics as the science that studies human behaviour as a relationship between:",
+  "options": {
+   "A": "Government and citizens",
+   "B": "Ends and scarce means which have alternative uses",
+   "C": "Workers and employers",
+   "D": "Buyers and sellers in a market"
+  },
+  "answer": "B",
+  "explanation": "Ends and scarce means with alternative uses: Robbins' definition stresses scarcity and choice."
+ },
+ {
+  "id": "EHR309-015",
+  "topic": "Economics: Meaning, Basic Concepts and Branches",
+  "question": "Microeconomics and macroeconomics are best described as:",
+  "options": {
+   "A": "Identical in scope",
+   "B": "Concerned only with government policy",
+   "C": "Interdependent, since total employment is built from firms' hiring decisions",
+   "D": "Completely unrelated branches"
+  },
+  "answer": "C",
+  "explanation": "They are interdependent: aggregates are made up of individual decisions, and aggregate demand affects each firm's demand for labour."
+ },
+ {
+  "id": "EHR309-016",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "The three basic questions every economic system must answer are:",
+  "options": {
+   "A": "How much to save, borrow and invest",
+   "B": "Who to hire, who to pay and who to promote",
+   "C": "What to tax, what to import and what to export to other countries",
+   "D": "What to produce, how to produce and for whom to produce"
+  },
+  "answer": "D",
+  "explanation": "What, how and for whom: every economy must decide these because resources are scarce."
+ },
+ {
+  "id": "EHR309-017",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "In a capitalist economy, resources are allocated mainly through:",
+  "options": {
+   "A": "The price mechanism",
+   "B": "Central planning",
+   "C": "Trade union decisions",
+   "D": "Government rationing"
+  },
+  "answer": "A",
+  "explanation": "The price mechanism, the interaction of demand and supply, allocates resources in a free market economy."
+ },
+ {
+  "id": "EHR309-018",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "Nigeria is best classified as a:",
+  "options": {
+   "A": "Pure socialist economy",
+   "B": "Mixed economy",
+   "C": "Pure capitalist economy",
+   "D": "Traditional subsistence economy"
+  },
+  "answer": "B",
+  "explanation": "Mixed economy: private and public sectors co-exist, with government regulating and providing some goods and services."
+ },
+ {
+  "id": "EHR309-019",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "A labour market is defined as the:",
+  "options": {
+   "A": "Interplay of the demand for and supply of goods and services",
+   "B": "Buying and selling of company shares",
+   "C": "Interplay of the demand for and supply of labour",
+   "D": "Place where government fixes wages"
+  },
+  "answer": "C",
+  "explanation": "The labour market is the interplay of the demand for and supply of labour, where wages and employment are determined."
+ },
+ {
+  "id": "EHR309-020",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "A labour market will exist if there are people who are available to work for:",
+  "options": {
+   "A": "Leisure",
+   "B": "Wealth",
+   "C": "Prestige",
+   "D": "Wages"
+  },
+  "answer": "D",
+  "explanation": "Wages: a labour market requires people willing and available to work for a wage and employers willing to pay it."
+ },
+ {
+  "id": "EHR309-021",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "Growing informalisation of the economy is a peculiar problem of the labour market in Nigeria. This statement is:",
+  "options": {
+   "A": "True",
+   "B": "Not applicable to Nigeria",
+   "C": "False",
+   "D": "Absolutely false"
+  },
+  "answer": "A",
+  "explanation": "True: as formal jobs fail to keep pace with the labour force, most new entrants end up in informal work."
+ },
+ {
+  "id": "EHR309-022",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "The demand for labour is described as a derived demand because:",
+  "options": {
+   "A": "Labour supply depends on population",
+   "B": "Labour is hired for its contribution to producing goods and services",
+   "C": "Workers derive satisfaction from work",
+   "D": "Wages are derived from government policy"
+  },
+  "answer": "B",
+  "explanation": "Labour is wanted for what it helps to produce, so its demand is derived from the demand for the product."
+ },
+ {
+  "id": "EHR309-023",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "Which is NOT a peculiar problem of labour markets in developing countries like Nigeria?",
+  "options": {
+   "A": "A skills mismatch between graduates and the jobs on offer",
+   "B": "High unemployment and underemployment",
+   "C": "Persistent shortage of job seekers in every occupation",
+   "D": "Rural-urban migration"
+  },
+  "answer": "C",
+  "explanation": "A shortage of job seekers everywhere is not a problem in Nigeria; the problems are surplus labour, underemployment, skills mismatch and migration."
+ },
+ {
+  "id": "EHR309-024",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "The phase of the business cycle in which output, employment and investment are rising is:",
+  "options": {
+   "A": "Contraction",
+   "B": "Trough",
+   "C": "Depression",
+   "D": "Expansion"
+  },
+  "answer": "D",
+  "explanation": "Expansion (recovery or boom) is when output, employment and investment rise."
+ },
+ {
+  "id": "EHR309-025",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "The lowest point of the business cycle, after which recovery begins, is the:",
+  "options": {
+   "A": "Trough",
+   "B": "Expansion",
+   "C": "Peak",
+   "D": "Boom"
+  },
+  "answer": "A",
+  "explanation": "The trough is the lowest point of economic activity before recovery."
+ },
+ {
+  "id": "EHR309-026",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "A severe and prolonged contraction in economic activity is called a:",
+  "options": {
+   "A": "Boom",
+   "B": "Depression",
+   "C": "Peak",
+   "D": "Recovery phase"
+  },
+  "answer": "B",
+  "explanation": "A depression is a deep, long recession."
+ },
+ {
+  "id": "EHR309-027",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "Unemployment caused by a recession is called:",
+  "options": {
+   "A": "Seasonal unemployment",
+   "B": "Structural unemployment",
+   "C": "Cyclical unemployment",
+   "D": "Frictional unemployment"
+  },
+  "answer": "C",
+  "explanation": "Cyclical unemployment rises when the economy contracts and falls during expansion."
+ },
+ {
+  "id": "EHR309-028",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "Which of the following is a cause of business cycles?",
+  "options": {
+   "A": "Fixed consumer tastes",
+   "B": "Stable money supply",
+   "C": "Constant and stable government spending",
+   "D": "Fluctuations in investment spending"
+  },
+  "answer": "D",
+  "explanation": "Fluctuations in investment, amplified by the multiplier and accelerator, are a major cause of business cycles."
+ },
+ {
+  "id": "EHR309-029",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "An oil price fall that cuts Nigeria's export revenue and government spending is an example of a:",
+  "options": {
+   "A": "Supply or external shock causing a business cycle",
+   "B": "Structural adjustment",
+   "C": "Psychological cause",
+   "D": "Seasonal change"
+  },
+  "answer": "A",
+  "explanation": "An oil price fall is a supply or external shock that causes a business cycle: it cuts Nigeria's export revenue, government spending and aggregate demand."
+ },
+ {
+  "id": "EHR309-030",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "In the price mechanism, prices act as signals, incentives and:",
+  "options": {
+   "A": "Central planning targets",
+   "B": "Rationing devices",
+   "C": "Tax instruments",
+   "D": "Union demands"
+  },
+  "answer": "B",
+  "explanation": "Prices act as rationing devices: they ration scarce goods among buyers. In the labour market, wages ration scarce skills."
+ },
+ {
+  "id": "EHR309-031",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "question": "The approach to studying the labour market that explains wages mainly through demand and supply is the:",
+  "options": {
+   "A": "Historical approach",
+   "B": "Institutional (bargaining) approach",
+   "C": "Economic (neoclassical) approach",
+   "D": "Legal approach"
+  },
+  "answer": "C",
+  "explanation": "The economic or neoclassical approach uses demand and supply; the institutional approach stresses unions, laws and custom."
+ },
+ {
+  "id": "EHR309-032",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which sector is characterised by regular income on which taxes are paid?",
+  "options": {
+   "A": "The traditional sector",
+   "B": "The unstructured (informal) sector",
+   "C": "The peripheral sector",
+   "D": "The regulated (formal) sector"
+  },
+  "answer": "D",
+  "explanation": "The regulated (formal) sector pays regular, taxed incomes under written contracts. Informal activities are largely untaxed."
+ },
+ {
+  "id": "EHR309-033",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Trade unions are more active in which sector?",
+  "options": {
+   "A": "The organised (formal) sector",
+   "B": "The traditional sector",
+   "C": "The peripheral sector",
+   "D": "The unorganised (informal) sector"
+  },
+  "answer": "A",
+  "explanation": "Unions are strongest in the organised formal sector, where employment is regular and workers are concentrated."
+ },
+ {
+  "id": "EHR309-034",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Given an enabling environment, the informal sector's capability to absorb both new entrants and workers leaving the formal sector is unlimited. This is:",
+  "options": {
+   "A": "Absolutely true",
+   "B": "False",
+   "C": "True",
+   "D": "Partially true"
+  },
+  "answer": "B",
+  "explanation": "False: limited demand, capital and space mean extra entrants reduce earnings per worker; the sector cannot absorb labour without limit."
+ },
+ {
+  "id": "EHR309-035",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "The informal sector in Nigeria has been in existence long before the colonial administration. This statement is:",
+  "options": {
+   "A": "Absolutely false",
+   "B": "False",
+   "C": "True",
+   "D": "Partially false"
+  },
+  "answer": "C",
+  "explanation": "True: crafts, trading and farming existed long before colonial wage employment."
+ },
+ {
+  "id": "EHR309-036",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "The term 'informal sector' was introduced by:",
+  "options": {
+   "A": "Gary Becker",
+   "B": "John Dunlop",
+   "C": "Doeringer and Piore",
+   "D": "Keith Hart"
+  },
+  "answer": "D",
+  "explanation": "Keith Hart introduced it in his study of Ghana (1971); the ILO's 1972 Kenya report popularised it."
+ },
+ {
+  "id": "EHR309-037",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which is a feature of the informal sector?",
+  "options": {
+   "A": "Ease of entry",
+   "B": "Written employment contracts",
+   "C": "Strong trade union presence",
+   "D": "Comprehensive social protection"
+  },
+  "answer": "A",
+  "explanation": "Ease of entry is typical of the informal sector; unions, contracts and social protection belong to the formal sector."
+ },
+ {
+  "id": "EHR309-038",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Skills in the informal sector are acquired mainly through:",
+  "options": {
+   "A": "Collective agreements",
+   "B": "Apprenticeship",
+   "C": "Formal staff training colleges",
+   "D": "University education"
+  },
+  "answer": "B",
+  "explanation": "Apprenticeship is the main route to skills for artisans and traders in the informal sector."
+ },
+ {
+  "id": "EHR309-039",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which of the following is an example of an informal sector activity?",
+  "options": {
+   "A": "A federal ministry",
+   "B": "A listed manufacturing company",
+   "C": "A roadside mechanic workshop",
+   "D": "A commercial bank"
+  },
+  "answer": "C",
+  "explanation": "A roadside mechanic is small, usually unregistered and outside labour regulation, typical of the informal sector."
+ },
+ {
+  "id": "EHR309-040",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "In developing countries, a dual labour market is usually described as a division between:",
+  "options": {
+   "A": "Micro and macro sectors",
+   "B": "Import and export sectors",
+   "C": "Primary and tertiary production",
+   "D": "Formal and informal sectors"
+  },
+  "answer": "D",
+  "explanation": "Formal (modern) and informal (traditional) segments with different pay, security and rules."
+ },
+ {
+  "id": "EHR309-041",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which is a contribution of the informal sector to the Nigerian economy?",
+  "options": {
+   "A": "It absorbs school leavers and retrenched workers",
+   "B": "It eliminates underemployment",
+   "C": "It collects most of the government's tax revenue",
+   "D": "It guarantees pensions for workers"
+  },
+  "answer": "A",
+  "explanation": "It provides jobs and self-employment for school leavers and retrenched workers."
+ },
+ {
+  "id": "EHR309-042",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which is a problem of the informal sector?",
+  "options": {
+   "A": "Excessive regulation by government",
+   "B": "Lack of social security for workers",
+   "C": "Very high capital requirements for entry",
+   "D": "High trade union density"
+  },
+  "answer": "B",
+  "explanation": "Informal workers usually lack pensions, health insurance and other social security."
+ },
+ {
+  "id": "EHR309-043",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "In a non-unionised workplace, wages are usually set:",
+  "options": {
+   "A": "By the National Industrial Court",
+   "B": "Through collective bargaining",
+   "C": "Unilaterally by the employer or by individual negotiation",
+   "D": "By a wage commission"
+  },
+  "answer": "C",
+  "explanation": "Without a union, the employer sets pay alone or negotiates with each worker."
+ },
+ {
+  "id": "EHR309-044",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which practice is common in non-unionised workplaces in Nigeria?",
+  "options": {
+   "A": "Industry-wide collective agreements",
+   "B": "Joint negotiating councils",
+   "C": "Check-off of union dues",
+   "D": "Casualisation and contract staffing"
+  },
+  "answer": "D",
+  "explanation": "Casualisation and contract staffing are common where workers lack union protection."
+ },
+ {
+  "id": "EHR309-045",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Why is overcrowding of the informal sector harmful?",
+  "options": {
+   "A": "Earnings per worker fall as more people share limited demand",
+   "B": "It eliminates competition",
+   "C": "It increases union power",
+   "D": "It raises taxes paid by informal operators"
+  },
+  "answer": "A",
+  "explanation": "More entrants share the same limited market, so earnings per worker fall and underemployment rises."
+ },
+ {
+  "id": "EHR309-046",
+  "topic": "The Informal Sector and Non-unionised Workplaces",
+  "question": "Which is NOT a feature of the informal sector?",
+  "options": {
+   "A": "Irregular incomes",
+   "B": "Registered operations with full tax compliance",
+   "C": "Small scale of operation",
+   "D": "Labour-intensive operations using simple technology"
+  },
+  "answer": "B",
+  "explanation": "Registration and full tax compliance are features of the formal sector, not the informal sector."
+ },
+ {
+  "id": "EHR309-047",
+  "topic": "The Internal Labour Market",
+  "question": "The internal labour market is said to be in operation when:",
+  "options": {
+   "A": "Wages are set by market forces",
+   "B": "Workers are trained outside the organisation",
+   "C": "There are job changes within the same organisation",
+   "D": "Workers are brought in from outside the organisation"
+  },
+  "answer": "C",
+  "explanation": "Vacancies filled by promotion or transfer within the organisation show the internal labour market at work."
+ },
+ {
+  "id": "EHR309-048",
+  "topic": "The Internal Labour Market",
+  "question": "Which of the following is NOT a feature of the internal labour market?",
+  "options": {
+   "A": "Performance evaluation",
+   "B": "Institution of seniority",
+   "C": "Custom",
+   "D": "Large-scale production"
+  },
+  "answer": "D",
+  "explanation": "Large-scale production is not a defining feature; custom, performance evaluation and seniority are."
+ },
+ {
+  "id": "EHR309-049",
+  "topic": "The Internal Labour Market",
+  "question": "The internal labour market concept is mainly associated with:",
+  "options": {
+   "A": "Doeringer and Piore",
+   "B": "Hicks and Alfred Marshall",
+   "C": "Keith Hart",
+   "D": "Lionel Robbins"
+  },
+  "answer": "A",
+  "explanation": "Doeringer and Piore (1971) developed the idea of internal labour markets."
+ },
+ {
+  "id": "EHR309-050",
+  "topic": "The Internal Labour Market",
+  "question": "'Ports of entry' in an internal labour market refer to:",
+  "options": {
+   "A": "Promotion examinations for senior staff",
+   "B": "The limited jobs, usually at lower grades, through which outsiders are hired",
+   "C": "The gates of the factory",
+   "D": "The points where workers leave the firm"
+  },
+  "answer": "B",
+  "explanation": "Ports of entry are the few entry-level positions filled from the external market; higher jobs are filled internally."
+ },
+ {
+  "id": "EHR309-051",
+  "topic": "The Internal Labour Market",
+  "question": "A sequence of jobs through which workers progress by promotion is called a:",
+  "options": {
+   "A": "Job share",
+   "B": "Wage commission",
+   "C": "Job ladder",
+   "D": "Port of entry"
+  },
+  "answer": "C",
+  "explanation": "A job ladder (promotion ladder) arranges jobs so workers move up step by step."
+ },
+ {
+  "id": "EHR309-052",
+  "topic": "The Internal Labour Market",
+  "question": "The use of length of service to decide promotion and layoff is called:",
+  "options": {
+   "A": "Performance appraisal and rating",
+   "B": "Job evaluation",
+   "C": "Market wage setting",
+   "D": "The institution of seniority"
+  },
+  "answer": "D",
+  "explanation": "The institution of seniority rewards length of service."
+ },
+ {
+  "id": "EHR309-053",
+  "topic": "The Internal Labour Market",
+  "question": "A major reason firms develop internal labour markets is:",
+  "options": {
+   "A": "To retain workers with firm-specific skills",
+   "B": "To raise recruitment costs",
+   "C": "To avoid training workers",
+   "D": "To increase labour turnover and bring in new staff"
+  },
+  "answer": "A",
+  "explanation": "Firms want to keep workers whose skills, learned in the firm, are most valuable there."
+ },
+ {
+  "id": "EHR309-054",
+  "topic": "The Internal Labour Market",
+  "question": "Which is an advantage of the internal labour market to the employer?",
+  "options": {
+   "A": "Wages always set below market",
+   "B": "Lower recruitment and training costs",
+   "C": "Elimination of promotion",
+   "D": "A constant inflow of new ideas from outside"
+  },
+  "answer": "B",
+  "explanation": "Filling jobs internally saves recruitment, selection and training costs."
+ },
+ {
+  "id": "EHR309-055",
+  "topic": "The Internal Labour Market",
+  "question": "Which is a disadvantage (inefficiency) of the internal labour market?",
+  "options": {
+   "A": "Higher labour turnover",
+   "B": "Stronger employee loyalty",
+   "C": "Promotion by seniority may reward length of service rather than ability",
+   "D": "More information about internal candidates"
+  },
+  "answer": "C",
+  "explanation": "Seniority-based promotion can put less able people in senior posts; turnover is usually lower, not higher."
+ },
+ {
+  "id": "EHR309-056",
+  "topic": "The Internal Labour Market",
+  "question": "The labour market outside the firm, where hiring is governed by demand and supply, is the:",
+  "options": {
+   "A": "Internal labour market",
+   "B": "Primary sector",
+   "C": "Informal sector",
+   "D": "External labour market"
+  },
+  "answer": "D",
+  "explanation": "The external labour market is the open market outside the firm."
+ },
+ {
+  "id": "EHR309-057",
+  "topic": "The Internal Labour Market",
+  "question": "In dual labour market theory, jobs with good pay, security and promotion prospects form the:",
+  "options": {
+   "A": "Primary sector",
+   "B": "Secondary sector",
+   "C": "Informal sector",
+   "D": "Peripheral fringe"
+  },
+  "answer": "A",
+  "explanation": "The primary sector has strong internal labour markets; the secondary sector has low pay and instability."
+ },
+ {
+  "id": "EHR309-058",
+  "topic": "The Internal Labour Market",
+  "question": "A bank fills its branch manager post by promoting an assistant manager. This illustrates:",
+  "options": {
+   "A": "The external labour market",
+   "B": "The internal labour market",
+   "C": "Moonlighting",
+   "D": "Job sharing"
+  },
+  "answer": "B",
+  "explanation": "Filling a vacancy from within by promotion is the internal labour market."
+ },
+ {
+  "id": "EHR309-059",
+  "topic": "The Internal Labour Market",
+  "question": "Skills that are valuable mainly in the firm where they were learned are:",
+  "options": {
+   "A": "Transferable general skills",
+   "B": "Informal skills",
+   "C": "Firm-specific skills",
+   "D": "General skills"
+  },
+  "answer": "C",
+  "explanation": "Firm-specific skills raise productivity mainly in the training firm, encouraging internal labour markets."
+ },
+ {
+  "id": "EHR309-060",
+  "topic": "The Internal Labour Market",
+  "question": "Internal wage structures in an internal labour market are usually set by:",
+  "options": {
+   "A": "Individual bargaining by all staff",
+   "B": "Wage commissions only",
+   "C": "Daily market auctions",
+   "D": "Job evaluation and grading rules"
+  },
+  "answer": "D",
+  "explanation": "Administrative rules such as job evaluation and grading set internal pay."
+ },
+ {
+  "id": "EHR309-061",
+  "topic": "The Internal Labour Market",
+  "question": "Which group may be unfairly excluded by strong internal labour markets?",
+  "options": {
+   "A": "Outsiders, such as new graduates and women re-entering work",
+   "B": "Senior managers",
+   "C": "Union officials",
+   "D": "Long-serving staff"
+  },
+  "answer": "A",
+  "explanation": "Outsiders, such as new graduates and women re-entering work, may be unfairly excluded, because higher jobs are filled internally and outsiders have limited ports of entry."
+ },
+ {
+  "id": "EHR309-062",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "The individual as a potential supplier of labour is regarded as a:",
+  "options": {
+   "A": "Profit maximiser (firm)",
+   "B": "Utility maximiser",
+   "C": "Unique person",
+   "D": "Price setter"
+  },
+  "answer": "B",
+  "explanation": "In labour supply theory the worker maximises utility from income and leisure."
+ },
+ {
+  "id": "EHR309-063",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "The opportunity cost (price) of an hour of leisure is the:",
+  "options": {
+   "A": "Price of goods",
+   "B": "Tax rate",
+   "C": "Wage rate",
+   "D": "Interest rate"
+  },
+  "answer": "C",
+  "explanation": "An hour of leisure means an hour's wage forgone, so the wage is the price of leisure."
+ },
+ {
+  "id": "EHR309-064",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "An indifference curve in labour supply analysis shows combinations of:",
+  "options": {
+   "A": "Labour and capital that give the same level of output",
+   "B": "Wages and employment in a market",
+   "C": "Prices and quantities demanded",
+   "D": "Income and leisure giving the same satisfaction"
+  },
+  "answer": "D",
+  "explanation": "Income-leisure combinations with equal satisfaction; equal-output combinations are isoquants."
+ },
+ {
+  "id": "EHR309-065",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "______ and ______ are combined to derive the supply curve of labour.",
+  "options": {
+   "A": "The budget line and the indifference curve",
+   "B": "Leisure hours and wages",
+   "C": "Hours of work and wages",
+   "D": "The marginal product of labour and the output price"
+  },
+  "answer": "A",
+  "explanation": "The budget line and indifference curves are combined: each wage gives a new tangency and hours supplied."
+ },
+ {
+  "id": "EHR309-066",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "The slope of the worker's budget line is equal to:",
+  "options": {
+   "A": "The interest rate",
+   "B": "Minus the wage rate",
+   "C": "Non-labour income",
+   "D": "The price level of goods"
+  },
+  "answer": "B",
+  "explanation": "Each extra hour of leisure costs one hour's wage, so the slope is −wage."
+ },
+ {
+  "id": "EHR309-067",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "When the wage rises, the substitution effect leads the worker to:",
+  "options": {
+   "A": "Leave the labour force",
+   "B": "Demand more leisure",
+   "C": "Work more hours",
+   "D": "Work fewer hours"
+  },
+  "answer": "C",
+  "explanation": "Leisure becomes more expensive, so the worker substitutes work for leisure."
+ },
+ {
+  "id": "EHR309-068",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "When the wage rises, the income effect (leisure being a normal good) leads the worker to:",
+  "options": {
+   "A": "Work more hours",
+   "B": "Take a second job",
+   "C": "Keep hours unchanged always",
+   "D": "Work fewer hours"
+  },
+  "answer": "D",
+  "explanation": "Higher income lets the worker 'buy' more leisure, so hours fall."
+ },
+ {
+  "id": "EHR309-069",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "A backward-bending labour supply curve occurs when:",
+  "options": {
+   "A": "The income effect outweighs the substitution effect",
+   "B": "Wages fall below subsistence",
+   "C": "The substitution effect outweighs the income effect",
+   "D": "Labour demand is perfectly elastic"
+  },
+  "answer": "A",
+  "explanation": "When the income effect dominates, higher wages reduce hours supplied."
+ },
+ {
+  "id": "EHR309-070",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "Workers who come to wage employment to earn a fixed sum and then return home are called:",
+  "options": {
+   "A": "Moonlighters",
+   "B": "Target workers",
+   "C": "Part-time workers",
+   "D": "Seasonal workers"
+  },
+  "answer": "B",
+  "explanation": "Target workers aim at a fixed sum (for tax, bride price or fees); higher wages let them reach it sooner and work less."
+ },
+ {
+  "id": "EHR309-071",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "Which is a reason given for the backward-sloping labour supply curve in Sub-Saharan Africa?",
+  "options": {
+   "A": "Absence of family obligations",
+   "B": "An abundant range of consumer goods",
+   "C": "Access to subsistence agriculture as an alternative livelihood",
+   "D": "Very high wages in all sectors"
+  },
+  "answer": "C",
+  "explanation": "Village land and subsistence farming made wage work temporary, so higher pay reduced the hours offered."
+ },
+ {
+  "id": "EHR309-072",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "A worker can work up to 24 hours a day at ₦400 an hour and receives ₦1,000 a day in non-labour income. What is the maximum possible daily income?",
+  "options": {
+   "A": "₦11,600",
+   "B": "₦10,000",
+   "C": "₦9,600",
+   "D": "₦10,600"
+  },
+  "answer": "D",
+  "explanation": "₦10,600: Income = 1,000 + 400 × 24 = 1,000 + 9,600 = 10,600.\nFormula: Income = Non-labour income + Wage × Hours worked."
+ },
+ {
+  "id": "EHR309-073",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "A worker earns ₦600 an hour with ₦3,000 daily non-labour income and takes 15 hours of leisure out of 24. What is the daily income?",
+  "options": {
+   "A": "₦8,400",
+   "B": "₦9,000",
+   "C": "₦17,400",
+   "D": "₦5,400"
+  },
+  "answer": "A",
+  "explanation": "₦8,400: hours worked = 24 − 15 = 9; income = 3,000 + 600 × 9 = 3,000 + 5,400 = 8,400.\nFormula: Income = V + w × (T − Leisure)."
+ },
+ {
+  "id": "EHR309-074",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "When a worker's wage rises from ₦1,000 to ₦1,200 an hour, hours supplied rise from 40 to 44 a week. The elasticity of labour supply is:",
+  "options": {
+   "A": "0.1",
+   "B": "0.5",
+   "C": "2.0",
+   "D": "−0.5"
+  },
+  "answer": "B",
+  "explanation": "0.5: %Δhours = 4 ÷ 40 = 10%; %Δwage = 200 ÷ 1,000 = 20%; elasticity = 10 ÷ 20 = 0.5.\nFormula: Elasticity = % change in hours ÷ % change in wage."
+ },
+ {
+  "id": "EHR309-075",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "When the wage rises from ₦500 to ₦750 an hour, a worker's hours fall from 10 to 9 a day. The elasticity of labour supply is:",
+  "options": {
+   "A": "−0.5",
+   "B": "0.2",
+   "C": "−0.2",
+   "D": "−2.0"
+  },
+  "answer": "C",
+  "explanation": "−0.2: %Δhours = −1 ÷ 10 = −10%; %Δwage = 250 ÷ 500 = 50%; elasticity = −10 ÷ 50 = −0.2 (backward-bending).\nFormula: Elasticity = % change in hours ÷ % change in wage."
+ },
+ {
+  "id": "EHR309-076",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "The worker's equilibrium in the income-leisure model is where the budget line:",
+  "options": {
+   "A": "Crosses the lowest indifference curve",
+   "B": "Is parallel to an indifference curve",
+   "C": "Meets the horizontal axis",
+   "D": "Is tangent to the highest attainable indifference curve"
+  },
+  "answer": "D",
+  "explanation": "Equilibrium is the tangency with the highest attainable indifference curve."
+ },
+ {
+  "id": "EHR309-077",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "question": "Which of the following weakened the backward-bending supply of labour in Africa over time?",
+  "options": {
+   "A": "Wider availability of consumer goods and permanent urban employment",
+   "B": "Return of target migrant labour",
+   "C": "Reduced education",
+   "D": "Greater dependence on subsistence farming"
+  },
+  "answer": "A",
+  "explanation": "As consumer goods spread and workers committed to urban jobs, extra income became more attractive."
+ },
+ {
+  "id": "EHR309-078",
+  "topic": "Human Capital Theory",
+  "question": "Expenditure on education and training is regarded as an investment because it:",
+  "options": {
+   "A": "Is paid by the government",
+   "B": "Yields a flow of benefits over time",
+   "C": "Is a once-off consumption expense only",
+   "D": "Has no opportunity cost"
+  },
+  "answer": "B",
+  "explanation": "Investment is spending that yields future benefits; education raises future earnings and productivity."
+ },
+ {
+  "id": "EHR309-079",
+  "topic": "Human Capital Theory",
+  "question": "Which is an indirect cost of human capital investment?",
+  "options": {
+   "A": "Textbooks",
+   "B": "Tuition fees",
+   "C": "Earnings forgone while studying",
+   "D": "Laboratory and practical charges"
+  },
+  "answer": "C",
+  "explanation": "Earnings forgone are the opportunity cost; fees and books are direct costs."
+ },
+ {
+  "id": "EHR309-080",
+  "topic": "Human Capital Theory",
+  "question": "Which is a direct cost of human capital investment?",
+  "options": {
+   "A": "Earnings forgone",
+   "B": "Lower wage during on-the-job training",
+   "C": "Value of leisure time lost",
+   "D": "Tuition fees"
+  },
+  "answer": "D",
+  "explanation": "Tuition fees are out-of-pocket (direct) costs."
+ },
+ {
+  "id": "EHR309-081",
+  "topic": "Human Capital Theory",
+  "question": "In on-the-job training, the worker's indirect cost is the:",
+  "options": {
+   "A": "Lower wage accepted during the training period",
+   "B": "Fee paid to the employer",
+   "C": "Tax on training allowances",
+   "D": "Cost of the training hall"
+  },
+  "answer": "A",
+  "explanation": "The trainee accepts a lower wage while learning, which is the worker's indirect cost."
+ },
+ {
+  "id": "EHR309-082",
+  "topic": "Human Capital Theory",
+  "question": "Training that raises a worker's productivity in many firms is called:",
+  "options": {
+   "A": "Induction training",
+   "B": "General training",
+   "C": "Informal training",
+   "D": "Specific training"
+  },
+  "answer": "B",
+  "explanation": "General training is useful across firms, so workers usually bear its cost."
+ },
+ {
+  "id": "EHR309-083",
+  "topic": "Human Capital Theory",
+  "question": "Which is a benefit of training to the organisation?",
+  "options": {
+   "A": "Lower productivity",
+   "B": "More wastage of materials",
+   "C": "Less need for detailed supervision",
+   "D": "Higher labour turnover among trained staff"
+  },
+  "answer": "C",
+  "explanation": "Trained staff need less supervision, use materials better and are more productive."
+ },
+ {
+  "id": "EHR309-084",
+  "topic": "Human Capital Theory",
+  "question": "Which is a benefit of training and education to the individual?",
+  "options": {
+   "A": "Exemption from appraisal",
+   "B": "Lower morale",
+   "C": "Guaranteed promotion regardless of performance",
+   "D": "Ability to adapt to changing technology"
+  },
+  "answer": "D",
+  "explanation": "Training helps individuals adapt to new technology and close performance gaps."
+ },
+ {
+  "id": "EHR309-085",
+  "topic": "Human Capital Theory",
+  "question": "A rational person should invest in more education when:",
+  "options": {
+   "A": "The present value of earnings with it exceeds that without it",
+   "B": "Interest rates are high",
+   "C": "Tuition fees are low",
+   "D": "Friends are also studying"
+  },
+  "answer": "A",
+  "explanation": "Compare present values: invest if PV with education (net of costs) is higher."
+ },
+ {
+  "id": "EHR309-086",
+  "topic": "Human Capital Theory",
+  "question": "What is the present value of ₦1,210,000 received at the end of 2 years if the interest rate is 10%?",
+  "options": {
+   "A": "₦1,089,000",
+   "B": "₦1,000,000",
+   "C": "₦1,100,000",
+   "D": "₦1,464,100"
+  },
+  "answer": "B",
+  "explanation": "₦1,000,000: PV = 1,210,000 ÷ 1.10² = 1,210,000 ÷ 1.21 = 1,000,000.\nFormula: PV = Amount ÷ (1 + r)^t."
+ },
+ {
+  "id": "EHR309-087",
+  "topic": "Human Capital Theory",
+  "question": "A salary of ₦2,000,000 is received at the end of year 1. At an interest rate of 5%, its present value is (to the nearest naira):",
+  "options": {
+   "A": "₦1,900,000",
+   "B": "₦2,100,000",
+   "C": "₦1,904,762",
+   "D": "₦1,814,059"
+  },
+  "answer": "C",
+  "explanation": "₦1,904,762: PV = 2,000,000 ÷ 1.05 = 1,904,761.90.\nFormula: PV = Amount ÷ (1 + r)^t."
+ },
+ {
+  "id": "EHR309-088",
+  "topic": "Human Capital Theory",
+  "question": "A higher interest rate makes investment in education:",
+  "options": {
+   "A": "More attractive, because fees fall",
+   "B": "Unaffected, because education is free",
+   "C": "More attractive, because savings earn more",
+   "D": "Less attractive, because future earnings are discounted more heavily"
+  },
+  "answer": "D",
+  "explanation": "Higher r lowers the present value of future earnings, discouraging investment."
+ },
+ {
+  "id": "EHR309-089",
+  "topic": "Human Capital Theory",
+  "question": "Why do young people invest more in education than older people?",
+  "options": {
+   "A": "They have more working years to recover the cost",
+   "B": "They face higher interest rates",
+   "C": "They pay lower tuition",
+   "D": "Their forgone earnings while studying are much higher"
+  },
+  "answer": "A",
+  "explanation": "Young people have more working years to recover the cost of education: a longer remaining working life gives more years of higher earnings to repay the investment."
+ },
+ {
+  "id": "EHR309-090",
+  "topic": "Human Capital Theory",
+  "question": "A salary of ₦1,000,000 grows by 10% a year. What is the salary in year 3 if year 1's salary is ₦1,000,000?",
+  "options": {
+   "A": "₦1,200,000",
+   "B": "₦1,210,000",
+   "C": "₦1,300,000",
+   "D": "₦1,331,000"
+  },
+  "answer": "B",
+  "explanation": "₦1,210,000: year 2 = 1,100,000; year 3 = 1,100,000 × 1.10 = 1,210,000.\nFormula: Salary in year n = Y(1 + g)^(n−1)."
+ },
+ {
+  "id": "EHR309-091",
+  "topic": "Human Capital Theory",
+  "question": "The view that education mainly signals ability to employers rather than raising productivity is the:",
+  "options": {
+   "A": "Dual labour market theory",
+   "B": "Marginal productivity theory of wages",
+   "C": "Screening (signalling) hypothesis",
+   "D": "Human capital hypothesis"
+  },
+  "answer": "C",
+  "explanation": "The screening hypothesis is a criticism of human capital theory."
+ },
+ {
+  "id": "EHR309-092",
+  "topic": "Human Capital Theory",
+  "question": "In apprenticeship, the apprentice's wage:",
+  "options": {
+   "A": "Is fixed for life",
+   "B": "Is paid entirely by government",
+   "C": "Is higher than a skilled worker's",
+   "D": "Rises gradually as the skills of the trade are learned"
+  },
+  "answer": "D",
+  "explanation": "Apprentice wages rise step by step as skills grow."
+ },
+ {
+  "id": "EHR309-093",
+  "topic": "Multiple Job Holding",
+  "question": "Multiple job holding is otherwise known as:",
+  "options": {
+   "A": "Moonlighting",
+   "B": "Job sharing",
+   "C": "Hot desking",
+   "D": "Telecommuting"
+  },
+  "answer": "A",
+  "explanation": "Moonlighting means holding another job outside one's primary employment."
+ },
+ {
+  "id": "EHR309-094",
+  "topic": "Multiple Job Holding",
+  "question": "Internal moonlighting occurs when the second job is:",
+  "options": {
+   "A": "In a different organisation",
+   "B": "Within the same organisation as the primary job",
+   "C": "In the informal sector only",
+   "D": "Done during the primary job's official working hours"
+  },
+  "answer": "B",
+  "explanation": "Internal moonlighting means the second job is within the same organisation as the primary job, for example a lecturer also teaching in the same university's distance learning institute."
+ },
+ {
+  "id": "EHR309-095",
+  "topic": "Multiple Job Holding",
+  "question": "A university law lecturer who also practises as a lawyer in court is engaged in:",
+  "options": {
+   "A": "Job sharing",
+   "B": "Internal moonlighting",
+   "C": "External moonlighting",
+   "D": "Overtime working"
+  },
+  "answer": "C",
+  "explanation": "The second job is in another organisation, so it is external moonlighting."
+ },
+ {
+  "id": "EHR309-096",
+  "topic": "Multiple Job Holding",
+  "question": "Multiple job holding is illegal when the worker:",
+  "options": {
+   "A": "Informs the employer in advance",
+   "B": "Works for a relative",
+   "C": "Works the second job at weekends",
+   "D": "Performs the second job during the hours meant for the primary job"
+  },
+  "answer": "D",
+  "explanation": "Doing the second job during official hours of the primary job is the illegal form."
+ },
+ {
+  "id": "EHR309-097",
+  "topic": "Multiple Job Holding",
+  "question": "Moonlighting in which the worker attends the second job on an ad hoc basis is:",
+  "options": {
+   "A": "Irregular moonlighting",
+   "B": "Internal moonlighting",
+   "C": "Compressed moonlighting",
+   "D": "Regular moonlighting"
+  },
+  "answer": "A",
+  "explanation": "Irregular moonlighting is occasional; regular moonlighting is continuous."
+ },
+ {
+  "id": "EHR309-098",
+  "topic": "Multiple Job Holding",
+  "question": "Which is a reason for multiple job holding?",
+  "options": {
+   "A": "To avoid experience",
+   "B": "To augment pay",
+   "C": "To increase leisure",
+   "D": "To reduce income"
+  },
+  "answer": "B",
+  "explanation": "Augmenting pay is the main reason, especially with low wages and inflation."
+ },
+ {
+  "id": "EHR309-099",
+  "topic": "Multiple Job Holding",
+  "question": "Which is a positive effect of moonlighting?",
+  "options": {
+   "A": "Absenteeism",
+   "B": "Work overload",
+   "C": "Improved skills and access to a wider network",
+   "D": "Conflict of interest"
+  },
+  "answer": "C",
+  "explanation": "Moonlighting can improve skills and networks; the others are negative effects."
+ },
+ {
+  "id": "EHR309-100",
+  "topic": "Multiple Job Holding",
+  "question": "Which is a negative consequence of multiple job holding?",
+  "options": {
+   "A": "Personal fulfilment",
+   "B": "Supplementary income",
+   "C": "Improved job mobility",
+   "D": "Conflict of interest when working for two employers in the same industry"
+  },
+  "answer": "D",
+  "explanation": "Conflict of interest and ethical dilemmas are negative consequences."
+ },
+ {
+  "id": "EHR309-101",
+  "topic": "Multiple Job Holding",
+  "question": "Multiple job holding can worsen unemployment because:",
+  "options": {
+   "A": "One person holds jobs that could employ others",
+   "B": "It increases leisure",
+   "C": "It reduces total income",
+   "D": "It lowers labour supply"
+  },
+  "answer": "A",
+  "explanation": "Jobs taken by moonlighters could have gone to unemployed people."
+ },
+ {
+  "id": "EHR309-102",
+  "topic": "Multiple Job Holding",
+  "question": "Higher-status workers who are not entitled to overtime pay may raise their income by:",
+  "options": {
+   "A": "Part-time work",
+   "B": "Moonlighting",
+   "C": "Job sharing",
+   "D": "Hoteling"
+  },
+  "answer": "B",
+  "explanation": "Moonlighting (taking a second job) is how higher-status workers who are not entitled to overtime pay may raise their income."
+ },
+ {
+  "id": "EHR309-103",
+  "topic": "Multiple Job Holding",
+  "question": "Which is NOT a reason for moonlighting in Nigeria?",
+  "options": {
+   "A": "Delayed salaries",
+   "B": "Job insecurity",
+   "C": "Excessive workload at the primary job",
+   "D": "High cost of living"
+  },
+  "answer": "C",
+  "explanation": "Light, not excessive, workload at the primary job encourages moonlighting."
+ },
+ {
+  "id": "EHR309-104",
+  "topic": "Multiple Job Holding",
+  "question": "Decree No. 34 of 1984 (now an Act) sought to:",
+  "options": {
+   "A": "Fix the national minimum wage",
+   "B": "Create the National Bureau of Statistics (NBS)",
+   "C": "Register trade unions",
+   "D": "Prohibit civil servants from engaging in additional jobs"
+  },
+  "answer": "D",
+  "explanation": "Decree No. 34 of 1984 prohibits public officers, including civil servants, from engaging in private practice, so it was government's attempt to stop civil servants holding additional jobs."
+ },
+ {
+  "id": "EHR309-105",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A firm's demand for labour is called a derived demand because:",
+  "options": {
+   "A": "Labour is demanded for the output it helps to produce",
+   "B": "Workers derive satisfaction from work",
+   "C": "Wages are derived from profits",
+   "D": "Government derives income taxes from the wages workers are paid"
+  },
+  "answer": "A",
+  "explanation": "Labour is wanted for the goods and services it helps produce, so its demand is derived from demand for the product."
+ },
+ {
+  "id": "EHR309-106",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Marginal revenue product (MRP) of labour is:",
+  "options": {
+   "A": "The wage paid to the last worker",
+   "B": "The extra revenue from employing one more worker",
+   "C": "The average revenue per worker",
+   "D": "The total output of all workers"
+  },
+  "answer": "B",
+  "explanation": "MRP is the change in total revenue from hiring one more worker: MRP = MPP × MR."
+ },
+ {
+  "id": "EHR309-107",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A profit-maximising firm in a competitive labour market hires workers up to the point where:",
+  "options": {
+   "A": "Total product is at its maximum",
+   "B": "The wage is at its lowest",
+   "C": "MRP equals the wage",
+   "D": "Average product is at its maximum"
+  },
+  "answer": "C",
+  "explanation": "Hire while MRP ≥ wage; the last worker hired has MRP equal to (or just above) the wage."
+ },
+ {
+  "id": "EHR309-108",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "In a perfectly competitive product market, MRP is equal to:",
+  "options": {
+   "A": "Total product × price",
+   "B": "Marginal cost × wage",
+   "C": "Average product × wage",
+   "D": "Marginal physical product × price of output"
+  },
+  "answer": "D",
+  "explanation": "With a constant price, MR = P, so MRP = MPP × P (also called VMP)."
+ },
+ {
+  "id": "EHR309-109",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Which is a determinant of the demand for labour?",
+  "options": {
+   "A": "The demand for the product labour helps to produce",
+   "B": "The worker's own preference for leisure over income",
+   "C": "Non-labour income of households",
+   "D": "The number of public holidays"
+  },
+  "answer": "A",
+  "explanation": "Product demand drives labour demand. Leisure preference and non-labour income affect labour supply."
+ },
+ {
+  "id": "EHR309-110",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A fall in the price of capital that can replace labour will most likely:",
+  "options": {
+   "A": "Increase labour supply",
+   "B": "Reduce the demand for labour through substitution",
+   "C": "Raise the MRP of all workers",
+   "D": "Increase wages in all industries"
+  },
+  "answer": "B",
+  "explanation": "Cheaper substitute capital reduces the demand for labour through substitution: firms replace workers with machines."
+ },
+ {
+  "id": "EHR309-111",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Which of the following does NOT shift a firm's demand for labour?",
+  "options": {
+   "A": "A change in the price of capital",
+   "B": "A change in technology",
+   "C": "A change in the wage rate",
+   "D": "A change in product demand"
+  },
+  "answer": "C",
+  "explanation": "A wage change moves the firm along its labour demand curve; the others shift the curve."
+ },
+ {
+  "id": "EHR309-112",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Which is a reason marginal revenue product theory may not apply in reality?",
+  "options": {
+   "A": "Firms always know each worker's output",
+   "B": "All labour markets are perfectly competitive",
+   "C": "Wages are always flexible",
+   "D": "The contribution of one worker is hard to measure in team or service work"
+  },
+  "answer": "D",
+  "explanation": "Team production, services and the public sector make individual marginal output hard to measure; wages are also set by unions, law and custom."
+ },
+ {
+  "id": "EHR309-113",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Which assumption underlies the simple theory of labour demand?",
+  "options": {
+   "A": "Firms aim to maximise profit",
+   "B": "Wages are fixed by government",
+   "C": "Workers are all different in skill",
+   "D": "Firms have no knowledge of output"
+  },
+  "answer": "A",
+  "explanation": "Profit maximisation, homogeneous labour, perfect competition and full information are the standard assumptions."
+ },
+ {
+  "id": "EHR309-114",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Total output with 3 workers is 38 units and with 4 workers is 48 units. If each unit sells for ₦20, the MRP of the 4th worker is:",
+  "options": {
+   "A": "₦960",
+   "B": "₦200",
+   "C": "₦260",
+   "D": "₦240"
+  },
+  "answer": "B",
+  "explanation": "₦200: MPP = 48 − 38 = 10 units; MRP = 10 × 20 = 200.\nFormula: MRP = MPP × Price."
+ },
+ {
+  "id": "EHR309-115",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Output for 1 to 6 workers is 10, 25, 38, 48, 55, 60 units. The product sells at ₦20 and the wage is ₦200. How many workers should the firm hire?",
+  "options": {
+   "A": "6",
+   "B": "3",
+   "C": "4",
+   "D": "5"
+  },
+  "answer": "C",
+  "explanation": "4: MPP = 10, 15, 13, 10, 7, 5; MRP = 200, 300, 260, 200, 140, 100. Hire while MRP ≥ ₦200: worker 4 has MRP 200, worker 5 has 140.\nRule: hire up to MRP = wage."
+ },
+ {
+  "id": "EHR309-116",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A worker adds 12 units of output and the marginal revenue of each unit is ₦150. What is the worker's MRP?",
+  "options": {
+   "A": "₦150",
+   "B": "₦162",
+   "C": "₦1,500",
+   "D": "₦1,800"
+  },
+  "answer": "D",
+  "explanation": "₦1,800: MRP = MPP × MR = 12 × 150 = 1,800.\nFormula: MRP = MPP × MR."
+ },
+ {
+  "id": "EHR309-117",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A drinks firm sells at ₦11 a unit and pays ₦2,500 per worker. Output is 4,719 units with 17 workers, 4,957 with 18 and 5,168 with 19. Should it hire the 19th worker?",
+  "options": {
+   "A": "No, the 19th worker's MRP (₦2,321) is below the wage",
+   "B": "Yes, because total output still rises",
+   "C": "Yes, the 19th worker's MRP is above the wage",
+   "D": "No, because the 18th worker's MRP is also below the wage"
+  },
+  "answer": "A",
+  "explanation": "No: MRP(18th) = (4957 − 4719) × 11 = 2,618 ≥ 2,500, so hire the 18th; MRP(19th) = (5168 − 4957) × 11 = 2,321 < 2,500. Hire 18.\nRule: hire while MRP ≥ wage."
+ },
+ {
+  "id": "EHR309-118",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "Government imposes a tax on employers per worker hired. The likely effect on labour demand is:",
+  "options": {
+   "A": "MRP of each worker rises",
+   "B": "Demand for labour falls as the cost of hiring rises",
+   "C": "Demand for labour rises",
+   "D": "No effect, since the whole of the tax falls on workers instead"
+  },
+  "answer": "B",
+  "explanation": "A tax per worker raises the effective cost of labour, so firms hire fewer workers or substitute capital."
+ },
+ {
+  "id": "EHR309-119",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "question": "A wage subsidy paid to firms for each new graduate hired will most likely:",
+  "options": {
+   "A": "Reduce graduate employment",
+   "B": "Leave graduate employment completely unchanged",
+   "C": "Increase the demand for graduate labour",
+   "D": "Reduce the MRP of graduates"
+  },
+  "answer": "C",
+  "explanation": "The subsidy lowers the net cost of hiring graduates, so firms hire more of them."
+ },
+ {
+  "id": "EHR309-120",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "The short run in production theory is a period in which:",
+  "options": {
+   "A": "Only labour is fixed",
+   "B": "No factor can be changed",
+   "C": "All factors are variable",
+   "D": "At least one factor of production is fixed"
+  },
+  "answer": "D",
+  "explanation": "In the short run at least one factor (usually capital) is fixed; in the long run all factors are variable."
+ },
+ {
+  "id": "EHR309-121",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "In the short run, labour is regarded as a ______ factor.",
+  "options": {
+   "A": "Variable",
+   "B": "Fixed",
+   "C": "Free",
+   "D": "Constant"
+  },
+  "answer": "A",
+  "explanation": "Labour can be varied in the short run, while plant and machinery are fixed."
+ },
+ {
+  "id": "EHR309-122",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "The law of diminishing returns states that as more of a variable factor is added to a fixed factor:",
+  "options": {
+   "A": "Marginal product always remains constant",
+   "B": "The marginal product eventually falls",
+   "C": "Total product falls immediately",
+   "D": "Average product rises forever"
+  },
+  "answer": "B",
+  "explanation": "Beyond a point each extra worker adds less output than the previous one."
+ },
+ {
+  "id": "EHR309-123",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "When marginal product is zero, total product is:",
+  "options": {
+   "A": "Falling",
+   "B": "At its minimum",
+   "C": "At its maximum",
+   "D": "Zero"
+  },
+  "answer": "C",
+  "explanation": "TP rises while MP is positive, peaks when MP = 0 and falls when MP is negative."
+ },
+ {
+  "id": "EHR309-124",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "When marginal product is above average product, average product is:",
+  "options": {
+   "A": "Constant at zero",
+   "B": "Falling",
+   "C": "At its maximum",
+   "D": "Rising"
+  },
+  "answer": "D",
+  "explanation": "If the last worker adds more than the average, the average rises; MP cuts AP at AP's maximum."
+ },
+ {
+  "id": "EHR309-125",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "An isoquant shows:",
+  "options": {
+   "A": "Combinations of labour and capital that produce the same output",
+   "B": "Combinations of income and leisure that give equal satisfaction",
+   "C": "Combinations of inputs with equal cost",
+   "D": "The wage at each level of employment"
+  },
+  "answer": "A",
+  "explanation": "An isoquant joins input combinations giving the same output; equal-cost combinations form an isocost line."
+ },
+ {
+  "id": "EHR309-126",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "The slope of an isocost line (capital on the vertical axis) is:",
+  "options": {
+   "A": "−MPK/w",
+   "B": "−w/r, the ratio of the wage to the price of capital",
+   "C": "MPL × w",
+   "D": "−r/w"
+  },
+  "answer": "B",
+  "explanation": "Spending more on labour by one unit requires w/r less capital, so the slope is −w/r."
+ },
+ {
+  "id": "EHR309-127",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "The least-cost combination of labour and capital is where:",
+  "options": {
+   "A": "MPL = MPK",
+   "B": "Total product is maximum",
+   "C": "MPL/w = MPK/r",
+   "D": "w = r"
+  },
+  "answer": "C",
+  "explanation": "Cost is minimised where the last naira spent on each factor gives the same extra output: MPL/w = MPK/r."
+ },
+ {
+  "id": "EHR309-128",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "An expansion path shows:",
+  "options": {
+   "A": "Movements along one isoquant",
+   "B": "The trend of the business cycle",
+   "C": "How the wage changes over time",
+   "D": "The least-cost input combinations as output increases"
+  },
+  "answer": "D",
+  "explanation": "It joins tangency points of isoquants and isocosts at different output levels."
+ },
+ {
+  "id": "EHR309-129",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "Doubling all inputs and getting more than double the output is called:",
+  "options": {
+   "A": "Increasing returns to scale",
+   "B": "Decreasing returns to scale",
+   "C": "Constant returns to scale",
+   "D": "Diminishing marginal returns"
+  },
+  "answer": "A",
+  "explanation": "Output rising more than proportionately to all inputs is increasing returns to scale."
+ },
+ {
+  "id": "EHR309-130",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "Total product for 0–6 workers is 0, 8, 20, 36, 50, 55, 57. What is the average product of 4 workers?",
+  "options": {
+   "A": "14",
+   "B": "12.5",
+   "C": "16.67",
+   "D": "50"
+  },
+  "answer": "B",
+  "explanation": "12.5: AP = TP ÷ L = 50 ÷ 4 = 12.5.\nFormula: AP = TP ÷ L."
+ },
+ {
+  "id": "EHR309-131",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "Total product for 0–6 workers is 0, 8, 20, 36, 50, 55, 57. What is the marginal product of the 5th worker?",
+  "options": {
+   "A": "14",
+   "B": "11",
+   "C": "5",
+   "D": "55"
+  },
+  "answer": "C",
+  "explanation": "5: MP = TP(5) − TP(4) = 55 − 50 = 5.\nFormula: MP = ΔTP ÷ ΔL."
+ },
+ {
+  "id": "EHR309-132",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "With total product 0, 8, 20, 36, 50, 55, 57 for 0–6 workers, diminishing marginal returns set in with the:",
+  "options": {
+   "A": "3rd worker",
+   "B": "6th worker",
+   "C": "2nd worker",
+   "D": "4th worker"
+  },
+  "answer": "D",
+  "explanation": "MP = 8, 12, 16, 14, 5, 2. MP is highest for worker 3 (16) and falls from worker 4 (14)."
+ },
+ {
+  "id": "EHR309-133",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "Output is Y = 10L^0.5 K^0.5. With L = 36 and K = 81, what is the marginal product of labour?",
+  "options": {
+   "A": "7.5",
+   "B": "540",
+   "C": "3.33",
+   "D": "15"
+  },
+  "answer": "A",
+  "explanation": "7.5: Y = 10 × 6 × 9 = 540; MPL = 0.5 × Y ÷ L = 0.5 × 540 ÷ 36 = 7.5.\nFormula: MPL = αY ÷ L for Y = AL^α K^(1−α)."
+ },
+ {
+  "id": "EHR309-134",
+  "topic": "Production Theory and Expansion Paths",
+  "question": "A firm with Y = L^0.5 K^0.5 has a budget of ₦48,000. The wage is ₦400 and the price of capital is ₦800. What is the least-cost (output-maximising) quantity of labour?",
+  "options": {
+   "A": "120",
+   "B": "60",
+   "C": "30",
+   "D": "40"
+  },
+  "answer": "B",
+  "explanation": "60: with equal exponents, half the budget goes on each input. L = 0.5 × 48,000 ÷ 400 = 60; K = 0.5 × 48,000 ÷ 800 = 30. Check: MPL/w = MPK/r since K/L = w/r = 0.5.\nRule: MPL/w = MPK/r."
+ },
+ {
+  "id": "EHR309-135",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "The firm's short-run demand curve for labour is the:",
+  "options": {
+   "A": "Supply curve of labour",
+   "B": "Total product curve",
+   "C": "Downward-sloping portion of its MRP curve",
+   "D": "Average product curve"
+  },
+  "answer": "C",
+  "explanation": "Each point on the MRP curve shows how many workers are hired at each wage."
+ },
+ {
+  "id": "EHR309-136",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "The demand curve for labour slopes downward because of:",
+  "options": {
+   "A": "Increasing returns to scale in production",
+   "B": "Rising wages",
+   "C": "Trade union pressure",
+   "D": "Diminishing marginal returns to labour"
+  },
+  "answer": "D",
+  "explanation": "As more workers are added, MPP and MRP fall, so firms hire more only at lower wages."
+ },
+ {
+  "id": "EHR309-137",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "A rise in the price of the firm's product will cause the labour demand curve to:",
+  "options": {
+   "A": "Shift to the right",
+   "B": "Shift to the left (inwards)",
+   "C": "Stay unchanged",
+   "D": "Become vertical"
+  },
+  "answer": "A",
+  "explanation": "Higher price raises MRP at every employment level, shifting demand right."
+ },
+ {
+  "id": "EHR309-138",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "A fall in the demand for the product produced by labour will cause the demand curve for labour to:",
+  "options": {
+   "A": "Shift right",
+   "B": "Shift left",
+   "C": "Remain unchanged",
+   "D": "Become perfectly elastic"
+  },
+  "answer": "B",
+  "explanation": "Lower product demand reduces MRP at every employment level, so labour demand shifts left."
+ },
+ {
+  "id": "EHR309-139",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "A fall in the wage rate, all else equal, causes:",
+  "options": {
+   "A": "A shift to the left of the whole labour demand curve",
+   "B": "A fall in MRP",
+   "C": "An extension along the labour demand curve",
+   "D": "A shift right of labour demand"
+  },
+  "answer": "C",
+  "explanation": "A wage change moves the firm along its demand curve; shifts come from other factors."
+ },
+ {
+  "id": "EHR309-140",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "The elasticity of demand for labour is higher when:",
+  "options": {
+   "A": "Labour costs are a small share of total cost",
+   "B": "Product demand is inelastic",
+   "C": "There are no substitutes for labour",
+   "D": "Capital can easily be substituted for labour"
+  },
+  "answer": "D",
+  "explanation": "Easy substitution of capital for labour makes demand for labour more elastic (Hicks-Marshall rules)."
+ },
+ {
+  "id": "EHR309-141",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "According to the Hicks-Marshall rules, labour demand is more inelastic when:",
+  "options": {
+   "A": "Labour costs are a small share of total costs",
+   "B": "Other inputs are in very elastic supply to the firm",
+   "C": "Substitutes for labour are many",
+   "D": "Product demand is very elastic"
+  },
+  "answer": "A",
+  "explanation": "When labour is a small share of costs, a wage rise barely affects price and output: 'the importance of being unimportant'."
+ },
+ {
+  "id": "EHR309-142",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "When the wage rises from ₦1,000 to ₦1,200, employment falls from 500 to 450. The wage elasticity of labour demand is:",
+  "options": {
+   "A": "2",
+   "B": "−0.5",
+   "C": "−0.25",
+   "D": "−0.1"
+  },
+  "answer": "B",
+  "explanation": "−0.5: %ΔL = (450 − 500) ÷ 500 = −10%; %Δw = 20%; elasticity = −10 ÷ 20 = −0.5 (inelastic).\nFormula: Ed = %ΔL ÷ %Δw."
+ },
+ {
+  "id": "EHR309-143",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "Labour demand elasticity is -1.5. If the wage rises by 10%, employment of 2,000 workers will fall to:",
+  "options": {
+   "A": "1,400",
+   "B": "1,970",
+   "C": "1,700",
+   "D": "1,800"
+  },
+  "answer": "C",
+  "explanation": "1,700: %ΔL = −1.5 × 10% = −15%; 2,000 × (1 − 0.15) = 1,700.\nFormula: %ΔL = Ed × %Δw."
+ },
+ {
+  "id": "EHR309-144",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "Labour demand is Ld = 1,400 − W and labour supply is Ls = W − 200 (W in naira per day). What is the equilibrium wage?",
+  "options": {
+   "A": "₦700",
+   "B": "₦1,000",
+   "C": "₦600",
+   "D": "₦800"
+  },
+  "answer": "D",
+  "explanation": "₦800: set 1,400 − W = W − 200, so 2W = 1,600 and W = 800; employment = 600.\nRule: equilibrium where Ld = Ls."
+ },
+ {
+  "id": "EHR309-145",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "With Ld = 1,400 − W and Ls = W − 200, a minimum wage of ₦1,100 is imposed. How many workers are unemployed?",
+  "options": {
+   "A": "600",
+   "B": "1,200",
+   "C": "300",
+   "D": "900"
+  },
+  "answer": "A",
+  "explanation": "600: Ld = 1,400 − 1,100 = 300; Ls = 1,100 − 200 = 900; unemployment = 900 − 300 = 600.\nFormula: Unemployment = Ls − Ld at the minimum wage."
+ },
+ {
+  "id": "EHR309-146",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "A minimum wage set below the equilibrium wage will:",
+  "options": {
+   "A": "Reduce labour supply",
+   "B": "Have no effect on employment",
+   "C": "Raise the market wage",
+   "D": "Create unemployment in the market"
+  },
+  "answer": "B",
+  "explanation": "A floor below equilibrium is not binding; the market wage stays at equilibrium."
+ },
+ {
+  "id": "EHR309-147",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "A minimum wage set above the equilibrium wage leads to:",
+  "options": {
+   "A": "Equilibrium wage",
+   "B": "Shortage of labour",
+   "C": "Unemployment",
+   "D": "Excess demand for labour"
+  },
+  "answer": "C",
+  "explanation": "Above equilibrium, more people want to work than firms want to hire: surplus labour, i.e. unemployment."
+ },
+ {
+  "id": "EHR309-148",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "The wage rate at which the quantity of labour demanded equals the quantity supplied is the:",
+  "options": {
+   "A": "Minimum wage",
+   "B": "Living (subsistence) wage",
+   "C": "Real wage",
+   "D": "Equilibrium wage"
+  },
+  "answer": "D",
+  "explanation": "The equilibrium (market-clearing) wage clears the labour market."
+ },
+ {
+  "id": "EHR309-149",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "question": "In the long run, the labour demand curve is usually:",
+  "options": {
+   "A": "More elastic than in the short run",
+   "B": "Perfectly inelastic",
+   "C": "Less elastic than in the short run",
+   "D": "Identical to the short run"
+  },
+  "answer": "A",
+  "explanation": "In the long run firms can change capital and substitute away from labour, so demand is more elastic."
+ },
+ {
+  "id": "EHR309-150",
+  "topic": "Employers' Working Arrangements",
+  "question": "Working from home or another location using information technology is called:",
+  "options": {
+   "A": "Job sharing",
+   "B": "Telecommuting (remote work)",
+   "C": "Shift work",
+   "D": "Compressed work week schedule"
+  },
+  "answer": "B",
+  "explanation": "Telecommuting means working remotely and staying connected through technology."
+ },
+ {
+  "id": "EHR309-151",
+  "topic": "Employers' Working Arrangements",
+  "question": "An arrangement where two employees share the duties and pay of one full-time job is:",
+  "options": {
+   "A": "Flexitime",
+   "B": "Hoteling",
+   "C": "Job sharing",
+   "D": "Moonlighting"
+  },
+  "answer": "C",
+  "explanation": "Job sharing splits one full-time position between two people."
+ },
+ {
+  "id": "EHR309-152",
+  "topic": "Employers' Working Arrangements",
+  "question": "Working a full week's hours in fewer than five days is called a:",
+  "options": {
+   "A": "Job share",
+   "B": "Flexitime (flexible) schedule",
+   "C": "Part-time job",
+   "D": "Compressed work week"
+  },
+  "answer": "D",
+  "explanation": "A compressed work week fits a full week's hours into fewer than five days, for example 40 hours in four 10-hour days."
+ },
+ {
+  "id": "EHR309-153",
+  "topic": "Employers' Working Arrangements",
+  "question": "Flexitime allows employees to:",
+  "options": {
+   "A": "Choose their start and finish times around fixed core hours",
+   "B": "Work only at weekends",
+   "C": "Share one job with a colleague",
+   "D": "Hold two jobs at once"
+  },
+  "answer": "A",
+  "explanation": "Flexitime gives choice over start and finish times, usually around core hours."
+ },
+ {
+  "id": "EHR309-154",
+  "topic": "Employers' Working Arrangements",
+  "question": "A workplace where employees reserve desks rather than have permanent ones is practising:",
+  "options": {
+   "A": "Job sharing",
+   "B": "Hoteling",
+   "C": "Compressed work week",
+   "D": "Telecommuting"
+  },
+  "answer": "B",
+  "explanation": "Hoteling: employees reserve (book) a shared workspace in advance instead of having permanent desks. Hot desking is similar but without booking: workers take any free desk on arrival."
+ },
+ {
+  "id": "EHR309-155",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which work arrangement best addresses burnout caused by long daily commuting?",
+  "options": {
+   "A": "Split shifts",
+   "B": "Compulsory overtime on weekdays",
+   "C": "Remote work or a hybrid schedule",
+   "D": "Longer core hours"
+  },
+  "answer": "C",
+  "explanation": "Remote or hybrid work cuts commuting days directly, reducing fatigue and cost."
+ },
+ {
+  "id": "EHR309-156",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which is a disadvantage of remote work to the employer?",
+  "options": {
+   "A": "Wider talent pool",
+   "B": "Lower office costs",
+   "C": "Reduced absenteeism",
+   "D": "Difficulty in supervising and building team culture"
+  },
+  "answer": "D",
+  "explanation": "Supervision and team cohesion are harder; the others are advantages."
+ },
+ {
+  "id": "EHR309-157",
+  "topic": "Employers' Working Arrangements",
+  "question": "A firm moves staff from five 8-hour days to a compressed week of 4 days with the same 40 weekly hours. How many hours a day will staff work?",
+  "options": {
+   "A": "10",
+   "B": "9",
+   "C": "12",
+   "D": "8"
+  },
+  "answer": "A",
+  "explanation": "10: hours per day = 40 ÷ 4 = 10.\nFormula: Daily hours = Weekly hours ÷ Days."
+ },
+ {
+  "id": "EHR309-158",
+  "topic": "Employers' Working Arrangements",
+  "question": "Two employees share a ₦300,000 monthly job. One works 24 hours and the other 16 hours of the 40-hour week. Pay is shared by hours. What does the first employee earn?",
+  "options": {
+   "A": "₦450,000",
+   "B": "₦180,000",
+   "C": "₦120,000",
+   "D": "₦150,000"
+  },
+  "answer": "B",
+  "explanation": "₦180,000: share = 24 ÷ 40 = 0.6; pay = 300,000 × 0.6 = 180,000.\nFormula: Pay = Full salary × Hours ÷ Full hours."
+ },
+ {
+  "id": "EHR309-159",
+  "topic": "Employers' Working Arrangements",
+  "question": "Part-time work is most attractive to:",
+  "options": {
+   "A": "Employers who need supervisors on duty round the clock every single day",
+   "B": "Workers who want full pension rights",
+   "C": "Students and carers who need time for other responsibilities",
+   "D": "Workers seeking maximum overtime"
+  },
+  "answer": "C",
+  "explanation": "Part-time hours suit people combining work with study or caring duties."
+ },
+ {
+  "id": "EHR309-160",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which is an advantage of flexible working arrangements to employees?",
+  "options": {
+   "A": "Guaranteed higher pay",
+   "B": "Removal of all deadlines",
+   "C": "Fewer tasks to perform",
+   "D": "Better work-life balance"
+  },
+  "answer": "D",
+  "explanation": "Flexibility helps workers balance work and personal life, which can raise productivity."
+ },
+ {
+  "id": "EHR309-161",
+  "topic": "Employers' Working Arrangements",
+  "question": "Shift work is most common in organisations that:",
+  "options": {
+   "A": "Operate continuously, such as hospitals and factories",
+   "B": "Employ only part-timers",
+   "C": "Open only on weekdays from 9 to 5",
+   "D": "Have no fixed premises"
+  },
+  "answer": "A",
+  "explanation": "Shift work is most common in organisations that operate continuously, such as hospitals and factories, because workers are needed to cover every period of the day."
+ },
+ {
+  "id": "EHR309-162",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which work arrangement allows an employer to cut office space costs the most?",
+  "options": {
+   "A": "Compressed work week with full office use",
+   "B": "Remote work combined with hoteling",
+   "C": "Overtime working",
+   "D": "Shift work"
+  },
+  "answer": "B",
+  "explanation": "Remote work combined with hoteling cuts office space costs the most: fewer staff are in the office at once and desks are shared, so less space is needed."
+ },
+ {
+  "id": "EHR309-163",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Payment that guarantees workers a decent standard of living, beyond the legal minimum, is the:",
+  "options": {
+   "A": "Nominal wage",
+   "B": "Minimum wage",
+   "C": "Living wage",
+   "D": "Piece rate"
+  },
+  "answer": "C",
+  "explanation": "A living wage covers basic needs at a decent standard; it may exceed the legal minimum."
+ },
+ {
+  "id": "EHR309-164",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "The national minimum wage in Nigeria under the 2024 amendment is:",
+  "options": {
+   "A": "₦100,000 a month",
+   "B": "₦18,000 a month",
+   "C": "₦30,000 a month",
+   "D": "₦70,000 a month"
+  },
+  "answer": "D",
+  "explanation": "The National Minimum Wage (Amendment) Act 2024, signed 29 July 2024, set ₦70,000 a month."
+ },
+ {
+  "id": "EHR309-165",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Under the National Minimum Wage (Amendment) Act 2024, the minimum wage is to be reviewed:",
+  "options": {
+   "A": "Every three years",
+   "B": "Every five years (quinquennially)",
+   "C": "Every year",
+   "D": "Every ten years"
+  },
+  "answer": "A",
+  "explanation": "The 2024 amendment shortened the review cycle from five to three years."
+ },
+ {
+  "id": "EHR309-166",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Which employers are exempt from paying the national minimum wage?",
+  "options": {
+   "A": "Banks",
+   "B": "Establishments with fewer than 25 workers",
+   "C": "All private companies",
+   "D": "Federal ministries"
+  },
+  "answer": "B",
+  "explanation": "Small establishments with fewer than 25 workers (and part-time, commission and seasonal workers) are exempt."
+ },
+ {
+  "id": "EHR309-167",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "The main aim of a minimum wage is:",
+  "options": {
+   "A": "Increasing company profits",
+   "B": "Cutting government spending",
+   "C": "Helping the poor and preventing exploitation of low-paid workers",
+   "D": "Reducing labour supply"
+  },
+  "answer": "C",
+  "explanation": "It protects low-paid workers from very low pay."
+ },
+ {
+  "id": "EHR309-168",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "The wage expressed in terms of the goods and services it can buy is the:",
+  "options": {
+   "A": "Nominal wage",
+   "B": "Piece rate",
+   "C": "Minimum wage",
+   "D": "Real wage"
+  },
+  "answer": "D",
+  "explanation": "Real wage = nominal wage adjusted for prices."
+ },
+ {
+  "id": "EHR309-169",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "A worker earns ₦120,000 a month. The price index is 150 (base year = 100). What is the real wage in base-year prices?",
+  "options": {
+   "A": "₦80,000",
+   "B": "₦180,000",
+   "C": "₦119,850",
+   "D": "₦800"
+  },
+  "answer": "A",
+  "explanation": "₦80,000: real wage = 120,000 × 100 ÷ 150 = 80,000.\nFormula: Real wage = Nominal wage × 100 ÷ Price index."
+ },
+ {
+  "id": "EHR309-170",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "A tailor is paid ₦150 per garment and completes 420 garments in a month. What is the monthly pay under piece rate?",
+  "options": {
+   "A": "₦570",
+   "B": "₦63,000",
+   "C": "₦69,300",
+   "D": "₦15,750"
+  },
+  "answer": "B",
+  "explanation": "₦63,000: piece pay = 150 × 420 = 63,000.\nFormula: Pay = Rate per unit × Units."
+ },
+ {
+  "id": "EHR309-171",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "A worker is paid ₦2,500 an hour and works 176 hours in a month. What is the time-rate pay?",
+  "options": {
+   "A": "₦400,000",
+   "B": "₦220,000",
+   "C": "₦440,000",
+   "D": "₦2,676"
+  },
+  "answer": "C",
+  "explanation": "₦440,000: time pay = 2,500 × 176 = 440,000.\nFormula: Pay = Hourly rate × Hours."
+ },
+ {
+  "id": "EHR309-172",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Unionised workers earn ₦150,000 a month and comparable non-union workers earn ₦120,000. What is the union wage premium?",
+  "options": {
+   "A": "20%",
+   "B": "30%",
+   "C": "15%",
+   "D": "25%"
+  },
+  "answer": "D",
+  "explanation": "25%: premium = (150,000 − 120,000) ÷ 120,000 × 100 = 25%.\nFormula: Premium = (Wu − Wn) ÷ Wn × 100."
+ },
+ {
+  "id": "EHR309-173",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Which is NOT a method trade unions use to raise wages?",
+  "options": {
+   "A": "Increasing the supply of labour to the trade",
+   "B": "Restricting entry to the trade",
+   "C": "Collective bargaining",
+   "D": "Raising demand for the product"
+  },
+  "answer": "A",
+  "explanation": "Unions raise wages by restricting supply, bargaining collectively or boosting demand; increasing supply would lower wages."
+ },
+ {
+  "id": "EHR309-174",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "A labour market with a single dominant employer is called:",
+  "options": {
+   "A": "Perfect competition",
+   "B": "Monopsony",
+   "C": "Oligopoly",
+   "D": "Monopoly"
+  },
+  "answer": "B",
+  "explanation": "In monopsony the single buyer of labour can pay below the competitive wage."
+ },
+ {
+  "id": "EHR309-175",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Wage differentials that compensate for unpleasant or risky work are called:",
+  "options": {
+   "A": "Minimum wages",
+   "B": "Real wages",
+   "C": "Compensating differentials",
+   "D": "Union wage premiums (mark-ups)"
+  },
+  "answer": "C",
+  "explanation": "Compensating differentials are the higher wages paid for dangerous or unpleasant jobs to compensate workers for those conditions."
+ },
+ {
+  "id": "EHR309-176",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Which of these is a cause of wage differentials between occupations?",
+  "options": {
+   "A": "Identical working conditions",
+   "B": "Perfect mobility of all labour",
+   "C": "Equal bargaining power for workers everywhere",
+   "D": "Differences in skill and training required"
+  },
+  "answer": "D",
+  "explanation": "Skill, training, risk, union strength and immobility all create wage differences."
+ },
+ {
+  "id": "EHR309-177",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "Under performance-related pay, a worker's reward mainly depends on an assessment of his or her:",
+  "options": {
+   "A": "Job performance",
+   "B": "Job evaluation",
+   "C": "Job description",
+   "D": "Job specification"
+  },
+  "answer": "A",
+  "explanation": "Performance-related pay links rewards to the individual's measured job performance."
+ },
+ {
+  "id": "EHR309-178",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "question": "PAYE in Nigeria is a:",
+  "options": {
+   "A": "Tax on imports",
+   "B": "Tax on income",
+   "C": "Tax on companies' profits",
+   "D": "Tax on sales"
+  },
+  "answer": "B",
+  "explanation": "Pay As You Earn is personal income tax deducted from wages by the employer."
+ },
+ {
+  "id": "EHR309-179",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Employability is best defined as:",
+  "options": {
+   "A": "Being currently employed",
+   "B": "Having a university degree",
+   "C": "The skills, knowledge and attributes that make a person likely to gain and keep work",
+   "D": "Owning a business"
+  },
+  "answer": "C",
+  "explanation": "Employability covers the capabilities to get, keep and move between jobs, not just holding a degree."
+ },
+ {
+  "id": "EHR309-180",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Which of the following is a 'soft' (transferable) skill?",
+  "options": {
+   "A": "Tax computation",
+   "B": "Welding",
+   "C": "Statistical software coding",
+   "D": "Communication"
+  },
+  "answer": "D",
+  "explanation": "Communication, teamwork, problem-solving and adaptability are transferable soft skills."
+ },
+ {
+  "id": "EHR309-181",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "A graduate skills gap refers to:",
+  "options": {
+   "A": "The difference between skills employers need and skills graduates have",
+   "B": "The time between graduation and NYSC",
+   "C": "The gap between graduate and non-graduate wages",
+   "D": "The difference in pay between sectors"
+  },
+  "answer": "A",
+  "explanation": "The skills gap is the mismatch between employer requirements and graduates' actual skills."
+ },
+ {
+  "id": "EHR309-182",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Under the NBS's current labour force methodology, a person is counted as employed if they worked for pay or profit for at least:",
+  "options": {
+   "A": "Forty hours in the past seven days",
+   "B": "One hour in the past seven days",
+   "C": "Twenty hours in the past week",
+   "D": "One day in the past month"
+  },
+  "answer": "B",
+  "explanation": "Since the 2023 NLFS, NBS follows the ILO standard of at least one hour in the reference week; the old method used 20 hours."
+ },
+ {
+  "id": "EHR309-183",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "To be counted as unemployed under the NBS (ILO) definition, a person must be without work and:",
+  "options": {
+   "A": "Be above 35 years",
+   "B": "Have worked fewer than 20 hours",
+   "C": "Have looked for work in the past four weeks and be available to start within two weeks",
+   "D": "Have a university degree"
+  },
+  "answer": "C",
+  "explanation": "Unemployed = not employed, actively searched in the past 4 weeks, and available to start within 2 weeks."
+ },
+ {
+  "id": "EHR309-184",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Time-related underemployment (NBS) refers to employed people who:",
+  "options": {
+   "A": "Earn below the minimum wage",
+   "B": "Work in jobs below their qualification",
+   "C": "Have two jobs",
+   "D": "Work fewer than 40 hours a week and are willing and available to work more"
+  },
+  "answer": "D",
+  "explanation": "It counts people working under 40 hours who want and can take more hours."
+ },
+ {
+  "id": "EHR309-185",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Nigeria's unemployment rate fell sharply from 33.3% (Q4 2020) to about 4–5% in later reports mainly because:",
+  "options": {
+   "A": "NBS changed its measurement methodology",
+   "B": "The population declined",
+   "C": "Millions of new formal-sector jobs were created",
+   "D": "The minimum wage was raised"
+  },
+  "answer": "A",
+  "explanation": "The new ILO-based method (1 hour threshold, 15+ working age) reclassified many people as employed; it does not show a jobs boom."
+ },
+ {
+  "id": "EHR309-186",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "The working-age population in the NBS's current labour force survey is:",
+  "options": {
+   "A": "20 to 65 years",
+   "B": "15 years and above",
+   "C": "15 to 64 years only",
+   "D": "18 to 60 years"
+  },
+  "answer": "B",
+  "explanation": "The new NLFS counts everyone aged 15 and above, with no upper age cap."
+ },
+ {
+  "id": "EHR309-187",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "A country has 72 million employed and 3 million unemployed people. What is the unemployment rate?",
+  "options": {
+   "A": "4.2%",
+   "B": "3%",
+   "C": "4%",
+   "D": "75%"
+  },
+  "answer": "C",
+  "explanation": "4%: labour force = 72 + 3 = 75 million; rate = 3 ÷ 75 × 100 = 4%.\nFormula: UR = Unemployed ÷ Labour force × 100."
+ },
+ {
+  "id": "EHR309-188",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "With 72 million employed, 3 million unemployed and a working-age population of 110 million, what is the labour force participation rate?",
+  "options": {
+   "A": "65.5%",
+   "B": "2.7%",
+   "C": "146.7%",
+   "D": "68.2%"
+  },
+  "answer": "D",
+  "explanation": "68.2%: LFPR = (72 + 3) ÷ 110 × 100 = 75 ÷ 110 × 100 = 68.2%.\nFormula: LFPR = Labour force ÷ Working-age population × 100."
+ },
+ {
+  "id": "EHR309-189",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Of 72 million employed people, 9 million work under 40 hours and want more hours. What is the time-related underemployment rate (as % of employed)?",
+  "options": {
+   "A": "12.5%",
+   "B": "9%",
+   "C": "8.2%",
+   "D": "12.0%"
+  },
+  "answer": "A",
+  "explanation": "12.5%: rate = 9 ÷ 72 × 100 = 12.5%. The current NBS method (in line with ILO standards) divides the time-related underemployed by the employed; before 2023 the NBS divided by the labour force.\nFormula: Underemployment rate = Underemployed ÷ Employed × 100."
+ },
+ {
+  "id": "EHR309-190",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Which agency publishes Nigeria's official labour force statistics?",
+  "options": {
+   "A": "National Population Commission",
+   "B": "National Bureau of Statistics",
+   "C": "Nigeria Labour Congress",
+   "D": "Central Bank of Nigeria"
+  },
+  "answer": "B",
+  "explanation": "The NBS conducts the Nigeria Labour Force Survey."
+ },
+ {
+  "id": "EHR309-191",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "A graduate who cannot find a job because his skills do not match available vacancies is experiencing:",
+  "options": {
+   "A": "Cyclical unemployment",
+   "B": "Seasonal unemployment",
+   "C": "Structural unemployment",
+   "D": "Frictional unemployment"
+  },
+  "answer": "C",
+  "explanation": "Skill mismatch with available jobs is structural unemployment."
+ },
+ {
+  "id": "EHR309-192",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Unemployment that arises while people move between jobs or search after graduation is:",
+  "options": {
+   "A": "Disguised unemployment",
+   "B": "Structural unemployment",
+   "C": "Cyclical unemployment",
+   "D": "Frictional unemployment"
+  },
+  "answer": "D",
+  "explanation": "Short-term job search unemployment is frictional."
+ },
+ {
+  "id": "EHR309-193",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Which action most directly improves a student's employability?",
+  "options": {
+   "A": "Internships and work placements during study",
+   "B": "Avoiding group assignments",
+   "C": "Relying only on class notes",
+   "D": "Postponing CV preparation until after the NYSC year"
+  },
+  "answer": "A",
+  "explanation": "Work placements build experience, soft skills and networks that employers value."
+ },
+ {
+  "id": "EHR309-194",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Digital literacy as an employability skill means:",
+  "options": {
+   "A": "Owning a smartphone",
+   "B": "Being able to use digital tools and information effectively at work",
+   "C": "Studying computer science",
+   "D": "Using social media for entertainment"
+  },
+  "answer": "B",
+  "explanation": "It is the ability to use technology to find, evaluate and communicate information at work."
+ },
+ {
+  "id": "EHR309-195",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "question": "Which is a cause of graduate skills gaps in Nigeria?",
+  "options": {
+   "A": "Too many internships",
+   "B": "Over-supply of soft skills",
+   "C": "Curricula with limited practical and industry exposure",
+   "D": "Excess employer training"
+  },
+  "answer": "C",
+  "explanation": "Theory-heavy curricula, weak industry links and limited facilities widen skills gaps."
+ },
+ {
+  "id": "EHR309-196",
+  "topic": "Multiple Job Holding",
+  "question": "Delayed or irregular payment of salaries tends to:",
+  "options": {
+   "A": "Reduce moonlighting",
+   "B": "Increase leisure time",
+   "C": "Raise productivity in the primary job",
+   "D": "Push workers into multiple job holding to secure income"
+  },
+  "answer": "D",
+  "explanation": "When salaries are late, workers take extra jobs to meet daily needs."
+ },
+ {
+  "id": "EHR309-197",
+  "topic": "Multiple Job Holding",
+  "question": "Which employer response best reduces harmful moonlighting?",
+  "options": {
+   "A": "Paying adequate, regular wages and setting clear conflict-of-interest rules",
+   "B": "Increasing idle time at work",
+   "C": "Cutting basic salaries",
+   "D": "Banning all leisure activities"
+  },
+  "answer": "A",
+  "explanation": "Adequate, regular pay removes the main motive, and clear rules manage conflicts of interest."
+ },
+ {
+  "id": "EHR309-198",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which arrangement allows staff to work longer hours on some days and shorter on others to suit personal needs?",
+  "options": {
+   "A": "Hoteling",
+   "B": "Flexitime",
+   "C": "Job sharing",
+   "D": "Fixed shift work"
+  },
+  "answer": "B",
+  "explanation": "Flexitime lets staff vary daily hours within agreed limits."
+ },
+ {
+  "id": "EHR309-199",
+  "topic": "Employers' Working Arrangements",
+  "question": "A hybrid work arrangement means employees:",
+  "options": {
+   "A": "Hold two jobs at once",
+   "B": "Share one job with another person",
+   "C": "Split their working time between the office and remote locations",
+   "D": "Work only at night"
+  },
+  "answer": "C",
+  "explanation": "Hybrid work combines office days with remote days."
+ },
+ {
+  "id": "EHR309-200",
+  "topic": "Employers' Working Arrangements",
+  "question": "Which factor should an HR manager consider first before introducing remote work?",
+  "options": {
+   "A": "The colour of the office",
+   "B": "The number of public holidays",
+   "C": "The CEO's personal hobbies",
+   "D": "Whether the job's tasks can be done effectively away from the office"
+  },
+  "answer": "D",
+  "explanation": "The nature of the tasks decides whether remote work is feasible."
+ }
+]

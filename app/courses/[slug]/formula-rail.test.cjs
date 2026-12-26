@@ -63,8 +63,9 @@ test('every seeded formula renders with its text unchanged, as units a line neve
     assert.ok(units.length === 1 || width(last) >= 8 || full(units[units.length - 2], units[units.length - 1]),
       `${formula}: the last unit "${last}" does not stand alone`)
     assert.ok(units.every(unit => width(unit.text) <= 24), `${formula}: every unit fits a formula box's line`)
+    // A plus on a number with a space after it means "or more" (ITF: "5+ employees"), and is no operator.
     // An operator ends a line only where the term after it already fills one: "P =" above "[D + (r ÷ k)(E − D)] ÷ k".
-    assert.ok(units.slice(0, -1).every((unit, index) => !/[=+−\-×÷/±([{]$/.test(unit.text)
+    assert.ok(units.slice(0, -1).every((unit, index) => !/[=+−\-×÷/±([{]$/.test(unit.text) || /\d\+$/.test(unit.text)
       || (/ [=+−×÷±]$/.test(unit.text) && full({ text: unit.text.at(-1) }, units[index + 1]))) || formula.includes('  '),
       `${formula}: no line ends with an operator or an opening bracket`)
   }

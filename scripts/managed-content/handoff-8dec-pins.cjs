@@ -190,10 +190,11 @@ ${end}`
   const files = new Set([...paths, ...outputs.filter(([file]) => file.includes('/supabase/tests/')).map(([file]) => path.relative(ROOT, file))])
   for (const file of files) {
     // Part A of the rest of the 13 Dec update (20261218100000-102100) is later than the handoff: its own tests run with the
-    // handoff in place, and undo none of it. So is the calculations update of 20 Dec 2026, whose tests git grep finds once
-    // they are committed.
+    // handoff in place, and undo none of it. So are the calculations update of 20 Dec 2026 and the owner's package of 24 Dec
+    // 2026, whose tests git grep finds once they are committed.
     if (isParityTest(file) || path.basename(file).startsWith('handoff_8dec')
-      || path.basename(file).startsWith('update_13dec_a') || path.basename(file).startsWith('calc_20dec')) continue
+      || path.basename(file).startsWith('update_13dec_a') || path.basename(file).startsWith('calc_20dec')
+      || path.basename(file).startsWith('package_24dec')) continue
     edit(file, source => {
       const prefix = () => rollbackSql(plan, layers, { banks: path.basename(file) !== 'official_banks.test.sql' })
       // A later layer's rollbacks open a test above this block (update-13dec-a.cjs), so a block already there is rewritten

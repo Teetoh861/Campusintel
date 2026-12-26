@@ -2127,6 +2127,6 @@ function absentBankOutputs(plans) {
 module.exports = { BANK_ACTOR, HIDE_LIST, LENGTH_CHECK, REPLACEMENT_ACTOR, REVISION_ACTOR, givesAnswerAwayByLength, writesCbtQuestions,
   relinkNotesSql, relinkNotesV2Sql,
   absentBankOutputs, bankFor, bankOutputs,
-  buildImports, convertQuestion, loadBanks, loadHideList, loadIdentityMap, loadSourceCsv, migrationSql, planCopyRevision, planImport,
-  priorImportRedefinedSql, priorRevisionRedefinedSql, publishedBankIds, publishedCbt, questionCreators, readyMaterialsBank, slugFor,
+  buildImports, convertQuestion, coursesModule, loadBanks, loadHideList, loadIdentityMap, loadSourceCsv, migrationSql, planCopyRevision, planImport,
+  priorImportRedefinedSql, priorRevisionRedefinedSql, publishedBankIds, publishedCbt, questionCreators, readyMaterialsBank, sectionsModule, slugFor,
   studyGuideStateWithLater }

@@ -1,0 +1,205 @@
+[
+ {
+  "id": "EHR309-F001",
+  "course": "EHR309",
+  "topic": "Economic Systems, the Labour Market and the Business Cycle",
+  "name": "Labour market equilibrium",
+  "formula": "Equilibrium wage where Labour demanded = Labour supplied (Ld = Ls)"
+ },
+ {
+  "id": "EHR309-F002",
+  "course": "EHR309",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "name": "Budget (income) line",
+  "formula": "Income = Non-labour income + Wage rate × (Total hours − Leisure hours)"
+ },
+ {
+  "id": "EHR309-F003",
+  "course": "EHR309",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "name": "Slope of the budget line",
+  "formula": "Slope = − Wage rate (the price of one hour of leisure)"
+ },
+ {
+  "id": "EHR309-F004",
+  "course": "EHR309",
+  "topic": "Indifference Curves and the Supply of Labour",
+  "name": "Elasticity of labour supply",
+  "formula": "Elasticity = % change in hours supplied ÷ % change in wage (negative = backward-bending)"
+ },
+ {
+  "id": "EHR309-F005",
+  "course": "EHR309",
+  "topic": "Human Capital Theory",
+  "name": "Present value of a future amount",
+  "formula": "PV = Amount ÷ (1 + r)^t"
+ },
+ {
+  "id": "EHR309-F006",
+  "course": "EHR309",
+  "topic": "Human Capital Theory",
+  "name": "Present value of a growing salary",
+  "formula": "PV = Σ Y(1 + g)^(j−1) ÷ (1 + r)^(k + j), j = 1 to n (first payment at end of year k + 1)"
+ },
+ {
+  "id": "EHR309-F007",
+  "course": "EHR309",
+  "topic": "Human Capital Theory",
+  "name": "Investment decision",
+  "formula": "Invest in education if PV of earnings with it > PV without it (net of costs)"
+ },
+ {
+  "id": "EHR309-F008",
+  "course": "EHR309",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "name": "Marginal physical product",
+  "formula": "MPP = (Q₂ − Q₁) ÷ (L₂ − L₁)"
+ },
+ {
+  "id": "EHR309-F009",
+  "course": "EHR309",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "name": "Marginal revenue product",
+  "formula": "MRP = MPP × MR; in perfect competition MRP = MPP × Price"
+ },
+ {
+  "id": "EHR309-F010",
+  "course": "EHR309",
+  "topic": "Demand for Labour: Marginal Revenue Product and Determinants",
+  "name": "Hiring rule",
+  "formula": "Hire until MRP = Wage = Marginal cost of labour (on the falling part of MRP)"
+ },
+ {
+  "id": "EHR309-F011",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Total product",
+  "formula": "TP = Q = AP × L"
+ },
+ {
+  "id": "EHR309-F012",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Average product",
+  "formula": "AP = Q ÷ L"
+ },
+ {
+  "id": "EHR309-F013",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Marginal product",
+  "formula": "MP = ΔQ ÷ ΔL (or ∂Q/∂L)"
+ },
+ {
+  "id": "EHR309-F014",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Cobb-Douglas function",
+  "formula": "Q = A K^α L^β; constant returns to scale if α + β = 1"
+ },
+ {
+  "id": "EHR309-F015",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "MPL of Cobb-Douglas",
+  "formula": "MPL = β A K^α L^(β−1); APL = A K^α L^(β−1)"
+ },
+ {
+  "id": "EHR309-F016",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Isocost line",
+  "formula": "Total cost = wL + rK; slope = − w ÷ r"
+ },
+ {
+  "id": "EHR309-F017",
+  "course": "EHR309",
+  "topic": "Production Theory and Expansion Paths",
+  "name": "Least-cost combination",
+  "formula": "MPL ÷ w = MPK ÷ r"
+ },
+ {
+  "id": "EHR309-F018",
+  "course": "EHR309",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "name": "Wage elasticity of labour demand",
+  "formula": "Elasticity = % change in labour demanded ÷ % change in wage"
+ },
+ {
+  "id": "EHR309-F019",
+  "course": "EHR309",
+  "topic": "The Labour Demand Curve and Its Elasticity",
+  "name": "Unemployment from a minimum wage",
+  "formula": "Unemployment = Ls − Ld at the minimum wage"
+ },
+ {
+  "id": "EHR309-F020",
+  "course": "EHR309",
+  "topic": "Employers' Working Arrangements",
+  "name": "Compressed workweek",
+  "formula": "Hours per day = Weekly hours ÷ Working days (e.g. 40 ÷ 4 = 10)"
+ },
+ {
+  "id": "EHR309-F021",
+  "course": "EHR309",
+  "topic": "Employers' Working Arrangements",
+  "name": "Job sharing pay",
+  "formula": "Prorated pay = Full pay × (Hours worked ÷ Full-time hours)"
+ },
+ {
+  "id": "EHR309-F022",
+  "course": "EHR309",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "name": "Real wage",
+  "formula": "Real wage = Money wage ÷ Price index × 100"
+ },
+ {
+  "id": "EHR309-F023",
+  "course": "EHR309",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "name": "Piece wage",
+  "formula": "Piece wage = Rate per unit × Units produced"
+ },
+ {
+  "id": "EHR309-F024",
+  "course": "EHR309",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "name": "Time wage",
+  "formula": "Time wage = Rate per hour × Hours worked"
+ },
+ {
+  "id": "EHR309-F025",
+  "course": "EHR309",
+  "topic": "Wage Determination and Trade Unions' Labour Market Response",
+  "name": "Union wage premium",
+  "formula": "Premium = (Union wage − Non-union wage) ÷ Non-union wage"
+ },
+ {
+  "id": "EHR309-F026",
+  "course": "EHR309",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "name": "Labour force",
+  "formula": "Labour force = Employed + Unemployed"
+ },
+ {
+  "id": "EHR309-F027",
+  "course": "EHR309",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "name": "Unemployment rate",
+  "formula": "Unemployment rate = Unemployed ÷ Labour force × 100"
+ },
+ {
+  "id": "EHR309-F028",
+  "course": "EHR309",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "name": "Labour force participation rate",
+  "formula": "LFPR = Labour force ÷ Working-age population × 100"
+ },
+ {
+  "id": "EHR309-F029",
+  "course": "EHR309",
+  "topic": "Employability Skills and Labour Market Analysis in Nigeria",
+  "name": "Time-related underemployment rate",
+  "formula": "Underemployment rate = Underemployed ÷ Employed × 100 (current NBS method; before 2023 the NBS divided by the labour force)"
+ }
+]
