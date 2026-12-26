@@ -1,0 +1,88 @@
+[
+ {
+  "id": "LIVE-Q01",
+  "topic": "Nature of Actuarial Science and the Actuary",
+  "question": "An insurer covers 20,000 similar okada riders in Lagos. Past experience shows 1.5% of riders make a claim each year, with an average claim of ₦250,000. Ignoring expenses and profit, find (a) the expected claim cost per rider and (b) the total expected claims. (c) Why is this prediction reliable?",
+  "marks": 6,
+  "model_answer": "**(a) Expected claim cost per rider**\n\nExpected claim cost per policy = probability of a claim × average claim amount\n\n= 0.015 × ₦250,000 = **₦3,750**\n\n**(b) Total expected claims**\n\nTotal expected claims = number of policies × expected claim cost per policy\n\n= 20,000 × ₦3,750 = **₦75,000,000**\n\n(Check: expected number of claims = 20,000 × 0.015 = 300; 300 × ₦250,000 = ₦75,000,000.)\n\n**(c) Why the prediction is reliable**\n\nBy the **law of large numbers** (statistical regularity), as the number of independent, similar risks grows, the observed proportion of claims settles close to the expected 1.5%. The pool here is a good pool: it is **large** (20,000 riders), **similar** (homogeneous: all okada riders in Lagos) and the losses are **reasonably independent** (one rider's accident does not cause another's). Pooling so many similar risks reduces the variability of the total, so the insurer's actual claims should be close to ₦75,000,000.",
+  "marking_points": [
+   "(a) Correct formula and ₦3,750 (2 marks)",
+   "(b) ₦75,000,000 (2 marks)",
+   "(c) Law of large numbers named and explained (1 mark)",
+   "(c) Pool is large, similar and independent (1 mark)"
+  ]
+ },
+ {
+  "id": "LIVE-Q02",
+  "topic": "History and Professional Structure of Actuarial Science",
+  "question": "Arrange in time order, earliest first: founding of the Institute of Actuaries; Halley's Breslau table; Graunt's observations; founding of the Equitable Society. Give the year of each.",
+  "marks": 6,
+  "model_answer": "| Order | Event | Year |\n|---|---|---|\n| 1 | John Graunt's *Natural and Political Observations ... upon the Bills of Mortality* (London) | **1662** |\n| 2 | Edmond Halley's life table from the parish records of Breslau | **1693** |\n| 3 | Founding of the Society for Equitable Assurances on Lives and Survivorships (the Equitable), London | **1762** |\n| 4 | Founding of the Institute of Actuaries, London | **1848** |\n\nSo the order is: Graunt's observations (1662) → Halley's Breslau table (1693) → founding of the Equitable Society (1762) → founding of the Institute of Actuaries (1848).",
+  "marking_points": [
+   "Correct order, earliest first (2 marks)",
+   "Each correct year, 1 mark each: 1662, 1693, 1762, 1848 (4 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q03",
+  "topic": "Actuarial Symbols, Notations and Life Tables",
+  "question": "In a life table l_40 = 90,000, q_40 = 0.003 and q_41 = 0.004. Find l_41, d_41, l_42 and _2p_40.",
+  "marks": 8,
+  "model_answer": "Formulas: d_x = l_x × q_x; l_(x+1) = l_x − d_x = l_x × (1 − q_x); _np_x = l_(x+n)/l_x.\n\n**l_41**\n\nd_40 = 90,000 × 0.003 = 270\n\nl_41 = 90,000 − 270 = **89,730** (or 90,000 × 0.997)\n\n**d_41**\n\nd_41 = l_41 × q_41 = 89,730 × 0.004 = **358.92**\n\n**l_42**\n\nl_42 = l_41 − d_41 = 89,730 − 358.92 = **89,371.08**\n\n**_2p_40**\n\n_2p_40 = l_42/l_40 = 89,371.08/90,000 = **0.993012** (0.99301 to 5 dp)\n\nCheck by the chain rule: _2p_40 = p_40 × p_41 = (1 − 0.003)(1 − 0.004) = 0.997 × 0.996 = 0.993012.",
+  "marking_points": [
+   "l_41 = 89,730 with working (2 marks)",
+   "d_41 = 358.92 (2 marks)",
+   "l_42 = 89,371.08 (2 marks)",
+   "_2p_40 = 0.99301 (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q04",
+  "topic": "Actuarial Science, Insurance and the Role of Actuaries in Society",
+  "question": "An insurer covers 400 Lagos shop owners against burglary for one year. The probability of a claim is 0.02 per shop and the average claim is ₦500,000 (at most one claim each). It adds a 30% loading. Find (a) the risk premium per shop, (b) the gross premium per shop, (c) the expected loss ratio if claims come in as expected.",
+  "marks": 6,
+  "model_answer": "**(a) Risk premium per shop**\n\nRisk premium = expected claim cost = probability of a claim × average claim\n\n= 0.02 × ₦500,000 = **₦10,000**\n\n**(b) Gross premium per shop**\n\nPremium with loading = expected claim cost × (1 + loading)\n\n= ₦10,000 × 1.30 = **₦13,000**\n\n**(c) Expected loss ratio**\n\nLoss ratio = claims incurred / premiums earned\n\nFor the whole portfolio: expected claims = 400 × ₦10,000 = ₦4,000,000 (8 expected claims × ₦500,000); premiums = 400 × ₦13,000 = ₦5,200,000.\n\nLoss ratio = ₦4,000,000 / ₦5,200,000 = 10,000/13,000 = **76.92%** (about 76.9%). The remaining 23.08% of premium is the loading, available for expenses and profit.",
+  "marking_points": [
+   "(a) ₦10,000 (2 marks)",
+   "(b) ₦13,000 (2 marks)",
+   "(c) Loss ratio formula and 76.92% (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q05",
+  "topic": "Time Value of Money: Compound Interest and Discounting",
+  "question": "A nominal rate of interest is 8% per annum convertible quarterly. Find (a) the equivalent effective annual rate of interest, (b) the force of interest, and (c) the accumulated value of ₦100,000 after 3 years. Give rates to 4 decimal places and money to the nearest kobo.",
+  "marks": 8,
+  "model_answer": "i^(4) = 0.08, so the quarterly rate is 0.08/4 = 0.02.\n\n**(a) Effective annual rate**\n\n1 + i = (1 + i^(4)/4)^4 = 1.02^4 = 1.08243216\n\ni = 0.082432, so **i = 0.0824 (8.24%)** to 4 dp.\n\n**(b) Force of interest**\n\ne^δ = 1 + i, so δ = ln(1 + i) = ln(1.02^4) = 4 ln 1.02 = 4 × 0.019803 = 0.079211\n\n**δ = 0.0792 (7.92%)** to 4 dp.\n\n**(c) Accumulated value after 3 years**\n\n3 years = 12 quarters at 2% each:\n\nAV = ₦100,000 × 1.02^12 = ₦100,000 × 1.268242 = **₦126,824.18**\n\n(Same result from (1 + i)^3 = 1.08243216^3 or from e^(3δ).)",
+  "marking_points": [
+   "(a) Correct relation and i = 0.0824 (3 marks)",
+   "(b) δ = ln(1 + i) and δ = 0.0792 (2 marks)",
+   "(c) ₦126,824.18 with working (3 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q06",
+  "topic": "Present and Accumulated Values of Payment Streams",
+  "question": "A debt of ₦200,000 is due at time 3. It is to be settled by X at time 1 and X at time 2. At 10% per annum effective, find X.",
+  "marks": 6,
+  "model_answer": "Set up an equation of value: the payments must have the same value as the debt at any one date. Using time 3 as the comparison date (accumulate each payment to time 3):\n\nX(1.10)^2 + X(1.10) = 200,000\n\nX(1.21 + 1.10) = 200,000\n\n2.31X = 200,000\n\n**X = 200,000/2.31 = ₦86,580.09**\n\nCheck at time 0: X(v + v^2) = 200,000v^3 gives X × (0.909091 + 0.826446) = 200,000 × 0.751315, so 1.735537X = ₦150,262.96 and X = ₦86,580.09 again.",
+  "marking_points": [
+   "Correct equation of value at one date (2 marks)",
+   "Correct factors 1.21 and 1.10 (or v, v^2, v^3) (2 marks)",
+   "X = ₦86,580.09 (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q07",
+  "topic": "Annuities and Annuity Functions",
+  "question": "A company promises a manager ₦400,000 at the end of each year for 12 years, the first payment one year after she retires in 5 years' time. It funds this with 5 equal payments at the beginning of each year over the 5 years before retirement. At 7% effective, find the annual funding payment.",
+  "marks": 10,
+  "model_answer": "Time line: retirement is at time 5. The pension is paid at times 6, 7, ..., 17 (12 payments, each one year after the start of a year from retirement), so at time 5 it is an annuity-immediate. The funding payments are made at times 0, 1, 2, 3, 4 (beginning of each of the 5 years), so at time 5 they accumulate as an annuity-due.\n\n**Step 1: value of the pension at retirement (time 5)**\n\na_12| at 7% = (1 − v^12)/i = (1 − 1.07^−12)/0.07 = 7.942686\n\nPV at time 5 = ₦400,000 × 7.942686 = ₦3,177,074.52\n\n**Step 2: accumulated value of the funding payments at time 5**\n\ns̈_5| at 7% = (1.07^5 − 1)/0.07 × 1.07 = 5.750739 × 1.07 = 6.153291\n\n**Step 3: equation of value at time 5**\n\nX × s̈_5| = ₦3,177,074.52\n\nX = 3,177,074.52/6.153291 = **₦516,321.21** a year\n\nCheck at time 0: X × ä_5| = 516,321.21 × 4.387211 = ₦2,265,210.22, and 400,000 × v^5 × a_12| = ₦2,265,210.22. Both sides agree.",
+  "marking_points": [
+   "Correct time line: pension at times 6 to 17, funding at times 0 to 4 (2 marks)",
+   "a_12| = 7.9427 and PV at retirement ₦3,177,074.52 (3 marks)",
+   "s̈_5| = 6.1533 (2 marks)",
+   "Equation of value and X = ₦516,321.21 (3 marks)"
+  ]
+ }
+]

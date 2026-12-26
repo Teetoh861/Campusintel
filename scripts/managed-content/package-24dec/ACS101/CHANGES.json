@@ -1,0 +1,423 @@
+[
+ {
+  "id": "ANN-060",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "0.4289",
+  "new": "0.0257",
+  "finding_severity": "wrong fact",
+  "source": "Python: (1-1.06**-10)*ln(1.06) = 0.025732; the old 0.4289 matched no error the explanation describes"
+ },
+ {
+  "id": "ANN-060",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "a-bar_10| = (1 - v^10)/delta with delta = ln(1.06) = 0.058269, giving 0.441605/0.058269 = 7.5787. \"7.3601\" is a_10| (end-year payments) and \"7.8017\" is a-double-dot_10| (start-year payments); the continuous value lies between the two. \"0.4289\" multiplies by delta instead of dividing.",
+  "new": "a-bar_10| = (1 - v^10)/delta with delta = ln(1.06) = 0.058269, giving 0.441605/0.058269 = 7.5787. \"7.3601\" is a_10| (end-year payments) and \"7.8017\" is a-double-dot_10| (start-year payments); the continuous value lies between the two. \"0.0257\" multiplies by delta instead of dividing.",
+  "finding_severity": "wrong fact",
+  "source": "Python: 0.441605 x 0.058269 = 0.0257"
+ },
+ {
+  "id": "ANN-044",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "8.33%",
+  "new": "8.70%",
+  "finding_severity": "wrong fact",
+  "source": "Python: perpetuity-due: 400,000/4,600,000 = 0.0870; 400,000/4,800,000 = 8.33% matched no valid working"
+ },
+ {
+  "id": "ANN-044",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "For a perpetuity-immediate, PV = P/i, so i = 400,000/5,000,000 = 8%. \"7.41%\" is 0.08/1.08, which confuses the interest rate i with the discount rate d. \"12.50%\" inverts the ratio as 5,000,000/400,000 = 12.5, and \"8.33%\" divides by 4,800,000, which assumes the first payment is made today.",
+  "new": "For a perpetuity-immediate, PV = P/i, so i = 400,000/5,000,000 = 8%. \"7.41%\" is 0.08/1.08, which confuses the interest rate i with the discount rate d. \"12.50%\" inverts the ratio as 5,000,000/400,000 = 12.5, and \"8.70%\" treats the first payment as made today: 5,000,000 = 400,000 + 400,000/i, so i = 400,000/4,600,000.",
+  "finding_severity": "wrong fact",
+  "source": "Python: 400000/4.6e6 = 0.086957; guide 7.4 perpetuity-due"
+ },
+ {
+  "id": "HIS-007",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The order is Graunt (1662), Halley (1693), the Equitable Society (1762) and the Institute of Actuaries (1848). \"Halley's Breslau table, Graunt's observations, founding of the Equitable, founding of the Institute of Actuaries\" puts Halley before Graunt, B puts the Equitable before Halley, and \"Graunt's observations, Halley's Breslau table, founding of the Institute of Actuaries, founding of the Equitable\" places the 1848 Institute before the 1762 Equitable.",
+  "new": "The order is Graunt (1662), Halley (1693), the Equitable Society (1762) and the Institute of Actuaries (1848). \"Halley's Breslau table, Graunt's observations, founding of the Equitable, founding of the Institute of Actuaries\" puts Halley before Graunt, \"Graunt's observations, founding of the Equitable, Halley's Breslau table, founding of the Institute of Actuaries\" puts the Equitable before Halley, and \"Graunt's observations, Halley's Breslau table, founding of the Institute of Actuaries, founding of the Equitable\" places the 1848 Institute before the 1762 Equitable.",
+  "finding_severity": "unclear",
+  "source": "explanation must quote the option text, not a letter (options can be shuffled)"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which of the following is among the most common industries or areas where actuaries work?",
+  "new": "Which of the following best describes the areas where actuaries commonly work?",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Property (home) and casualty (auto)",
+  "new": "Property (home) and casualty (auto) only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Life and annuities",
+  "new": "Life and annuities only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Retirement benefits",
+  "new": "Retirement benefits only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Property and casualty, life and annuities, and retirement benefits",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-008",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Actuaries work across insurance (property and casualty as well as life and annuities) and in the employee benefits industry (retirement benefits), so every listed area is common. Choosing just one of them would leave out other areas that are equally typical, so the answer covering all three is best.",
+  "new": "Actuaries commonly work in property (home) and casualty (auto) insurance, in life and annuities, and in retirement benefits (part of the employee benefits industry), so the option naming all three is correct. Each \"only\" option leaves out areas that are just as typical.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept; guide Lesson 1.5 \"Most common industries\""
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which factor influences the future value of an investment?",
+  "new": "Which factors influence the future value of an investment?",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Time",
+  "new": "Time only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Principal amount",
+  "new": "Principal amount only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Interest rate",
+  "new": "Interest rate only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Time, principal amount and interest rate",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept"
+ },
+ {
+  "id": "PQ-082",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Future value is P(1 + i)^n, so it depends on the principal P, the interest rate i and the time n. Picking a single factor, such as \"Interest rate\", ignores the other two, which change the result just as much.",
+  "new": "Future value is P(1 + i)^n, so it depends on the principal P, the interest rate i and the time n together. Each \"only\" option names a single factor and ignores the other two, which change the result just as much.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked \"All of the above\" reworded so the correct option states the answer itself; answer letter kept; guide Lesson 5.1"
+ },
+ {
+  "id": "PAV-021",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "PV(A) = 60,000(1.1)^-1 + 60,000(1.1)^-3 = N99,624 and PV(B) = 122,000(1.1)^-2 = N100,826, so \"A is worth more by about N1,202 in present value\" is worth N1,202 more. \"A is worth more, since its first payment comes a year sooner\" looks only at the first payment date instead of valuing all the payments, \"A is worth more by about N1,202 in present value\" has the right gap but the wrong stream, and \"They are of equal value, since both are centred on year 2\" assumes payments placed symmetrically around a date are worth the same as one payment at that date, which is not true under compound interest.",
+  "new": "PV(A) = 60,000(1.1)^-1 + 60,000(1.1)^-3 = N99,624 and PV(B) = 122,000(1.1)^-2 = N100,826, so Stream B is worth N1,202 more, which is \"B is worth more by about N1,202 in present value\". \"A is worth more, since its first payment comes a year sooner\" looks only at the first payment date instead of valuing all the payments, \"A is worth more by about N1,202 in present value\" has the right gap but the wrong stream, and \"They are of equal value, since both are centred on year 2\" assumes payments placed symmetrically around a date are worth the same as one payment at that date, which is not true under compound interest.",
+  "finding_severity": "wrong fact",
+  "source": "Python: PV(A) = 99,624.34; PV(B) = 100,826.45; difference 1,202.10"
+ },
+ {
+  "id": "PAV-033",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Cumulative discounted cash flows are -N318,182, -N152,893, -N2,630, N133,973 at the ends of years 1 to 4, so the project first breaks even in year 4. \"Year 2\" is the ordinary (undiscounted) payback, since 2.5 years of N200,000 recovers N500,000. \"Year 3\" is wrong because the discounted total after 3 years is still just below N500,000.",
+  "new": "Cumulative discounted cash flows are -N318,182, -N152,893, -N2,630, N133,973 at the ends of years 1 to 4, so the project first breaks even in year 4. \"Year 2\" is too early even on an undiscounted basis: ordinary payback takes 2.5 years (N500,000 / N200,000). \"Year 3\" is wrong because the discounted total after 3 years is still just below N500,000.",
+  "finding_severity": "unclear",
+  "source": "Python: cumulative discounted flows -318,182, -152,893, -2,630, 133,973; 500,000/200,000 = 2.5"
+ },
+ {
+  "id": "ROL-026",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Moral hazard is the tendency of an insured person to take more risk knowing they will be compensated if the loss happens. \"Adverse selection\" concerns who chooses to buy insurance in the first place, and \"experience rating\" is the cause of loss itself, such as theft, not the careless behaviour.",
+  "new": "Moral hazard is the tendency of an insured person to take more risk knowing they will be compensated if the loss happens. \"Adverse selection\" concerns who chooses to buy insurance in the first place, \"experience rating\" adjusts a client's premium using its own credible claims history, and \"a peril\" is the cause of loss itself, such as theft, not the careless behaviour.",
+  "finding_severity": "wrong fact",
+  "source": "guide Lesson 1.2 (peril) and Lesson 4.3 (experience rating)"
+ },
+ {
+  "id": "Guide home page",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "How you're assessed: exam-format claim replaced with the standard wording",
+  "old": "The exam is objective (CBT), with some theory questions. Expect definitions, history, actuarial symbols, life-table values and calculations. Calculations come from Topics 3, 5, 6 and 7. Practise the formulas until you can do them quickly.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format. Every topic can be examined; calculations come from Topics 3, 5, 6 and 7, so practise the formulas until you can do them quickly.",
+  "finding_severity": "rule",
+  "source": "RULES home-page rule; owner decision 8; official 2024/25 teaching workplan in Drive states no format"
+ },
+ {
+  "id": "Guide 1.1",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Must know: line added (coverage for ACS101-003)",
+  "old": "",
+  "new": "Two main tools underlie actuarial work: the probability of events such as death, and the time value of money.",
+  "finding_severity": "guide coverage",
+  "source": "bank01 finding ACS101-003"
+ },
+ {
+  "id": "Guide 1.4",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Must know: line added (coverage for ACS101-005)",
+  "old": "",
+  "new": "Actuarial work is long-term: pension and life insurance benefits are often paid many years in the future, so actuaries project and discount values over long periods.",
+  "finding_severity": "guide coverage",
+  "source": "bank01 finding ACS101-005"
+ },
+ {
+  "id": "Guide 4.3",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Must know: EPV definition added",
+  "old": "",
+  "new": "Expected present value (EPV): in life insurance, the present value of future policyholder benefits, each weighted by the probability that it is paid (EPV = sum of payment × probability × v^t).",
+  "finding_severity": "guide coverage",
+  "source": "Drive past paper ACS101 PQ2.pdf (2023/24) Q30; checker's wording '(or claims)' dropped because the past paper lists 'present value of future claims' as a separate wrong option"
+ },
+ {
+  "id": "LIVE-Q01",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "**(a) Expected claim cost per rider**\n\nExpected claim cost per policy = probability of a claim × average claim amount\n\n= 0.015 × ₦250,000 = **₦3,750**\n\n**(b) Total expected claims**\n\nTotal expected claims = number of policies × expected claim cost per policy\n\n= 20,000 × ₦3,750 = **₦75,000,000**\n\n(Check: expected number of claims = 20,000 × 0.015 = 300; 300 × ₦250,000 = ₦75,000,000.)\n\n**(c) Why the prediction is reliable**\n\nBy the **law of large numbers** (statistical regularity), as the number of independent, similar risks grows, the observed proportion of claims settles close to the expected 1.5%. The pool here is a good pool: it is **large** (20,000 riders), **similar** (homogeneous: all okada riders in Lagos) and the losses are **reasonably independent** (one rider's accident does not cause another's). Pooling so many similar risks reduces the variability of the total, so the insurer's actual claims should be close to ₦75,000,000.",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q02",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "| Order | Event | Year |\n|---|---|---|\n| 1 | John Graunt's *Natural and Political Observations ... upon the Bills of Mortality* (London) | **1662** |\n| 2 | Edmond Halley's life table from the parish records of Breslau | **1693** |\n| 3 | Founding of the Society for Equitable Assurances on Lives and Survivorships (the Equitable), London | **1762** |\n| 4 | Founding of the Institute of Actuaries, London | **1848** |\n\nSo the order is: Graunt's observations (1662) → Halley's Breslau table (1693) → founding of the Equitable Society (1762) → founding of the Institute of Actuaries (1848).",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q03",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "Formulas: d_x = l_x × q_x; l_(x+1) = l_x − d_x = l_x × (1 − q_x); _np_x = l_(x+n)/l_x.\n\n**l_41**\n\nd_40 = 90,000 × 0.003 = 270\n\nl_41 = 90,000 − 270 = **89,730** (or 90,000 × 0.997)\n\n**d_41**\n\nd_41 = l_41 × q_41 = 89,730 × 0.004 = **358.92**\n\n**l_42**\n\nl_42 = l_41 − d_41 = 89,730 − 358.92 = **89,371.08**\n\n**_2p_40**\n\n_2p_40 = l_42/l_40 = 89,371.08/90,000 = **0.993012** (0.99301 to 5 dp)\n\nCheck by the chain rule: _2p_40 = p_40 × p_41 = (1 − 0.003)(1 − 0.004) = 0.997 × 0.996 = 0.993012.",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q04",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "**(a) Risk premium per shop**\n\nRisk premium = expected claim cost = probability of a claim × average claim\n\n= 0.02 × ₦500,000 = **₦10,000**\n\n**(b) Gross premium per shop**\n\nPremium with loading = expected claim cost × (1 + loading)\n\n= ₦10,000 × 1.30 = **₦13,000**\n\n**(c) Expected loss ratio**\n\nLoss ratio = claims incurred / premiums earned\n\nFor the whole portfolio: expected claims = 400 × ₦10,000 = ₦4,000,000 (8 expected claims × ₦500,000); premiums = 400 × ₦13,000 = ₦5,200,000.\n\nLoss ratio = ₦4,000,000 / ₦5,200,000 = 10,000/13,000 = **76.92%** (about 76.9%). The remaining 23.08% of premium is the loading, available for expenses and profit.",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q05",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "i^(4) = 0.08, so the quarterly rate is 0.08/4 = 0.02.\n\n**(a) Effective annual rate**\n\n1 + i = (1 + i^(4)/4)^4 = 1.02^4 = 1.08243216\n\ni = 0.082432, so **i = 0.0824 (8.24%)** to 4 dp.\n\n**(b) Force of interest**\n\ne^δ = 1 + i, so δ = ln(1 + i) = ln(1.02^4) = 4 ln 1.02 = 4 × 0.019803 = 0.079211\n\n**δ = 0.0792 (7.92%)** to 4 dp.\n\n**(c) Accumulated value after 3 years**\n\n3 years = 12 quarters at 2% each:\n\nAV = ₦100,000 × 1.02^12 = ₦100,000 × 1.268242 = **₦126,824.18**\n\n(Same result from (1 + i)^3 = 1.08243216^3 or from e^(3δ).)",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q06",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "Set up an equation of value: the payments must have the same value as the debt at any one date. Using time 3 as the comparison date (accumulate each payment to time 3):\n\nX(1.10)^2 + X(1.10) = 200,000\n\nX(1.21 + 1.10) = 200,000\n\n2.31X = 200,000\n\n**X = 200,000/2.31 = ₦86,580.09**\n\nCheck at time 0: X(v + v^2) = 200,000v^3 gives X × (0.909091 + 0.826446) = 200,000 × 0.751315, so 1.735537X = ₦150,262.96 and X = ₦86,580.09 again.",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIVE-Q07",
+  "file": "ACS101_Theory_Questions.json and GUIDE_FIX_LIST.md",
+  "what_changed": "model answer and marking points added (end-of-topic theory question in the guide had none)",
+  "old": "",
+  "new": "Time line: retirement is at time 5. The pension is paid at times 6, 7, ..., 17 (12 payments, each one year after the start of a year from retirement), so at time 5 it is an annuity-immediate. The funding payments are made at times 0, 1, 2, 3, 4 (beginning of each of the 5 years), so at time 5 they accumulate as an annuity-due.\n\n**Step 1: value of the pension at retirement (time 5)**\n\na_12| at 7% = (1 − v^12)/i = (1 − 1.07^−12)/0.07 = 7.942686\n\nPV at time 5 = ₦400,000 × 7.942686 = ₦3,177,074.52\n\n**Step 2: accumulated value of the funding payments at time 5**\n\ns̈_5| at 7% = (1.07^5 − 1)/0.07 × 1.07 = 5.750739 × 1.07 = 6.153291\n\n**Step 3: equation of value at time 5**\n\nX × s̈_5| = ₦3,177,074.52\n\nX = 3,177,074.52/6.153291 = **₦516,321.21** a year\n\nCheck at time 0: X × ä_5| = 516,321.21 × 4.387211 = ₦2,265,210.22, and 400,000 × v^5 × a_12| = ₦2,265,210.22. Both sides agree.",
+  "finding_severity": "unclear",
+  "source": "guide finding; every figure recomputed in Python"
+ },
+ {
+  "id": "LIF-018",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+  "old": {
+   "options": {
+    "A": "e",
+    "B": "E",
+    "C": "P",
+    "D": "A"
+   }
+  },
+  "new": {
+   "options": {
+    "A": "e (small e)",
+    "B": "E (capital E)",
+    "C": "P (capital P)",
+    "D": "A (capital A)"
+   }
+  },
+  "finding_severity": "unclear",
+  "source": "final_checks section 3 (options differing only by letter case)"
+ },
+ {
+  "id": "LIF-028",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+  "old": {
+   "options": {
+    "A": "A_(35:15|)",
+    "D": "a_(35:15|)"
+   },
+   "explanation": "The policy pays on death within the term OR on survival to the end of it, which is an endowment assurance, A_(x:n|), here with x = 35 and n = 15. \"A_35\" is a whole-life assurance with no term, \"a_(35:15|)\" is a temporary annuity, and \"E_35\" has no term shown and covers survival only."
+  },
+  "new": {
+   "options": {
+    "A": "A_(35:15|) (capital A)",
+    "D": "a_(35:15|) (small a)"
+   },
+   "explanation": "The policy pays on death within the term OR on survival to the end of it, which is an endowment assurance, A_(x:n|), here with x = 35 and n = 15. \"A_35\" is a whole-life assurance with no term, \"a_(35:15|) (small a)\" is a temporary annuity, and \"E_35\" has no term shown and covers survival only."
+  },
+  "finding_severity": "unclear",
+  "source": "final_checks section 3 (options differing only by letter case)"
+ },
+ {
+  "id": "PQ-036",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+  "old": {
+   "options": {
+    "A": "a_n|",
+    "D": "A_n|"
+   }
+  },
+  "new": {
+   "options": {
+    "A": "a_n| (plain small a)",
+    "D": "A_n| (capital A)"
+   }
+  },
+  "finding_severity": "unclear",
+  "source": "final_checks section 3 (options differing only by letter case)"
+ },
+ {
+  "id": "PQ-037",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+  "old": {
+   "options": {
+    "A": "a_n|",
+    "D": "A_n|"
+   },
+   "explanation": "The bar over the a, written a-bar_n|, shows that payments are made continuously at a rate of 1 per period. \"a_n|\" is the annuity-immediate (end-of-period payments) and with two dots is the annuity-due (start-of-period payments)."
+  },
+  "new": {
+   "options": {
+    "A": "a_n| (plain small a)",
+    "D": "A_n| (capital A)"
+   },
+   "explanation": "The bar over the a, written a-bar_n|, shows that payments are made continuously at a rate of 1 per period. \"a_n| (plain small a)\" is the annuity-immediate (end-of-period payments) and with two dots is the annuity-due (start-of-period payments)."
+  },
+  "finding_severity": "unclear",
+  "source": "final_checks section 3 (options differing only by letter case)"
+ },
+ {
+  "id": "PQ-038",
+  "file": "ACS101_Question_Bank.json",
+  "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+  "old": {
+   "options": {
+    "A": "a_n|",
+    "D": "A_n|"
+   },
+   "explanation": "Two dots over the a, written a-double-dot_n|, mark an annuity-due, where each payment of 1 is made at the start of the period. \"a_n|\" is the annuity-immediate, paid at the end of each period, and \"a-bar_n| (a with a bar)\" is the continuously payable annuity."
+  },
+  "new": {
+   "options": {
+    "A": "a_n| (plain small a)",
+    "D": "A_n| (capital A)"
+   },
+   "explanation": "Two dots over the a, written a-double-dot_n|, mark an annuity-due, where each payment of 1 is made at the start of the period. \"a_n| (plain small a)\" is the annuity-immediate, paid at the end of each period, and \"a-bar_n| (a with a bar)\" is the continuously payable annuity."
+  },
+  "finding_severity": "unclear",
+  "source": "final_checks section 3 (options differing only by letter case)"
+ },
+ {
+  "id": "Study guide platform files T0-T7",
+  "file": "ACS101_Study_Guide_Platform_Files/T0.md to T7.md",
+  "field": "whole guide",
+  "what_changed": "The guide existed only on the platform, so it is now supplied as full platform files (T0 home page, T1 to T7 one per topic; 40 lessons), transcribed word for word from the live guide. All 11 GUIDE_FIX_LIST.md edits are applied in these files: home page \"How you're assessed\" exam-format sentence replaced; lines added to Lesson 1.1 (two main tools), Lesson 1.4 (actuarial work is long-term) and Lesson 4.3 (EPV); a \"Model answer\" added under the theory question at the end of each of Topics 1 to 7. Home-page line reads \"Study Guide · 100L · First Semester\" (the live page shows no level or units line; level and semester are from the platform course listing).",
+  "old": "Live guide on the platform (no editable files); GUIDE_FIX_LIST.md to be applied by hand",
+  "new": "ACS101_Study_Guide_Platform_Files T0.md to T7.md, with GUIDE_FIX_LIST.md already applied",
+  "finding_severity": "rule",
+  "source": "Live guide PDF \"ACS101 Introduction to Actuarial Science/Study guide.pdf\" (platform content 22 Dec 2026, 53 pages); checked with live_loss.py: only page footers, the PDF title line, table-layout lines, the replaced \"How you're assessed\" line and the \"Memory hook\" line (letters set in bold inside words) are not found by the checker; a full word-by-word comparison shows no missing text"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": [
+   {
+    "id": "Guide topic openings, Topics 1 to 7 (no 'What you must know' heading)",
+    "why": "Rendering of the export, not a content gap: none of the live study-guide PDFs for any course shows a 'What you must know' heading (checked all live guide texts), so the platform prints the topic summary without that label. Nothing to change."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "ROL-088 (explanation: 'The SOA covers life, pension and health but not P&C'); guide 2.3 'Practice areas by body' table (SOA 'No' for general insurance); guide 4.6 'SOA covers life, pensions and health'",
+    "class_version": "Course lecture slides 'ACS 101 LECTURE 2025.pptx' (Drive 1kjjYMO8h1KKgmTnxFSNaxnFvMc2SVT-j), slide 15 'Product / Practice Area' table: SOA = No for GI/P&C; IFoA, ASSA = Yes for all four; CAS = GI/P&C only.",
+    "outside_version": "The SOA has offered a General Insurance fellowship track since 2013 (soa.org/general-insurance).",
+    "why": "Owner decision 1: the class slide says it, so the bank and guide stay as they are. The answer key D (CAS) is right either way."
+   },
+   {
+    "id": "Guide 2.5 SOA/CAS joint preliminary exams (P/1, FM/2, MFE/3F, C/4, MLC, 3L)",
+    "class_version": "Lecture notes 'Lecture Notes Introduction to Actuarial Science(1).pdf' (Drive 1V7z3NJwO8wbU0hiD0N8U42QyL_ztgSVk) list exactly these exams.",
+    "outside_version": "The SOA and CAS have since renamed and restructured these exams (for example MFE became IFM; C/4 and MLC were replaced).",
+    "why": "Owner decision 1: kept as class material."
+   }
+  ]
+ }
+]

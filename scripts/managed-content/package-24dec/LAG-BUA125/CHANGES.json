@@ -1,0 +1,297 @@
+[
+ {
+  "id": "LIVE-ROW-50",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "Question wording: \"spending\" on meals given as a number of meals; reworded. Options, key (D) and explanation unchanged.",
+  "old": {
+   "question": "When a household's monthly income rises from N100,000 to N120,000, its monthly spending on restaurant meals rises from 40 to 52 meals. Using percentage changes based on the original values, what is the income elasticity of demand, and what type of good is this?"
+  },
+  "new": {
+   "question": "When a household's monthly income rises from N100,000 to N120,000, the number of restaurant meals it buys each month rises from 40 to 52. Using percentage changes based on the original values, what is the income elasticity of demand, and what type of good is this?"
+  },
+  "finding_severity": "typo",
+  "source": "Python: (12/40)/(20,000/100,000) = 1.50"
+ },
+ {
+  "id": "LIVE-ROW-68",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "Explanation: last sentence about option D was misleading (N60 is the AVC at 1 unit). Key (A) unchanged.",
+  "old": {
+   "explanation": "AVC = TVC / Q gives N60, N50, N45, N45, N48 and N55, so the minimum AVC is N45 (at 3 and 4 units). Option C is the minimum average total cost, which also includes fixed cost per unit. Option D is the smallest total variable cost, not a per-unit figure."
+  },
+  "new": {
+   "explanation": "AVC = TVC / Q gives N60, N50, N45, N45, N48 and N55, so the minimum AVC is N45 (at 3 and 4 units). Option C is the minimum average total cost, which also includes fixed cost per unit. Option D (N60) is the AVC at 1 unit, the highest AVC in the table, not the lowest."
+  },
+  "finding_severity": "unclear",
+  "source": "Python: AVC = 60, 50, 45, 45, 48, 55; ATC = 180, 110, 85, 75, 72, 75"
+ },
+ {
+  "id": "LIVE-ROW-290",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "Question wording: garbled opening (\"Following the figures in which...\") removed. Options, key (B) and explanation unchanged.",
+  "old": {
+   "question": "Following the figures in which a business shows an accounting profit of N1,800,000 but an economic loss of N300,000 once the owner's forgone salary of N2,100,000 is counted, what does the economic loss tell the owner?"
+  },
+  "new": {
+   "question": "A business shows an accounting profit of N1,800,000 but an economic loss of N300,000 once the owner's forgone salary of N2,100,000 is counted. What does the economic loss tell the owner?"
+  },
+  "finding_severity": "typo",
+  "source": "Python: 1,800,000 - 2,100,000 = -300,000; guide 2.3"
+ },
+ {
+  "id": "LIVE-ROW-353",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "The marked answer was \"All of the above\"; the options now have one correct answer that states it. Answer letter unchanged (D).",
+  "old": {
+   "options": {
+    "A": "The prices of substitutes fall",
+    "B": "The prices of complements increase",
+    "C": "Incomes decrease",
+    "D": "All of the above"
+   },
+   "explanation": "Each of the three changes reduces demand for a normal good: lower income means people buy less, cheaper substitutes draw buyers away, and dearer complements make the good less useful to buy. Because options C, A and B are all correct, option D is the best answer."
+  },
+  "new": {
+   "options": {
+    "A": "The prices of substitutes rise",
+    "B": "The prices of complements fall",
+    "C": "The good's own price rises",
+    "D": "Incomes decrease"
+   },
+   "explanation": "For a normal good, people buy less at every price when their incomes fall, so the whole demand curve shifts to the left. Options A and B both shift demand to the right, because a dearer substitute and a cheaper complement draw buyers towards the good. Option C, a change in the good's own price, causes a movement along the curve, not a shift."
+  },
+  "finding_severity": "rule",
+  "source": "RULES.md MCQ check 2; guide 3.4 (shifts in demand)"
+ },
+ {
+  "id": "LIVE-ROW-367",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "The marked answer was \"All of these\"; the options now have one correct answer that states it, and the question says it asks about a shift of the whole curve. Answer letter unchanged (D).",
+  "old": {
+   "question": "The demand for a given product will rise if:",
+   "options": {
+    "A": "Incomes rise for a normal good or fall for an inferior good",
+    "B": "The price of a substitute rises",
+    "C": "The price of a complement falls",
+    "D": "All of these"
+   },
+   "explanation": "Each listed change shifts demand to the right: income changes in the direction that favours the good, a cheaper complement makes the good more useful to buy, and a dearer substitute pushes buyers towards it. Since options A, C and B are all correct, option D is the answer."
+  },
+  "new": {
+   "question": "The demand for a given product (the whole demand curve) will shift to the right if:",
+   "options": {
+    "A": "Incomes fall, when the product is a normal good",
+    "B": "The price of a complement rises",
+    "C": "The product's own price falls",
+    "D": "The price of a substitute rises"
+   },
+   "explanation": "A dearer substitute pushes buyers towards this product, so more is demanded at every price and the demand curve shifts to the right. Option A reduces demand for a normal good, option B reduces demand because the two goods are used together, and option C only raises the quantity demanded along the same curve."
+  },
+  "finding_severity": "rule",
+  "source": "RULES.md MCQ check 2; guide 3.4"
+ },
+ {
+  "id": "LIVE-ROW-385",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "The marked answer was \"All of these\"; the options now have one correct answer that states it. Answer letter unchanged (D).",
+  "old": {
+   "question": "Factors that affect the value of the price elasticity of demand include the:",
+   "options": {
+    "A": "Proportion of income spent on the good",
+    "B": "Time period of analysis",
+    "C": "Availability of substitutes",
+    "D": "All of these"
+   },
+   "explanation": "Demand is more elastic when there are more substitutes, when buyers have more time to adjust, and when the good takes a bigger share of income. Since options C, B and A are all determinants of elasticity, option D is the answer."
+  },
+  "new": {
+   "question": "Which of the following affects the value of the price elasticity of demand for a good?",
+   "options": {
+    "A": "The size of the seller's total fixed cost",
+    "B": "The number of shareholders in the firm selling it",
+    "C": "The year the selling firm was registered",
+    "D": "The availability of close substitutes"
+   },
+   "explanation": "The more close substitutes a good has, the more easily buyers switch when its price rises, so its demand is more elastic. The other determinants are the share of income spent on the good and the time buyers have to adjust. Options A, B and C describe the seller's costs, ownership or history, not how buyers respond to a price change."
+  },
+  "finding_severity": "rule",
+  "source": "RULES.md MCQ check 2; guide 3.5 (determinants of PED)"
+ },
+ {
+  "id": "LIVE-ROW-459",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "Explanation: option letters did not match the options. Key (D) unchanged.",
+  "old": {
+   "explanation": "A cartel is a formal collusive organisation of firms, such as OPEC, which agree on prices, output or market shares to act like a single monopolist. Option A is the market structure in which cartels usually form, not the group itself. Option B involves one firm leading on price without a formal joint decision."
+  },
+  "new": {
+   "explanation": "A cartel is a formal collusive organisation of firms, such as OPEC, which agree on prices, output or market shares to act like a single monopolist. Option B, oligopoly, is the market structure in which cartels usually form, not the group itself. Option C, price leadership, is one firm setting the price for others to follow without a formal joint decision, and option A describes an industry dominated by a few firms, not an organisation of firms."
+  },
+  "finding_severity": "unclear",
+  "source": "Item options; guide 8.5 (cartel, price leadership)"
+ },
+ {
+  "id": "LIVE-ROW-556",
+  "file": "LAG-BUA125_Question_Bank.json",
+  "what_changed": "Explanation: removed a false rule (MR is not half the price on a straight-line demand curve). Key (C) unchanged.",
+  "old": {
+   "explanation": "TR = P x Q = 250 x 640 = N160,000, and since a price taker can sell each extra bag at the same N250, MR = P = N250. Option D assumes extra sales add no revenue. Option B halves the price, as for a straight-line monopoly demand curve, which does not apply to a price taker."
+  },
+  "new": {
+   "explanation": "TR = P x Q = 250 x 640 = N160,000, and since a price taker can sell each extra bag at the same N250, MR = P = N250. Option D assumes extra sales add no revenue. Option B halves the price, but a price taker's MR always equals the market price."
+  },
+  "finding_severity": "wrong fact",
+  "source": "Python: 250 x 640 = 160,000; linear demand P = a - bQ gives MR = a - 2bQ, not P/2; guide 8.2"
+ },
+ {
+  "id": "LAG-BUA125-T001",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A firm expects profits of ₦8m, ₦9m and ₦10m at the end of years 1, 2 and 3. Using a 12% discount rate (compounded annually), find the value of the firm to 2 decimal places. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T002",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "Funke earns revenue of ₦10,000,000 from her catering firm. Explicit costs are ₦6,500,000. She gave up a salary of ₦1,500,000 and put in ₦4,000,000 of her own savings that could earn 12% a year. Find her accounting profit and economic profit. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T003",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A Surulere kiosk cuts the price of a chilled drink from ₦500 to ₦400, and daily sales rise from 200 to 300 bottles. Using the midpoint method, find the price elasticity of demand, classify it, and state what happened to total revenue. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T004",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A Kano rice seller sold 60, 64, 70, 66 and 72 bags in weeks 1 to 5. Find the 4-week simple moving average forecast for week 6. Then, using exponential smoothing with alpha = 0.5 and a week-5 forecast of 68 bags, find the week-6 forecast. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T005",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A firm's TFC is ₦200. Its TVC at 1, 2, 3 and 4 units is ₦80, ₦140, ₦210 and ₦320. Find AVC, ATC and MC at each output, and the lowest price at which a price-taking firm would keep producing in the short run. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T006",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A snack firm with a small budget compares two campus segments. Segment A: 30,000 students, 20% interested, each spending ₦4,000 a month. Segment B: 8,000 staff, 50% interested, each spending ₦5,000 a month. Find each segment's monthly value and name the targeting strategy if the firm serves only the better one. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T007",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "State three differences between a private limited company and a public limited company, and one feature they share. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "LAG-BUA125-T008",
+  "file": "LAG-BUA125_Theory_Questions.json",
+  "what_changed": "New: fully worked model answer and marking points for the guide's end-of-topic theory question (figures recomputed in Python).",
+  "old": null,
+  "new": {
+   "question": "A perfectly competitive firm produces 800 units where MR = MC. The market price is ₦250, its ATC is ₦290 and its AVC is ₦230. Find its profit or loss and say whether it should keep producing in the short run. (10 marks)"
+  },
+  "finding_severity": "unclear",
+  "source": "guide_live_export.txt end-of-topic theory question; Python recomputation"
+ },
+ {
+  "id": "Guide home page: How you're assessed",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Exam-format claim removed; owner's standard sentence used.",
+  "old": "The exam is objective (CBT), with some theory questions. Expect definitions, lists, applications to Nigerian businesses and short calculations. Calculations come mainly from Topics 2, 3, 4, 5 and 8. Practise each worked example until you can do it quickly.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format. Questions can ask for definitions, lists, applications to Nigerian businesses and short calculations. Most worked calculations in this guide are in Topics 2, 3, 4, 5 and 8. Practise each worked example until you can do it quickly.",
+  "finding_severity": "rule",
+  "source": "OWNER_DECISIONS 8; official outline (Drive 1-oAnT15kLwnG70PP9_LzwViJcmaLcRic) states no exam format"
+ },
+ {
+  "id": "Topics 1-8: opening summary",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Check only: label each topic's opening summary box 'What you must know' if the platform does not already show it. No wording change.",
+  "old": null,
+  "new": null,
+  "finding_severity": "rule",
+  "source": "guide_live_export.txt; live Study guide.pdf page 2 (box has no heading)"
+ },
+ {
+  "id": "Study guide: full platform files T0-T8",
+  "file": "LAG-BUA125_Study_Guide_Platform_Files/T0.md to T8.md",
+  "what_changed": "The guide was rebuilt as platform files (T0 home page, T1-T8 one per topic, 43 lessons), transcribed word for word from the live guide (22 Dec 2026). Both GUIDE_FIX_LIST.md edits are already applied: the new 'How you're assessed' text in T0, and the 'What you must know' heading on each topic's opening summary in T1-T8. Nothing else changed. Replace the live guide with these files.",
+  "old": "live guide (Study guide.pdf, 60 pages)",
+  "new": "LAG-BUA125_Study_Guide_Platform_Files/T0.md-T8.md",
+  "finding_severity": "rule",
+  "source": "live Study guide.pdf (22 Dec 2026); live_loss.py LAG-BUA125: only page footers, the PDF title line, table-layout noise and the replaced 'How you're assessed' text are unmatched"
+ },
+ {
+  "held": [
+   {
+    "id": "Guide Topic 3, Lesson 3.2 'Worked table (scores out of 10)'",
+    "why": "The weights add to 105% (20+15+15+10+10+10+10+5+5+5), not the 100% shown; the weighted total 7.50 is consistent with the 105% weights. The class slide (BUA 125 Market Attractiveness [2025].pdf, slide 26) has the same table. Cutting any one of the ten weights by 5 points gives 100% (totals 7.05 to 7.30, Python), so the worked figures do not show which weight is wrong. Left unchanged; see QUESTIONS.json. No practice question uses this table."
+   },
+   {
+    "id": "Drive past-question file BUA125.pdf (1GSz9CfdxqcJS45B7BazmN9cPpsomG0ai), Q1-Q10",
+    "why": "Not added. It is a phone screenshot of typed text headed 'Managerial Economics: Theory Exam, Course Code: LAGBUA125' with no university, faculty, session or date; the marks do not add up (Section A says 20 marks but has 4 questions of 4 marks = 16; 'Answer all questions' conflicts with 'Answer any four' in Section B); it covers only Topics 1-3. It looks like a mock or practice set, not a real UNILAG paper. See QUESTIONS.json."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide Topic 8, Lesson 8.4 Monopolistic competition, feature 3",
+    "why": "Class slide (Market Structure BUA 125.pdf) says monopolistic competitors are 'price takers'; standard texts give them a downward-sloping demand curve. The guide already words it as 'very limited power over the market price' and explains the class wording. Unchanged."
+   },
+   {
+    "id": "Guide Topic 8, Lesson 8.5 duopoly feature 2 ('entry barriers are lower') and Lesson 8.2 perfect competition feature 7 ('no government regulation')",
+    "why": "Follows the class slide (Market Structure BUA 125.pdf); most textbooks differ. Unchanged."
+   }
+  ]
+ },
+ {
+  "rejected": []
+ },
+ {
+  "notes": [
+   "All 572 practice questions are live; their platform IDs are not in the export, so they carry placeholders LIVE-ROW-1 to LIVE-ROW-572 (ID to be filled from the platform export; match by question text).",
+   "Topic labels already equal the live topic names; none changed.",
+   "There was no theory set for this course. LAG-BUA125-T001 to T008 are new: the guide's 8 end-of-topic theory questions with full model answers.",
+   "The guide is now provided as full platform files (LAG-BUA125_Study_Guide_Platform_Files/T0-T8), transcribed from the live guide with the GUIDE_FIX_LIST.md edits already applied; GUIDE_FIX_LIST.md is kept for reference only.",
+   "No formula sheet for this course."
+  ]
+ }
+]

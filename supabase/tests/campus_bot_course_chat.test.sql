@@ -15,6 +15,7 @@ declare
   created uuid[] := (select array_agg(c.id) from public.courses c
     where exists (select 1 from public.managed_content_items i where i.course_id = c.id and i.created_by = package)
       and not exists (select 1 from public.managed_content_items i where i.course_id = c.id and i.created_by <> package));
+  touched uuid[] := (select array_agg(distinct item_id) from public.managed_content_publications where acted_by = package);
 begin
   delete from public.managed_content_publications p using public.managed_content_items i
     where i.id = p.item_id and package in (p.acted_by, i.created_by);
@@ -26,7 +27,7 @@ begin
         order by r.lock_version desc limit 1),
       (published_revision, published_parent_revision, lock_version) = (select p.revision, p.parent_revision, p.lock_version
         from public.managed_content_publications p where p.item_id = i.id order by p.lock_version desc limit 1)
-    where i.created_by <> package and exists (select 1 from public.managed_content_revisions v where v.item_id = i.id and v.authored_by = package);
+    where i.created_by <> package and i.id = any (touched);
   delete from public.managed_content_revisions where authored_by = package;
   delete from public.managed_content_items where created_by = package and parent_item_id is not null;
   delete from public.managed_content_items where created_by = package;

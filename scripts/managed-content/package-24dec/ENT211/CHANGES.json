@@ -1,0 +1,332 @@
+[
+ {
+  "id": "ENT211-215",
+  "file": "ENT211_Question_Bank.json",
+  "what_changed": "Added one Update line at the end of the explanation. Question, options and answer (C) unchanged.",
+  "old": "Post-registration, you obtain a TIN from the Federal Inland Revenue Service (FIRS).",
+  "new": "Post-registration, you obtain a TIN from the Federal Inland Revenue Service (FIRS). Update: since 1 January 2026 the FIRS is called the Nigeria Revenue Service (NRS).",
+  "finding_severity": "class material differs",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slides 33-34 (FIRS, kept as main text); Nigeria Revenue Service (Establishment) Act 2025 (KPMG note, July 2025; ThisDay 1 Jan 2026)"
+ },
+ {
+  "id": "ENT211-001 to ENT211-396 (all 389 questions)",
+  "file": "ENT211_Question_Bank.json",
+  "what_changed": "Topic label: number prefix removed so it equals the live topic name. Nothing else changed.",
+  "old": "e.g. \"1. Concept of Entrepreneurship\"",
+  "new": "e.g. \"Concept of Entrepreneurship\"",
+  "finding_severity": "rule",
+  "source": "live topic names in work/ENT211/bank_all.json"
+ },
+ {
+  "id": "ENT211-T001",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "1. Concept of Entrepreneurship",
+  "new": "Concept of Entrepreneurship",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T002",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "1. Concept of Entrepreneurship",
+  "new": "Concept of Entrepreneurship",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T003",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "2. Entrepreneurial Traits",
+  "new": "Entrepreneurship Traits",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T004",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "2. Entrepreneurial Traits",
+  "new": "Entrepreneurship Traits",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T005",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "3. Innovation and Change",
+  "new": "Innovation and Change",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T006",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "3. Innovation and Change",
+  "new": "Innovation and Change",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T007",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "3. Innovation and Change",
+  "new": "Innovation and Change",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T008",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "4. Enterprise Formation: Business Plan and Forms of Ownership",
+  "new": "Enterprise Formation (Business Plan)",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T009",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "4. Enterprise Formation: Business Plan and Forms of Ownership",
+  "new": "Enterprise Formation (Business Plan)",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T010",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "5. Business Registration and Collaboration",
+  "new": "Business Registration and Collaboration",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T011",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "5. Business Registration and Collaboration",
+  "new": "Business Registration and Collaboration",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T012",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "6. Micro and Small Enterprises",
+  "new": "Micro and Small Enterprises",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T013",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "6. Micro and Small Enterprises",
+  "new": "Micro and Small Enterprises",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T014",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "7. Contemporary Issues: Knowledge, Skills, Digital Entrepreneurship and E-commerce",
+  "new": "Contemporary Issues in Entrepreneurship",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T015",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Topic label set to the live topic name (no number prefix).",
+  "old": "7. Contemporary Issues: Knowledge, Skills, Digital Entrepreneurship and E-commerce",
+  "new": "Contemporary Issues in Entrepreneurship",
+  "finding_severity": "typo",
+  "source": "live topic names (guide and bank)"
+ },
+ {
+  "id": "ENT211-T001",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (a) point 4: removed a fact that is not in the case.",
+  "old": "Her risk is **calculated**: she tested demand in her own hostel first.",
+  "new": "Her risk is **calculated**: she started in a market she knew at first hand (her own hostel), where she had seen the need herself.",
+  "finding_severity": "unclear",
+  "source": "the question text itself"
+ },
+ {
+  "id": "ENT211-T002",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (b): value creation example changed to the class example.",
+  "old": "Example: PiggyVest helping people save with interest.",
+  "new": "Example: FarmCrowdy connected farmers with digital funding and agricultural support.",
+  "finding_severity": "class material differs",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slide 8; guide Lesson 1.5"
+ },
+ {
+  "id": "ENT211-T002",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (b): opportunity recognition example changed to the class example.",
+  "old": "Example: Paystack spotting the difficulty Nigerian businesses had accepting online payments.",
+  "new": "Example: Flutterwave saw the payment gap for African merchants and built a payment structure to fill it.",
+  "finding_severity": "class material differs",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slide 8; guide Lesson 1.5"
+ },
+ {
+  "id": "ENT211-T003",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (b): class wording restored (near 100% success rate; the world's largest business incubator).",
+  "old": "The system's very high success rate shows that entrepreneurs can be **made**, which is why it is described as one of the world's largest business incubators.",
+  "new": "The system's near 100% success rate shows that entrepreneurs can be **made**, which is why it is described as the world's largest business incubator.",
+  "finding_severity": "class material differs",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slide 14; guide Lesson 2.4"
+ },
+ {
+  "id": "ENT211-T005",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Question, change 2: confusing wording made clear. Figures unchanged.",
+  "old": "2. Replaced bike deliveries through Lagos traffic with dispatch riders using an app that groups orders by area, cutting delivery time from 90 to 35 minutes.",
+  "new": "2. Changed how orders are delivered: dispatch riders now use an app that groups orders by area, cutting delivery time through Lagos traffic from 90 to 35 minutes.",
+  "finding_severity": "unclear",
+  "source": "the question text itself"
+ },
+ {
+  "id": "ENT211-T007",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Marking point 2: accepts the second defensible classification for option (3). Marks unchanged.",
+  "old": "Each option's dimension correctly identified, 1 mark each (3 marks)",
+  "new": "Each option's dimension correctly identified, 1 mark each; for option (3) accept market innovation or product innovation if justified (3 marks)",
+  "finding_severity": "unclear",
+  "source": "guide Lesson 3.2"
+ },
+ {
+  "id": "ENT211-T010",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (b) step 5: reference to \"the course slides\" removed; FIRS as main text with one Update line.",
+  "old": "5. **Post-registration:** obtain a **Tax Identification Number (TIN)** from the federal tax authority (FIRS in the course slides; now the Nigeria Revenue Service, NRS), then open the corporate bank account.",
+  "new": "5. **Post-registration:** obtain a **Tax Identification Number (TIN)** from the Federal Inland Revenue Service (FIRS), then open the corporate bank account. Update: since 1 January 2026 the FIRS is called the Nigeria Revenue Service (NRS).",
+  "finding_severity": "rule",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slides 33-34; owner decision 2"
+ },
+ {
+  "id": "ENT211-T014",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Question (a): the negotiation problem is a skill gap in this course, not one of the four knowledge types, so (a) now asks about the first and third problems only. Marks unchanged.",
+  "old": "Zainab lacks for each of her first three problems. (6 marks)",
+  "new": "Zainab lacks for her first and third problems. (6 marks)",
+  "finding_severity": "unclear",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slides 53-54; guide Lesson 7.1"
+ },
+ {
+  "id": "ENT211-T014",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Model answer (a): the negotiation row removed from the knowledge table (it stays under skills in (b)).",
+  "old": "| Struggles to negotiate with suppliers | **Market knowledge** of suppliers and prices (plus negotiation skill) |\n",
+  "new": "",
+  "finding_severity": "unclear",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slides 53-54; guide Lesson 7.1"
+ },
+ {
+  "id": "ENT211-T014",
+  "file": "ENT211_Theory_Questions.json",
+  "what_changed": "Marking point 3 updated to match. Total stays 15.",
+  "old": "Knowledge type lacking for each of three problems, 1 mark each (3 marks)",
+  "new": "Knowledge type lacking for each of the two problems, 1½ marks each (3 marks)",
+  "finding_severity": "unclear",
+  "source": "marks recomputed in Python"
+ },
+ {
+  "id": "Guide: Home page, \"How you're assessed\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Guide text change (to be made on the platform).",
+  "old": "The exam is objective (CBT). Expect definitions, lists and their order, names, figures and Nigerian business cases.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format. Expect definitions, lists and their order, names, figures and Nigerian business cases.",
+  "finding_severity": "rule",
+  "source": "owner decision 8; no exam format is stated in the class material"
+ },
+ {
+  "id": "Guide: Home page, new note placed straight after \"How you're assessed\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Guide text change (to be made on the platform).",
+  "old": "(nothing there now)",
+  "new": "The law in this guide\nBusiness registration in Topic 5 follows the Companies and Allied Matters Act (CAMA) 2020, which the Corporate Affairs Commission (CAC) administers, and tax registration (the TIN) is with the Federal Inland Revenue Service (FIRS), as taught in class. Update: since 1 January 2026 the FIRS is called the Nigeria Revenue Service (NRS).",
+  "finding_severity": "rule",
+  "source": "audit rule for law-related guides; guide Lessons 5.1 to 5.3"
+ },
+ {
+  "id": "Guide: Lesson 5.2 The registration process, \"Must know\", straight after the Post-Registration line",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Guide text change (to be made on the platform).",
+  "old": "Post-Registration: you must then obtain a Tax Identification Number (TIN) from the Federal Inland Revenue Service (FIRS).",
+  "new": "Post-Registration: you must then obtain a Tax Identification Number (TIN) from the Federal Inland Revenue Service (FIRS).\nUpdate: since 1 January 2026 the FIRS is called the Nigeria Revenue Service (NRS). In the exam, give FIRS as taught unless the question says otherwise.",
+  "finding_severity": "class material differs",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slides 33-34; Nigeria Revenue Service (Establishment) Act 2025"
+ },
+ {
+  "id": "Guide: Lesson 6.1, list heading",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Guide text change (to be made on the platform).",
+  "old": "7 characteristics of micro enterprise (in order):",
+  "new": "7 characteristics of micro enterprise:",
+  "finding_severity": "unclear",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slide 41: the seven sit round a circle with no numbers, so the slide gives no order. The list itself stays as it is."
+ },
+ {
+  "id": "Guide: Lesson 7.1, \"Must know\", new line straight after the definition of knowledge that ends \"(Drucker, 1985; Shane, 2003).\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "Guide text change (to be made on the platform).",
+  "old": "(nothing there now)",
+  "new": "Sources: Drucker (1985), Innovation and Entrepreneurship; Shane (2003), A General Theory of Entrepreneurship: The Individual-Opportunity Nexus.",
+  "finding_severity": "guide coverage",
+  "source": "ESDC slide deck 'ENT 211 - Entrepreneurship and Innovation.pdf' in Drive (class material) slide 53 (source line); needed so that question ENT211-311 can be answered from the guide"
+ },
+ {
+  "id": "Guide: whole study guide (T0 to T7)",
+  "file": "ENT211_Study_Guide_Platform_Files",
+  "what_changed": "The guide is now provided as full platform files (T0.md home page, T1.md to T7.md for the 7 topics), transcribed word for word from the live guide of 22 Dec 2026. The 5 edits in GUIDE_FIX_LIST.md are already made in these files. Nothing else in the wording changed. Replace the live guide with these files.",
+  "old": "Live study guide on the platform (22 Dec 2026), plus GUIDE_FIX_LIST.md to apply by hand",
+  "new": "ENT211_Study_Guide_Platform_Files/T0.md to T7.md, fix list already applied",
+  "finding_severity": "rule",
+  "source": "live guide PDF of 22 Dec 2026; GUIDE_FIX_LIST.md"
+ },
+ {
+  "held": []
+ },
+ {
+  "rejected": [
+   {
+    "id": "ENT211-377",
+    "why": "Not a typo: the stem repeats the class slide word for word (\"E-Visa passport application system\"). Kept as class material; raised as an owner question."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "ENT211-215 (also ENT211-214, -218, -221), guide Lessons 5.2, 5.3 and Topic 5 recap, theory ENT211-T010",
+    "class_version": "TIN is obtained from the Federal Inland Revenue Service (FIRS) (slides 33-34).",
+    "outside_version": "Since 1 January 2026 the FIRS is the Nigeria Revenue Service (NRS).",
+    "action": "Main text unchanged; one Update line added (ENT211-215 explanation, guide Lesson 5.2 and law note, T010)."
+   },
+   {
+    "id": "ENT211-265, guide Lessons 6.1, 6.3, 6.4 and Topic 6 recap, theory ENT211-T012",
+    "class_version": "\"Small and Medium Enterprise Development Agency of Nigeria (SMEDAN, 2017)\"; micro = under 10 employees and assets (excluding land and building) not exceeding N5 million; small = 10 to 49 employees and assets N5 million to N49 million (slides 40, 43, 48).",
+    "outside_version": "Official name is \"Small and Medium Enterprises Development Agency of Nigeria\" (plural); later revisions of the national MSME policy raised the asset bands and the 2021 revision classifies by turnover.",
+    "action": "No change."
+   },
+   {
+    "id": "ENT211-377",
+    "class_version": "Slide wording is \"Online tax payment platform, E-Visa passport application system\"; the question copies it.",
+    "outside_version": "The checker proposed \"the e-visa and passport application system\" (the guide's wording). Answer C (G2C) is right either way.",
+    "action": "No change. See QUESTIONS.json."
+   }
+  ]
+ }
+]

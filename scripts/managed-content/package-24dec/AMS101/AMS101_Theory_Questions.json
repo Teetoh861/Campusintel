@@ -1,0 +1,216 @@
+[
+ {
+  "id": "AMS101-T001",
+  "topic": "Managers and Management",
+  "question": "Mrs Bello is the branch manager of a commercial bank in Yaba. In one day she welcomes visiting executives from head office, reads the monthly CBN circular and briefs her staff on it, settles a quarrel between two cashiers, approves a new loan product for market women, and negotiates a sponsorship deal with a local school.\n\n(a) Using Mintzberg's managerial roles, classify EACH of her activities, and explain the three broad categories of roles. (8 marks)\n\n(b) Explain Katz's three managerial skills and show how their relative importance changes from a teller supervisor to the bank's managing director. (6 marks)\n\n(c) Distinguish between efficiency and effectiveness, with an example from the branch. (3 marks)",
+  "marks": 17,
+  "model_answer": "**(a) Mintzberg's roles**\n\nMintzberg found that managers perform ten roles grouped into three categories:\n\n- **Interpersonal roles** (people and ceremonial duties): figurehead, leader, liaison.\n- **Informational roles** (receiving, collecting and passing on information): monitor, disseminator, spokesperson.\n- **Decisional roles** (making choices): entrepreneur, disturbance handler, resource allocator, negotiator.\n\nClassification:\n\n| Activity | Role | Category |\n|---|---|---|\n| Welcoming head-office executives | Figurehead | Interpersonal |\n| Reading the CBN circular | Monitor | Informational |\n| Briefing staff on it | Disseminator | Informational |\n| Settling the cashiers' quarrel | Disturbance handler | Decisional |\n| Approving a new loan product | Entrepreneur (and resource allocator) | Decisional |\n| Negotiating the sponsorship deal | Negotiator | Decisional |\n\n**(b) Katz's skills**\n\n1. **Technical skills:** job-specific knowledge and techniques (operating banking software, credit analysis).\n2. **Human (interpersonal) skills:** the ability to work well with people individually and in groups.\n3. **Conceptual skills:** the ability to think about abstract and complex situations and see the organisation as a whole.\n\n- A **first-line** teller supervisor needs mostly **technical** skills, plus human skills.\n- **Human skills** are equally important at all levels.\n- The **top manager** (MD) needs mostly **conceptual** skills, with less technical skill.\n\n**(c)**\n\n- **Efficiency** means getting the most output from the least input: *doing things right* (processing more transactions with fewer staff).\n- **Effectiveness** means doing the work activities that help the organisation reach its goals: *doing the right things* (the new loan product actually grows deposits and loans).",
+  "marking_points": [
+   "(a) Three role categories explained (2 marks)",
+   "(a) Six activities correctly classified, 1 mark each (6 marks)",
+   "(b) Three skills explained (3 marks)",
+   "(b) Change in importance across levels (3 marks)",
+   "(c) Efficiency and effectiveness distinguished with example (3 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T002",
+  "topic": "The Management Environment and Integrative Managerial Issues",
+  "question": "After a Nigerian airline collapsed, newspapers blamed its CEO. Another commentator argued that the forex crisis, high fuel prices and government regulations made failure unavoidable.\n\n(a) Explain the omnipotent and symbolic views of management, and relate each to the two explanations above. (6 marks)\n\n(b) Which view better describes reality? Justify your answer by explaining how managers operate within constraints. (4 marks)\n\n(c) Explain the four functions of management, showing how the airline's managers might have used each to respond to the crisis. (8 marks)",
+  "marks": 18,
+  "model_answer": "**(a)**\n\n- **Omnipotent view:** managers are directly responsible for an organisation's success or failure. Good managers anticipate change and exploit opportunities; poor performance is blamed on them. The newspapers took this view in blaming the CEO.\n- **Symbolic view:** much of an organisation's success or failure is due to **external forces beyond managers' control** (economy, government policy, competitors, customers). Managers' influence is mainly symbolic: they shape meaning and give the appearance of control. The commentator took this view, blaming forex, fuel prices and regulation.\n\n**(b)** The realistic position is a **synthesis**: managers are neither all-powerful nor helpless. They operate within constraints from the **external environment** (specific and general) and **organisational culture**, but they still have discretion within those limits. Choices about fleet, routes, hedging fuel, pricing and costs did affect the outcome. Credit any well-argued answer that recognises both.\n\n**(c) Functions**\n\n1. **Planning:** defining goals, establishing strategies and developing plans (e.g. contingency plans for forex shortages, fuel hedging).\n2. **Organizing:** arranging and structuring work (cutting unprofitable routes, restructuring departments, reallocating aircraft).\n3. **Leading:** working with and through people, motivating, communicating, resolving conflict (keeping staff committed and informing customers).\n4. **Controlling:** monitoring, comparing and correcting performance (tracking costs, on-time performance and cash flow, then acting on deviations).",
+  "marking_points": [
+   "(a) Omnipotent view explained and related (3 marks)",
+   "(a) Symbolic view explained and related (3 marks)",
+   "(b) Reasoned judgement recognising constraints and discretion (4 marks)",
+   "(c) Four functions explained and applied, 2 marks each (8 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T003",
+  "topic": "The Management Environment and Integrative Managerial Issues",
+  "question": "A Nigerian beverage company faces new sugar taxes, rising inflation, changing consumer tastes towards low-sugar drinks, a strike threat by a union, aggressive pricing by a rival, and new demands from its suppliers.\n\n(a) Distinguish between the specific and general environment, and classify each of these forces. (8 marks)\n\n(b) Explain environmental uncertainty using the dimensions of change and complexity, and state the company's position. (4 marks)\n\n(c) Explain organisational culture and describe TWO ways it is transmitted to new employees. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a)**\n\n- **Specific environment:** external forces that **directly** affect managers' decisions and are directly relevant to the achievement of goals: customers, suppliers, competitors, pressure groups.\n- **General environment:** **broad** external conditions that may affect the organisation: economic, political/legal, sociocultural, demographic, technological and global conditions.\n\n| Force | Environment | Component |\n|---|---|---|\n| Sugar taxes | General | Political/legal |\n| Rising inflation | General | Economic |\n| Tastes shifting to low-sugar drinks | Specific (customers) / general (sociocultural) | Customers |\n| Union strike threat | Specific | Suppliers (of labour); credit pressure group if argued |\n| Rival's pricing | Specific | Competitors |\n| Supplier demands | Specific | Suppliers |\n\n**(b) Environmental uncertainty** is the degree of change and complexity in the environment.\n\n- **Degree of change:** **dynamic** (components change frequently) vs **stable**.\n- **Degree of complexity:** the number of components and the knowledge needed about them (**simple** vs **complex**).\n- The company is in a **dynamic and complex** environment, the highest uncertainty (cell 4 in the matrix), so managers have least control over outcomes.\n\n**(c) Organisational culture** is the shared values, principles, traditions and ways of doing things that influence how members act. Transmission (any two):\n\n1. **Stories** about significant events or people.\n2. **Rituals** (repetitive activities reinforcing values, e.g. award nights).\n3. **Material artifacts and symbols** (office layout, dress, cars).\n4. **Language** (jargon, acronyms).",
+  "marking_points": [
+   "(a) Specific and general environments defined (2 marks)",
+   "(a) Six forces correctly classified, 1 mark each (6 marks)",
+   "(b) Change and complexity explained (3 marks)",
+   "(b) Company's position identified (1 mark)",
+   "(c) Culture defined (2 marks)",
+   "(c) Two transmission methods (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T004",
+  "topic": "The Management Environment and Integrative Managerial Issues",
+  "question": "A cement company in Ogun State is accused by host communities of polluting the air. The board debates: one director says, \"Our only duty is to make profit for shareholders.\" Another says, \"We must protect the environment and support the community even if profits fall.\"\n\n(a) Explain the classical and socioeconomic views of social responsibility, linking them to the two directors. (6 marks)\n\n(b) Distinguish between social obligation, social responsiveness and social responsibility. (3 marks)\n\n(c) Explain FOUR factors that influence whether managers behave ethically, and suggest FOUR ways the company can improve ethical behaviour. (8 marks)",
+  "marks": 17,
+  "model_answer": "**(a)**\n\n- **Classical view:** management's only social responsibility is to **maximise profits** for shareholders (Milton Friedman). Spending on social goods raises costs, reduces returns or raises prices. This is the first director's view.\n- **Socioeconomic view:** management's responsibility goes beyond profit to **protecting and improving society's welfare**. Firms are not only responsible to shareholders; they are part of society and should act as responsible citizens. This is the second director's view.\n\n**(b)**\n\n- **Social obligation:** doing what the **law** and economic responsibilities require, and no more (meeting minimum emission standards).\n- **Social responsiveness:** adapting to changing social conditions in response to popular **social needs** (responding to community protests).\n- **Social responsibility:** a firm's intention, beyond legal and economic obligations, to do the **right things** and act in ways good for society (voluntarily reducing pollution because it is right).\n\n**(c) Factors influencing ethics (any four)**\n\n1. **Stage of moral development** (preconventional, conventional, principled).\n2. **Individual characteristics:** values, ego strength, locus of control.\n3. **Structural variables:** rules, codes, job descriptions, performance appraisal and rewards.\n4. **Organisational culture:** strong ethical cultures encourage ethical behaviour.\n5. **Issue intensity:** greatness of harm, consensus of wrong, probability of harm, immediacy, proximity to victims, concentration of effect.\n\n(Also credit the wording used in the class slides: morality, values, personality, experience, the organisation's culture and the issue being faced.)\n\n**Ways to improve ethics (any four)**\n\n1. Hire employees with high ethical standards (selection).\n2. Develop and enforce a **code of ethics**.\n3. **Top-management leadership** that models ethical behaviour.\n4. Realistic job goals and performance appraisal that includes ethics.\n5. **Ethics training.**\n6. Independent social audits and protection for whistle-blowers.",
+  "marking_points": [
+   "(a) Classical view explained and linked (3 marks)",
+   "(a) Socioeconomic view explained and linked (3 marks)",
+   "(b) Obligation, responsiveness and responsibility distinguished (3 marks)",
+   "(c) Four influencing factors, 1 mark each (4 marks)",
+   "(c) Four improvement measures, 1 mark each (4 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T005",
+  "topic": "Foundations of Decision Making and Planning",
+  "question": "Chinedu, purchasing manager of a Lagos food processor, must choose a new tomato supplier. He picks the first supplier recommended by a friend that \"looks okay\", after rejecting a cheaper one because last year a different supplier from that region delivered late.\n\n(a) Contrast the rational decision-making model with bounded rationality and satisficing, and explain which describes Chinedu's choice. (6 marks)\n\n(b) Identify and explain THREE decision-making biases shown or likely in his choice. (6 marks)\n\n(c) Explain the three decision-making conditions (certainty, risk and uncertainty), and distinguish programmed from nonprogrammed decisions with examples from the firm. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a)**\n\n- **Rational model:** the manager makes logical, consistent choices to **maximise** value. Assumptions: the problem is clear, goals are clear, all alternatives and consequences are known, preferences are clear and stable, and there are no time or cost limits.\n- **Bounded rationality:** managers make decisions rationally but are limited by their ability to process information, time and cost.\n- **Satisficing:** accepting solutions that are **\"good enough\"** rather than the best.\n- Chinedu **satisficed** under bounded rationality: he took the first acceptable option from a narrow search.\n\n**(b) Biases (any three)**\n\n1. **Availability bias:** judging by events most recent or vivid in memory (last year's late delivery).\n2. **Representation bias:** assessing likelihood by drawing analogies; assuming a supplier from that region will be late like another.\n3. **Immediate gratification bias:** wanting a quick payoff and avoiding immediate cost or effort (taking the first quick option instead of searching further).\n4. **Selective perception:** seeing only what supports his preference.\n5. **Confirmation bias:** seeking information that confirms the friend's recommendation and discounting information that contradicts it.\n6. **Framing:** judging by how the cheap supplier was presented.\n\n**(c) Conditions**\n\n- **Certainty:** outcomes of every alternative are known (a fixed-price contract).\n- **Risk:** outcomes can be estimated with known probabilities (historical delivery data).\n- **Uncertainty:** neither outcomes nor probabilities are known (a new supplier in an unstable market).\n\n**Decision types**\n\n- **Programmed decisions:** repetitive, routine decisions handled by procedures, rules or policies, for **structured problems** (reordering packaging when stock falls below a level).\n- **Nonprogrammed decisions:** unique, non-recurring decisions requiring custom-made solutions for **unstructured problems** (choosing a new major supplier, entering a new market). Top managers face more nonprogrammed decisions.",
+  "marking_points": [
+   "(a) Rational model and assumptions (2 marks)",
+   "(a) Bounded rationality and satisficing (2 marks)",
+   "(a) Correct application to Chinedu (2 marks)",
+   "(b) Three biases explained and applied, 2 marks each (6 marks)",
+   "(c) Three conditions explained (3 marks)",
+   "(c) Programmed vs nonprogrammed with examples (3 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T006",
+  "topic": "Foundations of Decision Making and Planning",
+  "question": "A young entrepreneur plans to open a chain of affordable restaurants in Lekki and Ikeja.\n\n(a) Carry out a SWOT analysis for the business, giving TWO examples under each heading. (8 marks)\n\n(b) Explain management by objectives (MBO) and how the entrepreneur could apply it to her branch managers. (6 marks)\n\n(c) Distinguish between strategic and operational plans, and between directional and specific plans. (4 marks)",
+  "marks": 18,
+  "model_answer": "**(a) SWOT** combines an analysis of **internal** strengths and weaknesses with **external** opportunities and threats to identify a niche the firm can exploit.\n\n- **Strengths (internal):** affordable menu; skilled chef; good locations; owner's marketing skills.\n- **Weaknesses (internal):** limited capital; no brand recognition yet; small management team.\n- **Opportunities (external):** growing young population eating out; delivery apps; demand for local dishes; office workers in Ikeja.\n- **Threats (external):** inflation in food prices; established chains and bukas; power supply costs; regulation and multiple taxes.\n\n(Any two valid points under each, correctly placed as internal or external.)\n\n**(b) MBO** is a process of setting mutually agreed goals and using them to evaluate employee performance. Key features:\n\n1. **Goal specificity:** concise, measurable goals.\n2. **Participative decision making:** managers and employees set goals jointly.\n3. **Explicit time period** for achieving goals.\n4. **Performance feedback.**\n\n**Application:** the owner and each branch manager agree on specific targets (e.g. monthly sales, customer complaints below a set number, food waste under 5%) within a quarter; progress is reviewed regularly with feedback; rewards are linked to performance.\n\n**(c)**\n\n- **Strategic plans** apply to the entire organisation and set its overall goals (opening ten branches in three years). **Operational plans** encompass a particular area and specify details of how goals will be achieved (the weekly staff rota for the Ikeja branch).\n- **Directional plans** are flexible and set general guidelines (improve profits by 5–10%). **Specific plans** are clearly defined, leaving no room for interpretation (cut costs by 4% and raise sales by 6% in 12 months).",
+  "marking_points": [
+   "(a) SWOT explained (internal vs external) (2 marks)",
+   "(a) Two valid points under each heading, 1.5 marks per heading (6 marks)",
+   "(b) MBO defined and its key features explained (4 marks)",
+   "(b) Application to branch managers (2 marks)",
+   "(c) Strategic vs operational (2 marks)",
+   "(c) Directional vs specific (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T007",
+  "topic": "Organization Design and Structure",
+  "question": "A family-owned printing business in Surulere has grown from 8 to 120 staff. The owner still approves every purchase, workers report to several supervisors, and nobody knows who is responsible for what.\n\n(a) Explain the SIX key elements of organisational design and identify the problems in the business in relation to them. (12 marks)\n\n(b) Distinguish between mechanistic and organic structures and recommend one for the business, explaining TWO contingency factors that affect your choice. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Six elements**\n\n1. **Work specialisation:** dividing work into separate jobs. Problem: unclear job roles, \"nobody knows who does what\".\n2. **Departmentalisation:** grouping jobs (functional, product, geographical, process, customer). Problem: no clear departments (e.g. design, printing, sales, finance).\n3. **Chain of command (authority and responsibility):** the line of authority from the top to the lowest level, with **authority**, **responsibility** and **unity of command** (each person reports to one manager). Problem: workers report to several supervisors, breaking unity of command.\n4. **Span of control:** the number of employees a manager can efficiently manage. Problem: the owner tries to oversee everything; the span is too wide for one person.\n5. **Centralisation vs decentralisation:** the degree to which decisions are made at the top. Problem: extreme centralisation; the owner approves every purchase, causing delays.\n6. **Formalisation:** the degree to which jobs are standardised and guided by rules. Problem: no written procedures or job descriptions.\n\n**(b)**\n\n- **Mechanistic structure:** rigid and tightly controlled; high specialisation, rigid departments, clear chain of command, narrow spans, centralisation and high formalisation.\n- **Organic structure:** highly adaptive and flexible; cross-functional teams, free flow of information, wide spans, decentralisation and low formalisation.\n\n**Recommendation:** at 120 staff doing fairly routine print work, a mostly **mechanistic/functional** structure (clear departments, unity of command, delegated purchasing limits) is suitable, with some organic features in design and customer service. Credit a justified alternative.\n\n**Contingency factors (any two):**\n\n1. **Strategy:** cost leadership favours mechanistic; innovation favours organic.\n2. **Size:** larger firms (about 2,000+ employees) tend to be more mechanistic; growth increases specialisation and formalisation.\n3. **Technology:** routine technology suits mechanistic structures (Woodward: unit, mass, process production).\n4. **Environment:** stable environments suit mechanistic; dynamic ones suit organic.",
+  "marking_points": [
+   "(a) Six elements explained, 1 mark each (6 marks)",
+   "(a) Problems correctly identified for the elements (6 marks)",
+   "(b) Mechanistic vs organic (2 marks)",
+   "(b) Justified recommendation (2 marks)",
+   "(b) Two contingency factors (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T008",
+  "topic": "Managing Human Resources",
+  "question": "A fast-growing Nigerian fintech plans to hire 40 software engineers. Last year many new hires left within six months, complaining that the job was not what they expected.\n\n(a) Outline the steps of the human resource management (HRM) process the company should follow. (6 marks)\n\n(b) Explain validity and reliability in selection, and recommend TWO selection devices for software engineers. (5 marks)\n\n(c) Explain the realistic job preview (RJP) and how it could reduce the early exits, and distinguish between orientation and training. (5 marks)",
+  "marks": 16,
+  "model_answer": "**(a) HRM process**\n\n1. **Human resource planning:** assess current human resources (inventory, job analysis, job description, job specification) and future needs.\n2. **Recruitment:** locate and attract capable applicants (online job boards, referrals, campus recruiting). **Decruitment** if reducing staff.\n3. **Selection:** screen applicants to find the best fit.\n4. **Orientation:** introduce new employees to their jobs and the organisation.\n5. **Training:** help employees update and improve skills.\n6. **Performance management:** set standards and appraise performance.\n7. **Compensation and benefits** and **career development.**\n(The process operates within environmental factors such as employment law and unions.)\n\n**(b)**\n\n- **Validity:** a proven relationship between the selection device and a relevant job criterion (the test predicts job performance).\n- **Reliability:** the device measures the same thing **consistently** (similar scores on repeat).\n- Recommended devices (any two): **performance-simulation tests / work sampling** (a coding test), structured **interviews**, written tests of problem-solving, **assessment centres**, background checks.\n\n**(c)**\n\n- A **realistic job preview** gives applicants both **positive and negative** information about the job and the company (long hours, deadlines, on-call duty).\n- It lowers unrealistic expectations, so those who accept are more committed; it improves job satisfaction and reduces turnover.\n- **Orientation** introduces the new hire to the job (**work-unit orientation**) and the organisation (**organisation orientation**: goals, history, policies, rules). **Training** improves the skills needed to do the job (technical, interpersonal, problem-solving).",
+  "marking_points": [
+   "(a) Steps of the HRM process (6 marks)",
+   "(b) Validity and reliability explained (3 marks)",
+   "(b) Two suitable selection devices (2 marks)",
+   "(c) RJP explained and linked to turnover (3 marks)",
+   "(c) Orientation vs training (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T009",
+  "topic": "Managing Change and Innovation",
+  "question": "A state hospital is replacing paper records with an electronic system. Nurses fear job losses, older doctors resist learning the software, and some staff spread rumours that the system will be used to spy on them.\n\n(a) Explain Lewin's three-step change process and apply it to the hospital. (6 marks)\n\n(b) Contrast the \"calm waters\" and \"white-water rapids\" metaphors of change, and say which better describes today's Nigerian health sector. (4 marks)\n\n(c) Explain FOUR reasons why staff resist change, using the case where you can, and FOUR techniques management can use to reduce resistance. (8 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Lewin's model**\n\n1. **Unfreezing:** prepare for change by increasing the **driving forces** for change and/or decreasing the **restraining forces** (explain why records must change, show benefits, address fears).\n2. **Changing (moving):** introduce the new system with training and support.\n3. **Refreezing:** stabilise the new behaviour so it becomes the norm, through reinforcement, new procedures and rewards, so staff do not revert to paper.\n\n**(b)**\n\n- **Calm waters:** the organisation is like a ship on a calm sea; change is an occasional disruption in an otherwise stable routine (fits Lewin's model).\n- **White-water rapids:** the organisation is a small raft on a raging river; change is **constant**, unpredictable and must be managed continually.\n- The Nigerian health sector (brain drain, technology, funding shocks, epidemics) is better described as **white-water rapids**.\n\n**(c) Reasons for resistance (any four)**\n\n1. **Uncertainty:** fear of the unknown (rumours about spying).\n2. **Habit:** comfort with existing routines (older doctors).\n3. **Concern over personal loss:** fear of losing jobs, status or skills (nurses).\n4. **Belief that the change is not in the organisation's interest.**\n\n**Techniques (any four)**\n\n1. **Education and communication:** explain the reasons for the change.\n2. **Participation:** involve staff in designing the change.\n3. **Facilitation and support:** training, counselling, time off.\n4. **Negotiation:** exchange something of value to reduce resistance.\n5. **Manipulation and co-optation** (with care; ethical risk).\n6. **Coercion** (last resort).",
+  "marking_points": [
+   "(a) Three steps explained and applied, 2 marks each (6 marks)",
+   "(b) Two metaphors contrasted (3 marks)",
+   "(b) Judgement for the health sector (1 mark)",
+   "(c) Four reasons for resistance (4 marks)",
+   "(c) Four techniques (4 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T010",
+  "topic": "Individual Behaviour, Groups and Work Teams",
+  "question": "A new team of six marketing officers is formed to launch a product. In the first weeks they are polite but unsure; later two members clash over leadership; eventually they agree roles and meet targets; after the launch, the team is disbanded.\n\n(a) Explain the five stages of group development and identify each stage in the case. (7 marks)\n\n(b) Explain the Big Five personality model, and show how TWO of its traits could affect performance in the team. (6 marks)\n\n(c) Distinguish between a work group and a work team. (3 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Stages**\n\n1. **Forming:** people join and define the group's purpose, structure and leadership; uncertainty. (First weeks: polite but unsure.)\n2. **Storming:** intragroup conflict over control and leadership. (Two members clash.)\n3. **Norming:** close relationships and cohesiveness develop; shared expectations and roles are agreed. (They agree roles.)\n4. **Performing:** the structure is fully functional and the group works on its task. (They meet targets.)\n5. **Adjourning:** temporary groups prepare to disband. (Disbanded after launch.)\n\n**(b) Big Five**\n\n1. **Extraversion:** sociable, talkative, assertive.\n2. **Agreeableness:** good-natured, cooperative, trusting.\n3. **Conscientiousness:** responsible, dependable, persistent, achievement-oriented.\n4. **Emotional stability:** calm, secure (vs tense, anxious).\n5. **Openness to experience:** imaginative, artistically sensitive, intellectual.\n\nApplication (any two): conscientiousness predicts job performance (meets deadlines); agreeableness reduces conflict; extraversion helps in client-facing marketing; openness helps creative campaigns; low emotional stability may worsen the storming stage.\n\n**(c)**\n\n- A **work group** interacts mainly to share information and make decisions to help each member perform within their own area; its performance is the sum of individual contributions; neutral synergy; individual accountability.\n- A **work team** works intensely on a common goal using **positive synergy**, individual **and mutual accountability**, and complementary skills.",
+  "marking_points": [
+   "(a) Five stages explained and identified (7 marks)",
+   "(b) Big Five traits named and explained (4 marks)",
+   "(b) Two traits applied to team performance (2 marks)",
+   "(c) Work group vs work team (3 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T011",
+  "topic": "Motivating and Rewarding Employees",
+  "question": "At a Lagos call centre, agents are paid on time and have air-conditioned offices, yet they are bored and absenteeism is high. Some top performers discover that new hires with less experience earn the same salary as them.\n\n(a) Use Herzberg's two-factor theory to explain why good pay and conditions have not motivated the agents. (6 marks)\n\n(b) Use equity theory to explain the reaction of the top performers, and state THREE things they might do. (5 marks)\n\n(c) Using Maslow's hierarchy of needs, suggest how the centre could motivate agents at different levels. (6 marks)",
+  "marks": 17,
+  "model_answer": "**(a) Herzberg**\n\n- **Hygiene factors** (extrinsic: pay, working conditions, company policy, supervision, relationships) remove **dissatisfaction** when adequate but do **not** motivate.\n- **Motivators** (intrinsic: achievement, recognition, the work itself, responsibility, advancement, growth) create **satisfaction** and motivation.\n- The opposite of satisfaction is \"no satisfaction\", and the opposite of dissatisfaction is \"no dissatisfaction\".\n- The agents' hygiene factors are met, so they are *not dissatisfied*, but their jobs lack motivators: boring, repetitive work with no recognition or growth. To motivate, the centre should **enrich jobs** (responsibility, variety, recognition, career paths).\n\n**(b) Equity theory (Adams)**\n\n- Employees compare their **outcome/input ratio** (pay, recognition ÷ experience, effort) with that of **referents** (others, systems, self).\n- Top performers see their ratio as **lower** than the new hires' (more input, same outcome): **under-rewarded inequity**, which causes tension.\n- Possible responses (any three): reduce effort/output; demand higher pay; distort perceptions of self or others; choose a different referent; leave the job (quit/absenteeism).\n\n**(c) Maslow**\n\nNeeds are satisfied in order, from lower to higher; a satisfied need no longer motivates.\n\n1. **Physiological:** adequate basic pay, meal breaks.\n2. **Safety:** job security, health insurance, pensions.\n3. **Social:** team activities, friendly supervisors, belonging.\n4. **Esteem:** recognition (agent of the month), titles, praise.\n5. **Self-actualisation:** training, promotion, challenging assignments and growth.\n\nSince agents' lower needs are largely met, the centre should target esteem and self-actualisation.",
+  "marking_points": [
+   "(a) Hygiene factors vs motivators explained (3 marks)",
+   "(a) Applied to the agents with remedy (3 marks)",
+   "(b) Equity theory explained and applied (2 marks)",
+   "(b) Three possible responses (3 marks)",
+   "(c) Five levels with practical measures (5 marks)",
+   "(c) Conclusion on which level to target (1 mark)"
+  ]
+ },
+ {
+  "id": "AMS101-T012",
+  "topic": "Motivating and Rewarding Employees",
+  "question": "A sales manager tells her team: \"Do your best this quarter.\" Sales stay flat. A consultant recommends replacing this with \"Sell 500 units each by 31 March\" and explains that staff must believe their effort will lead to sales and that sales will lead to rewards they value.\n\n(a) Explain goal-setting theory and why the consultant's goal is likely to improve performance. (5 marks)\n\n(b) Explain Vroom's expectancy theory, identifying the three relationships, and apply it to the sales team. (6 marks)\n\n(c) Explain McClelland's three-needs theory and state which need is most suited to a sales job, with reasons. (5 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Goal-setting theory**\n\n- **Specific and difficult goals**, once accepted, lead to higher performance than easy goals or \"do your best\".\n- Specific goals give clear direction and a measurable target; difficult goals raise effort and persistence.\n- Performance improves further with **feedback**, **participation** in goal setting (increases acceptance), goal commitment, self-efficacy and suitable task/culture.\n- \"Sell 500 units by 31 March\" is specific, measurable and time-bound, unlike \"do your best\".\n\n**(b) Expectancy theory**\n\nAn individual tends to act in a certain way based on the expectation that the act will be followed by an outcome that is attractive to them. Three relationships:\n\n1. **Expectancy (effort–performance linkage):** the probability that effort leads to performance. Staff must believe extra calls and visits will produce 500 sales (training, leads and stock must be available).\n2. **Instrumentality (performance–reward linkage):** the belief that performance will lead to the reward (commission or bonus must be paid as promised).\n3. **Valence (attractiveness of rewards):** the importance of the reward to the person (cash, promotion, recognition must be valued).\n\nMotivation is high only if all three are high; if any is zero, motivation falls.\n\n**(c) McClelland**\n\n- **Need for achievement (nAch):** drive to excel and succeed against standards; prefers personal responsibility, feedback and moderate risk.\n- **Need for power (nPow):** need to influence others and make them behave as they otherwise would not.\n- **Need for affiliation (nAff):** desire for friendly and close relationships.\n- A sales job suits **high nAch**: clear targets, personal responsibility for results and regular feedback on performance. (Credit nPow for a sales *manager* role if well argued.)",
+  "marking_points": [
+   "(a) Goal-setting theory explained (3 marks)",
+   "(a) Applied to the consultant's goal (2 marks)",
+   "(b) Three relationships explained, 1 mark each (3 marks)",
+   "(b) Applied to the sales team (3 marks)",
+   "(c) Three needs explained (3 marks)",
+   "(c) Most suitable need with reasons (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T013",
+  "topic": "Leadership, Trust and Communication",
+  "question": "Mr Adeyemi runs a construction site with workers ranging from unskilled labourers to experienced engineers. With new labourers he gives detailed instructions; with experienced engineers he hands over the work and steps back.\n\n(a) Explain the Hersey–Blanchard situational leadership theory and show how it explains Mr Adeyemi's behaviour. (7 marks)\n\n(b) Explain Fiedler's contingency model and contrast it with the Hersey–Blanchard model. (6 marks)\n\n(c) Distinguish transactional from transformational leadership, and explain why trust matters for leaders. (5 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Situational leadership (Hersey and Blanchard)**\n\nLeadership style depends on the **readiness** of followers (their ability and willingness). Two dimensions: **task** and **relationship** behaviour. Four styles:\n\n1. **Telling** (high task, low relationship): leader defines roles and tells people what to do. For R1 followers (unable and unwilling).\n2. **Selling** (high task, high relationship): leader provides direction and support. For R2 (unable but willing).\n3. **Participating** (low task, high relationship): leader and followers share decisions. For R3 (able but unwilling).\n4. **Delegating** (low task, low relationship): leader provides little direction or support. For R4 (able and willing).\n\nMr Adeyemi **tells** new labourers (low readiness) and **delegates** to experienced engineers (high readiness): his style matches readiness.\n\n**(b) Fiedler's contingency model**\n\n- Effective group performance depends on matching the leader's style to the **degree of control** the situation gives the leader.\n- Style is measured with the **least-preferred co-worker (LPC)** questionnaire: **task-oriented** or **relationship-oriented**, and is **fixed**.\n- Situational factors: **leader–member relations**, **task structure** and **position power**.\n- Task-oriented leaders do best in very favourable or very unfavourable situations; relationship-oriented leaders in moderately favourable ones.\n- **Contrast:** in Fiedler, style is fixed, so you change the situation or the leader; in Hersey–Blanchard, the leader **adapts** style to followers' readiness. Fiedler focuses on the situation; Hersey–Blanchard on followers.\n\n**(c)**\n\n- **Transactional leaders** guide followers towards goals by exchanging **rewards** for productivity (social exchanges).\n- **Transformational leaders** stimulate and inspire followers to achieve extraordinary outcomes, change their awareness of issues and get them to put the group's interest first. Transformational leadership builds on transactional leadership.\n- **Trust** (belief in a leader's integrity, character and ability) is the foundation of leadership: followers will not willingly follow someone they do not trust. It rests on integrity, competence, consistency, loyalty and openness, and it improves performance and commitment.",
+  "marking_points": [
+   "(a) Readiness and four styles explained (5 marks)",
+   "(a) Applied to Mr Adeyemi (2 marks)",
+   "(b) Fiedler's model explained (LPC and three factors) (4 marks)",
+   "(b) Contrast with Hersey–Blanchard (2 marks)",
+   "(c) Transactional vs transformational (3 marks)",
+   "(c) Importance of trust (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T014",
+  "topic": "Leadership, Trust and Communication",
+  "question": "The HR manager of a Lagos company sends a memo on a new leave policy, full of technical jargon, by email only. Staff misunderstand it; rumours spread on WhatsApp; some managers filter the message, telling staff only the parts that favour management.\n\n(a) Explain the seven elements of the interpersonal communication process and apply them to the memo. (7 marks)\n\n(b) Identify and explain FOUR barriers to effective communication shown in the case and suggest how to overcome each. (8 marks)\n\n(c) Explain the grapevine and how managers should handle it. (2 marks)",
+  "marks": 17,
+  "model_answer": "**(a) Communication process**\n\n1. **Sender (communication source):** the HR manager.\n2. **Encoding:** converting the message into symbols (written words and jargon in the memo).\n3. **Message:** the new leave policy.\n4. **Channel:** the medium (email).\n5. **Decoding:** the receiver retranslating the message (staff reading the email).\n6. **Receiver:** the employees.\n7. **Feedback:** checking how successfully the message was understood (here missing).\nThroughout, **noise** (disturbances that interfere with transmission) can distort the message.\n\n**(b) Barriers (any four)**\n\n1. **Filtering:** deliberately manipulating information to make it appear more favourable (managers telling only parts that favour management). Remedy: direct communication from the source, open meetings.\n2. **Language/jargon:** words mean different things to different people. Remedy: use simple, clear language suited to the audience, and use feedback (ask questions, invite responses) to check understanding.\n3. **Information overload / channel choice:** email only may be ignored or overloaded. Remedy: use a richer channel (face-to-face briefings, town halls) alongside the email.\n4. **Emotions:** anxiety about leave entitlements distorts interpretation. Remedy: communicate calmly and acknowledge concerns.\n5. **Defensiveness / national culture / selective perception.**\n\n**(c) Grapevine:** the **informal** communication network of an organisation. It is fast and active and cannot be eliminated. Managers should use it, monitor it, and reduce harmful rumours by communicating openly, early and honestly.",
+  "marking_points": [
+   "(a) Seven elements named and applied, 1 mark each (7 marks)",
+   "(b) Four barriers explained, 1 mark each (4 marks)",
+   "(b) Remedies for each barrier, 1 mark each (4 marks)",
+   "(c) Grapevine explained with management response (2 marks)"
+  ]
+ },
+ {
+  "id": "AMS101-T015",
+  "topic": "Foundations of Control and Operations Management",
+  "question": "A bottled-water factory in Ibadan finds that 8% of bottles are under-filled, against a standard of 1%.\n\n(a) Explain the three steps of the control process and apply them to this case, including the range of variation and the managerial actions available. (8 marks)\n\n(b) Distinguish feedforward, concurrent and feedback control, giving an example of each for the factory. (6 marks)\n\n(c) Explain the balanced scorecard and its four areas. (4 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Control process**\n\n1. **Measuring actual performance:** collect information through personal observation, statistical reports, oral reports and written reports. The factory measures fill levels and finds 8% under-filled.\n2. **Comparing actual performance against the standard:** determine the **deviation** and whether it falls within the acceptable **range of variation**. 8% is far outside the 1% standard, so action is needed.\n3. **Taking managerial action:**\n   - **Do nothing** (if within range).\n   - **Correct actual performance:** *immediate corrective action* (adjust the filling machine now) or *basic corrective action* (find out how and why it went wrong, e.g. worn nozzles, poor maintenance, untrained operators, and fix the source).\n   - **Revise the standard** if it is unrealistic (not appropriate here, since 1% is achievable in the industry).\n\n**(b) Types of control**\n\n- **Feedforward control:** takes place **before** the activity; prevents problems. Example: inspecting bottles and checking the filler calibration before production; preventive maintenance.\n- **Concurrent control:** takes place **while** the activity is in progress. Example: sensors and supervisors checking fill levels on the line in real time (direct supervision / management by walking around).\n- **Feedback control:** takes place **after** the activity is done. Example: weekly quality reports of rejected bottles or customer complaints. It provides information for planning and rewards, but damage may already be done.\n\n**(c) Balanced scorecard** is a performance-measurement tool that looks at more than just the financial perspective. Four areas:\n\n1. **Financial** (e.g. profit, cost per bottle).\n2. **Customer** (satisfaction, complaints).\n3. **Internal business processes** (defect rate, efficiency).\n4. **People / innovation and growth** (training, employee skills).",
+  "marking_points": [
+   "(a) Three steps explained (3 marks)",
+   "(a) Range of variation applied (1 mark)",
+   "(a) Managerial actions (immediate/basic correction, revise standard) (4 marks)",
+   "(b) Three types explained with factory examples, 2 marks each (6 marks)",
+   "(c) Balanced scorecard defined (1 mark)",
+   "(c) Four areas (3 marks)"
+  ]
+ }
+]

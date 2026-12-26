@@ -1,0 +1,3251 @@
+{
+ "course": "AMS103 Introduction to Computer",
+ "changes": [
+  {
+   "id": "all 1,252 questions (the 37 new ones AMS103-1539 to AMS103-1575 are the ones that differ from what is live)",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic label: number prefix removed so it equals the live topic name",
+   "old": "e.g. '6. Information Representation and Number Systems'",
+   "new": "e.g. 'Information Representation and Number Systems'",
+   "finding_severity": "rule",
+   "source": "live topic names in the platform export"
+  },
+  {
+   "id": "AMS103-0878",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0882",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0885",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0886",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0887",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0909",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0952",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-1355",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-1356",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-1360",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-1364",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-1483",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "Control Structures in Visual Basic",
+   "new": "Introduction to Programming and Visual Basic",
+   "finding_severity": "rule",
+   "source": "guide Lesson 7.5 teaches operators and precedence"
+  },
+  {
+   "id": "AMS103-0041",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Any of cable, Wi-Fi or Bluetooth",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0041",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Because \"Cable\", \"Wi-Fi\" and \"Bluetooth\" all work, \"All of the above\" is correct.",
+   "new": "Because all three work, the option that names all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0076",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All the above",
+   "new": "Arithmetic, logical, and storage and retrieval operations",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0076",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "all of them is correct",
+   "new": "the option naming all of them is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0082",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Tracks per inch, bits per inch of track and the disks in the pack, together",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0082",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"All of above\" is correct",
+   "new": "the option naming all three is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0120",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Track, sector and surface numbers together",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0120",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"All of above\" is correct",
+   "new": "the option naming all three is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0137",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Optical scanners, mice, digitizers and light pens alike",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0137",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "so \"All of the above\" is correct",
+   "new": "so the option naming all of them is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0145",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "A central processing unit, a memory, and input and output units",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0145",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"All of the above\" is correct",
+   "new": "the option naming all of them is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0153",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Greater than, less than and equal to",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0153",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since all three are listed, \"All of the above\" is correct.",
+   "new": "The correct option names all three.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0160",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Lady Augusta is the first programmer, Ada is Lord Byron's daughter, and ADA was developed by US Defense",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0161",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Translates a whole high level language source program into machine language and is not involved in its execution",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0183",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of Above",
+   "new": "Imaging, graphics and voice",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0183",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since all three do, \"All of Above\" is correct.",
+   "new": "The correct option names all three.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0197",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "3, 5.25 or 8, depending on the type of disk",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0197",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"All of above\" is correct rather than any single size",
+   "new": "the option that gives all three is correct rather than any single size",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0239",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Read, read-out or read from",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0239",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Because each of \"Read-out\", \"Read from\" and \"Read\" is an accepted term, \"All of above\" is the best answer.",
+   "new": "Because each of the three is an accepted term, the option that gives all three is the best answer.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0253",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Storing, processing and retrieving",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0253",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since each of \"store\", \"Processing\" and \"retrieve\" is a real strength, \"All of above\" is correct.",
+   "new": "Since each one is a real strength, the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0271",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of these",
+   "new": "Data, programs and results",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0271",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since it stores all three, \"All of these\" is correct rather than any single option.",
+   "new": "Since it stores all three, the option naming all three is correct rather than any single one.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0299",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "A line printer, a dot matrix printer or a typewriter terminal",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0299",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"Line printer\", \"Dot matrix Printer\" and \"Typewriter terminal\" all work, \"All of the above\" is correct.",
+   "new": "Since all three work, the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0087",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of above",
+   "new": "Optical memory",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0087",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "a memory register is inside the CPU, so none of the listed options fit.",
+   "new": "A memory register is inside the CPU, so only optical memory fits.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0285",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of the above",
+   "new": "It has none of these faults: it is quiet, fast and gives high-quality output",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0285",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "None of the statements is a real disadvantage.",
+   "new": "None of the three listed points is a real disadvantage of a laser printer.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0133",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of above",
+   "new": "An OPCODE and an OPERAND",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0133",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since it needs both, \"Both of above\" is correct.",
+   "new": "Since it needs both, the option naming both is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0201",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of above",
+   "new": "Jack Kilby and Robert Noyce, working independently",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0281",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of above",
+   "new": "John V. Atanasoff and Clifford Berry together",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0124",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "Any of the above",
+   "new": "2^16, which is 65,536 or 64K",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0124",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "So 2^16, 65,536 and 64K are all the same value, making \"Any of the above\" correct. \"65,536\" is true but does not cover the other equally correct options.",
+   "new": "So 2^16, 65,536 and 64K are all the same value, and the option that gives all three forms is the complete answer. \"65,536\" alone is true but does not cover the other equally correct forms.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0278",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "Any of the above",
+   "new": "Arithmetic, logic or fetch operations",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0315",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Resolution, color depth and refresh rate",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0315",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"Resolution\", \"Color depth\" and \"Refresh rate\" are all video components, \"All of the above\" is correct.",
+   "new": "Since all three are video components, the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0318",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Computers, calculators and other digital systems",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0318",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"Computer\", \"Digital systems\" and \"Calculators\" are all correct, \"All of the above\" is the answer.",
+   "new": "Since all three are correct, the option naming all three is the answer.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0323",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Computers are accurate (subject to GIGO), reliable, and never tired or bored",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0336",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "DRAM, SRAM and VRAM",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0336",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"Dynamic RAM (DRAM)\", \"Static RAM (SRAM)\" and \"Video RAM (VRAM)\" all describe RAM, \"All of the above\" is correct.",
+   "new": "Since all three describe RAM, the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0370",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Removable hard disk cartridges, magneto-optical disks and flexible disk cartridges",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0370",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"Removable hard disk cartridges\", \"(Magneto-optical) disk\" and \"Flexible disks cartridges\" are all removable media, \"All of the above\" is correct.",
+   "new": "Since all three are removable media, the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0374",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "none of above",
+   "new": "the central processing unit",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0374",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since \"numbers and characters\", \"images\" and \"sound\" are all forms of data, none of the above is correct.",
+   "new": "The central processing unit is hardware that processes data; it is not itself a form of data.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0376",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of above",
+   "new": "Directs and coordinates the other units of the computer",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0393",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of above",
+   "new": "Mainframe computers",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0393",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "meant for one user.",
+   "new": "meant for one user. A mainframe is a large machine shared by many users at once, so it is the one that is not a microcomputer.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of the above",
+   "new": "Odd and even parity bits",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0409",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Secondary storage, input and output media",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0419",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Tape, hard disk and floppy disk",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0452",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Slow processing, cards as records of transactions and a larger DP staff",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0467",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of the above",
+   "new": "No profession listed: all three have been affected",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0489",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "A floppy disk, tape or network drive",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0513",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Characters (bytes) make up fields, and fields make up records",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0523",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Natural language, artificial intelligence and bio-chips",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0532",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of above",
+   "new": "Mark I was about 51 feet long",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0532",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "so none of the lengths given is correct",
+   "new": "so 51 feet is the correct length",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0562",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of above",
+   "new": "Single side single density and single side double density",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0573",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Magnetic tape, magnetic disk and optical disk",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0591",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Both of the above",
+   "new": "Machine language and assembly language",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0592",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of above",
+   "new": "Its accuracy, reliability and speed together",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0601",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "Both of these",
+   "new": "XT and AT computers",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0653",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "All of these",
+   "new": "Calculating, shifting, jumping and comparing",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0809",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Search engines, directories and databases",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0809",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "so \"All of the above\" covers every valid tool and no single one of them is the full answer",
+   "new": "so the option naming all three covers every valid tool, and no single one of them is the full answer",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0822",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Physical security, personal identification and passwords",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0827",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "None of the above",
+   "new": "Microsoft Excel",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0827",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Facebook, Twitter, Google+ and MySpace were all social networking applications, letting users create profiles, connect with friends and share posts. Since every option listed is a social network, 'None of the above' is correct.",
+   "new": "Microsoft Excel is a spreadsheet program, not a social networking application. Facebook, Twitter, Google+ and MySpace were all social networking applications, letting users create profiles, connect with friends and share posts.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0866",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "a and c",
+   "new": "Specify the problem requirement and design the algorithm only",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0866",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "a, b and c",
+   "new": "Specify the problem requirement, analyze the problem and design the algorithm",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0892",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "None of the above",
+   "new": "Not equal to",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0892",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The operator <> means \"not equal to\", which is not among the meanings listed, so \"None of the above\" is correct.",
+   "new": "The operator <> means \"not equal to\". Equal to is written =, greater than is >, less than is < and greater than or equal to is >=.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0894",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "a, b & c",
+   "new": "AND, OR and NOT",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0894",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "a & b only",
+   "new": "AND and OR only",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0894",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"a & b only\" leaves out NOT. Only \"a, b & c\" includes all three.",
+   "new": "\"AND and OR only\" leaves out NOT. Only \"AND, OR and NOT\" includes all three.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0917",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Sequential, selective and iterative execution",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0962",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of these",
+   "new": "Communication, data interchange and money transfer",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0962",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "'All of these' is correct",
+   "new": "the option naming all three is correct",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-0977",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of the above",
+   "new": "All three are processing modes of the computer",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0993",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of the above",
+   "new": "A textbox does both, so there is no exception",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-0993",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "there is no exception, so \"None of the above\" is correct.",
+   "new": "there is no exception.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1016",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "None of the above",
+   "new": "1000 0010 0011",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1016",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": " None of the options matches this.",
+   "new": "",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1024",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Low-level, high-level and machine languages",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1096",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Creativity, planning and logical reasoning",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1098",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "None of the above",
+   "new": "No statement here is false: all three describe functions correctly",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1098",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since none of them is false, None of the above is correct.",
+   "new": "Since none of them is false, the option that says so is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1099",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "All of the above",
+   "new": "Starting point, data inputting, processing and data outputting",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1099",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"All of the above\" is the answer",
+   "new": "the option naming all four is the answer",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1100",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "c and d",
+   "new": "It increments the program counter, and it includes the program counter, the instruction register and the decoder",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1115",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "None of the above",
+   "new": "Assembly language",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1115",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Pascal, RPG, PL/1 and Perl are all high-level programming languages, so none of them is low-level. Examples of low-level languages are machine language and assembly language, which are not listed.",
+   "new": "Assembly language is a low-level language, close to the machine's own instructions (machine language is the other low-level language). Pascal, RPG, PL/1 and Perl are all high-level programming languages.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1161",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "a, b and c",
+   "new": "Pointing/selecting, scanning objects and data input",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1161",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "a and c only",
+   "new": "Pointing to/selecting an object and performing data input/entry only",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1177",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "A and B",
+   "new": "Clock speed in megahertz and MIPS",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1177",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "A and C.",
+   "new": "Clock speed in megahertz and size of the hard disk",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1188",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Programmer skill, language availability and program compatibility",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1265",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "B & D",
+   "new": "stop and start, and also input and output",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1282",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "all of these",
+   "new": "e-commerce, EDI and EFT",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1282",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "B only",
+   "new": "e-commerce and EFT only",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1285",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "none of these",
+   "new": "All four are available on the Internet",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1285",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since none of them is missing from the Internet, the answer is 'none of these'.",
+   "new": "None of them is missing from the Internet.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1295",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "none of these",
+   "new": "All four are valid prefixes",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1295",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since every option is a valid prefix, the answer is 'none of the above'.",
+   "new": "Every one of the four is a valid prefix, so there is no odd one out.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1300",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "all of the above",
+   "new": "caption/title, design grid, border and control box",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1306",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "all of the above",
+   "new": "the item list, the scroll bar and the selected item",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1306",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "All three are key parts, so 'all of the above' is correct.",
+   "new": "All three are key parts, so the option naming all three is correct.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1419",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "All the options",
+   "new": "It takes the source program as input, translates it and outputs the object code",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1450",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "All of the options",
+   "new": "They are low-level computer languages, machine-specific and close to binary",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1482",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "None of the options",
+   "new": "All four listed are stages of programming",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1482",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Since every listed option is a real stage, the answer is None of the options.",
+   "new": "Every one of the four is a real stage, so none of them is left out.",
+   "finding_severity": "rule",
+   "source": "explanation kept in step with the reworded option"
+  },
+  {
+   "id": "AMS103-1500",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "All the options",
+   "new": "A user's action, the system or the program itself",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "DOCX-012",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "All of these",
+   "new": "Decision support, executive information and expert (knowledge-based) systems",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "DOCX-032",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Speed, accuracy and storage together",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "FSC18-049",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Integers and reals, rationals and irrationals, or integers and fractions, depending on the grouping",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "FSC18-111",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "All of the above",
+   "new": "Memory and computer time are used economically and no user monopolises the machine",
+   "finding_severity": "rule",
+   "source": "Owner rule: marked answer must state the answer itself"
+  },
+  {
+   "id": "AMS103-1243",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The others are false: computers cannot solve every business problem, they have no natural intelligence, and their output is only as accurate as the input and program allow, as the phrase 'garbage in, garbage out' reminds us.",
+   "new": "Computers can use artificial intelligence, which is programmed (man-made) intelligence such as expert systems, not natural intelligence. The others are false: computers cannot solve every business problem, they have no natural intelligence, and their output is only as accurate as the input and program allow, as the phrase 'garbage in, garbage out' reminds us.",
+   "finding_severity": "rule",
+   "source": "explanation must open with the correct answer"
+  },
+  {
+   "id": "AMS103-1199",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Binary devices are used because they are simple to build, their signals are clear and unambiguous, and patterns of bits can represent anything symbolic.",
+   "new": "Speed is not the reason computers are built from binary devices: nothing makes a two-state device much faster than a ten-state one, so this is not an advantage. The real advantages are that binary devices are simple and easy to build, their signals are clear and unambiguous, and patterns of bits can represent anything symbolic.",
+   "finding_severity": "rule",
+   "source": "explanation must explain the marked answer"
+  },
+  {
+   "id": "FSC18-075",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The abacus, the first data-processing aid, is associated with China; it did not come from America, Britain or Nigeria.",
+   "new": "The abacus, the first data-processing aid, is linked with China, and of the two China options the course answer is the 7th century; the 17th century is the age of Napier and Pascal. It did not come from America, Britain or Nigeria. (The abacus is actually much older; dates for it vary.)",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 2.1"
+  },
+  {
+   "id": "AMS103-0106",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "9 digits is still more than 32 bits can hold.",
+   "new": "9 digits is more than the 24-bit mantissa can give.",
+   "finding_severity": "wrong fact",
+   "source": "Python: 2**32 = 4,294,967,296 (10 digits); 24 x log10(2) = 7.22"
+  },
+  {
+   "id": "AMS103-0309",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "ENIAC, completed in 1946, is known",
+   "new": "ENIAC, completed in 1945 and unveiled in 1946, is known",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 2.3"
+  },
+  {
+   "id": "AMS103-0507",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Main memory and the bus are outside the CPU, and registers are small storage areas rather than one of the two main units.",
+   "new": "The bus is not a part of the CPU, and registers are small storage areas rather than one of the main units. (In the classic block diagram main memory is drawn as a third part of the CPU, but no option here pairs it correctly, so Control unit and ALU is the answer.)",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 3.3; AMS103-0317"
+  },
+  {
+   "id": "AMS103-0662",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Main memory and RAM work closely with the CPU but are separate units, and input and output devices are outside it.",
+   "new": "Main memory is sometimes drawn as a third part of the CPU, but the two logical (processing) units are the ALU and the Control Unit; input and output devices are outside it.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 3.3"
+  },
+  {
+   "id": "AMS103-0859",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Memory and the storage, input and output devices are separate parts of the computer system.",
+   "new": "Storage, input and output devices are separate parts of the computer system. Main memory is sometimes drawn inside the CPU too, but the ALU and the CU are components of the CPU, not of memory.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 3.3"
+  },
+  {
+   "id": "AMS103-0524",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Charles Babbage was awarded by Royal Society for his",
+   "new": "Charles Babbage was awarded the Gold Medal of the Royal Astronomical Society (1824) for his",
+   "finding_severity": "wrong fact",
+   "source": "MacTutor (St Andrews) biography of Babbage: gold medal from the Astronomical Society, 13 July 1824, for the difference engine"
+  },
+  {
+   "id": "AMS103-1112",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "An integrated package bundles several applications, such as a word processor, spreadsheet, database and presentation program, into one suite, as Microsoft Office XP does. Paradox is a single database program, PageMaker is desktop publishing software, and Linux is an operating system.",
+   "new": "Microsoft Office XP is the only option that combines word processing, spreadsheet, database and presentation tools in one product, so it is the answer here. Strictly, Office is an office suite of separate programs sold together, while a true integrated package such as Microsoft Works is a single program. Paradox is a single database program, PageMaker is desktop publishing software, and Linux is an operating system.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 10.3"
+  },
+  {
+   "id": "AMS103-1316",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Command buttons, menus, text boxes and labels are all Visual Basic controls the user can work with. An icon is just a small picture, for example a property of a form, and not a control in its own right.",
+   "new": "An icon is just a small picture, for example a property of a form, and not a control in its own right. Command buttons, text boxes and labels are toolbox controls, and menus are objects the user works with on the form. (A menu bar is not drawn from the toolbox, so where a question lists no icon, the menu bar is the one that is not a control.)",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 7.4; AMS103-0949; question wording kept as in the March 2012 paper"
+  },
+  {
+   "id": "AMS103-1355",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The *, / and - operators are used for arithmetic, and & is used only for joining strings.",
+   "new": "The -, * and / operators work only on numbers, and & only joins strings; + is the one operator that works on both numbers and strings.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 7.5; question wording kept as in the March 2012 paper"
+  },
+  {
+   "id": "AMS103-1533",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The IBM 7030, NCR 315, UNIVAC 1107 and Honeywell 700 series were transistor-based, second-generation machines.",
+   "new": "The other machines listed are given as second-generation (transistor) computers.",
+   "finding_severity": "doubtful",
+   "source": "the Honeywell 700 could not be confirmed as a second-generation machine; the key is unaffected"
+  },
+  {
+   "id": "AMS103-0998",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Keyboards, mice, touch pens and scanners",
+   "new": "Keyboards, monitors, touch pens and scanners",
+   "finding_severity": "typo",
+   "source": "options of the question"
+  },
+  {
+   "id": "AMS103-0998",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "How were data to be inputed on the adding machine done and results displayed?",
+   "new": "How was data entered on the adding machine, and how were results displayed?",
+   "finding_severity": "typo",
+   "source": "garbled wording"
+  },
+  {
+   "id": "FSC17-027",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Which of these can be defined as the abstraction",
+   "new": "In the SDLC, which of these is defined as an abstraction (simplified representation) of the solution?",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 7.2"
+  },
+  {
+   "id": "N26-007",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "On the course lecture slides, the",
+   "new": "In the dating used in this course, the",
+   "finding_severity": "rule",
+   "source": "no references to lecture slides in questions"
+  },
+  {
+   "id": "N26-008",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "On the course lecture slides, the",
+   "new": "In the dating used in this course, the",
+   "finding_severity": "rule",
+   "source": "no references to lecture slides in questions"
+  },
+  {
+   "id": "AMS103-0749",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "111 for seven in binary",
+   "new": "111",
+   "finding_severity": "unclear",
+   "source": "Python: bin(7) = 0b111; option wording gave the answer away"
+  },
+  {
+   "id": "AMS103-0749",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "101 for five plus two",
+   "new": "101",
+   "finding_severity": "unclear",
+   "source": "Python: bin(7) = 0b111; option wording gave the answer away"
+  },
+  {
+   "id": "AMS103-0749",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "110 for six in error",
+   "new": "110",
+   "finding_severity": "unclear",
+   "source": "Python: bin(7) = 0b111; option wording gave the answer away"
+  },
+  {
+   "id": "AMS103-0749",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "100 for four doubled",
+   "new": "100",
+   "finding_severity": "unclear",
+   "source": "Python: bin(7) = 0b111; option wording gave the answer away"
+  },
+  {
+   "id": "AMS103-0020",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0037",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0038",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0064",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0069",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0070",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0101",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0107",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0109",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0126",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0135",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0162",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0199",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0237",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0302",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0363",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "sentence(s) starting with lower-case 'a'",
+   "new": "capital 'A'",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0219",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The first and second generations, still relied",
+   "new": "The first and second generations still relied",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0246",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Extended Bit Code Decimal Interchange Code .",
+   "new": "Extended Bit Code Decimal Interchange Code",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0119",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Today's computer giant IBM was earlier known by different name which was changes in 1924. What was that name?",
+   "new": "Today's computer giant IBM was earlier known by a different name, which was changed in 1924. What was that name?",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0157",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "It is understood user",
+   "new": "It is understood by the user",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0157",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"It is understood user\"",
+   "new": "\"It is understood by the user\"",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0150",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Where as a computer mouse",
+   "new": "Whereas a computer mouse",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0260",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "which of the following is problem oriented language?",
+   "new": "Which of the following is a problem-oriented language?",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0851",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "31/2 inch floppy disk",
+   "new": "3½ inch floppy disk",
+   "finding_severity": "typo",
+   "source": "broken fraction"
+  },
+  {
+   "id": "AMS103-0851",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"31/2 inch floppy disk\"",
+   "new": "\"3½ inch floppy disk\"",
+   "finding_severity": "typo",
+   "source": "broken fraction"
+  },
+  {
+   "id": "AMS103-0683",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Ten thouand bytes",
+   "new": "Ten thousand bytes",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0912",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Displays Text inside the forth textbox.",
+   "new": "Displays Text inside the fourth textbox.",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0912",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Assigns 1 to the forth textbox on the form",
+   "new": "Assigns 1 to the fourth textbox on the form",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0922",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Control User",
+   "new": "Control, user.",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0922",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"Control User\"",
+   "new": "\"Control, user\"",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0953",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Same thing a toolbox",
+   "new": "Same thing as a toolbox",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-0953",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "\"Same thing a toolbox\"",
+   "new": "\"Same thing as a toolbox\"",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1008",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Variables names must not be more than 255characters long",
+   "new": "Variable names must not be more than 255 characters long",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1225",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "1994, Leonard Aldeman",
+   "new": "1994, Leonard Adleman",
+   "finding_severity": "typo",
+   "source": "spelling of the name (as in AMS103-1223)"
+  },
+  {
+   "id": "AMS103-1176",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Boroughs 1700 mainframe",
+   "new": "Burroughs 1700 mainframe",
+   "finding_severity": "typo",
+   "source": "spelling of Burroughs"
+  },
+  {
+   "id": "AMS103-1336",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Front",
+   "new": "Font",
+   "finding_severity": "typo",
+   "source": "'Front' is a misprint for the Font property"
+  },
+  {
+   "id": "AMS103-1339",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Front",
+   "new": "Font",
+   "finding_severity": "typo",
+   "source": "'Front' is a misprint for the Font property"
+  },
+  {
+   "id": "AMS103-1356",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "What value would be store in 25-8/2+2",
+   "new": "What value would be stored for 25-8/2+2?",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1404",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Individuals storage elements",
+   "new": "Individual storage elements",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1407",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "how to display the page is",
+   "new": "how to display the page are called",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Which windows displays",
+   "new": "Which window displays",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Properties windows",
+   "new": "Properties window",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Control windows",
+   "new": "Control window",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Form layout windows",
+   "new": "Form layout window",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "Tools windows",
+   "new": "Tools window",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1408",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option E",
+   "old": "Project windows",
+   "new": "Project window",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1394",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "after the each execution of loop",
+   "new": "after each execution of the loop",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1477",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "to it's one's compliment",
+   "new": "to its one's complement",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1492",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "all other process are waiting for the processer",
+   "new": "all other processes are waiting for the processor",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1492",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "each on a different processer",
+   "new": "each on a different processor",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1516",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Window vista",
+   "new": "Windows Vista",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1528",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "that revolutionarise the whole",
+   "new": "that revolutionised the whole",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1439",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "question",
+   "old": "If you dont want",
+   "new": "If you don't want",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1435",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Mneumonic",
+   "new": "Mnemonic",
+   "finding_severity": "typo",
+   "source": "spelling / grammar"
+  },
+  {
+   "id": "AMS103-1542",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer A",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1548",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer A",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1554",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer A",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1560",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer A",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1567",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer A",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1544",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer D",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1553",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer D",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1562",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer D",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1568",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer D",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "AMS103-1574",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "option positions swapped; answer letter",
+   "old": "answer D",
+   "new": "answer B (same correct option text)",
+   "finding_severity": "rule",
+   "source": "new questions never had B as the answer"
+  },
+  {
+   "id": "guide T0.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "guide text",
+   "old": "- The exam can come as multiple choice (objective/CBT), theory, or a mix of both. Your lecturer decides the format, so prepare for both.",
+   "new": "- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+   "finding_severity": "rule",
+   "source": "standard home-page wording on exam format"
+  },
+  {
+   "id": "guide T1.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T1.md",
+   "what_changed": "guide text",
+   "old": "speed, accuracy and storage together: **all of the above**.",
+   "new": "**speed, accuracy and storage together**.",
+   "finding_severity": "rule",
+   "source": "kept in step with DOCX-032 (option now names the three features)"
+  },
+  {
+   "id": "guide T5.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "guide text",
+   "old": "So when an options list gives these three advantages, the answer is \"All of the above\". Disadvantages:",
+   "new": "So when an options list gives these three advantages, the answer is the option that takes in all three. Disadvantages:",
+   "finding_severity": "rule",
+   "source": "kept in step with FSC18-111"
+  },
+  {
+   "id": "guide T5.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "guide text",
+   "old": "so in \"which is **not** a processing mode\" with these three, the answer is \"None of the above\".",
+   "new": "so in \"which is **not** a processing mode\" with these three, none of them is the odd one out: all three are processing modes.",
+   "finding_severity": "rule",
+   "source": "kept in step with AMS103-0977"
+  },
+  {
+   "id": "guide T9.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T9.md",
+   "what_changed": "guide text",
+   "old": "**money transfer** (so \"All of these\"), e-learning",
+   "new": "**money transfer** (all three are benefits), e-learning",
+   "finding_severity": "rule",
+   "source": "kept in step with AMS103-0962"
+  },
+  {
+   "id": "guide T6.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "guide text",
+   "old": "**alphanumeric** (letters, digits and symbols: \"Block C, Room 12\").",
+   "new": "**alphanumeric** (letters and digits together: FSC113, L3; in everyday use it can include symbols, as in \"Block C, Room 12\", but strictly a symbol such as the underscore in _tolu234 is a special character, so that item is not purely alphanumeric).",
+   "finding_severity": "unclear",
+   "source": "AMS103-0648 and AMS103-0928 (past test questions) treat alphanumeric as letters and digits only"
+  },
+  {
+   "id": "guide T6.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "guide text",
+   "old": "- Some fractions never end: 0.1₁₀ = 0.000110011…₂ (repeats), so stop at the places you need.",
+   "new": "- Some fractions never end: 0.1₁₀ = 0.000110011…₂ (repeats), so stop at the places you need.\n- One lecture slide says to write the integer parts \"in reverse order\" for fractions. Reversing gives the wrong value (0.375 would become 0.110₂ = 0.75), so read them from top to bottom; reverse order is only for the remainders of a whole number.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 6 slide \"Decimal <-> Binary conversion\"; Python check 0.011 = 0.375, 0.110 = 0.75"
+  },
+  {
+   "id": "guide T3.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T3.md",
+   "what_changed": "guide text",
+   "old": "- A **pen drive is flash storage**, not optical; a Zip drive is magnetic.",
+   "new": "- A **pen drive is flash storage**, not optical; a Zip drive is magnetic. One lecture slide groups pen drives and Zip drives with the optical devices (CDs, DVDs); if a question quotes that slide, follow it.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 3 slide \"Secondary Memory\""
+  },
+  {
+   "id": "guide T2.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T2.md",
+   "what_changed": "guide text",
+   "old": "- Basic building block: **vacuum tube**. Storage: **magnetic drums** and **delay-line** circuitry. Input/output: **punched cards** and paper tape.",
+   "new": "- Basic building block: **vacuum tube**. Storage: **magnetic drums** and **delay-line** circuitry (the lecture slide's feature table gives the main memory as punched cards). Input/output: **punched cards** and paper tape.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 2 slides, first generation \"Main Features\""
+  },
+  {
+   "id": "guide T2.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T2.md",
+   "what_changed": "guide text",
+   "old": "Main memory: **magnetic core** storage. External storage: magnetic tape and disk.",
+   "new": "Main memory: **magnetic core** storage (the lecture slide lists it as RAM and ROM). External storage: magnetic tape and disk.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 2 slides, second generation \"Main Features\""
+  },
+  {
+   "id": "guide T2.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T2.md",
+   "what_changed": "guide text",
+   "old": "- Languages: **assembly language** and the first **high-level languages, FORTRAN (1957) and COBOL (1959)**.",
+   "new": "- Languages: **assembly language** and the first **high-level languages, FORTRAN (1957) and COBOL (1959)** (the lecture slides also list BASIC under this generation).",
+   "finding_severity": "class material differs",
+   "source": "Lecture 2 slides, second generation \"Languages\""
+  },
+  {
+   "id": "guide T5.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "guide text",
+   "old": "**Air traffic control**, traffic lights, patient monitoring, fraud detection, stock trading, online gaming, weather monitoring |",
+   "new": "**Air traffic control**, traffic lights, patient monitoring, fraud detection, stock trading, online gaming, weather monitoring, online banking transactions (as listed on the lecture slide) |",
+   "finding_severity": "class material differs",
+   "source": "Lecture 5 slide \"Examples of real-time processing\""
+  },
+  {
+   "id": "guide T5.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "guide text",
+   "old": "- **Online vs real-time:** online means connected and interactive (a booking updates the seat database at once); real-time is stricter: the response must come within a fixed time or harm results (a plane's collision warning).",
+   "new": "- **Online vs real-time:** online means connected and interactive (a booking updates the seat database at once); real-time is stricter: the response must come within a fixed time or harm results (a plane's collision warning). The lecture slide lists online banking transactions under real-time, and the lab log book treats an ATM/POS transaction as real-time; ATM/banking systems and POS also appear under online.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 5 slides; Laboratory Log Book Task 6"
+  },
+  {
+   "id": "guide T5.md",
+   "file": "AMS103_Study_Guide_Platform_Files/T5.md",
+   "what_changed": "guide text",
+   "old": "So LAN, WAN, hierarchical and distributed networks are all network **types**; peer-to-peer is a sharing **model**, the odd one out in such a list.",
+   "new": "On the lecture slide, client-server and peer-to-peer are listed among the types of computer network. An older past question treats LAN, WAN, hierarchical and distributed as the network **types** and peer-to-peer as the odd one out.",
+   "finding_severity": "class material differs",
+   "source": "Lecture 5 slide \"Types of computer networks\""
+  },
+  {
+   "id": "AMS103-T001 to AMS103-T008",
+   "file": "AMS103_Theory_Questions.json",
+   "what_changed": "topic label: number prefix removed; content unchanged",
+   "old": "e.g. '3. The Computer System: ...'",
+   "new": "e.g. 'The Computer System: ...'",
+   "finding_severity": "rule",
+   "source": "live topic names"
+  },
+  {
+   "id": "AMS103-F001 to AMS103-F016",
+   "file": "AMS103_Formulas.json",
+   "what_changed": "topic label: number prefix removed; content unchanged",
+   "old": "e.g. '6. Information Representation ...'",
+   "new": "e.g. 'Information Representation ...'",
+   "finding_severity": "rule",
+   "source": "live topic names"
+  },
+  {
+   "id": "AMS103-1362",
+   "file": "AMS103_Question_Bank.json",
+   "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+   "old": {
+    "options": {
+     "A": "FACULTY OF SCIENCE",
+     "B": "Faculty of Science",
+     "C": "Faculty Of science",
+     "D": "faculty of science",
+     "E": "faculty Of science"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "FACULTY OF SCIENCE (all capitals)",
+     "B": "Faculty of Science (capital F and S only)",
+     "C": "Faculty Of science (capital F and O only)",
+     "D": "faculty of science (all lower case)",
+     "E": "faculty Of science (capital O only)"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "final_checks section 3 (options differing only by letter case)"
+  }
+ ],
+ "held": [
+  {
+   "id": "AMS103-0180",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0182",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0193",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0282",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0385",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0388",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0638",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0646",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0665",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0676",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0793",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0804",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0809",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0816",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0836",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0851",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0856",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0867",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0881",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1098",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1100",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1108",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1143",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1285",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1153",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1271",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1165",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1172",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1177",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1178",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1186",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1188",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1194",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1199",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1201",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1202",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1223",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1249",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1259",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1262",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1282",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1310",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1295",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1299",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1342",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1300",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1306",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1320",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1322",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1323",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1324",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1326",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1339",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1340",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1341",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1343",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1344",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1361",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1362",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1369",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1374",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1367",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1368",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1364",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1358",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1381",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1396",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1404",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1442",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1478",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1503",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1515",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1521",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1523",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1532",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1538",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1471",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1472",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1420",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1353",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found in the FSC 103/113 and COS 101 past-paper and test files in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0077",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0082",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0092",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0093",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0098",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0099",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0102",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0103",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0104",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0105",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0106",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0108",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0109",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0112",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0113",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0114",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0117",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0119",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0120",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0126",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0127",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0133",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0135",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0137",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0140",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0142",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0143",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0146",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0149",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0150",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0176",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0183",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0186",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0187",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0191",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0194",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0196",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0200",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0202",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0205",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0209",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0214",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0215",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0220",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0223",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0224",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0225",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0229",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0234",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0236",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0239",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0247",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0248",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0259",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0260",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0261",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0266",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0268",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0272",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0279",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0284",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0285",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0287",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0293",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0294",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0296",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0298",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0304",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0305",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0310",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0322",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0326",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0328",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0329",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0332",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0334",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0356",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0365",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0366",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0369",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0380",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0382",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0386",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0389",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0394",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0398",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0399",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0400",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0402",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0405",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0406",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0407",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0414",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0420",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0425",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0427",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0435",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0436",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0474",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; found only in student practice compilations in Drive. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0130",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0167",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0197",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0199",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0258",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0265",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0316",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0413",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0438",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0441",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0449",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0456",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0463",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0465",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0468",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0470",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0472",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0476",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0477",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0478",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0482",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0488",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0495",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0496",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0499",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0501",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0502",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0514",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0519",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0521",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0527",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0537",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0540",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0544",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0545",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0553",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0556",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0558",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0560",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0572",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0576",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0579",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0582",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0583",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0584",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0589",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0595",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0598",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0599",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0602",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0603",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0604",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0607",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0608",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0609",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0614",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0620",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0864",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1101",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1183",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1226",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1294",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1327",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-1505",
+   "why": "guide coverage: the answer is not taught in the guide or on the lecture slides; not found in any readable Drive file. Not removed; owner to decide (QUESTIONS.json)."
+  },
+  {
+   "id": "AMS103-0196",
+   "why": "doubtful key ('Special purpose computers'); left unchanged, owner to decide."
+  },
+  {
+   "id": "AMS103-1492",
+   "why": "two options can be defended (A and B). The wording is from a real UNILAG online test, so the key and stem are kept (spelling only fixed); owner to decide."
+  },
+  {
+   "id": "guide T4 Lesson 4.2, AMS103 questions N26-001 to N26-006",
+   "why": "guide lists 9 operating-system types 'as listed in the current lecture slides'; the only Lecture 4 slide in Drive lists 8 different ones. Owner to confirm the current slide."
+  },
+  {
+   "id": "AMS103-T008, AMS103-F016, AMS103-1575, guide Lessons 10.5 and 10.6, outcome 7",
+   "why": "Round Robin and functional programming are in no course material found in Drive (the kernel is only named on the Lecture 4 slide). Owner to decide."
+  },
+  {
+   "id": "guide T0: '2 Units' and '65% lecture attendance'",
+   "why": "not stated in any Drive file; the slides say only that attendance is mandatory. Left unchanged."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "AMS103-0068",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0077",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0094",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0115",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0157 (option D)",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0223",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0547",
+   "why": "the marked option already names the two correct items, so it states the answer itself"
+  },
+  {
+   "id": "AMS103-0012",
+   "why": "'QDdp' is the option as printed in the FSC 113 test paper; it is a wrong option and does not affect the answer"
+  },
+  {
+   "id": "AMS103-0172",
+   "why": "guide Lesson 2.4 and 2.5 already teach parallel processing as the fifth-generation feature"
+  },
+  {
+   "id": "DOCX-032 (stem)",
+   "why": "with the marked option now reading 'Speed, accuracy and storage together' the stem works as it is"
+  },
+  {
+   "id": "AMS103-T001 and AMS103-T007 (topic labels)",
+   "why": "mixed questions; content is correct and the label fits the largest or main part"
+  }
+ ],
+ "kept_as_class_material": [
+  {
+   "id": "guide T6 Lesson 6.4",
+   "class_version": "slide: write the integer parts of a fraction in reverse order",
+   "guide_version": "top to bottom (0.375 = 0.011)",
+   "action": "correct method kept; one line about the slide added"
+  },
+  {
+   "id": "guide T3 Lesson 3.5",
+   "class_version": "slide groups pen drive and Zip drive under optical",
+   "guide_version": "pen drive = flash, Zip = magnetic",
+   "action": "kept; slide wording added"
+  },
+  {
+   "id": "guide T2 Lesson 2.5",
+   "class_version": "1st gen main memory punched cards; 2nd gen RAM and ROM; BASIC in 2nd gen",
+   "guide_version": "magnetic drums; magnetic core; BASIC 1964 in 3rd gen",
+   "action": "kept; slide wording added"
+  },
+  {
+   "id": "guide T5 Lesson 5.3",
+   "class_version": "online banking is a real-time example",
+   "guide_version": "online banking under online",
+   "action": "both now shown"
+  },
+  {
+   "id": "guide T5 Lesson 5.4",
+   "class_version": "peer-to-peer is a network type",
+   "guide_version": "peer-to-peer the odd one out (past question)",
+   "action": "both now shown"
+  },
+  {
+   "id": "guide T7 Lesson 7.5 / AMS103-T005(a)",
+   "class_version": "scan reads 'Tax Rate' as valid; the slide's own rule excludes spaces",
+   "guide_version": "TaxRate valid, 'Tax Rate' invalid",
+   "action": "unchanged"
+  },
+  {
+   "id": "AMS103-1316, AMS103-1355",
+   "class_version": "past-paper wording",
+   "guide_version": "-",
+   "action": "question wording kept; explanation only clarified"
+  }
+ ],
+ "notes": [
+  "guide_platform.html carries the same edits as the T-files.",
+  "No real past exam THEORY question exists in the Drive papers found (all are objective), so none was added."
+ ]
+}

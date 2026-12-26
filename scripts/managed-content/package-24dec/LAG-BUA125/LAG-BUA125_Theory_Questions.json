@@ -1,0 +1,118 @@
+[
+ {
+  "id": "LAG-BUA125-T001",
+  "topic": "Introduction to Managerial Economics and Managerial Decisions",
+  "question": "A firm expects profits of ₦8m, ₦9m and ₦10m at the end of years 1, 2 and 3. Using a 12% discount rate (compounded annually), find the value of the firm to 2 decimal places. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Formula**\n\nValue of the firm = sum over t = 1 to n of [profit in year t / (1 + i)^t], where i = discount rate = 12% = 0.12.\n\n**Discount each year's profit**\n\n| Year | Profit (₦m) | Discount factor 1/(1.12)^t | Present value (₦m) |\n|---|---|---|---|\n| 1 | 8 | 1/1.12 = 0.892857 | 8 / 1.12 = 7.1429 |\n| 2 | 9 | 1/1.2544 = 0.797194 | 9 / 1.2544 = 7.1747 |\n| 3 | 10 | 1/1.404928 = 0.711780 | 10 / 1.404928 = 7.1178 |\n\n**Value of the firm**\n\n7.1429 + 7.1747 + 7.1178 = **₦21.44m** (21.4354 to 4 decimal places).\n\n**Meaning**\n\nThe firm is worth ₦21.44m today, less than the ₦27m of undiscounted profit, because money received later is worth less than money received now. A manager who aims at wealth (value) maximisation tries to raise this present value, not just this year's profit.",
+  "marking_points": [
+   "Correct formula for the value of the firm (sum of profits discounted at (1 + i)^t) (2 marks)",
+   "Year 1 present value 8/1.12 = ₦7.14m (2 marks)",
+   "Year 2 present value 9/1.12^2 = ₦7.17m (2 marks)",
+   "Year 3 present value 10/1.12^3 = ₦7.12m (2 marks)",
+   "Total ₦21.44m to 2 decimal places, with a brief meaning (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T002",
+  "topic": "Opportunity Cost in Business",
+  "question": "Funke earns revenue of ₦10,000,000 from her catering firm. Explicit costs are ₦6,500,000. She gave up a salary of ₦1,500,000 and put in ₦4,000,000 of her own savings that could earn 12% a year. Find her accounting profit and economic profit. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Accounting profit** = revenue − explicit costs\n= 10,000,000 − 6,500,000 = **₦3,500,000**\n\n**Implicit costs** (opportunity costs of Funke's own resources, not paid in cash)\n- Salary given up: ₦1,500,000\n- Interest given up on her savings: 12% × 4,000,000 = ₦480,000\n- Total implicit costs = 1,500,000 + 480,000 = ₦1,980,000\n\n**Economic profit** = revenue − explicit costs − implicit costs\n= 10,000,000 − 6,500,000 − 1,980,000 = **₦1,520,000**\n(equivalently, accounting profit − implicit costs = 3,500,000 − 1,980,000 = ₦1,520,000)\n\n**Meaning**\n\nThe economic profit is positive, so the catering firm earns ₦1,520,000 more than Funke's next-best use of her time and savings. She earns more than a normal profit and should stay in the business.",
+  "marking_points": [
+   "Accounting profit formula and figure ₦3,500,000 (2 marks)",
+   "Forgone salary ₦1,500,000 treated as an implicit cost (1 mark)",
+   "Forgone interest 12% × ₦4,000,000 = ₦480,000 (2 marks)",
+   "Total implicit costs ₦1,980,000 (1 mark)",
+   "Economic profit formula and figure ₦1,520,000 (3 marks)",
+   "Meaning: above normal profit, stay in the business (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T003",
+  "topic": "Market Attractiveness, Demand Analysis and Product Life Cycle",
+  "question": "A Surulere kiosk cuts the price of a chilled drink from ₦500 to ₦400, and daily sales rise from 200 to 300 bottles. Using the midpoint method, find the price elasticity of demand, classify it, and state what happened to total revenue. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Midpoint (arc) method**\n\n%change in Q = (Q2 − Q1) / [(Q1 + Q2)/2] × 100 = (300 − 200) / 250 × 100 = 100/250 × 100 = **40%**\n\n%change in P = (P2 − P1) / [(P1 + P2)/2] × 100 = (400 − 500) / 450 × 100 = −100/450 × 100 = **−22.22%**\n\n**PED** = %change in Q / %change in P = 40 / −22.22 = **−1.8**, quoted in absolute value as **1.8**.\n\n**Classification**\n\n1.8 is above 1, so demand is **price elastic**: quantity demanded changed by a bigger percentage than price.\n\n**Total revenue**\n\n- Before: ₦500 × 200 = ₦100,000 a day\n- After: ₦400 × 300 = ₦120,000 a day\n- Total revenue **rose by ₦20,000**.\n\nThis fits the rule: when demand is elastic, a price cut raises total revenue.",
+  "marking_points": [
+   "%change in quantity by midpoint method = 40% (2 marks)",
+   "%change in price by midpoint method = −22.22% (2 marks)",
+   "PED = 1.8 (sign negative, quoted in absolute value) (2 marks)",
+   "Classified as elastic because it is above 1 (1 mark)",
+   "Total revenue before ₦100,000 and after ₦120,000 (2 marks)",
+   "Total revenue rose by ₦20,000, consistent with elastic demand (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T004",
+  "topic": "Business Forecasting",
+  "question": "A Kano rice seller sold 60, 64, 70, 66 and 72 bags in weeks 1 to 5. Find the 4-week simple moving average forecast for week 6. Then, using exponential smoothing with alpha = 0.5 and a week-5 forecast of 68 bags, find the week-6 forecast. (10 marks)",
+  "marks": 10,
+  "model_answer": "**(a) 4-week simple moving average**\n\nThe forecast for week 6 is the average of the 4 most recent weeks (weeks 2 to 5):\n\nF(6) = (64 + 70 + 66 + 72) / 4 = 272 / 4 = **68 bags**\n\n(Week 1's 60 bags drops out because only the latest 4 weeks are used.)\n\n**(b) Exponential smoothing**\n\nF(t+1) = F(t) + alpha × (A(t) − F(t))\n\nF(6) = 68 + 0.5 × (72 − 68) = 68 + 0.5 × 4 = 68 + 2 = **70 bags**\n\n(Check: alpha × A(5) + (1 − alpha) × F(5) = 0.5 × 72 + 0.5 × 68 = 36 + 34 = 70.)\n\n**Comment**\n\nThe smoothing forecast is higher because week 5 sales (72) beat the week-5 forecast (68), and with alpha = 0.5 the forecast moves half-way towards the latest actual figure.",
+  "marking_points": [
+   "Uses the latest four weeks (weeks 2 to 5) (2 marks)",
+   "Moving-average forecast 272/4 = 68 bags (2 marks)",
+   "Correct exponential smoothing formula (2 marks)",
+   "Substitution 68 + 0.5 × (72 − 68) (2 marks)",
+   "Smoothing forecast 70 bags (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T005",
+  "topic": "Cost Analysis: Short Run and Long Run",
+  "question": "A firm's TFC is ₦200. Its TVC at 1, 2, 3 and 4 units is ₦80, ₦140, ₦210 and ₦320. Find AVC, ATC and MC at each output, and the lowest price at which a price-taking firm would keep producing in the short run. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Formulas**: AVC = TVC / Q; TC = TFC + TVC; ATC = TC / Q; MC = change in TC (or TVC) when output rises by one unit.\n\n| Q | TVC (₦) | TC (₦) | AVC (₦) | ATC (₦) | MC (₦) |\n|---|---|---|---|---|---|\n| 1 | 80 | 280 | 80 | 280 | 80 |\n| 2 | 140 | 340 | 70 | 170 | 60 |\n| 3 | 210 | 410 | 70 | 136.67 | 70 |\n| 4 | 320 | 520 | 80 | 130 | 110 |\n\nWorkings: AVC: 80/1, 140/2, 210/3, 320/4. ATC: 280/1, 340/2, 410/3 = 136.67, 520/4. MC: 80 − 0, 140 − 80, 210 − 140, 320 − 210.\n\n**Lowest price to keep producing in the short run**\n\nShort-run shut-down rule: shut down if price is below the minimum of AVC. Minimum AVC is **₦70** (at 2 and 3 units). So the lowest price at which the firm keeps producing is **₦70**. At any price below ₦70 the firm cannot cover its variable cost, so producing adds to the loss and it should shut down; the ₦200 fixed cost has to be paid either way.",
+  "marking_points": [
+   "AVC at each output: 80, 70, 70, 80 (2 marks)",
+   "TC and ATC at each output: 280, 170, 136.67, 130 (3 marks)",
+   "MC at each output: 80, 60, 70, 110 (2 marks)",
+   "Shut-down rule: price must cover minimum AVC (1 mark)",
+   "Lowest price ₦70 (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T006",
+  "topic": "Market Segmentation",
+  "question": "A snack firm with a small budget compares two campus segments. Segment A: 30,000 students, 20% interested, each spending ₦4,000 a month. Segment B: 8,000 staff, 50% interested, each spending ₦5,000 a month. Find each segment's monthly value and name the targeting strategy if the firm serves only the better one. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Segment value** = number of people × share interested × spending per person\n\n**Segment A (students)**\n- Interested buyers = 30,000 × 20% = 6,000\n- Monthly value = 6,000 × ₦4,000 = **₦24,000,000**\n\n**Segment B (staff)**\n- Interested buyers = 8,000 × 50% = 4,000\n- Monthly value = 4,000 × ₦5,000 = **₦20,000,000**\n\n**Better segment**\n\nSegment A is worth ₦4,000,000 more a month (₦24,000,000 − ₦20,000,000), so it is the better segment on size, even though each staff member spends more.\n\n**Targeting strategy**\n\nServing only Segment A is **concentrated (niche) marketing**: the firm goes after a large share of one segment. It suits a firm with limited resources, such as this one with a small budget, and gives strong knowledge of its customers; its drawback is heavy dependence on one segment, so a change there (for example, students' allowances falling) could hurt badly.",
+  "marking_points": [
+   "Segment A interested buyers 6,000 (1 mark)",
+   "Segment A monthly value ₦24,000,000 (2 marks)",
+   "Segment B interested buyers 4,000 (1 mark)",
+   "Segment B monthly value ₦20,000,000 (2 marks)",
+   "Segment A identified as the better segment (1 mark)",
+   "Strategy named: concentrated (niche) marketing (2 marks)",
+   "Reason: suits a small budget, with its main risk (1 mark)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T007",
+  "topic": "Theory of Firms",
+  "question": "State three differences between a private limited company and a public limited company, and one feature they share. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Differences** (any three)\n\n1. **Sale of shares:** a private limited company (Ltd) cannot invite the public to buy its shares and restricts the transfer of shares; a public limited company (Plc) can invite the general public to buy its shares, which are freely transferable and may be listed on the Nigerian Exchange.\n2. **Number of members (CAMA 2020):** an Ltd has at least 1 and at most 50 members (employees not counted); a Plc has at least 2 members and no maximum.\n3. **Name:** an Ltd's name ends in \"Limited\" or \"Ltd\"; a Plc's name ends in \"Plc\".\n4. **Disclosure:** an Ltd discloses less; a Plc must publish much of its financial information.\n5. **Size of capital:** a Plc can raise very large amounts of capital from the public; an Ltd cannot raise capital from the public.\n\n**One shared feature** (any one)\n\n- **Limited liability:** in both, shareholders can lose no more than the amount they paid (or agreed to pay) for their shares.\n- **Separate legal personality:** both can own property, sue and be sued in their own names.\n- **Perpetual succession:** both continue to exist when shareholders die or sell their shares.\n- Both are registered by the Corporate Affairs Commission (CAC) under CAMA 2020.\n\nNote: limited liability is **not** a difference between them; both have it. The key difference is that a Plc can invite the public to buy its shares, while an Ltd cannot.",
+  "marking_points": [
+   "First difference, stated for both types (2 marks)",
+   "Second difference, stated for both types (2 marks)",
+   "Third difference, stated for both types (2 marks)",
+   "One shared feature correctly named (2 marks)",
+   "Shared feature explained (2 marks)"
+  ]
+ },
+ {
+  "id": "LAG-BUA125-T008",
+  "topic": "Market Structure",
+  "question": "A perfectly competitive firm produces 800 units where MR = MC. The market price is ₦250, its ATC is ₦290 and its AVC is ₦230. Find its profit or loss and say whether it should keep producing in the short run. (10 marks)",
+  "marks": 10,
+  "model_answer": "**Profit or loss**\n\nProfit = (P − ATC) × Q = (250 − 290) × 800 = −40 × 800 = **−₦32,000** (a loss of ₦32,000).\n\nCheck: TR = 250 × 800 = ₦200,000; TC = 290 × 800 = ₦232,000; 200,000 − 232,000 = −₦32,000.\n\n**Should it keep producing in the short run?**\n\nShort-run shut-down rule: shut down only if price is below AVC (total revenue cannot cover total variable cost).\n\n- Price ₦250 is above AVC ₦230, so it **should keep producing in the short run**.\n- Each unit covers its variable cost and adds 250 − 230 = ₦20 towards fixed cost: 20 × 800 = ₦16,000.\n- Fixed cost = (ATC − AVC) × Q = (290 − 230) × 800 = ₦48,000. If the firm shut down it would still pay this and lose ₦48,000, which is worse than the ₦32,000 loss from producing (48,000 − 16,000 = 32,000).\n\n**Long run:** because price is below ATC, the firm would leave the industry if the loss continued in the long run.",
+  "marking_points": [
+   "Profit formula (P − ATC) × Q (2 marks)",
+   "Loss of ₦32,000 (2 marks)",
+   "Shut-down rule: compare price with AVC (2 marks)",
+   "Decision: keep producing because ₦250 > ₦230 (2 marks)",
+   "Reason: covers variable cost and part of fixed cost (₦48,000 loss if it shuts down) (2 marks)"
+  ]
+ }
+]

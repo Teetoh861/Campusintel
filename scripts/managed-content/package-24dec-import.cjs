@@ -18,13 +18,16 @@ const fields = (value, names) => value !== null && typeof value === 'object' && 
   && JSON.stringify(Object.keys(value).sort()) === JSON.stringify([...names].sort())
 const ID = /^[A-Z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)*$/
 
+// The made-up address AMS103's lesson on e-mail shows as an example, on the site already.
+const EXAMPLE_ADDRESS = 'ade.bello@gmail.com'
+
 /** Her text as bytes that are UTF-8, with no byte order mark, carriage return or control character. */
 function decoded(bytes, where) {
   const value = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes)
   // eslint-disable-next-line no-control-regex
   assert.ok(!/[\uFEFF\r\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/.test(value), `${where}: a control character`)
   const addresses = value.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) ?? []
-  assert.ok(addresses.every(address => address.startsWith('hello@campusintell.com')), `${where}: an address that is not CampusIntell's`)
+  assert.ok(addresses.every(address => address.startsWith('hello@campusintell.com') || address === EXAMPLE_ADDRESS), `${where}: an address that is not CampusIntell's`)
   return value
 }
 
@@ -44,7 +47,9 @@ const SHAPES = {
   theory: (list, where, { theory }) => {
     assert.equal(list.length, theory, `${where}: ${theory} theory questions`)
     for (const row of list) {
-      assert.ok(fields(row, ['id', 'topic', 'question', 'marks', 'model_answer', 'marking_points']), `${where} ${row?.id}: fields`)
+      // ACC121's two say which past paper each is from. The site has no place for it.
+      const { source = 'none', ...rest } = row ?? {}
+      assert.ok(fields(rest, ['id', 'topic', 'question', 'marks', 'model_answer', 'marking_points']) && text(source, 2000), `${where} ${row?.id}: fields`)
       assert.ok(text(row.question, 20000) && text(row.model_answer, 200000) && text(row.topic, 240) && typeof row.marks === 'number'
         && row.marks >= 0.5 && row.marks <= 100 && Array.isArray(row.marking_points) && row.marking_points.length > 0
         && row.marking_points.every(point => text(point, 2000)), `${where} ${row.id}: text and marks`)
@@ -53,13 +58,14 @@ const SHAPES = {
   formulas: (list, where, { formulas }, code) => {
     assert.equal(list.length, formulas, `${where}: ${formulas} formulas`)
     for (const row of list) {
-      assert.ok(fields(row, ['id', 'course', 'topic', 'name', 'formula']) && row.course === code && text(row.topic, 240) && text(row.name, 1000)
+      assert.ok(fields(row, ['id', 'course', 'topic', 'name', 'formula']) && text(row.course, 240) && row.course.split(' ')[0] === code && text(row.topic, 240) && text(row.name, 1000)
         && text(row.formula, 10000), `${where} ${row?.id}: fields`)
     }
   },
 }
 
-/** The files of one course: {name, bytes, kind}, checked. */
+/** The files of one course: {name, bytes, kind}, checked. Only the files named here are ever copied: her notes to the builder and
+ *  GST112's and GST212's extra past questions, which she marks not to upload, stay in the package. */
 function courseFiles(entries, course) {
   const { code, expected } = course, base = `${PACKAGE.root}/${code}/`, files = []
   const take = (name, kind, limit) => {
@@ -67,9 +73,10 @@ function courseFiles(entries, course) {
     assert.ok(bytes && bytes.length > 0 && bytes.length <= limit, `${code}/${name}: there, and of a size it can have`)
     files.push({ name: name.replace(`${code}_Study_Guide_Platform_Files/`, 'guide/'), bytes: Buffer.from(bytes), kind, source: decoded(bytes, `${code}/${name}`) })
   }
-  take(`${code}_Question_Bank.json`, 'bank', LIMITS.json)
-  take(`${code}_Theory_Questions.json`, 'theory', LIMITS.json)
-  if (expected.formulas) take(`${code}_Formulas.json`, 'formulas', LIMITS.json)
+  for (const [name, kind, count] of [['Question_Bank', 'bank', expected.questions], ['Theory_Questions', 'theory', expected.theory], ['Formulas', 'formulas', expected.formulas]]) {
+    if (count) take(`${code}_${name}.json`, kind, LIMITS.json)
+    else assert.ok(!entries[`${base}${code}_${name}.json`], `${code}: a file of hers the config does not count, ${name}`)
+  }
   take('CHANGES.json', 'changes', LIMITS.json)
   const topics = Object.keys(entries).filter(name => name.startsWith(`${base}${code}_Study_Guide_Platform_Files/`) && name.endsWith('.md'))
   assert.equal(topics.length, expected.topics + 1, `${code}: a home page and ${expected.topics} topics`)
@@ -136,8 +143,9 @@ function sourceFile(file) {
 /** Her files of one course, read back: the lists, her changes and the guide's topics in order (0 is the home page). */
 function readCourse(code) {
   const { expected } = COURSES.find(course => course.code === code)
-  const json = name => JSON.parse(sourceFile(`${code}/${name}`)), changes = json('CHANGES.json')
-  return { bank: json(`${code}_Question_Bank.json`), theory: json(`${code}_Theory_Questions.json`),
+  // One export has the letter apostrophe U+02BC (employers\u02bc) where the site has the usual one.
+  const json = name => JSON.parse(sourceFile(`${code}/${name}`).replaceAll('\u02bc', '\u2019')), changes = json('CHANGES.json')
+  return { bank: expected.questions ? json(`${code}_Question_Bank.json`) : [], theory: expected.theory ? json(`${code}_Theory_Questions.json`) : [],
     formulas: expected.formulas ? json(`${code}_Formulas.json`) : [], changes: Array.isArray(changes) ? changes : changes.changes,
     guide: Array.from({ length: expected.topics + 1 }, (_, number) => sourceFile(`${code}/guide/T${number}.md`)) }
 }

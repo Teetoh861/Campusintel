@@ -1,0 +1,847 @@
+{
+ "course": "GST112",
+ "changes": [
+  {
+   "id": "LIVE-ROW-2",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "The marked \"All of the above\" option now states the answer itself. Same letter, same question.",
+   "old": {
+    "options": {
+     "D": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "All of the above: a design for living, a complex whole and a people's total way of life"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 1 gives all three definitions; past paper prints \"All of the above\"",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-67",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "Explanation now shows why D is not the best answer. Question and options stay as in the past paper.",
+   "old": {
+    "explanation": "The sexual division of labour caused gender stratification and an unequal distribution of rights and resources."
+   },
+   "new": {
+    "explanation": "Gender stratification and an unequal distribution of rights and resources is the full, specific effect of the sexual division of labour: men held public office while women were confined to domestic work. Option D is too general, because it does not mention gender at all."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 7: \"gender stratification and an unequal distribution of rights and resources\"",
+   "review": "improved",
+   "group": "explanation"
+  },
+  {
+   "id": "LIVE-ROW-85",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "The word \"Another\" now has its reference, so the question stands alone.",
+   "old": {
+    "question": "Another individual who contributed greatly to the development of Western education in Nigeria is"
+   },
+   "new": {
+    "question": "Apart from N.D. Oyerinde and Eyo Ita, another individual who contributed greatly to the development of Western education in Nigeria is"
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 8 treats N.D. Oyerinde, Eyo Ita and Nnamdi Azikiwe",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-115",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "Explanation now supports the marked answer.",
+   "old": {
+    "explanation": "Oranmiyan, Oduduwa's son from Ife, fathered Eweka, who began the second Benin dynasty."
+   },
+   "new": {
+    "explanation": "Oranmiyan, Oduduwa's son from Ife, is the founder who links the Benin royal dynasty to Ife. He married a Bini woman, and their son Eweka became the first ruler of the new (Eweka) dynasty."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 12 (Oduduwa-Oranmiyan tradition)",
+   "review": "agree",
+   "group": "explanation"
+  },
+  {
+   "id": "LIVE-ROW-128",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "Removed the reference to \"the course's factors\".",
+   "old": {
+    "explanation": "Cities grew as administrative, commercial, industrial or traditional-cultural centres. \"Religious centres\" is not one of the course's factors."
+   },
+   "new": {
+    "explanation": "Religious centres is the exception. Nigerian cities grew mainly as administrative, commercial, industrial or traditional-cultural centres."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 13",
+   "review": "agree",
+   "group": "explanation"
+  },
+  {
+   "id": "LIVE-ROW-146",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "Explanation now explains the answer instead of citing the course.",
+   "old": {
+    "explanation": "The course says Nigeria has reached the prevalence of a culture of corruption."
+   },
+   "new": {
+    "explanation": "Corruption is now widespread in Nigeria: it has become the rule rather than the exception, which is what the prevalence of a culture of corruption means."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 15",
+   "review": "agree",
+   "group": "explanation"
+  },
+  {
+   "id": "LIVE-ROW-151",
+   "file": "GST112_Question_Bank.json",
+   "what_changed": "Explanation now tells the student how to read the stem. The stem stays as in the past paper.",
+   "old": {
+    "explanation": "Corruption is a bane, an irritant and a curse. It is not a catalyst for growth."
+   },
+   "new": {
+    "explanation": "Catalyst for growth is the answer, because the question asks what corruption has NOT become. Corruption has become a bane, an irritant and a curse in Nigerian society; it does not help growth."
+   },
+   "finding_severity": "unclear",
+   "source": "Past paper wording (GST103 Second Test Compilation.pdf; Copy of GST112 FIRST TEST COMPILATION.pdf)",
+   "review": "improved",
+   "group": "explanation"
+  },
+  {
+   "id": "Home page: \"About this course\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 1",
+   "old": "GST exams are multiple choice, and past questions repeat often.",
+   "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+   "finding_severity": "rule",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 5, Funeral ceremonies, Ibibio",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 2",
+   "old": "A chief's death may be hidden for up to three months; in Akwa Ibom it is announced by beating a drum on his roof.",
+   "new": "A chief's death is not announced until the family has made all arrangements, and in some areas not until after three months; in Akwa Ibom it is announced by beating a drum on his roof.",
+   "finding_severity": "wrong fact",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 5, Marriage customs table, Ibibio row",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 3",
+   "old": "After bride price, fattening marks girlhood to womanhood, lasting 30 days",
+   "new": "After bride price, fattening marks the passage from girlhood to womanhood; thirty days after fattening she comes out of confinement and joins the adult women",
+   "finding_severity": "unclear",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 9, Quick check, question 3",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 4",
+   "old": "In what year was the Moor Plantation in Ibadan established?",
+   "new": "Between which years was the Moor Plantation in Ibadan established?",
+   "finding_severity": "unclear",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 6, Kanem-Borno, last point",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 5",
+   "old": "to Umme Jilme in this session, but to Mai Dunama in the ethno-historical survey (Topic 2)",
+   "new": "to Umme Jilme in this topic, but to Mai Dunama in Topic 2",
+   "finding_severity": "unclear",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 12, Religion, after the Kano Chronicle sentence",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 6",
+   "old": "(nothing: add this)",
+   "new": "Topic 6 dates the start of Islamisation in Hausaland to Sarki Yaji (1349 to 1385) and treats Rumfa as the ruler who promoted Islam in the 15th century. Learn both.",
+   "finding_severity": "unclear",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 2, South East Zone, Integrative mechanisms",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 7",
+   "old": "The Arochukwu oracle (Ibinu Ukpabi)",
+   "new": "The Arochukwu oracle (Ibinu Ukpabi, also spelled Ibini Ukpabi)",
+   "finding_severity": "typo",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 2, North West Zone, Fulani",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 8",
+   "old": "Began migrating about the 12th century.",
+   "new": "Began migrating about the 12th century. Fulani communities spread across the entire West African savannah and northern Nigeria.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 6, Hausaland, before the 19th-century Fulani Jihad point",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 9",
+   "old": "(nothing: add this)",
+   "new": "Also know (from past questions): before the jihad, Hausaland was divided between a Muslim urban elite and the local traditionalists. The Ulama (Islamic scholars) interpreted religious knowledge, acted as guardians of the faith and gave legal support.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 6, Impact of Islam, after the Literacy point",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 10",
+   "old": "(nothing: add this)",
+   "new": "Culture: Islam influenced mode of dressing, language (Arabic) and architecture.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 7, Women's protests against colonial rule",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 11",
+   "old": "Famous protests: the Aba Women's Riot and the Egba Women's Riot.",
+   "new": "Famous protests: the Aba Women's Riot (1929) and the Egba Women's Riot.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 10, Returnees and their contributions, below the table",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 12",
+   "old": "(nothing: add this)",
+   "new": "Also know (from past questions): after the abolition of the slave trade, \"legitimate trade\" in palm oil and other produce was introduced to replace the trans-Atlantic slave trade.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 13, first section, after \"Scholars study a city as an economic base, ... and historical entity.\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 13",
+   "old": "(nothing: add this)",
+   "new": "The economic status of a city goes a long way to determine its financial health. A sociological analysis explains its social groups and how they interact; a cultural examination explains its cultural components and their relationship with one another; a historical explanation covers its origins, growth and the interactions of its groups over time.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 13, Factors behind the growth of cities, Sapele point",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 14",
+   "old": "Sapele was Nigeria's fastest-growing urban community before 1966, thanks to timber and rubber. The Miller Brothers started the export timber trade at Koko in 1917;",
+   "new": "Sapele was Nigeria's fastest-growing urban community before 1966, thanks to the timber and rubber trade pioneered by the Miller Brothers, who started the export timber trade at Koko in 1917;",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 15, How corruption began in Nigeria, point 1",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 15",
+   "old": "changing how people saw public office.",
+   "new": "changing how people saw public office: some came to see it as an avenue for personal enrichment.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 15, Causes of corruption, before the table",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 16",
+   "old": "(nothing: add this)",
+   "new": "Corruption is a multifaceted social occurrence: it has many causes.",
+   "finding_severity": "guide coverage",
+   "source": "Class notes (GST103 Study Sessions), past papers and the live guide text",
+   "group": "guide"
+  },
+  {
+   "id": "Topic 9, The petroleum era, after \"so it imports refined products (petrol, diesel, kerosene).\"",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Guide edit, item 17",
+   "old": "(nothing: add this)",
+   "new": "Update: the Dangote refinery opened in January 2024 and Nigeria now imports far less fuel.",
+   "finding_severity": "guide coverage",
+   "source": "https://www.eia.gov/todayinenergy/detail.php?id=68004",
+   "group": "guide"
+  },
+  {
+   "id": "GST112_Study_Guide_Platform_Files (T0 to T15)",
+   "file": "GST112_Study_Guide_Platform_Files/",
+   "what_changed": "Full study guide provided as platform files: T0 (home page) and T1 to T15 (one per topic, 81 lessons), transcribed word for word from the live guide of 22 December 2026, laid out as What you must know / Lesson n.m / Must know. Fix list items 1 to 17 (sections A and B) and the layout check (item 18: headings added, the repeated opening paragraph removed in all 15 topics) are applied. Section D (items 19 to 24) is not applied; it waits for the extra past questions to be approved.",
+   "old": "Live guide only (no editable files); edits listed in GUIDE_FIX_LIST.md for hand editing on the platform",
+   "new": "Replace the live guide with T0.md to T15.md",
+   "finding_severity": "rule",
+   "source": "Live platform guide PDF (22 December 2026) and GUIDE_FIX_LIST.md",
+   "group": "guide"
+  }
+ ],
+ "held": [],
+ "kept_as_class_material": [
+  {
+   "id": "LIVE-ROW-2",
+   "item": "Explanation spells the anthropologist's name 'Taylor'. The author of the 'complex whole' definition is Edward Burnett Tylor. The guide (Topic 1 table) has the same misspelling.",
+   "action": "Unchanged (owner decision 1).",
+   "note": "The class note itself prints \"E.B. Taylor\"."
+  },
+  {
+   "id": "LIVE-ROW-25",
+   "item": "Class version (guide Topic 2, same as key): Nok is in Plateau State. Outside sources: Nok village is in Jaba LGA, Kaduna State. Kaduna is not among the options, so the key is still the only choice available.",
+   "action": "Unchanged (owner decision 1).",
+   "note": ""
+  },
+  {
+   "id": "LIVE-ROW-94",
+   "item": "Class version (guide Topic 9): oil was struck at 'Otuakeme' village near Oloibiri. Outside sources name the host community as Otuabagi; no source found uses 'Otuakeme'. The year 1956 is correct, so the key is not affected.",
+   "action": "Unchanged (owner decision 1).",
+   "note": ""
+  },
+  {
+   "id": "LIVE-ROW-105",
+   "item": "Class version (guide Topic 10): 'Grammar and Vocabulary of the Yoruba Language', 1843. Library catalogue: the 1843 book is 'Vocabulary of the Yoruba language' (CMS); 'A grammar and vocabulary of the Yoruba language' is the 1852 book (Seeleys). 1852 is not an option, so the key is unaffected.",
+   "action": "Unchanged (owner decision 1).",
+   "note": ""
+  },
+  {
+   "id": "LIVE-ROW-107",
+   "item": "Class version (guide Topic 10): Shitta Bey gave £400 for a mosque in Lagos in the 1890s. The outside source found puts the Shitta-Bey Mosque (1891) at £3,000 to £7,000 and gives no £400 gift, so the figure could not be confirmed. The answer (1890s) is supported.",
+   "action": "Unchanged (owner decision 1).",
+   "note": "Class note Session 10: \"gave a whopping 400 pounds for the building of a mosque in Lagos in the 1890s\". Figure confirmed."
+  },
+  {
+   "id": "LIVE-ROW-139",
+   "item": "Class version (guide Topic 14): Decade for Women, 1975 to 1985. The UN proclaimed the Decade as 1976 to 1985 (1975 was International Women's Year). Key not affected.",
+   "action": "Unchanged (owner decision 1).",
+   "note": ""
+  },
+  {
+   "id": "LIVE-ROW-95",
+   "item": "Stem says Nigeria 'began petroleum production with the initiative of establishing refineries'. That is the wrong order: the bank (LIVE-ROW-99) and guide put production in 1958, while the refineries came later (Port Harcourt 1965, Warri 1978, Kaduna 1980). The key is right.",
+   "action": "Unchanged (owner decision 1).",
+   "note": "The stem is the class note's own in-text question (Session 9)."
+  },
+  {
+   "id": "Topic 2: Nok",
+   "item": "Guide and class note: Nok is in Plateau State (also LIVE-ROW-25). Outside sources: Nok village is in Jaba Local Government Area, Kaduna State.",
+   "action": "Unchanged (owner decision 1)."
+  },
+  {
+   "id": "Topic 14: UN Decade for Women",
+   "item": "Guide and class note: the Decade ran 1975 to 1985 (also LIVE-ROW-139 and the past tests). Outside sources: UN General Assembly Resolution 31/136 set it as 1976 to 1985 (International Women's Year was 1975).",
+   "action": "Unchanged (owner decision 1)."
+  },
+  {
+   "id": "Topic 10: Samuel Johnson",
+   "item": "Guide and class note: wrote The History of the Yorubas (1897) (also LIVE-ROW-106). Outside sources: completed in 1897, published in 1921. \"Wrote\" in 1897 is correct; only the bracketed date could be read as the publication year.",
+   "action": "Unchanged (owner decision 1)."
+  },
+  {
+   "id": "Topic 11: Colonial change",
+   "item": "Guide and class note: trade unions came in the early 1930s. Outside sources: the Nigeria Civil Service Union was inaugurated on 19 August 1912.",
+   "action": "Unchanged (owner decision 1)."
+  },
+  {
+   "id": "Topic 15: Agencies table and Quick check 5",
+   "item": "Guide and class note: ICPC = Independent Corrupt Practices Commission. Outside sources: the official name is Independent Corrupt Practices and Other Related Offences Commission.",
+   "action": "Unchanged (owner decision 1)."
+  },
+  {
+   "id": "Topic 6: Kanem-Borno",
+   "item": "Guide and class note: by the 13th century its rulers had relations with the Ottoman Empire. Outside sources: the Ottoman state began only about 1299, so 13th-century relations are not possible; contacts are usually dated to the 16th century. From general knowledge, not looked up for this audit.",
+   "action": "Unchanged (owner decision 1)."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "LIVE-ROW-160",
+   "why": "The real test paper prints both \"Poor level of education\" and \"Low level of education\". Both are wrong, so the key is safe."
+  }
+ ],
+ "new_items_not_merged": {
+  "file": "GST112_Extra_Past_Questions.json",
+  "count": 149,
+  "status": "Waiting for the owner. Not in the bank.",
+  "typing_errors_fixed": "Only plain typing slips from the test portal were corrected (for example \"YorubalanD\", \"commited\", \"Uthan\", \"All except of one of\").",
+  "past_questions_left_out": {
+   "Not taught in the 15 study sessions, so the answer cannot be settled from the class notes": [
+    "The focus of the Aburi agreements favoured",
+    "Ojukwu's interpretation of the Aburi agreements",
+    "Who said \"To keep Nigeria one is a task that must be done\"",
+    "Who said \"We are quelling a rebellion, not fighting an external enemy\"",
+    "Position of the United States during the Civil War",
+    "Position of the various countries during the Civil War",
+    "Initial British attitude during the Civil War",
+    "Biafra's request at the Kampala peace talks of May 1968",
+    "Biafran reaction to the OAU suggestion of peaceful settlement, 1968",
+    "Whose independence was proclaimed on 30 May 1967",
+    "Awolowo's ministry during the Civil War",
+    "Where Federal troops were coordinated from during the Civil War",
+    "Gowon led Nigerians out of the civil war on the side of",
+    "Who headed the Post-Civil War National Rehabilitation Commission",
+    "When the NYSC was established",
+    "What the NYSC was set up to promote",
+    "Head of State who organised FESTAC",
+    "Which mission established the coconut plantation at Topo",
+    "Missionaries who spread cocoa cultivation in Yorubaland",
+    "The three-pronged approach of early missionaries",
+    "Where the first newspaper in Nigeria was published",
+    "Who published Iwe Irohin",
+    "Who gave Nigeria her name",
+    "King of Lagos who ceded territory in 1861",
+    "When Lagos Colony was merged with the Southern Protectorate",
+    "Last British colonial administrator of Nigeria",
+    "First military Head of State",
+    "First Executive President",
+    "Leader of the defunct Action Group",
+    "Shortest Republic in Nigeria",
+    "How long the Shonekan Interim National Government lasted",
+    "Candidates in the 1993 presidential election",
+    "Which former president lost his presidential election",
+    "Date of the execution of Ken Saro-Wiwa",
+    "Year Nigeria joined OPEC",
+    "Area occupied by Nigeria",
+    "A method of acquiring citizenship in Nigeria",
+    "Where the Egbe Omo Oduduwa was formed in 1945",
+    "Original name of Barewa College, Zaria",
+    "Ruler associated with DFFRI, MAMSER and NDE",
+    "State where Ikom is located",
+    "State where the Affade are found",
+    "Ethnic occupants of Edo Central Senatorial District",
+    "Language group of most Nigerian languages",
+    "The rivers of the Confluence State",
+    "Pollution associated with generator sets",
+    "What has caused untimely deaths of undergraduates (secret cults)",
+    "Which woman did not distinguish herself (Moremi, Kambasa, Amina, Omo Naija)",
+    "What the Indirect Rule system did not encourage (Native Militias, Authority, Court, Treasury)",
+    "What British Indirect Rule favoured in principle",
+    "What Paternalism was associated with",
+    "A crisis of the colonial regime in Nigeria",
+    "What facilitated British conquest of Eastern Nigeria, except",
+    "The fear that creation of states would address",
+    "An obstacle to political unitarism in Nigeria",
+    "Which forgotten aspect of Nigerian culture is useful today"
+   ],
+   "Two or more options fit, or the class notes do not decide between them": [
+    "A major contribution of Christianity to politics in Nigeria was its (activism and human rights advocacy are both options, and both are in the class note)",
+    "Some of the earliest \"Nigerian Native Pentecostal Churches\" included the (three options are African churches in the class note)",
+    "Which town the first Christian missionaries visited",
+    "Where Uthman dan Fodio's jihad began (the class note only says he served in the court of Gobir just before it)",
+    "Queen Amina of Zaria was most important as a",
+    "Most traditional laws are not ___ to widows",
+    "Which of these is not related to the traditional system in Northern Nigeria (Esu / Habe / Ewuare / Tsoede)",
+    "The Indirect Rule system encouraged supremacy of"
+   ],
+   "Options missing or unreadable in the scan": [
+    "Sarki Rumfa of Hausaland worked with a major chronicler named (options cut off)",
+    "Islamization in Hausaland during Sarki Rumfa facilitated the expansion of (options garbled)"
+   ]
+  }
+ },
+ "review_of_findings": [
+  {
+   "checker": "bank01",
+   "finding": 0,
+   "id": "LIVE-ROW-2",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 1,
+   "id": "LIVE-ROW-2",
+   "severity": "typo",
+   "decision": "kept as class material",
+   "note": "The class note itself prints \"E.B. Taylor\"."
+  },
+  {
+   "checker": "bank01",
+   "finding": 2,
+   "id": "LIVE-ROW-25",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 3,
+   "id": "LIVE-ROW-94",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 4,
+   "id": "LIVE-ROW-105",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 5,
+   "id": "LIVE-ROW-107",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": "Class note Session 10: \"gave a whopping 400 pounds for the building of a mosque in Lagos in the 1890s\". Figure confirmed."
+  },
+  {
+   "checker": "bank01",
+   "finding": 6,
+   "id": "LIVE-ROW-139",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 7,
+   "id": "LIVE-ROW-95",
+   "severity": "unclear",
+   "decision": "kept as class material",
+   "note": "The stem is the class note's own in-text question (Session 9)."
+  },
+  {
+   "checker": "bank01",
+   "finding": 8,
+   "id": "LIVE-ROW-67",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 9,
+   "id": "LIVE-ROW-85",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 10,
+   "id": "LIVE-ROW-115",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 11,
+   "id": "LIVE-ROW-151",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 12,
+   "id": "LIVE-ROW-160",
+   "severity": "unclear",
+   "decision": "rejected",
+   "note": "The real test paper prints both \"Poor level of education\" and \"Low level of education\". Both are wrong, so the key is safe."
+  },
+  {
+   "checker": "bank01",
+   "finding": 13,
+   "id": "LIVE-ROW-128",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 14,
+   "id": "LIVE-ROW-146",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 15,
+   "id": "LIVE-ROW-53",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 16,
+   "id": "LIVE-ROW-55",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 17,
+   "id": "LIVE-ROW-60",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 18,
+   "id": "LIVE-ROW-81",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 19,
+   "id": "LIVE-ROW-108",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 20,
+   "id": "LIVE-ROW-116",
+   "severity": "guide coverage",
+   "decision": "improved",
+   "note": "Class note Session 13: the timber and rubber trade was \"pioneered by the Miller Brothers\". Key confirmed; the fuller guide wording from the guide checker is used."
+  },
+  {
+   "checker": "bank01",
+   "finding": 21,
+   "id": "LIVE-ROW-119",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 22,
+   "id": "LIVE-ROW-125",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 23,
+   "id": "LIVE-ROW-133",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 0,
+   "id": "Home page: About this course",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 1,
+   "id": "All 15 topics: layout",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 2,
+   "id": "All 15 topics: opening paragraph",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 3,
+   "id": "Topic 5: Funeral ceremonies, Ibibio",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 4,
+   "id": "Topic 5: Marriage customs table, Ibibio row",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 5,
+   "id": "Topic 9: Quick check, question 3",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 6,
+   "id": "Topic 6: Kanem-Borno, last bullet (\"Note: the course material credits...\")",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 7,
+   "id": "Topic 12: Religion, Kano Chronicle bullet, against Topic 6: Hausaland",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 8,
+   "id": "Topic 2 and Topic 12: name of the Aro oracle",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 9,
+   "id": "Topic 13: opening section on the city",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 10,
+   "id": "Topic 13: Sapele paragraph",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 11,
+   "id": "Topic 7: Women's protests",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 12,
+   "id": "Topic 10: Returnees timeline",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 13,
+   "id": "Topic 6: Hausaland",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 14,
+   "id": "Topic 6: Impact of Islam",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 15,
+   "id": "Topic 2: Fulani",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 16,
+   "id": "Topic 15: Meaning and Indirect Rule points",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 17,
+   "id": "Topic 2: Nok",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 18,
+   "id": "Topic 14: UN Decade for Women",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 19,
+   "id": "Topic 10: Samuel Johnson",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 20,
+   "id": "Topic 11: Colonial change",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 21,
+   "id": "Topic 15: Agencies table and Quick check 5",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 22,
+   "id": "Topic 9: The petroleum era",
+   "severity": "class material differs",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 23,
+   "id": "Topic 6: Kanem-Borno",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  }
+ ],
+ "review_totals": {
+  "improved": 5,
+  "kept as class material": 13,
+  "agree": 29,
+  "rejected": 1
+ }
+}

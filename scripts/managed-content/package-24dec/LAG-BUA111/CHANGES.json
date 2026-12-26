@@ -1,0 +1,355 @@
+{
+ "changes": [
+  {
+   "id": "LIVE-ROW-249",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "question: 'In the course textbook' citation removed",
+   "old": "In the course textbook, marketing by non-profit organisations is otherwise known as:",
+   "new": "Marketing carried out by non-profit organisations is otherwise known as:",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations"
+  },
+  {
+   "id": "LIVE-ROW-249",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: 'the course textbook' citation removed; explanation opens with the answer",
+   "old": "The course textbook calls marketing by non-profit organisations social marketing (also nonbusiness marketing). Macromarketing is the societal view of exchange systems.",
+   "new": "Marketing by non-profit organisations is also called social marketing (or nonbusiness marketing). Macromarketing (C) is the societal view of exchange systems, megamarketing (D) uses power and public relations to enter blocked markets, and 'basic marketing' (B) is not a recognised name for it.",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations; guide Lessons 1.1 and 4.5"
+  },
+  {
+   "id": "LIVE-ROW-251",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "option D: spelling made consistent",
+   "old": "Mega marketing",
+   "new": "Megamarketing",
+   "finding_severity": "typo",
+   "source": "guide Lesson 4.5; LIVE-ROW-39, -249, -252"
+  },
+  {
+   "id": "LIVE-ROW-512",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: unclosed bracket closed",
+   "old": "Elastic demand is an economics idea about how quantity demanded responds to price, not one of the demand states used to define marketing tasks. Latent, irregular and unwholesome demand (options A, C and D are all demand states with matching tasks.",
+   "new": "Elastic demand is an economics idea about how quantity demanded responds to price, not one of the demand states used to define marketing tasks. Latent, irregular and unwholesome demand (options D, A and C) are all demand states with matching tasks.",
+   "finding_severity": "typo",
+   "source": "explanation text; guide Lesson 2.2"
+  },
+  {
+   "id": "LIVE-ROW-331",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: 'The course textbook gives inertia as the answer here' removed",
+   "old": "Buying by inertia means picking the same brand again and again out of routine, not strong loyalty. The course textbook gives inertia as the answer here.",
+   "new": "Buying by inertia means picking the same brand again and again out of routine, not strong loyalty.",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations"
+  },
+  {
+   "id": "LIVE-ROW-332",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: 'In the course textbook' removed",
+   "old": "In the course textbook, age, lifestyle, personality and self-concept are personal influences: characteristics of the consumer as an individual.",
+   "new": "Age, lifestyle, personality and self-concept are personal influences: characteristics of the consumer as an individual.",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations; guide Lesson 5.3"
+  },
+  {
+   "id": "LIVE-ROW-333",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: 'In the course textbook' removed",
+   "old": "In the course textbook, culture, subculture and reference groups are environmental influences: forces around the consumer rather than inside him or her.",
+   "new": "Culture, subculture and reference groups are environmental influences: forces around the consumer rather than inside him or her.",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations; guide Lesson 5.3"
+  },
+  {
+   "id": "LIVE-ROW-336",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: 'The course textbook gives demographic as the answer' removed",
+   "old": "Demographic variables such as age, sex and income are used to segment markets and identify targets. The course textbook gives demographic as the answer.",
+   "new": "Demographic variables such as age, sex and income are used to segment markets and identify targets for new products.",
+   "finding_severity": "rule",
+   "source": "RULES.md check 3 (no source citations in explanations); lead instruction to remove 'the course textbook' citations; guide Lesson 5.4"
+  },
+  {
+   "id": "LIVE-ROW-336",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "option D: option D 'Psychological' replaced: psychological variables are also used to segment markets (psychographic segmentation), so D could be defended",
+   "old": "Psychological",
+   "new": "Legal",
+   "finding_severity": "unclear",
+   "source": "RULES.md check 1; guide Lessons 5.4 and 7.3"
+  },
+  {
+   "id": "LIVE-ROW-572",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "'All of the above' marked answer reworded in place: option D now states the answer itself; A, B and C are now wrong options; stem and explanation updated; answer letter D unchanged",
+   "old": {
+    "question": "Which of the following is part of a business's physical evidence?",
+    "options": {
+     "A": "Its branding and product packaging",
+     "B": "The way its staff and sales representatives act and dress",
+     "C": "Its physical space, such as a shop",
+     "D": "All of the above"
+    },
+    "explanation": "Physical evidence covers everything customers see or hear when dealing with the business, so it includes branding and packaging, the shop itself and how staff act and dress. Since options A, B and C are all examples, all of the above is correct."
+   },
+   "new": {
+    "question": "Which of the following best describes a business's physical evidence?",
+    "options": {
+     "A": "The price it charges for its products",
+     "B": "The training its staff receive before they serve customers",
+     "C": "The steps it follows to deliver its service",
+     "D": "Everything customers see or hear when dealing with it: its branding and packaging, its shop and how its staff act and dress"
+    },
+    "explanation": "Physical evidence covers everything customers see or hear when dealing with the business, so it includes branding and packaging, the shop itself and how staff act and dress, which is option D. Price (option A) is a separate element of the marketing mix, staff training (option B) belongs to people, and the steps for delivering the service (option C) belong to process."
+   },
+   "finding_severity": "rule",
+   "source": "RULES.md check 2; owner decision on 'all of the above'; guide Lesson 6.5"
+  },
+  {
+   "id": "LIVE-ROW-649",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: wrong option letters corrected (D and A swapped for A and D)",
+   "old": "Marketing helps a firm succeed by building lasting relationships with customers and adjusting its offerings as market needs change, which is option C. Option D puts production efficiency above customer satisfaction, which is the opposite of what marketing stands for, and B and A would leave the firm cut off from its customers and competitors.",
+   "new": "Marketing helps a firm succeed by building lasting relationships with customers and adjusting its offerings as market needs change, which is option C. Option A puts production efficiency above customer satisfaction, which is the opposite of what marketing stands for, and B and D would leave the firm cut off from its customers and competitors.",
+   "finding_severity": "unclear",
+   "source": "options of LIVE-ROW-649"
+  },
+  {
+   "id": "LIVE-ROW-634",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: unclosed bracket closed",
+   "old": "Transportation is a physical supply function because it physically moves goods. Financing, risk bearing and standardisation and grading (options A, B and D are facilitating functions that help buying, selling and physical supply run smoothly.",
+   "new": "Transportation is a physical supply function because it physically moves goods. Financing, risk bearing and standardisation and grading (options A, B and D) are facilitating functions that help buying, selling and physical supply run smoothly.",
+   "finding_severity": "typo",
+   "source": "explanation text; guide Lesson 1.4"
+  },
+  {
+   "id": "LIVE-ROW-913",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: garbled wording ('raw inputs and inputs', 'Option C buy') corrected",
+   "old": "Suppliers provide the raw inputs and inputs, and the price of these inputs affects the final price of the product. Option C buy finished products and sell them on, Option B offer similar products to the same buyers, and Option D buy the product for final consumption.",
+   "new": "Suppliers provide the raw materials and other inputs a company needs, and the price of these inputs affects the final price of the product. Resellers (option C) buy finished products and sell them on, competitors (option B) offer similar products to the same buyers, and customers (option D) buy the product for final consumption.",
+   "finding_severity": "typo",
+   "source": "guide Lesson 4.2/8.3 (suppliers)"
+  },
+  {
+   "id": "LIVE-ROW-844",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: list of requirements completed (five, not four)",
+   "old": "Useful segments should be measurable, substantial, accessible and actionable, so that the firm can size them, profit from them, reach them and serve them. \"Ability\" is not one of these requirements. Options D, B and A are all standard tests of a good segment.",
+   "new": "Useful segments should be measurable, accessible, substantial, differentiable and actionable, so that the firm can size them, reach them, profit from them, tell them apart and serve them. \"Ability\" is not one of these requirements. Options D, B and A are all standard tests of a good segment.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 7.4 (5 requirements)"
+  },
+  {
+   "id": "LIVE-ROW-797",
+   "file": "LAG-BUA111_Question_Bank.json",
+   "what_changed": "explanation: description of option B corrected to match the guide's definition of environmental (social) influences",
+   "old": "Age, life-cycle stage, occupation and economic situation describe the individual buyer, so they are personal influences, option A. Option C covers mental processes such as motives, perception and attitudes, option D covers groups such as family and reference groups, and option B refers to forces in the wider marketing environment.",
+   "new": "Age, life-cycle stage, occupation and economic situation describe the individual buyer, so they are personal influences, option A. Option C covers mental processes such as motives, perception and attitudes, option D covers groups such as family and reference groups, and option B, environmental (social) influences, covers the forces around the consumer: culture, subculture, reference groups, family and social class.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 5.3 influence table"
+  },
+  {
+   "id": "G01 Home page, \"How you're assessed\" (third point)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "A few questions need simple calculations: market potential, market share, forecasts, channel contacts and digital marketing metrics (Topics 6 to 10).",
+   "new": "A few questions need simple calculations: market potential, market share, forecasts, channel contacts and digital marketing metrics (mostly Topics 6 to 10, with a few in Topics 1, 2 and 4).",
+   "finding_severity": "unclear",
+   "source": "Calculations also appear in Lessons 1.2 (value), 2.4 (control variance, Topic 2 theory question) and 4.2/4.4 (supplier price rise, interest cost)"
+  },
+  {
+   "id": "G02 Lesson 1.1 What marketing means (Must know, nonbusiness marketing)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "Nonbusiness marketing: marketing carried out by non-profit organisations. The course textbook also calls marketing by non-profit organisations social marketing.",
+   "new": "Nonbusiness marketing: marketing carried out by non-profit organisations. Marketing by non-profit organisations is also called social marketing.",
+   "finding_severity": "rule",
+   "source": "Lead instruction: remove 'the course textbook' citations (goes with LIVE-ROW-249)"
+  },
+  {
+   "id": "G03 Lesson 1.1 What marketing means (Explain more, last sentence of the AMA paragraph)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "The CIM definition is often called the most concise.",
+   "new": "Among the full definitions, the CIM definition is often called the most concise; \"meeting needs profitably\" is the shortest of all.",
+   "finding_severity": "unclear",
+   "source": "Definitions table labels Kotler and Keller 'Meeting needs profitably' as the shortest"
+  },
+  {
+   "id": "G04 Lesson 5.2 Involvement, perceived risk and types of buying behaviour (Explain more, last line)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "About 60% of purchases are unplanned, so sweets sit at the checkout.",
+   "new": "A large share of supermarket purchases are unplanned, so sweets sit at the checkout.",
+   "finding_severity": "unclear",
+   "source": "Published estimates range widely (about 40-70%, mostly supermarket studies); no class note gives 60%; no question tests the figure"
+  },
+  {
+   "id": "G05 Lesson 5.3 Factors influencing consumer behaviour (Must know, first sentence)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "The course textbook groups the influences on consumer behaviour into 3 categories: psychological, personal and environmental (social) influences.",
+   "new": "This course groups the influences on consumer behaviour into 3 categories: psychological, personal and environmental (social) influences.",
+   "finding_severity": "rule",
+   "source": "Lead instruction: remove 'the course textbook' citations"
+  },
+  {
+   "id": "G06 Lesson 5.4 Personal and social factors (Explain more, culture paragraph, last sentence)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "In the course textbook's three-category scheme, \"culture, subculture and reference groups\" are called environmental influences.",
+   "new": "In this course's three-category scheme, \"culture, subculture and reference groups\" are called environmental influences.",
+   "finding_severity": "rule",
+   "source": "Lead instruction: remove 'the course textbook' citations"
+  },
+  {
+   "id": "G07 Topic 5 One-minute recap (influence categories line)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "3 influence categories (course textbook): psychological (perception, learning, attitudes), ...",
+   "new": "3 influence categories (this course): psychological (perception, learning, attitudes), ...  (rest of the line unchanged)",
+   "finding_severity": "rule",
+   "source": "Lead instruction: remove 'the course textbook' citations"
+  },
+  {
+   "id": "G08 Lesson 6.5 People, process, physical evidence and services (Explain more, Trap)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "If asked what physical evidence includes among branding, packaging, shop space and staff dress, choose all of them.",
+   "new": "Physical evidence includes all of these: branding, packaging, shop space and how staff dress.",
+   "finding_severity": "rule",
+   "source": "Coaching to 'choose all' removed; matches the reworded LIVE-ROW-572"
+  },
+  {
+   "id": "G09 Lesson 9.1 Meaning, importance and managing measurement (Must know, first point)",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "guide text",
+   "old": "\"Ordinal analytics\" studies market share, size and growth by customer segment and product.",
+   "new": "Market measurement also studies market share, size and growth by customer segment and product.",
+   "finding_severity": "doubtful",
+   "source": "'Ordinal analytics' is not a recognised marketing-measurement term (web search finds no such concept; 'ordinal' means ranked data). No live question uses the term. The scanned class material could not be read to check it"
+  },
+  {
+   "id": "LIVE-Q01",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 1 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 1 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q02",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 2 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 2 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q03",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 3 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 3 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q04",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 4 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 4 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q05",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 5 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 5 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q06",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 6 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 6 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q07",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 7 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 7 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q08",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 8 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 8 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q09",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 9 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 9 theory question; guide lessons"
+  },
+  {
+   "id": "LIVE-Q10",
+   "file": "LAG-BUA111_Theory_Questions.json",
+   "what_changed": "new theory item: the guide's Topic 10 'Theory question' box, word for word, with a model answer, marks and marking points (figures recomputed in Python)",
+   "old": "",
+   "new": "see theory file",
+   "finding_severity": "",
+   "source": "guide_live_export.txt Topic 10 theory question; guide lessons"
+  },
+  {
+   "id": "Study guide platform files T0-T10",
+   "file": "LAG-BUA111_Study_Guide_Platform_Files/T0.md to T10.md",
+   "field": "whole guide",
+   "what_changed": "The guide existed only on the platform, so it is now supplied as full platform files (T0 home page, T1 to T10 one per topic; 52 lessons), transcribed word for word from the live guide. All 9 GUIDE_FIX_LIST.md items (G01 to G09) are applied in these files. Replace the live guide (and LAG-PRM109's) with them.",
+   "old": "live study guide (PDF export, 22 Dec 2026, 77 pages)",
+   "new": "LAG-BUA111_Study_Guide_Platform_Files T0.md to T10.md",
+   "finding_severity": "",
+   "source": "live guide 'Study guide.pdf' (22 Dec 2026 export); GUIDE_FIX_LIST.md G01 to G09"
+  }
+ ],
+ "held": [],
+ "rejected": [],
+ "kept_as_class_material": [
+  {
+   "id": "LIVE-ROW-249 and guide Lesson 1.1",
+   "what": "Social marketing = marketing by non-profit organisations. Mainstream texts (e.g. Kotler) use 'social marketing' for marketing social causes or behaviour change. The course material equates it with non-profit marketing, so the key (A) and guide wording are kept; only the 'course textbook' citation was removed."
+  },
+  {
+   "id": "LIVE-ROW-332, -333 and guide Lesson 5.3",
+   "what": "Course scheme puts personality and self-concept under personal influences and culture/subculture/reference groups under environmental influences; Pride and Ferrell / Kotler group them differently. Kept as course material."
+  }
+ ],
+ "notes": [
+  "The bank file was built from bank_all.json (no source bank JSON exists for this course); 'origin' field dropped, all other fields kept.",
+  "LIVE-ROW-n IDs are row numbers of the live sheet, not platform IDs. LIVE-Q01 to LIVE-Q10 are placeholders.",
+  "live_loss.py on the new T-files: only page footers, the PDF title line, table-layout noise and the OLD text replaced on purpose by G02, G07 and G08 are not found; no live content is lost."
+ ]
+}

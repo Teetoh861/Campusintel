@@ -1,0 +1,965 @@
+{
+ "course": "ACC101",
+ "changes": [
+  {
+   "id": "A101N1-024",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Once transactions are posted to the ledger, the next stage is to extract the trial balance from the ledger balances. Preparing the financial statements comes after the trial balance, as the last stage of the cycle.",
+   "new": "Once transactions are posted to the ledger, the next stage is to extract the trial balance from the ledger balances. Preparing the financial statements comes after the trial balance, at a later stage of the cycle.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 1.2"
+  },
+  {
+   "id": "A101N1-026",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "What is the final stage of the financial accounting cycle?",
+   "new": "The accounting sequence has five stages, starting with the business transaction. What is the final stage?",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 1.2 (7-step cycle ends with closing) and Lesson 3.1 (5-stage sequence ends with financial statements)"
+  },
+  {
+   "id": "A101N1-026",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "The cycle ends with the financial statements, which summarise everything recorded in the earlier stages. Extracting the trial balance is the stage just before, used to check the ledger before the statements are prepared.",
+   "new": "The sequence ends with the financial statements, which summarise everything recorded in the earlier stages. Extracting the trial balance is the stage just before, used to check the ledger before the statements are prepared.",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 1.2 (7-step cycle ends with closing) and Lesson 3.1 (5-stage sequence ends with financial statements)"
+  },
+  {
+   "id": "ACC-0208",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "One of the following is not attribute of financial reports",
+   "new": "Which of the following is NOT an attribute of financial reports?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0174",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Final accounts of a sole trader",
+   "finding_severity": "rule",
+   "source": "guide Lesson 8.1 (where net profit goes)"
+  },
+  {
+   "id": "ACC-0181",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "liability",
+   "new": "Liability",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0192",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Final accounts of a sole trader",
+   "finding_severity": "rule",
+   "source": "guide Lesson 8.4 (working capital)"
+  },
+  {
+   "id": "ACC-0192",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Excess of fixed asset's over current liabilities",
+   "new": "Excess of fixed assets over current liabilities",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0193",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "indebtedness of the business to the proprietor",
+   "new": "Indebtedness of the business to the proprietor",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0212",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Assets = Liabilities + Owner's Equity, and owner's equity is the opening capital plus new investment plus profit (revenue - expenses) minus drawings. \"Liabilities + Beginning Owner's Equity + Additional Owner Investments + (Revenue - Expense) - Drawings\" puts all of this together correctly. \"Beginning owner's Equity + Additional Owner Investments + Revenus - Liabilities - Expenses - Drawings\" and \"Beginning owner's Equity + Additional Owner investment + Liabilities - Revenue - Expenses - Drawings\" subtract liabilities or revenue wrongly, and \"Liabilities + Beginning Owner's Equity + Additional Owner Investments + Expenses - Revenue - Drawings\" adds expenses and subtracts revenue, which is the reverse of profit.",
+   "new": "Assets = Liabilities + Owner's Equity, and owner's equity is the opening capital plus new investment plus profit (revenue - expenses) minus drawings. \"Liabilities + Beginning Owner's Equity + Additional Owner Investments + (Revenue - Expense) - Drawings\" puts all of this together correctly. \"Beginning owner's Equity + Additional Owner Investments + Revenues - Liabilities - Expenses - Drawings\" and \"Beginning owner's Equity + Additional Owner investment + Liabilities - Revenue - Expenses - Drawings\" subtract liabilities or revenue wrongly, and \"Liabilities + Beginning Owner's Equity + Additional Owner Investments + Expenses - Revenue - Drawings\" adds expenses and subtracts revenue, which is the reverse of profit.",
+   "finding_severity": "typo",
+   "source": "read of the item"
+  },
+  {
+   "id": "ACC-0212",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Beginning owner's Equity + Additional Owner Investments + Revenus - Liabilities - Expenses - Drawings",
+   "new": "Beginning owner's Equity + Additional Owner Investments + Revenues - Liabilities - Expenses - Drawings",
+   "finding_severity": "typo",
+   "source": "read of the item"
+  },
+  {
+   "id": "ACC-0385",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Final accounts of a sole trader",
+   "finding_severity": "rule",
+   "source": "guide Lesson 8.4 (intangible assets)"
+  },
+  {
+   "id": "A101N1-093",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Final accounts of a sole trader",
+   "finding_severity": "rule",
+   "source": "guide Lesson 8.4 (working capital)"
+  },
+  {
+   "id": "ACC-0004",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Motimo introduced N250000 cash into his business on the 1st day of February 2021, the necessary accounting entries are",
+   "new": "Motimo introduced N250,000 cash into his business on 1 February 2021. The necessary accounting entries are",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0178",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Revenue (income) accounts increase owner's equity, and equity is a credit-side item, so revenue accounts normally have credit balances. A debit balance is normal for assets and expenses, and \"Net loss\" and \"dividends\" are not types of balance.",
+   "new": "Revenue (income) accounts increase owner's equity, and equity is a credit-side item, so revenue accounts normally have credit balances. A debit balance is normal for assets and expenses, and \"Net loss\" and \"Dividends\" are not types of balance.",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0178",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "dividends",
+   "new": "Dividends",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0183",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "When a sale is made on credit, the seller will debit the asset account Accounts",
+   "new": "When a sale is made on credit, the seller will debit the asset account Accounts ____",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0183",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "liability",
+   "new": "Liability",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0238",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Which of the following is correct of principle of Double Entry System",
+   "new": "Which of the following correctly states the principle of the double entry system?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0253",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Cash book and bank reconciliation",
+   "finding_severity": "rule",
+   "source": "guide Lesson 5.1 (contra entry)"
+  },
+  {
+   "id": "ACC-0253",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "An entry which reflects both on the debit and credit side of an account is called ___",
+   "new": "An entry which appears on both the debit and credit sides of the cash book is called ___",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 5.1 (contra entry)"
+  },
+  {
+   "id": "ACC-0355",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "None of the Above",
+   "new": "No entry is made; trade discount is not posted to any account",
+   "finding_severity": "rule",
+   "source": "owner decision on \"none of the above\" as marked answer; guide Lessons 2.2 and 5.1"
+  },
+  {
+   "id": "ACC-0361",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Ade started business with N100,000 in his bank account, he introduced N25,000 worth of furniture. Paid business N5,600 business expenses and paid N4,300 for his son's school fees from his personal a/c. How much is his business bank balance?",
+   "new": "Ade started business with N100,000 in his business bank account and introduced N25,000 worth of furniture. He paid N5,600 business expenses from the business bank account and paid N4,300 for his son's school fees from his personal account. How much is his business bank balance?",
+   "finding_severity": "typo",
+   "source": "100,000 - 5,600 = 94,400 recomputed"
+  },
+  {
+   "id": "A101N2-019",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic",
+   "old": "2. Double entry and the accounting equation",
+   "new": "Accounting Concepts, Conventions and Limitations",
+   "finding_severity": "rule",
+   "source": "guide Lesson 4.3 (matching)"
+  },
+  {
+   "id": "ACC-0152",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "The creative chief executive of a corporation who is personally responsible for numerous inventions and innovations is not reported as an asset on the corporation's balance sheet. The accounting principle/guideline that prevents the corporation for reporting this person as an asset is",
+   "new": "The creative chief executive of a corporation who is personally responsible for numerous inventions and innovations is not reported as an asset on the corporation's balance sheet. The accounting principle/guideline that prevents the corporation from reporting this person as an asset is",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0152",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "Going Concerns",
+   "new": "Going Concern",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0168",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "Going Concerns",
+   "new": "Going Concern",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0006",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "In which of the following book of prime entry would purchase of equipment on credit be captured?",
+   "new": "In which of the following books of prime entry would purchase of equipment on credit be captured?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0176",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option D",
+   "old": "liability",
+   "new": "Liability",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "A101N2-055",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Day books and journals are names used for the books where transactions are first written up. Which term is NOT another name for these books?",
+   "new": "Which of the following is NOT another name for the books of prime (original) entry?",
+   "finding_severity": "unclear",
+   "source": "second review of the item"
+  },
+  {
+   "id": "A101N2-056",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "How often are transactions recorded in the books of prime entry first recorded and then posted to the ledger?",
+   "new": "How often are transactions recorded in the books of prime entry, and how often are they then posted to the ledger?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0015",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "In bank reconciliation, direct transfer is posted to where?",
+   "new": "When the cash book is adjusted for a bank reconciliation, a direct transfer received by the bank is entered on",
+   "finding_severity": "unclear",
+   "source": "guide Lessons 5.3 and 5.4"
+  },
+  {
+   "id": "ACC-0034",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "What is the effect of bank charges on adjusted cash book",
+   "new": "What is the effect of bank charges on the adjusted cash book?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0034",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "It Reduces the adjusted cash book balance",
+   "new": "It reduces the adjusted cash book balance",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0198",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Which of the following would not cause a difference between a bank statement and cash book",
+   "new": "Which of the following would not cause a difference between a bank statement and cash book?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0198",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option A",
+   "old": "Book-keeping errors in bank statement",
+   "new": "Bookkeeping errors in bank statement",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0198",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "Book-keeping errors in cash book (bank column)",
+   "new": "Bookkeeping errors in cash book (bank column)",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0207",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "cheques issued, presented and cashed",
+   "new": "Cheques issued, presented and cashed",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0282",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "A book showing statement of payment and receipt balances",
+   "new": "The book that records receipts and payments of money and shows the cash and bank balances is the",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0333",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Uncredited cheques (lodgements already entered in the cash book but not yet shown by the bank) are added to the bank statement balance to arrive at the cash book balance. \"Outstanding cheques\" (outstanding or unpresented cheques) is deducted from the bank statement balance, not added. \"Service charge\" and \"Direct transfer\" are items that need to be entered in the cash book rather than adjusted on the bank statement balance.",
+   "new": "Uncredited cheques (lodgements already entered in the cash book but not yet shown by the bank) are added to the bank statement balance to arrive at the cash book balance. Outstanding (unpresented) cheques are deducted from the bank statement balance, not added. \"Service charge\" and \"Direct transfer\" are items that need to be entered in the cash book rather than adjusted on the bank statement balance.",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0148",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "A listing of the balances in the accounts in order to determine whether debits are equal to credits is a ____ balance.",
+   "new": "A listing of the balances in the accounts in order to determine whether debits are equal to credits is a ____.",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0148",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "journal",
+   "new": "Journal",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0148",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option C",
+   "old": "balance sheet",
+   "new": "Balance sheet",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0358",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Year-end adjustments such as accruals, prepayments, depreciation and provisions make sure income and expenses are matched to the period they belong to, which is the matching concept. \"Consistency concept\" (consistency) is about using the same methods each year, and \"Going Concern concept\" (going concern) is about the business continuing. There is no 'adjustment concept'.",
+   "new": "Year-end adjustments such as accruals, prepayments, depreciation and provisions make sure income and expenses are matched to the period they belong to, which is the matching concept. The consistency concept is about using the same methods each year, and the going concern concept is about the business continuing. There is no 'adjustment concept'.",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0017",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "If an asset has original cost of N100,000, a useful life of 5 years and a salvage value of zero, what is the depreciation charge for the first year using the sum of the year digits.",
+   "new": "If an asset has original cost of N100,000, a useful life of 5 years and a salvage value of zero, what is the depreciation charge for the first year using the sum of the years' digits method?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0032",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "A fixed asset cost $100,000, had a book value of $40,000. It was sold for $10,000. What is the provision for depreciation sold?",
+   "new": "A fixed asset cost $100,000, had a book value of $40,000. It was sold for $10,000. What is the provision for depreciation on the asset sold?",
+   "finding_severity": "unclear",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0044",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "What does it mean by the yearly method of depreciation",
+   "new": "What is meant by the yearly method of depreciation?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0043",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "The trial balance of Olumide Bakare & Co shows a Trade receivable balance of N2,500,000 as at 31 December, 2012 while the provision for doubtful debt was given as N500,000.00. Additional information was given to the effect that the provision for doubtful debt should be N750,000.00 of trade receivables. How much should reflect in Profit and Loss account as cost?",
+   "new": "The trial balance of Olumide Bakare & Co shows a Trade receivable balance of N2,500,000 as at 31 December, 2012 while the provision for doubtful debt was given as N500,000.00. Additional information was given to the effect that the provision for doubtful debt should be N750,000.00. How much should reflect in Profit and Loss account as cost?",
+   "finding_severity": "unclear",
+   "source": "750,000 - 500,000 = 250,000 recomputed"
+  },
+  {
+   "id": "ACC-0143",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "option B",
+   "old": "liability",
+   "new": "Liability",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0203",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Financial statements are reports that allow interested parties to evaluate the profitability and solvency of a business. This statement do not includes one of the following",
+   "new": "Financial statements are reports that allow interested parties to evaluate the profitability and solvency of a business. Which of the following is NOT one of these statements?",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC-0354",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "explanation",
+   "old": "Closing inventory is N1,000 higher than opening, so cost of goods sold = purchases - increase in inventory = N14,000 - N1,000 = N13,000. Gross profit = N25,000 - N13,000 = N12,000, which is N12,000 / N25,000 = 48% of net sales. \"Cost of goods sold was N15,000\" (N15,000) adds the inventory increase instead of subtracting it, and \"gross profit was N14,000\" (N14,000) confuses gross profit with purchases.",
+   "new": "Closing inventory is N1,000 higher than opening, so cost of goods sold = purchases - increase in inventory = N14,000 - N1,000 = N13,000. Gross profit = N25,000 - N13,000 = N12,000, which is N12,000 / N25,000 = 48% of net sales. Cost of goods sold of N15,000 adds the inventory increase instead of subtracting it, and gross profit of N14,000 confuses gross profit with purchases.",
+   "finding_severity": "typo",
+   "source": "second review of the item"
+  },
+  {
+   "id": "ACC101-061",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same figures (cost of sales ₦245,000), if sales are ₦400,000, gross profit is:",
+   "new": "Cost of sales is ₦245,000 and sales are ₦400,000. Gross profit is:",
+   "finding_severity": "unclear",
+   "source": "400,000 - 245,000 = 155,000 recomputed"
+  },
+  {
+   "id": "ACC101-C017",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same figures (sales day book ₦948,000; returns inwards ₦32,000), what are the net sales?",
+   "new": "The sales day book total is ₦948,000 and returns inwards are ₦32,000. What are the net sales?",
+   "finding_severity": "unclear",
+   "source": "948,000 - 32,000 = 916,000 recomputed"
+  },
+  {
+   "id": "ACC101-C025",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same data, what is the closing cash balance?",
+   "new": "Opening balances: cash ₦25,000, bank ₦180,000. Received a cheque ₦76,000 in full settlement of ₦80,000; cash sales ₦52,000; paid ₦40,000 cash into the bank; paid a supplier by cheque ₦95,000 in full settlement of ₦100,000; paid wages in cash ₦11,000. What is the closing cash balance?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C024 and recomputed"
+  },
+  {
+   "id": "ACC101-C026",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same data, what is the total of the discount allowed column?",
+   "new": "Opening balances: cash ₦25,000, bank ₦180,000. Received a cheque ₦76,000 in full settlement of ₦80,000; cash sales ₦52,000; paid ₦40,000 cash into the bank; paid a supplier by cheque ₦95,000 in full settlement of ₦100,000; paid wages in cash ₦11,000. What is the total of the discount allowed column?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C024 and recomputed"
+  },
+  {
+   "id": "ACC101-C029",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same data, how much cash is in the petty cash box before reimbursement?",
+   "new": "The imprest is ₦30,000. The petty cashier spent ₦4,200, ₦7,800, ₦3,500 and ₦6,100, and received ₦2,000 from staff for private calls. How much cash is in the petty cash box before reimbursement?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C028 and recomputed"
+  },
+  {
+   "id": "ACC101-C053",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same vehicle, what is the net book value after 4 years?",
+   "new": "A vehicle cost ₦3,600,000, residual value ₦600,000, useful life 6 years, depreciated on the straight line. What is the net book value after 4 years?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C052 and recomputed"
+  },
+  {
+   "id": "ACC101-C055",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same machine, what is the NBV at the end of year 3?",
+   "new": "A machine cost ₦1,250,000 and is depreciated at 20% a year on the reducing balance. What is the NBV at the end of year 3?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C054 and recomputed"
+  },
+  {
+   "id": "ACC101-C057",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same equipment, what is the year 3 charge?",
+   "new": "Equipment cost ₦1,050,000, residual value ₦150,000, life 5 years. Using the sum of the years' digits, what is the year 3 charge?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C056 and recomputed"
+  },
+  {
+   "id": "ACC101-C062",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same data, what is the net debtors figure in the balance sheet?",
+   "new": "Debtors are ₦3,200,000 before writing off bad debts of ₦200,000. The provision is to be 5% of the remaining debtors. What is the net debtors figure in the balance sheet?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C061 and recomputed"
+  },
+  {
+   "id": "ACC101-C067",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "question",
+   "old": "Using the same data, what is the gross profit?",
+   "new": "Sales ₦4,800,000; returns inwards ₦150,000; opening stock ₦620,000; purchases ₦3,100,000; carriage inwards ₦85,000; returns outwards ₦60,000; closing stock ₦700,000. What is the gross profit?",
+   "finding_severity": "unclear",
+   "source": "owner decision: write the data into \"same data\" questions; figures copied from ACC101-C066 and recomputed"
+  },
+  {
+   "id": "all 689 questions (ACC101-C001 to C078 are the ones not yet live)",
+   "file": "ACC101_Question_Bank.json",
+   "what_changed": "topic: number prefix removed so every topic is exactly one of the eight live topic names",
+   "old": "e.g. \"7. End-of-Year Adjustments\"",
+   "new": "e.g. \"End-of-Year Adjustments\"",
+   "finding_severity": "rule",
+   "source": "live platform export uses the eight names without numbers"
+  },
+  {
+   "id": "guide T0.md, home page, How you are assessed",
+   "file": "ACC101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "home page, How you are assessed",
+   "old": "- Expect objective questions on definitions, rules and concepts, and short computations: debits and credits, bank reconciliation, depreciation, adjustments and profit.",
+   "new": "- The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+   "finding_severity": "rule",
+   "source": "owner decision: no exam-format claim on the home page"
+  },
+  {
+   "id": "guide T0.md, home page, Formula sheet topic label (3 rows)",
+   "file": "ACC101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "home page, Formula sheet topic label (3 rows)",
+   "old": "| 4. Concepts and conventions |",
+   "new": "| 4. Accounting Concepts, Conventions and Limitations |",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "guide T0.md, home page, Formula sheet topic label (3 rows)",
+   "file": "ACC101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "home page, Formula sheet topic label (3 rows)",
+   "old": "| 6. Trial balance and errors |",
+   "new": "| 6. The Trial Balance and Correction of Errors |",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "guide T0.md, home page, Formula sheet topic label (12 rows)",
+   "file": "ACC101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "home page, Formula sheet topic label (12 rows)",
+   "old": "| 7. End-of-year adjustments |",
+   "new": "| 7. End-of-Year Adjustments |",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "guide T1.md, Lesson 1.1, History point 5",
+   "file": "ACC101_Study_Guide_Platform_Files/T1.md",
+   "what_changed": "Lesson 1.1, History point 5",
+   "old": "Institute of Chartered Accountants of England and Wales (ICAEW)",
+   "new": "Institute of Chartered Accountants in England and Wales (ICAEW)",
+   "finding_severity": "wrong fact",
+   "source": "icaew.com (the Institute's own name)"
+  },
+  {
+   "id": "guide T1.md, Lesson 1.3, users table",
+   "file": "ACC101_Study_Guide_Platform_Files/T1.md",
+   "what_changed": "Lesson 1.3, users table",
+   "old": "| 6. Employees | Job security",
+   "new": "| 6. Employees (and their labour unions) | Job security",
+   "finding_severity": "guide coverage",
+   "source": "needed for A101N1-045"
+  },
+  {
+   "id": "guide T1.md, Lesson 1.3, Must know (IASB Conceptual Framework added)",
+   "file": "ACC101_Study_Guide_Platform_Files/T1.md",
+   "what_changed": "Lesson 1.3, Must know (IASB Conceptual Framework added)",
+   "old": "The international framework also lists **understandability** (easily understood by users) and **completeness**; reports should also be **fair** (not favour any user group).\n",
+   "new": "The international framework also lists **understandability** (easily understood by users) and **completeness**; reports should also be **fair** (not favour any user group).\n\n**IASB Conceptual Framework (2018):** the current international framework puts the qualities into two groups.\n\n- **Two fundamental characteristics:** **relevance** and **faithful representation**.\n- **Four enhancing characteristics:** **comparability**, **verifiability**, **timeliness** and **understandability**.\n",
+   "finding_severity": "guide coverage",
+   "source": "IFRS Foundation, Conceptual Framework for Financial Reporting (2018), project summary on ifrs.org; needed for A101N1-068 to 073"
+  },
+  {
+   "id": "guide T1.md, Lesson 1.4, other branches",
+   "file": "ACC101_Study_Guide_Platform_Files/T1.md",
+   "what_changed": "Lesson 1.4, other branches",
+   "old": "Other branches you may meet: **public sector (government) accounting** and **forensic accounting** (investigating fraud).",
+   "new": "Other branches you may meet: **public sector (government) accounting**, **forensic accounting** (investigating fraud) and **social and environmental accounting** (reporting the effect of a business on society and the environment).",
+   "finding_severity": "guide coverage",
+   "source": "needed for A101N4-022"
+  },
+  {
+   "id": "guide T4.md, Lesson 4.4, Industry practice bullet",
+   "file": "ACC101_Study_Guide_Platform_Files/T4.md",
+   "what_changed": "Lesson 4.4, Industry practice bullet",
+   "old": "- **Industry practice:** an industry may depart",
+   "new": "- Also met in questions (not one of the 16): **Industry practice:** an industry may depart",
+   "finding_severity": "unclear",
+   "source": "Lesson 4.1 table of 16 concepts and conventions"
+  },
+  {
+   "id": "guide T6.md, Lesson 6.2, Must know (two points added)",
+   "file": "ACC101_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "Lesson 6.2, Must know (two points added)",
+   "old": "3. Total both columns. They must agree.\n",
+   "new": "3. Total both columns. They must agree.\n\n- The first column of a trial balance (headed **Account**, **Particulars** or sometimes **Narration**) holds the **name of each ledger account**.\n- An **unadjusted trial balance** is extracted **before** the end-of-year adjustments; an **adjusted trial balance** is prepared **after** them.\n",
+   "finding_severity": "guide coverage",
+   "source": "needed for A101N3-035 and A101N3-006"
+  },
+  {
+   "id": "guide T6.md, Lesson 6.5, Further example (business renamed; Lesson 8.5 uses the same name for a different business)",
+   "file": "ACC101_Study_Guide_Platform_Files/T6.md",
+   "what_changed": "Lesson 6.5, Further example (business renamed; Lesson 8.5 uses the same name for a different business)",
+   "old": "The trial balance of Adaeze Stores at 31 December 2025 had debit total",
+   "new": "The trial balance of Chidi Stores at 31 December 2025 had debit total",
+   "finding_severity": "unclear",
+   "source": "read of Lessons 6.5 and 8.5"
+  },
+  {
+   "id": "ACC101-F011 to ACC101-F013",
+   "file": "ACC101_Formulas.json and ACC101_Formulas.md",
+   "what_changed": "topic label set to the guide's topic name",
+   "old": "4. Concepts and conventions",
+   "new": "4. Accounting Concepts, Conventions and Limitations",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "ACC101-F021 to ACC101-F023",
+   "file": "ACC101_Formulas.json and ACC101_Formulas.md",
+   "what_changed": "topic label set to the guide's topic name",
+   "old": "6. Trial balance and errors",
+   "new": "6. The Trial Balance and Correction of Errors",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "ACC101-F024 to ACC101-F035",
+   "file": "ACC101_Formulas.json and ACC101_Formulas.md",
+   "what_changed": "topic label set to the guide's topic name",
+   "old": "7. End-of-year adjustments",
+   "new": "7. End-of-Year Adjustments",
+   "finding_severity": "typo",
+   "source": "topic names compared in code with the guide headings and the theory set"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "question",
+   "old": "inventory ₦45,000; trade payable",
+   "new": "inventory ₦45,000; trade receivable (Femi) ₦3,000; trade payable",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "question",
+   "old": "at its book value of ₦8,000 for cash.",
+   "new": "at its book value of ₦8,000 on credit to Segun.",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "| Inventory | 45,000 | |\n",
+   "new": "| Inventory | 45,000 | |\n| Trade receivable: Femi | 3,000 | |\n",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "| Capital (balancing figure) | | 200,000 |\n| **Total** | **275,000** | **275,000** |",
+   "new": "| Capital (balancing figure) | | 203,000 |\n| **Total** | **278,000** | **278,000** |",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "Capital = assets ₦275,000 − liabilities ₦75,000 = **₦200,000**.",
+   "new": "Capital = assets ₦278,000 − liabilities ₦75,000 = **₦203,000**.",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "| Jan 9 | Cash | 8,000 | |\n| | Furniture | | 8,000 |\n| | *Being old table sold at book value for cash* | | |",
+   "new": "| Jan 9 | Segun | 8,000 | |\n| | Furniture | | 8,000 |\n| | *Being old table sold at book value on credit to Segun* | | |",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T004",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "marking_points[1]",
+   "old": "Capital of ₦200,000 as the balancing credit, totals ₦275,000",
+   "new": "Capital of ₦203,000 as the balancing credit, totals ₦278,000",
+   "finding_severity": "unclear",
+   "source": "Femi had no account to write off and a cash sale does not belong in the general journal (guide Lesson 3.3); 275,000 + 3,000 = 278,000 and 278,000 - 75,000 = 203,000 recomputed"
+  },
+  {
+   "id": "ACC101-T007",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "The reconciliation agrees with the bank statement figure of ₦9,883, which confirms the assumptions above.",
+   "new": "The reconciliation agrees with the bank statement figure of ₦9,883, which confirms the bank column. The Dec 17 and Dec 31 treatments affect only the cash and discount columns, so they remain assumptions.",
+   "finding_severity": "unclear",
+   "source": "the bank figure only tests the bank column"
+  },
+  {
+   "id": "ACC101-T009",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "question",
+   "old": "the machine was sold on 31 December 2024 for ₦230,000. Prepare",
+   "new": "the machine was sold on 31 December 2024 for ₦230,000. Depreciation is charged for the whole of 2024. Prepare",
+   "finding_severity": "unclear",
+   "source": "guide Lesson 7.4 yearly method would give a different answer; 3 x 180,000 = 540,000 and loss 30,000 recomputed"
+  },
+  {
+   "id": "ACC101-T012",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "question",
+   "old": "Calculate the working capital and the current ratio, and comment briefly. (3 marks)",
+   "new": "Calculate the working capital and comment briefly. (3 marks)",
+   "finding_severity": "guide coverage",
+   "source": "the guide does not teach the current ratio (Lesson 8.4 covers working capital only); 250,000 - 100,000 = 150,000 recomputed"
+  },
+  {
+   "id": "ACC101-T012",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "model_answer",
+   "old": "**(c) Working capital and current ratio**\n\n- Working capital = current assets − current liabilities = 250,000 − 100,000 = **₦150,000**.\n- Current ratio = 250,000 ÷ 100,000 = **2.5 : 1**.\n\nThe business has ₦2.50 of current assets for every ₦1 of current liabilities, so it should be able to pay its short-term debts comfortably.",
+   "new": "**(c) Working capital**\n\n- Working capital = current assets − current liabilities = 250,000 − 100,000 = **₦150,000**.\n\nCurrent assets are ₦150,000 more than current liabilities, so the business should be able to pay its short-term debts as they fall due.",
+   "finding_severity": "guide coverage",
+   "source": "the guide does not teach the current ratio (Lesson 8.4 covers working capital only); 250,000 - 100,000 = 150,000 recomputed"
+  },
+  {
+   "id": "ACC101-T012",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "marking_points[3]",
+   "old": "(c) Working capital ₦150,000 (1 mark), current ratio 2.5:1 (1 mark), comment (1 mark)",
+   "new": "(c) Working capital formula and ₦150,000 (2 marks), comment (1 mark)",
+   "finding_severity": "guide coverage",
+   "source": "the guide does not teach the current ratio (Lesson 8.4 covers working capital only); 250,000 - 100,000 = 150,000 recomputed"
+  },
+  {
+   "id": "ACC101-T013",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "new theory question added (real past question, fully solved)",
+   "old": "",
+   "new": "*Past examination question: ACC 111 (now ACC 101), First Semester 2017/2018, Question 2.*",
+   "finding_severity": "guide coverage",
+   "source": "scan of the paper opened in Google Drive and read figure by figure; every figure recomputed in Python"
+  },
+  {
+   "id": "ACC101-T014",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "new theory question added (real past question, fully solved)",
+   "old": "",
+   "new": "*Past examination question: ACC 111/110 (now ACC 101), Mid-Semester Examination, First Semester 2017/2018, Question 2.*",
+   "finding_severity": "guide coverage",
+   "source": "scan of the paper opened in Google Drive and read figure by figure; every figure recomputed in Python"
+  },
+  {
+   "id": "ACC101-T015",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "new theory question added (real past question, fully solved)",
+   "old": "",
+   "new": "*Past examination question: ACC 111/110 (now ACC 101), Mid-Semester Examination, First Semester 2017/2018, Question 3.*",
+   "finding_severity": "guide coverage",
+   "source": "scan of the paper opened in Google Drive and read figure by figure; every figure recomputed in Python"
+  },
+  {
+   "id": "past exam: intro paragraph",
+   "file": "ACC101_Past_Exam_2017-18_Solved.md",
+   "what_changed": "intro paragraph",
+   "old": "Questions 1, 3 and 4 are worked out in full below. Question 2 (SPECO Enterprise) is left out, because its trial balance does not line up clearly on the copy we have, so an answer could not be checked. Any assumption is stated where it is made.",
+   "new": "All four questions are worked out in full below. Any assumption is stated where it is made. Two questions from the 2017/2018 mid-semester examination follow at the end.",
+   "finding_severity": "guide coverage",
+   "source": "Question 2 is readable on the scan and its trial balance agrees at 261,304"
+  },
+  {
+   "id": "past exam: Question 2 (SPECO Enterprise) added, fully solved",
+   "file": "ACC101_Past_Exam_2017-18_Solved.md",
+   "what_changed": "Question 2 (SPECO Enterprise) added, fully solved",
+   "old": "## Question 3: Double entry (Section B)\n",
+   "new": "## Question 2: SPECO Enterprise (Section A)\n\nSPECO Enterprise is a distributor of consumer goods at Ilepeju area of Lagos State. The following trial balance was extracted from the books of the enterprise at 31 December 2017.\n\n| Details | Dr ₦ | Cr ₦ |\n|---|---:|---:|\n| **Cost of sales** | | |\n| Inventories, 1 April 2016 | 2,400 |  |\n| Purchases and sales | 48,200 | 120,840 |\n| Warehousing wages |  ...",
+   "finding_severity": "guide coverage",
+   "source": "scan of the paper in Google Drive; every figure recomputed in Python"
+  },
+  {
+   "id": "past exam: Question 4 final Answer line",
+   "file": "ACC101_Past_Exam_2017-18_Solved.md",
+   "what_changed": "Question 4 final Answer line",
+   "old": "The reconciliation agrees with the bank statement figure of ₦9,883, which confirms the assumptions above.",
+   "new": "The reconciliation agrees with the bank statement figure of ₦9,883, which confirms the bank column. The Dec 17 and Dec 31 treatments affect only the cash and discount columns, so they remain assumptions.",
+   "finding_severity": "unclear",
+   "source": "the bank figure only tests the bank column"
+  },
+  {
+   "id": "past exam: mid-semester 2017/2018 Questions 2 and 3",
+   "file": "ACC101_Past_Exam_2017-18_Solved.md",
+   "what_changed": "new section added at the end, fully solved",
+   "old": "",
+   "new": "ACC 101 Mid-Semester Examination, Solved (Questions 2 and 3)",
+   "finding_severity": "guide coverage",
+   "source": "scan of the paper in Google Drive; every figure recomputed in Python"
+  },
+  {
+   "id": "guide T0 home page, 'How you are assessed'",
+   "file": "ACC101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "line removed",
+   "old": "- Continuous assessment: 30 to 40 marks. Final exam: 60 to 70 marks.",
+   "new": "(removed)",
+   "finding_severity": "unclear",
+   "source": "The official outline in the Drive gives no marks split, so the line could not be confirmed. Removed on the owner's decision, 22 Dec 2026."
+  },
+  {
+   "id": "ACC101-T001 to ACC101-T015 (15 theory questions)",
+   "file": "ACC101_Theory_Questions.json",
+   "what_changed": "topic label: number prefix removed (\"N. <topic>\" -> \"<topic>\") so each label equals the live topic name; content unchanged",
+   "old": "\"N. <topic>\"",
+   "new": "\"<topic>\"",
+   "finding_severity": "rule",
+   "source": "final_checks section 3 (numbered topic labels); live topic names in the study guide and question bank"
+  },
+  {
+   "id": "ACC101-F001 to ACC101-F045 (45 formulas)",
+   "file": "ACC101_Formulas.json",
+   "what_changed": "topic label: number prefix removed (\"N. <topic>\" -> \"<topic>\") so each label equals the topic name used in the question bank; formula content unchanged",
+   "old": "\"N. <topic>\"",
+   "new": "\"<topic>\"",
+   "finding_severity": "rule",
+   "source": "final_checks_2 section 3 (numbered topic labels)"
+  }
+ ],
+ "held": [
+  {
+   "id": "guide T1 Lesson 1.1, History point 6 (indigenisation decrees)",
+   "why": "Guide says 1975 and 1979, as the course's class note does. The Nigerian Enterprises Promotion Decrees were 1972 and 1977. Not changed because the correct fact conflicts with the class note. No bank question asks for the years.",
+   "findings": "2 findings (bank checker and guide checker)"
+  },
+  {
+   "id": "Mid-Semester Examination 2017/2018, Question 1 (Fortune Enterprises)",
+   "why": "Not added. A fold in the scan hides the amount for 2 February and part of the credit sales lines, so the figures cannot be read with certainty."
+  },
+  {
+   "id": "Other real papers in Drive not used (2016/2017 mid-semester fill-in test; Just In Time, As-Sobur Venture and Mukhtar Venture bookkeeping questions; department practice questions; ACC 110 cash book and bank reconciliation question)",
+   "why": "Outside this task's instruction; owner to decide which to add."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "guide T0 course outline table and topic headings T1 to T8 (mixed Title Case / sentence case)",
+   "why": "The topic headings are the live topic names used by all 611 live questions, the theory set and the formulas. Changing their case would split topics on the platform. Cosmetic only."
+  },
+  {
+   "id": "guide T0 course outline (order of Topics 3 and 4)",
+   "why": "The checker itself recommends no change; the guide follows the order of the lecture files and renumbering would change topic numbers everywhere."
+  },
+  {
+   "id": "ACC-0185 ('check')",
+   "why": "Owner decision: US wording such as 'check' in past questions is left as it is."
+  },
+  {
+   "id": "ACC-0009, ACC-0032, ACC-0153, ACC-0159, ACC-0160, ACC-0161, ACC-0168, ACC-0171, ACC-0173, ACC-0174, ACC-0179, ACC-0181 (US wording: $, stockholders, corporation)",
+   "why": "Owner decision: US wording in past questions is left as it is."
+  },
+  {
+   "id": "A101N1-025 explanation ('final stage')",
+   "why": "Part of finding on A101N1-026. The stem of A101N1-025 says 'accounting process', and in the guide's five-stage sequence (Lesson 3.1) the financial statements are the final stage, so the explanation is right."
+  }
+ ],
+ "no_change_owner_decision": [
+  {
+   "id": "A101N1-056 / A101N1-057",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N1-042 / A101N1-054",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N1-068 / A101N1-073",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N4-001 / A101N4-007",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N4-002 / A101N4-010",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N4-003 / A101N4-008",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N4-005 / A101N4-009",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  },
+  {
+   "id": "A101N4-006 / A101N4-038",
+   "why": "Owner decision: near-duplicate / mirror pairs are kept; no change made."
+  }
+ ],
+ "notes": [
+  "Theory questions are not live yet, so the package IDs are kept: ACC101-T001 to T012 unchanged, new ACC101-T013 to T015.",
+  "The source bank file (30 Nov) carries number prefixes on topics; the platform shows the eight names without numbers, so the output uses the names without numbers for all 689 questions.",
+  "ACC-0043: the checker proposed 'should be increased to N750,000.00'; the smaller fix was used (the stray words 'of trade receivables' removed).",
+  "A101N1-026: stem reworded to the five-stage accounting sequence in simpler words than the checker's text.",
+  "ACC101-T012 (c): the current ratio was removed from the question instead of adding a new formula to the guide."
+ ]
+}

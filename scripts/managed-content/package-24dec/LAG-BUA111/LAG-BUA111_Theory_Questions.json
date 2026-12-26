@@ -1,0 +1,126 @@
+[
+ {
+  "id": "LIVE-Q01",
+  "topic": "Meaning, Exchange Process and Functions of Marketing",
+  "question": "Classify each activity into its marketing function and group: (i) a warehouse holds yam until the lean season; (ii) a bank gives a distributor a 60-day trade loan; (iii) a trader negotiates and hands over goods to a buyer; (iv) eggs are sorted by size into crates.",
+  "marks": 8,
+  "model_answer": "The eight functions of marketing fall into three groups: exchange functions (buying, selling), physical supply functions (transportation, storage) and facilitating functions (financing, risk bearing, standardisation and grading, market information).\n\n| Activity | Function | Group |\n|---|---|---|\n| (i) Warehouse holds yam until the lean season | Storage: holding goods from when they are produced until they are wanted (creates time utility) | Physical supply |\n| (ii) Bank gives a distributor a 60-day trade loan | Financing: providing funds or credit to carry out marketing | Facilitating |\n| (iii) Trader negotiates and hands over goods to a buyer | Selling: finding and persuading buyers and transferring ownership (creates possession utility) | Exchange |\n| (iv) Eggs sorted by size into crates | Standardisation and grading: sorting products into classes by quality and size | Facilitating |",
+  "marking_points": [
+   "Each activity: correct function 1 mark and correct group 1 mark, 4 x 2 = 8 marks"
+  ]
+ },
+ {
+  "id": "LIVE-Q02",
+  "topic": "Marketing Management",
+  "question": "A Lagos ferry operator's target for the first quarter was ₦12,000,000 in fares, but actual fares were ₦9,600,000. Boats are full at rush hours but nearly empty at midday. (a) Compute the shortfall and the achievement rate. (b) Name the demand state and the matching marketing task, and say which stage of the marketing management process the computation belongs to.",
+  "marks": 10,
+  "model_answer": "**(a) Computation**\n\nShortfall (variance) = Target − Actual = ₦12,000,000 − ₦9,600,000 = **₦2,400,000**.\n\nVariance % = 2,400,000 / 12,000,000 × 100 = 20%.\n\nAchievement rate = Actual / Target × 100 = 9,600,000 / 12,000,000 × 100 = **80%**.\n\n**(b) Demand state, task and stage**\n\n1. **Demand state: irregular demand.** Demand varies by time of day: boats are full at rush hours and nearly empty at midday, so capacity is overworked at some times and idle at others.\n2. **Marketing task: synchromarketing.** The operator should match the timing of demand to supply through flexible pricing, promotion and incentives, for example cheaper midday fares or off-peak passes.\n3. **Stage: control.** Comparing actual results with the target (measure, evaluate, correct) is the control stage of the marketing management process (analysis, planning, implementation, control).",
+  "marking_points": [
+   "Shortfall ₦2,400,000 with working (2 marks)",
+   "Achievement rate 80% with working (2 marks)",
+   "Irregular demand, with reason (2 marks)",
+   "Synchromarketing, with an example action (2 marks)",
+   "Control stage (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q03",
+  "topic": "Marketing Concepts and Market Orientation",
+  "question": "Distinguish the selling concept from the marketing concept, and state the three behavioural components of market orientation.",
+  "marks": 10,
+  "model_answer": "**Selling concept vs marketing concept**\n\n| Point | Selling concept | Marketing concept |\n|---|---|---|\n| Starting point | The factory: the firm produces what it wants | The market: the needs and wants of target customers |\n| Focus | Existing products | Customer needs |\n| Means | Large-scale selling and promotion (high-pressure, sales-push) | Integrated marketing |\n| End | Profit through sales volume | Profit through customer satisfaction |\n| Time view | Short-term sales; aims at making the sale | Long-term relationships and loyalty |\n| Why it arose | Overproduction and the need to clear stock | Heightened competition and changing consumer needs |\n\nThe selling concept holds that consumers will not buy enough unless the firm undertakes a large selling and promotion effort. The marketing concept holds that achieving organisational goals depends on knowing the needs and wants of target markets and delivering the desired satisfactions better than competitors.\n\n**Three behavioural components of market orientation (Narver and Slater)**\n\n1. **Customer orientation:** understanding target buyers well enough to create superior value for them continuously.\n2. **Competitor orientation:** understanding the short-term strengths and weaknesses and long-term capabilities and strategies of current and potential competitors.\n3. **Inter-functional coordination:** the coordinated use of the company's resources across all departments to create superior value for target customers.",
+  "marking_points": [
+   "Selling concept defined (1 mark) and marketing concept defined (1 mark)",
+   "Any four valid points of difference, 1 mark each (4 marks)",
+   "Three components named, 1 mark each, and correctly explained, 1 mark for the explanations together (4 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q04",
+  "topic": "Marketing Environment",
+  "question": "Distinguish the micro environment from the macro environment and give three forces in each.",
+  "marks": 8,
+  "model_answer": "| Point | Micro environment | Macro environment |\n|---|---|---|\n| Other names | Task or immediate environment | Broad environment |\n| Meaning | Forces closely linked to the firm that directly affect its ability to serve its customers | Larger societal forces that affect the firm and every actor in its micro environment |\n| Control and influence | The firm can influence some of them (for example by choosing suppliers or intermediaries) | Beyond the firm's control and constantly changing; the firm must adapt |\n\n**Micro forces (any three):** the company itself, suppliers, marketing intermediaries, customers, competitors, publics.\n\n**Macro forces (any three):** demographic, economic, natural (physical), technological, political-legal, socio-cultural.",
+  "marking_points": [
+   "Micro environment explained (1 mark) and macro environment explained (1 mark)",
+   "One further point of difference, such as control (1 mark)",
+   "Three micro forces (2 marks: 1 for two correct, 2 for three)",
+   "Three macro forces (2 marks: 1 for two correct, 2 for three)",
+   "Clear presentation contrasting the two (1 mark)"
+  ]
+ },
+ {
+  "id": "LIVE-Q05",
+  "topic": "Consumer and Organisational Buying Behaviour",
+  "question": "A Lagos bakery that has always bought flour from one miller decides to test a new flour blend and asks two other millers to quote. Name the buy class, and explain how it differs from the other two buy classes.",
+  "marks": 8,
+  "model_answer": "**Buy class: modified rebuy.** Flour is a recurring purchase, but the bakery is changing the product specification (a new blend) and inviting other suppliers to quote, so the purchase is less routine than before.\n\n**How it differs from the other two buy classes**\n\n1. **Straight rebuy:** a routine reorder of the same item from the same supplier with nothing changed. The firm has wide experience, the process is simple and few people are involved. A modified rebuy differs because specifications, prices, terms or suppliers are being changed, so more information is gathered and more people take part.\n2. **New task:** buying something for the first time. It needs the most information search, the most alternatives and the most people involved. A modified rebuy differs because the firm already buys the item and has experience of it; it only reviews part of the purchase.\n\nSo the modified rebuy sits between the two: more effort than a straight rebuy, less than a new task.",
+  "marking_points": [
+   "Modified rebuy named (2 marks) with reason from the case (1 mark)",
+   "Straight rebuy explained and contrasted (2.5 marks)",
+   "New task explained and contrasted (2.5 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q06",
+  "topic": "Marketing Mix and Product Life Cycle",
+  "question": "Industry sales of packaged juice in Lagos were ₦2,500 million last year and ₦2,600 million this year. Brand A sold ₦400 million last year and ₦390 million this year. Find Brand A's market share each year, the industry growth rate, and the likely PLC stage of the category. Suggest two strategies.",
+  "marks": 12,
+  "model_answer": "**Market share** = firm's sales ÷ industry sales × 100\n\n- Last year: 400 ÷ 2,500 × 100 = **16%**\n- This year: 390 ÷ 2,600 × 100 = **15%**\n\nBrand A lost one percentage point of share.\n\n**Industry growth rate** = (2,600 − 2,500) ÷ 2,500 × 100 = **4%**\n\n**Likely PLC stage: maturity.** Industry sales are still rising but only slowly (4%), so the category is past rapid growth and close to its peak; competition is stable and brands fight for share.\n\n**Two strategies (any two of the maturity strategies):**\n\n1. **Modify the market:** find new users, new uses or new segments, for example promote juice to offices and schools.\n2. **Modify the product:** improve quality, features, style or add variants, for example a low-sugar or family-size pack.\n3. **Modify the marketing mix:** match or beat competitors' prices, increase sales promotion to encourage brand switching, widen distribution, and stress brand differences and benefits in advertising.",
+  "marking_points": [
+   "Share last year 16% (2 marks)",
+   "Share this year 15% (2 marks)",
+   "Industry growth 4% (2 marks)",
+   "Maturity, with reason (2 marks)",
+   "Two suitable maturity strategies, 2 marks each (4 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q07",
+  "topic": "Market Segmentation",
+  "question": "A noodle maker finds 480,000 noodle buyers in Ibadan, of whom 25% are students. It sells to 18,000 students. (a) How large is the student segment? (b) What share of that segment does the firm hold? (c) Which segmentation base is \"students\" and which targeting strategy would the firm use if it served only this group?",
+  "marks": 8,
+  "model_answer": "**(a) Segment size** = total × % = 480,000 × 25% = **120,000 students**.\n\n**(b) Share of the segment** = firm's sales ÷ segment size × 100 = 18,000 ÷ 120,000 × 100 = **15%**.\n\n**(c)**\n\n1. **Base: demographic segmentation** (occupation). Being a student is a population characteristic, like age, income or occupation.\n2. **Targeting strategy: concentrated (niche) marketing.** The firm goes after a large share of one segment instead of the whole market, which suits a firm with limited resources.",
+  "marking_points": [
+   "Segment size 120,000 with working (2 marks)",
+   "Share 15% with working (2 marks)",
+   "Demographic (occupation) (2 marks)",
+   "Concentrated (niche) targeting (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q08",
+  "topic": "Marketing System",
+  "question": "Three paint manufacturers sell to ten hardware shops. Each sales contact costs ₦1,500. How much does the industry save if all trade passes through one wholesaler?",
+  "marks": 6,
+  "model_answer": "**Direct trade:** contacts = producers × buyers = 3 × 10 = 30 contacts.\nCost = 30 × ₦1,500 = ₦45,000.\n\n**Through one wholesaler:** contacts = producers + buyers = 3 + 10 = 13 contacts.\nCost = 13 × ₦1,500 = ₦19,500.\n\n**Saving** = ₦45,000 − ₦19,500 = **₦25,500** (17 fewer contacts × ₦1,500).\n\nThis shows how an intermediary cuts the number of transactions in the marketing system.",
+  "marking_points": [
+   "Direct contacts 30 and cost ₦45,000 (2 marks)",
+   "Contacts through the wholesaler 13 and cost ₦19,500 (2 marks)",
+   "Saving ₦25,500 (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q09",
+  "topic": "Market Measurement and Forecasting",
+  "question": "In a city of 800,000 adults, 25% drink yoghurt and each drinker buys 40 cups a year at ₦500. (a) What is the annual market potential in naira? (b) If a firm expects a 15% share, what is its sales forecast?",
+  "marks": 6,
+  "model_answer": "**(a) Market potential** Q = n × q × p\n\n- n (buyers) = 800,000 × 25% = 200,000 drinkers\n- q (quantity per buyer) = 40 cups a year\n- p (price) = ₦500\n\nQ = 200,000 × 40 × ₦500 = **₦4,000,000,000** (₦4 billion) a year (8,000,000 cups).\n\n**(b) Sales forecast** = expected share × market potential = 15% × ₦4,000,000,000 = **₦600,000,000** a year.",
+  "marking_points": [
+   "Number of buyers 200,000 (1 mark)",
+   "n × q × p set up correctly (1 mark)",
+   "Market potential ₦4,000,000,000 (2 marks)",
+   "Sales forecast ₦600,000,000 (2 marks)"
+  ]
+ },
+ {
+  "id": "LIVE-Q10",
+  "topic": "Marketing in the Digital and Social Media Era",
+  "question": "An online store in Abuja spends ₦150,000 on a display campaign that delivers 500,000 impressions and 2,000 clicks. 80 of those visitors buy, producing ₦600,000 in sales. Calculate the CPM, CTR, CPC, conversion rate and ROAS.",
+  "marks": 10,
+  "model_answer": "| Metric | Formula | Working | Result |\n|---|---|---|---|\n| CPM | cost ÷ impressions × 1,000 | 150,000 ÷ 500,000 × 1,000 | **₦300** |\n| CTR | clicks ÷ impressions × 100 | 2,000 ÷ 500,000 × 100 | **0.4%** |\n| CPC | ad spend ÷ clicks | 150,000 ÷ 2,000 | **₦75** |\n| Conversion rate | orders ÷ visitors × 100 | 80 ÷ 2,000 × 100 | **4%** |\n| ROAS | revenue ÷ ad spend | 600,000 ÷ 150,000 | **4** (₦4 of sales per ₦1 spent) |",
+  "marking_points": [
+   "Each metric: formula and working 1 mark, correct result 1 mark, 5 × 2 = 10 marks"
+  ]
+ }
+]

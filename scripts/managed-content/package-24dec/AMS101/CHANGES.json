@@ -1,0 +1,2438 @@
+[
+ {
+  "id": "LIVE-ROW-139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "division of labour",
+  "new": "division of labour only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "a clearly defined hierarchy",
+  "new": "a clearly defined hierarchy only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "detailed rules and regulations",
+  "new": "detailed rules and regulations only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "division of labour, a clearly defined hierarchy and detailed rules and regulations",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Weber's bureaucracy combines division of labour, a clearly defined hierarchy, detailed rules and regulations and impersonal relationships. Since A, B and C are all features of bureaucracy, D is the best answer.",
+  "new": "Weber's bureaucracy combines division of labour, a clearly defined hierarchy, detailed rules and regulations and impersonal relationships. Options A, B and C each name only one of these features, so D is the best answer.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-159",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "gender",
+  "new": "gender only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-159",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "race",
+  "new": "race only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-159",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "age",
+  "new": "age only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-159",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "gender, race, age and other characteristics",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-159",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Workforce diversity means a workforce made up of people who differ in characteristics such as gender, race, ethnicity and age. Since A, B and C are all examples of these differences, D is correct.",
+  "new": "Workforce diversity means a workforce made up of people who differ in characteristics such as gender, race, ethnicity and age. Options A, B and C are each too narrow because they name only one of these differences.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-239",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "The whole world becomes a marketplace",
+  "new": "Firms can sell only inside their home country",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-239",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "National borders become increasingly irrelevant",
+  "new": "National borders become more important than before",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-239",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Organizations' opportunities to grow increase greatly",
+  "new": "Organizations' opportunities to grow shrink",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-239",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "The whole world becomes a marketplace, national borders become increasingly irrelevant and opportunities to grow increase greatly",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-239",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "In a global marketplace, firms can sell almost anywhere, so the whole world becomes the market, borders matter much less, and the chance to grow expands a lot. Since A, B and C are all true, D is the best answer.",
+  "new": "In a global marketplace, firms can sell almost anywhere, so the whole world becomes the market, borders matter much less, and the chance to grow expands a lot. Options A, B and C each state the opposite of what happens.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-240",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Handle economic, political and cultural differences",
+  "new": "Treat every country as if it were the home market",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-240",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Be ready for competitors to appear suddenly from anywhere at any time",
+  "new": "Expect competitors to come only from the home country",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-240",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both A and B",
+  "new": "Handle economic, political and cultural differences and be ready for competitors to appear suddenly from anywhere",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-240",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Managers in a global market must deal with economic, political and cultural differences between countries, and they must expect new competitors to appear from anywhere. So A and B are both correct. Option C is wrong because successful global managers pay close attention to local differences rather than ignoring them.",
+  "new": "Managers in a global market must deal with economic, political and cultural differences between countries, and they must expect new competitors to appear from anywhere at any time. Options A and C are wrong because successful global managers pay close attention to local differences rather than ignoring them, and option B is wrong because rivals can come from any country.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-255",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Border controls, taxes and subsidies",
+  "new": "Border controls, taxes and subsidies only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-255",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Nationalist policies and travel",
+  "new": "Nationalist policies and travel only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-255",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Employment, investment and trade",
+  "new": "Employment, investment and trade only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-255",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Border controls, taxes, subsidies, nationalist policies, and limits on travel, employment, investment and trade",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-255",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Before the EU, each country kept its own border controls, taxes and subsidies, nationalist policies and protected industries, and these barriers limited travel, employment, investment and trade across Europe. Removing them was a key aim of the union. Since A, B and C all describe parts of these barriers, D is the correct choice.",
+  "new": "Before the EU, each country kept its own border controls, taxes and subsidies, nationalist policies and protected industries, and these barriers limited travel, employment, investment and trade across Europe. Removing them was a key aim of the union. Options A, B and C each name only part of these barriers.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-260",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "None of the above",
+  "new": "Southeast Asian countries such as Indonesia, Malaysia, Singapore and Thailand",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-260",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "ASEAN is a trading alliance of countries in Southeast Asia, such as Singapore, Malaysia, Indonesia, Thailand and the Philippines. None of the groups in Options A, B and C are Southeast Asian nations, so D is correct.",
+  "new": "ASEAN is a trading alliance of countries in Southeast Asia, such as Singapore, Malaysia, Indonesia, Thailand and the Philippines. The groups in Options A, B and C are in Europe, North America or the former Soviet Union, not Southeast Asia.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-263",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "To raise efficiency",
+  "new": "To raise efficiency only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-263",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "To raise effectiveness",
+  "new": "To raise effectiveness only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-263",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "To compete more aggressively in international sales",
+  "new": "To compete more aggressively in international sales only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-263",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "To raise efficiency and effectiveness and to compete more aggressively in international sales",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-263",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Firms become borderless to remove artificial geographic barriers, which helps them work more efficiently, more effectively and compete harder in global markets. Since A, B and C are all reasons, D is the correct answer.",
+  "new": "Firms become borderless to remove artificial geographic barriers, which helps them work more efficiently, more effectively and compete harder in global markets. Options A, B and C each give only one of these reasons.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-269",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Licensing and franchising",
+  "new": "Licensing and franchising only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-269",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Strategic alliances",
+  "new": "Strategic alliances only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-269",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Joint ventures",
+  "new": "Joint ventures only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-269",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Licensing and franchising, strategic alliances and joint ventures",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-269",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Stage III is where a company becomes strongly committed abroad, using licensing and franchising, strategic alliances, joint ventures or even foreign subsidiaries. Since A, B and C all belong to this stage, D is correct.",
+  "new": "Stage III is where a company becomes strongly committed abroad, using licensing and franchising, strategic alliances, joint ventures or even foreign subsidiaries. Options A, B and C each name only one of these arrangements.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-365",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "the problem is simple",
+  "new": "the problem is new and the information is ambiguous",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-365",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "the goals are clear",
+  "new": "the goals are unclear",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-365",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "there are only a few alternatives",
+  "new": "there are very many alternatives",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-365",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "the problem is simple, the goals are clear and there are only a few alternatives",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-365",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Rational decision making is realistic when the problem is simple, the goals are clear, and the alternatives are few, among other conditions. Since A, B and C are all such conditions, D is the correct answer.",
+  "new": "Rational decision making is realistic when the problem is simple, the goals are clear, and the alternatives are few, among other conditions. Options A, B and C describe the opposite conditions, where full rationality breaks down.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-373",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "the culture of the organization",
+  "new": "the culture of the organization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-373",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "internal politics",
+  "new": "internal politics only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-373",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "power considerations",
+  "new": "power considerations only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-373",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "the organization's culture, internal politics and power considerations",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-373",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Real-world decisions are influenced by the organization's culture, its internal politics and considerations of power. Since A, B and C all apply, D is the correct answer.",
+  "new": "Real-world decisions are influenced by the organization's culture, its internal politics and considerations of power. Options A, B and C each name only one of these influences.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-386",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "involve new or unusual circumstances",
+  "new": "are familiar and repeat often",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-386",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "make managers work with incomplete or ambiguous information",
+  "new": "are best handled with rules and procedures",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-386",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "b and c",
+  "new": "involve new or unusual circumstances and incomplete or ambiguous information",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-386",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Poorly structured problems are new or unusual, and the information about them is often incomplete or unclear. Since both B and C are true, D is the correct answer. Option A is false, because these problems are harder, not easier.",
+  "new": "Poorly structured problems are new or unusual, and the information about them is often incomplete or unclear. Option A is false, because these problems are harder, not easier. Options B and C describe structured problems, which are handled with programmed decisions.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-449",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Too much focus on individual goal achievement without regard for others in the work unit",
+  "new": "Goals are set jointly by employees and their managers",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-449",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "They may be less effective when the environment is changing rapidly",
+  "new": "Progress toward goals is reviewed periodically",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-449",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Employees may not take goal setting seriously enough",
+  "new": "Rewards are given on the basis of progress",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-449",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "They may be less effective when the environment is changing rapidly, and they can put too much focus on individual goals",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-449",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "MBO can fail in fast-changing environments, can push people to focus on their own goals at the expense of teamwork, and can be weakened when employees treat goal setting as a formality. Since options A, B and C are all recognised problems, D is the best answer.",
+  "new": "MBO can fail in fast-changing environments, can push people to focus on their own goals at the expense of teamwork, and can be weakened when employees treat goal setting as a formality. Options A, B and C are built-in features of MBO, not weaknesses.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-452",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "put in writing",
+  "new": "kept confidential by top management",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-452",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "communicated to everyone who needs to know it",
+  "new": "stated as activities rather than outcomes",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-452",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "both A and C",
+  "new": "put in writing and communicated to everyone who needs to know it",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-452",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Well-designed goals are written down and communicated to all who need to know, along with being measurable, time-bound and challenging but attainable. Since A and C are both characteristics, D is correct. Option B is wrong because good goals are challenging yet achievable, not nearly impossible.",
+  "new": "Well-designed goals are written down and communicated to all who need to know, along with being measurable, time-bound and challenging but attainable. Option A is the opposite of communicating them. Option B is wrong because good goals are challenging yet achievable, not nearly impossible. Option C is wrong because good goals are stated as outcomes, not activities.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-468",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Planning and leading",
+  "new": "Planning and leading only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-468",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Organising",
+  "new": "Organising only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-468",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Controlling",
+  "new": "Controlling only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-468",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Planning, organising, leading and controlling",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "For which kind of organisation is strategic management NOT useful today?",
+  "new": "Strategic management is useful today for which kinds of organisation?",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Hospitals",
+  "new": "Business firms only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Government agencies",
+  "new": "Large multinational companies only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Non-profit organisations",
+  "new": "Profit-making organisations only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "None of the above",
+  "new": "Organisations of every kind, including hospitals, government agencies and non-profit organisations",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-470",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Strategic management is useful for all kinds of organisations, including hospitals, government agencies and non-profits, not just businesses. Since none of options A, B or C is an exception, D is correct.",
+  "new": "Strategic management is useful for all kinds of organisations, including hospitals, government agencies and non-profits, not just businesses. Options A, B and C each wrongly limit it to one kind of organisation.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-473",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "What competitors are doing",
+  "new": "Only the organisation's own strengths",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-473",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Pending laws that could affect the organisation",
+  "new": "Only the organisation's past sales figures",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-473",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both A and C",
+  "new": "What competitors are doing and any pending laws that could affect the organisation",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-473",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Environmental analysis covers the external factors that can affect the organisation, such as competitors' actions and pending legislation. Option B is a narrow financial detail that is not central to environmental analysis, so D is the best answer.",
+  "new": "Environmental analysis covers the external factors that can affect the organisation, such as competitors' actions and pending legislation. Option B is a narrow financial detail that is not central to environmental analysis, and options A and C look inside the organisation rather than at its environment.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-474",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "have an accurate picture of what is happening in the external environment",
+  "new": "have listed the organisation's internal strengths and weaknesses",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-474",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "are aware of trends that could affect the organisation",
+  "new": "have implemented the chosen strategy",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-474",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "only A and C",
+  "new": "have an accurate picture of the external environment and are aware of trends that could affect the organisation",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-474",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Environmental analysis is complete when managers have an accurate picture of the external environment and know the important trends that could affect them. Option B describes a competitive result, not the completion of an analysis step, so D is correct.",
+  "new": "Environmental analysis is complete when managers have an accurate picture of the external environment and know the important trends that could affect them. Option A is the next step (internal analysis), option B describes a competitive result, not the completion of an analysis step, and option C comes much later.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-475",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Choosing strategies that reduce or correct organisational weaknesses",
+  "new": "Identifying the organisation's mission",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-475",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Developing and evaluating strategic alternatives",
+  "new": "Analysing the external environment",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-475",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Choosing strategies that make use of organisational strengths",
+  "new": "Evaluating results",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-475",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Developing and evaluating strategic alternatives, then choosing strategies that use strengths and correct weaknesses",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-475",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Step 4 is formulating strategies: managers develop and evaluate alternatives and then choose strategies that build on strengths and correct weaknesses. Options A, B and C are each part of this step, so D is the best answer.",
+  "new": "Step 4 is formulating strategies: managers develop and evaluate alternatives and then choose strategies that build on strengths and correct weaknesses. Option A is step 1, option B is step 2 and option C is the last step.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-476",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Being able to meet the needs of a particular target market on a large scale",
+  "new": "Facing only a few substitute products",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-476",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Communicating with customers worldwide in their own languages",
+  "new": "Operating in a fast-growing market",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-476",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Only A and B",
+  "new": "Communicating with customers worldwide in their own languages",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-476",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Core competencies are major value-creating skills and capabilities, such as serving a target market at scale or communicating with customers in their own languages. Option C is a meaningless technical phrase, not a value-creating capability, so D is correct.",
+  "new": "Core competencies are major value-creating skills and capabilities, such as serving a target market at scale or communicating with customers in their own languages. Options A and B are conditions in the external environment, not capabilities of the firm, and option C is a meaningless technical phrase, not a value-creating capability.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-479",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Strong and weak cultures affect strategy differently",
+  "new": "Culture has no bearing on which strategies can be pursued",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-479",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "The content of a culture strongly affects which strategies can be pursued",
+  "new": "Only weak cultures affect strategy",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-479",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both A and B",
+  "new": "Strong and weak cultures affect strategy differently, and the content of a culture affects which strategies can be pursued",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-479",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Culture matters in strategy because strong and weak cultures have different effects on strategy, and the content of a culture shapes which strategies are realistic. Option C is not a point about culture, so D is the best answer.",
+  "new": "Culture matters in strategy because strong and weak cultures have different effects on strategy, and the content of a culture shapes which strategies are realistic. Options A and B contradict this, and option C is not a point about culture.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-487",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Which businesses a company is in or wants to be in",
+  "new": "How to compete in each business",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-487",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "The role each business unit will play in the overall strategy",
+  "new": "How each functional department supports the business",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-487",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Only A and C",
+  "new": "Which businesses a company is in or wants to be in, and the role each business unit will play",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-487",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Corporate-level strategy decides which businesses the company should be in and what role each business unit will play. Option B is not part of the definition, so D is correct.",
+  "new": "Corporate-level strategy decides which businesses the company should be in and what role each business unit will play. Option A is business-level (competitive) strategy, option C is functional-level strategy, and option B is not part of the definition.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-498",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "When the firm faces slow or no-growth opportunities",
+  "new": "When the firm wants to move into unrelated industries",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-498",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "When the industry is going through rapid upheaval",
+  "new": "When the firm wants to combine with competitors in its industry",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-498",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Both A and B",
+  "new": "When the firm faces slow or no-growth opportunities, or its industry is going through rapid upheaval",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-498",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Neither A nor B",
+  "new": "When the firm wants to add new products quickly",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-498",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A stability strategy, where the organisation continues what it is doing without big changes, makes sense when growth opportunities are slow or absent. It can also suit a period of rapid industry upheaval, when managers prefer to hold steady until the future becomes clearer. Because both situations apply, C is the best answer.",
+  "new": "A stability strategy, where the organisation continues what it is doing without big changes, makes sense when growth opportunities are slow or absent. It can also suit a period of rapid industry upheaval, when managers prefer to hold steady until the future becomes clearer. Options A, B and D all describe growth strategies.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-520",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "There are usually only three 'full-line generalists'",
+  "new": "A firm should compete in no more than three industries",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-520",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Three companies usually hold most of the market share",
+  "new": "Strategies should be reviewed every three years",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-520",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both B and C",
+  "new": "Three 'full-line generalists' usually emerge and together hold most of the market share",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-520",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The rule of three holds that in competitive markets three full-line generalists usually emerge and together control most of the market, while smaller specialist players fill niches. Option A wrongly puts the limit on niche players instead of generalists, so D is the best answer.",
+  "new": "The rule of three holds that in competitive markets three full-line generalists usually emerge and together control most of the market, while smaller specialist players fill niches. Option A wrongly puts the limit on niche players instead of generalists, and options B and C are not what the rule says.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-521",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "basic research",
+  "new": "basic research only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-521",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "product innovation",
+  "new": "product innovation only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-521",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "process development",
+  "new": "process development only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-521",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "basic research, product innovation or process development",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-521",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Innovation strategy involves choosing where to put the emphasis: basic scientific research, developing new products, or improving work processes. Since each of A, B and C is a possible emphasis, D is correct.",
+  "new": "Innovation strategy involves choosing where to put the emphasis: basic scientific research, developing new products, or improving work processes. Options A, B and C each name only one of the three possible emphases.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-522",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "By finding ways to improve existing work processes",
+  "new": "By being first to bring a new product to market",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-522",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "By making the firm more efficient",
+  "new": "By copying the market leader",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-522",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both A and B",
+  "new": "By improving existing work processes so the firm becomes more efficient",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-522",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Process development looks for ways to improve and enhance existing work processes so the firm runs more efficiently, for example at lower cost. Option C is not the main aim, because process development is about efficiency rather than effectiveness, so D is the best answer.",
+  "new": "Process development looks for ways to improve and enhance existing work processes so the firm runs more efficiently, for example at lower cost. Option A describes a first mover and option B describes imitation. Option C is not the main aim, because process development is about efficiency rather than effectiveness.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-573",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "choosing transportation routes that keep shipping costs as low as possible",
+  "new": "working out how many units must be sold to break even",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-573",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "sharing an advertising budget among different plans",
+  "new": "comparing ratios taken from the financial statements",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-573",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "assigning personnel to projects in the best way",
+  "new": "drawing a Gantt chart of planned and actual progress",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-573",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "choosing low-cost transportation routes, sharing an advertising budget among plans and assigning personnel to projects",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-573",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Linear programming helps managers allocate limited resources to get the best outcome, so it applies to choosing transport routes, splitting an advertising budget and assigning staff to projects. Since options A, B and C are all valid uses, option D is correct.",
+  "new": "Linear programming helps managers allocate limited resources to get the best outcome, so it applies to choosing transport routes, splitting an advertising budget and assigning staff to projects. Option A is breakeven analysis, option B is ratio analysis and option C is a scheduling tool.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-590",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "work specialization and departmentalization",
+  "new": "work specialization and departmentalization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-590",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "chain of command and span of control",
+  "new": "chain of command and span of control only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-590",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "centralization and decentralization",
+  "new": "centralization and decentralization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-590",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "work specialization, departmentalization, chain of command, span of control, centralization and formalization",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-590",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Organizational design is built on six key elements: work specialization, departmentalization, chain of command, span of control, centralization/decentralization and formalization. Options A, B and C each name some of these, so all of them are correct and D is the answer.",
+  "new": "Organizational design is built on six key elements: work specialization, departmentalization, chain of command, span of control, centralization/decentralization and formalization. Options A, B and C each name only some of these.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-591",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "how far tasks are divided into separate jobs",
+  "new": "how jobs are grouped together into units",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-591",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "each employee focuses on part of an activity rather than the whole activity",
+  "new": "how many employees a manager supervises",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-591",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "a and b",
+  "new": "how far tasks are divided into separate jobs, so each employee does part of an activity rather than the whole",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-591",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Work specialization is the degree to which tasks are divided into separate jobs, which means each person does part of an activity instead of all of it. Options A and B describe the same idea from two angles, so D is correct. Option C describes job evaluation, not specialization.",
+  "new": "Work specialization is the degree to which tasks are divided into separate jobs, which means each person does part of an activity instead of all of it. Option A is departmentalization, option B is span of control, and option C describes job evaluation, not specialization.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-616",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "pursuing meaningful and unique innovation",
+  "new": "pursuing meaningful and unique innovation only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-616",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "pursuing tightly controlled costs",
+  "new": "pursuing tightly controlled costs only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-616",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "reducing risk and increasing profit chances by copying market leaders",
+  "new": "reducing risk and increasing profit chances by copying market leaders only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-616",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "innovation, tightly controlled costs and imitation of market leaders",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-616",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Most strategic frameworks centre on three directions: innovation, cost minimization and imitation, which is copying market leaders to reduce risk. Options A, B and C each describe one of these, so D is correct.",
+  "new": "Most strategic frameworks centre on three directions: innovation, cost minimization and imitation, which is copying market leaders to reduce risk. Options A, B and C each describe only one of these.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-618",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "specialization",
+  "new": "specialization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-618",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "departmentalization",
+  "new": "departmentalization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-618",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "centralization",
+  "new": "centralization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-618",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "all of the above",
+  "new": "specialization, departmentalization and centralization",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-618",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Large organizations tend to have more specialization, more departmentalization, more centralization and more rules than small ones. Since options A, B and C are all true, D is the correct answer.",
+  "new": "Large organizations tend to have more specialization, more departmentalization, more centralization and more rules than small ones. Options A, B and C each name only one of these.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-633",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "the product produced",
+  "new": "a shared occupational specialty",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-633",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "the service offered",
+  "new": "one owner-manager who holds all authority",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-633",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "a and b",
+  "new": "the product produced or the service offered",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-633",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A divisional structure is made of separate units organized around a product, service or market, so both the product produced and the service offered fit. That makes D correct. Option C is a strategy outcome, not the basis for forming divisions.",
+  "new": "A divisional structure is made of separate units organized around a product, service or market, so the product produced or the service offered is what links the jobs. Option A describes the functional structure and option B the simple structure. Option C is a strategy outcome, not the basis for forming divisions.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-647",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "learn",
+  "new": "cut costs",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-647",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "apply what it learns",
+  "new": "grow",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-647",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "a and b",
+  "new": "learn and apply what it learns",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-647",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The argument is that the ability to learn and to apply that learning may be the only sustainable competitive advantage, so both A and B are needed and D is correct. Option C, change, is related, but the claim is specifically about learning and applying it.",
+  "new": "The argument is that the ability to learn and to apply that learning may be the only sustainable competitive advantage. Option C, change, is related, but the claim is specifically about learning and applying it. Options A and B are not what the theorists point to.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-689",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Creating delays in decision-making.",
+  "new": "Speeding up approvals.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-689",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Reducing operational efficiency.",
+  "new": "Lowering the cost of doing business.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-689",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Both B and C.",
+  "new": "Creating delays in decision-making and reducing operational efficiency.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-689",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Corruption slows decisions, for example through demands for bribes and favours, and it wastes resources, so both B and C are correct. Option A is wrong because corruption reduces transparency rather than promoting it.",
+  "new": "Corruption slows decisions, for example through demands for bribes and favours, and it wastes resources, which reduces efficiency. Option A is wrong because corruption reduces transparency rather than promoting it, and options B and C are the opposite of what corruption does.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-755",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which of the following statements does not represent control accurately",
+  "new": "Which of the following statements does not represent control accurately?",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-755",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "None of the above",
+  "new": "Control is the first function of management.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-755",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "All three statements describe control correctly. Control is linked to planning because it checks progress against planned goals, it uses results and feedback, and it is a monitoring process. Since A, B and C are all accurate, 'None of the above' is the right choice.",
+  "new": "Control is the last of the management functions, coming after planning, organizing and leading, so D does not describe it accurately. The other three statements are correct: control is linked to planning because it checks progress against planned goals, it uses results and feedback, and it is a monitoring process.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-775",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Task specialization",
+  "new": "Task specialization only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-775",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Human differences",
+  "new": "Human differences only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-775",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Task dependency",
+  "new": "Task dependency only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-775",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Task specialization, human differences and task dependency",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-775",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Coordination is needed because work is split among specialists, people differ in goals and attitudes, and tasks depend on one another. Since task specialization, human differences and task dependency all create the need for coordination, D is correct. Picking only A, B or C leaves out the other two causes.",
+  "new": "Coordination is needed because work is split among specialists, people differ in goals and attitudes, and tasks depend on one another. Picking only A, B or C leaves out the other two causes.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which of the followings, is correct about management thought",
+  "new": "Which of the following is correct about management thought?",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "It is developed along with other socio economic development",
+  "new": "It developed in isolation from social and economic change",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Management theories were developed out of the practical experience of managers",
+  "new": "Management theories owe nothing to the practical experience of managers",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "It is based on the strong foundation laid down by management thinkers",
+  "new": "It ignores the work of earlier management thinkers",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "It developed along with socio-economic change, out of managers' practical experience and on the foundation laid by management thinkers",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-782",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Management thought grew alongside social and economic changes, drew on the practical experience of managers and was built on ideas from earlier thinkers. Since A, B and C are all correct, 'All of the above' is the answer.",
+  "new": "Management thought grew alongside social and economic changes, drew on the practical experience of managers and was built on ideas from earlier thinkers. Options A, B and C each deny one of these points.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-784",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Planning and control utilize quantitative techniques, such as linear programming, statistical control and network analysis.",
+  "new": "Both are carried out only by top management.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-784",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Both are concerned with identifying and qualifying standards of performance.",
+  "new": "Both take place only after the work has been completed.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-784",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "The measures utilized for planning are similar to those used for control (e.g. budgets and financial ratio).",
+  "new": "Both ignore standards of performance.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-784",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Both use quantitative techniques, both deal with standards of performance, and both use similar measures such as budgets and financial ratios.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-784",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Planning and control are twin functions that work closely together. Both can use quantitative techniques, both deal with standards of performance, and they rely on similar measures such as budgets and financial ratios. Since A, B and C are all true, D is correct, and choosing any single one leaves out the others.",
+  "new": "Planning and control are twin functions that work closely together. Both can use quantitative techniques (such as linear programming, statistical control and network analysis), both deal with standards of performance, and they rely on similar measures such as budgets and financial ratios. Options A, B and C are false: both functions occur at all levels, planning comes before the work, and both depend on standards.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-970",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Risk",
+  "new": "Risk only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-970",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Certainty",
+  "new": "Certainty only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-970",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Time constraints",
+  "new": "Time constraints only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-970",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Risk, certainty and time constraints",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-970",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Risk, certainty and time constraints all shape how decisions are made, since they affect how much information is available and how carefully options can be weighed. Each of A, B and C is a valid factor on its own, so the full answer is all of the above.",
+  "new": "Risk, certainty and time constraints all shape how decisions are made, since they affect how much information is available and how carefully options can be weighed. Options A, B and C each name only one of these factors.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-980",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Experience",
+  "new": "Experience only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-980",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Complexity",
+  "new": "Complexity only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-980",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Time constraints",
+  "new": "Time constraints only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-980",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Experience, complexity and time constraints",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-980",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "How fast a decision is made depends on the decision maker's experience, how complex the problem is and how much time is available. Since A, B and C each influence speed, all of the above is correct.",
+  "new": "How fast a decision is made depends on the decision maker's experience, how complex the problem is and how much time is available. Options A, B and C each name only one of these influences.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-995",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Internal and External",
+  "new": "Internal factors only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-995",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Economic and Social",
+  "new": "Economic and social factors only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-995",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Political and Technological",
+  "new": "Political and technological factors only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-995",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Internal and external factors, including economic, social, political and technological forces",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-995",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "The business environment includes both internal and external factors, and the external part covers economic, social, political and technological forces. Since A, B and C each name real parts of the environment, all of the above is correct.",
+  "new": "The business environment includes both internal and external factors, and the external part covers economic, social, political and technological forces. Options A, B and C each name only part of the environment.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1022",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Internal resources",
+  "new": "Internal resources only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1022",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Economic conditions",
+  "new": "Economic conditions only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1022",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Technological trends",
+  "new": "Technological trends only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1022",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Internal resources, economic conditions and technological trends",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1022",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A good business strategy considers the firm's internal resources as well as external forces like economic conditions and technological trends. Since A, B and C each influence strategy, all of the above is correct.",
+  "new": "A good business strategy considers the firm's internal resources as well as external forces like economic conditions and technological trends. Options A, B and C each name only one of these influences.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1033",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option A",
+  "old": "Market demand",
+  "new": "Market demand only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1033",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Political stability",
+  "new": "Political stability only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1033",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Economic policies",
+  "new": "Economic policies only",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1033",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "All of the above",
+  "new": "Market demand, political stability and economic policies",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-1033",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Business growth depends on how much customers want the product, how stable the political climate is and what economic policies government follows. Since A, B and C all matter, all of the above is correct.",
+  "new": "Business growth depends on how much customers want the product, how stable the political climate is and what economic policies government follows. Options A, B and C each name only one of these.",
+  "finding_severity": "rule",
+  "source": "owner rule: marked answer must state the answer itself"
+ },
+ {
+  "id": "LIVE-ROW-448",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "is related to",
+  "new": "has no effect on",
+  "finding_severity": "unclear",
+  "source": "question's own explanation conceded option B was true; guide lesson 3.5"
+ },
+ {
+  "id": "LIVE-ROW-448",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Studies of actual MBO programmes have found that MBO increases both employee and organisational performance. Option B is technically true but too weak, since the research shows a positive effect, not just a link. Option C is the opposite of the findings.",
+  "new": "Studies of actual MBO programmes have found that MBO increases both employee and organisational performance. Option B is wrong because the research shows a clear positive effect. Option C is the opposite of the findings.",
+  "finding_severity": "unclear",
+  "source": "guide lesson 3.5"
+ },
+ {
+  "id": "LIVE-ROW-631",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "centralized",
+  "new": "relaxed",
+  "finding_severity": "unclear",
+  "source": "guide lesson 4.3 and class slide \"Size and Structure\": larger organizations have more centralization"
+ },
+ {
+  "id": "LIVE-ROW-631",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Growth usually brings more specialization and formalization, since more people need clearer divisions of work and more rules. Option B is wrong because structure becomes more formal, not informal, so option D is also wrong. Option C is not the pattern described here.",
+  "new": "Growth usually brings more specialization and formalization, since more people need clearer divisions of work and more rules. Option B is wrong because structure becomes more formal, not informal, so option D is also wrong. Option C is wrong because growth brings more rules and a tighter structure, not a more relaxed one.",
+  "finding_severity": "unclear",
+  "source": "guide lesson 4.3"
+ },
+ {
+  "id": "LIVE-ROW-725",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Employees overburdened.",
+  "new": "Employees are overburdened.",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-732",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Management helps organizations by.",
+  "new": "Management helps organizations by:",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-761",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which of the following is not a content theory of motivation",
+  "new": "Which of the following is not a content theory of motivation?",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-761",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option C",
+  "old": "Maslow needs theory",
+  "new": "Maslow's hierarchy of needs theory",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-761",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option D",
+  "old": "Vrooms expectancy theory",
+  "new": "Vroom's expectancy theory",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-762",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "The concept in organizing that encourages the decision-making power is placed at a proper place is",
+  "new": "The concept in organizing that ensures decision-making power is placed at the proper place is",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-773",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "An organisations strengths and weaknesses play __________role in corporate planning",
+  "new": "An organisation's strengths and weaknesses play __________ role in corporate planning",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-800",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "question",
+  "old": "Which of the followings, is correct about Decision making function?",
+  "new": "Which of the following is correct about the decision-making function?",
+  "finding_severity": "typo",
+  "source": "garbled or misspelt text in the source"
+ },
+ {
+  "id": "LIVE-ROW-813",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "option B",
+  "old": "Henry Fayol",
+  "new": "Henri Fayol",
+  "finding_severity": "typo",
+  "source": "the name is Henri Fayol (as in the explanation and guide lessons 1.2 and 1.5)"
+ },
+ {
+  "id": "LIVE-ROW-1139",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Careful hiring and clear policies act before any theft happens, so they are feedforward controls. Option A would involve fair treatment and supervision while work is under way, and option B would be investigation after theft has occurred.",
+  "new": "Careful hiring and clear policies act before any theft happens, so they are feedforward controls. Option C would involve fair treatment and supervision while work is under way, and option A would be investigation after theft has occurred.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1202",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Seven purposes are listed: dividing work, assigning tasks, coordinating tasks, clustering jobs, establishing relationships, establishing formal lines of authority, and allocating resources. Option C, six, is easy to confuse with the six elements of organizational design.",
+  "new": "Seven purposes are listed: dividing work, assigning tasks, coordinating tasks, clustering jobs, establishing relationships, establishing formal lines of authority, and allocating resources. Option B, six, is easy to confuse with the six elements of organizational design.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1219",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A cross-functional team brings together people from different functions, such as designers, production workers and salespeople. Option B is wrong because a team from a single department is not cross-functional.",
+  "new": "A cross-functional team brings together people from different functions, such as designers, production workers and salespeople. Option D is wrong because a team from a single department is not cross-functional.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1233",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Five are identified: legitimate, coercive, reward, expert and referent. Option B, four, is a common slip because it matches the number of contingency factors.",
+  "new": "Five are identified: legitimate, coercive, reward, expert and referent. Option D, four, is a common slip because it matches the number of contingency factors.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1240",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Delegation means assigning authority to another person to carry out specific duties. Option C, decentralization, is broader: it describes lower-level managers taking part in decisions across the organization.",
+  "new": "Delegation means assigning authority to another person to carry out specific duties. Option A, decentralization, is broader: it describes lower-level managers taking part in decisions across the organization.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1245",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A wider span is more efficient, but if it gets too wide, effectiveness falls because each employee receives too little supervision. Options B and the next one describe the effects of a narrow span, not a wide one.",
+  "new": "A wider span is more efficient, but if it gets too wide, effectiveness falls because each employee receives too little supervision. Options A, B and C describe the effects of a narrow span, not a wide one.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1275",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "In a functional structure, each department of related specialists can pursue its own goals and forget the bigger picture, and specialists may become isolated. Option D, divisional, has a different weakness: duplication of activities and resources.",
+  "new": "In a functional structure, each department of related specialists can pursue its own goals and forget the bigger picture, and specialists may become isolated. Option A, divisional, has a different weakness: duplication of activities and resources.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1295",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Four challenges are identified: keeping employees connected, managing global structural issues, building a learning organization and designing flexible work arrangements. Option A, five, matches the number of flexible work arrangements, not the challenges.",
+  "new": "Four challenges are identified: keeping employees connected, managing global structural issues, building a learning organization and designing flexible work arrangements. Option D, five, matches the number of flexible work arrangements, not the challenges.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1310",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Environmental uncertainty is a contingency factor that influences structure, not one of the six design elements. Options D and the others are genuine elements alongside work specialization, departmentalization and centralization.",
+  "new": "Environmental uncertainty is a contingency factor that influences structure, not one of the six design elements. Options A, C and D are genuine elements, alongside work specialization, departmentalization and centralization.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1491",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "A change in strategy is decided inside the organization, so it is an internal force. The marketplace, government laws and labour markets (options A, C and D) all come from outside the organization.",
+  "new": "A change in strategy is decided inside the organization, so it is an internal force. The marketplace, labour markets and government laws (options A, C and D) all come from outside the organization.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1492",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Interest rates, inflation and recession come from the wider economy, so economic changes are an external force. New equipment, workforce changes and employee attitudes (options A, B and D) all start inside the organization.",
+  "new": "Interest rates, inflation and recession come from the wider economy, so economic changes are an external force. New equipment, employee attitudes and workforce changes (options A, B and D) all start inside the organization.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1499",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Interest rates, inflation and recession are examples of economic changes, an external force. Option C would apply only if a new law or regulation caused the change, and Option B concerns the supply of and demand for workers.",
+  "new": "Interest rates, inflation and recession are examples of economic changes, an external force. Option C would apply only if a new law or regulation caused the change, and Option A concerns the supply of and demand for workers.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1544",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Negotiation is a technique for reducing resistance to change, not an OD technique. Survey feedback, process consultation and intergroup development (options A, B and D) are three of the four OD techniques, along with team building.",
+  "new": "Negotiation is a technique for reducing resistance to change, not an OD technique. Intergroup development, process consultation and survey feedback (options A, B and D) are three of the four OD techniques, along with team building.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1558",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Tolerating ambiguity is a cultural variable that encourages innovation, so it would make people more open to change, not less. Uncertainty, habit and concern over personal loss (options A, B and C) are three of the four reasons for resistance.",
+  "new": "Tolerating ambiguity is a cultural variable that encourages innovation, so it would make people more open to change, not less. Uncertainty, concern over personal loss and habit (options A, B and C) are three of the four reasons for resistance.",
+  "finding_severity": "unclear",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1617",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Clear goals and feedback tell employees what is expected, which reduces role ambiguity. Option C and Option A are personal factors that goal-setting does not address.",
+  "new": "Clear goals and feedback tell employees what is expected, which reduces role ambiguity. Option C and Option D are personal factors that goal-setting does not address, and Option A is a structural variable that fosters innovation, not a cause of stress.",
+  "finding_severity": "wrong fact",
+  "source": "explanation named the wrong option letter; checked against the options; guide lessons 6.4 and 6.5"
+ },
+ {
+  "id": "LIVE-ROW-1647",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Enthusiastically backing a new idea, building support, overcoming resistance and seeing it implemented is what an idea champion does. Option D is wrong because she is inside the firm and is pushing one innovation, and Option A is an outsider who explains interpersonal processes.",
+  "new": "Enthusiastically backing a new idea, building support, overcoming resistance and seeing it implemented is what an idea champion does. Option D is wrong because she is inside the firm and is pushing one innovation, and Option B is an outsider who explains interpersonal processes.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1917",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Goals that are clear, difficult but attainable and accompanied by feedback lead to higher performance. Option D is wrong because goals that are too difficult cause discouragement.",
+  "new": "Goals that are clear, difficult but attainable and accompanied by feedback lead to higher performance. Option A is wrong because goals that are too difficult cause discouragement.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1985",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Expectancy theory forms the base of the integrated model, linking effort, performance, rewards and goals. Option B, reinforcement, plays a part by explaining how rewards reinforce behaviour, but it is not the foundation.",
+  "new": "Expectancy theory forms the base of the integrated model, linking effort, performance, rewards and goals. Option D, reinforcement, plays a part by explaining how rewards reinforce behaviour, but it is not the foundation.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "LIVE-ROW-1991",
+  "file": "AMS101_Question_Bank.json",
+  "what_changed": "explanation",
+  "old": "Most motivation theories were developed in the United States, so they do not fit every culture. Option B is wrong because pay plays a role in several theories, for example as a hygiene factor.",
+  "new": "Most motivation theories were developed in the United States, so they do not fit every culture. Option D is wrong because pay plays a role in several theories, for example as a hygiene factor.",
+  "finding_severity": "typo",
+  "source": "explanation named the wrong option letter; checked against the options"
+ },
+ {
+  "id": "AMS101-T001",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "1. Managers and Management",
+  "new": "Managers and Management",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T002",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "1. Managers and Management",
+  "new": "The Management Environment and Integrative Managerial Issues",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name; parts (a) and (b) are taught in guide lesson 2.1"
+ },
+ {
+  "id": "AMS101-T003",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "2. The Management Environment and Integrative Managerial Issues",
+  "new": "The Management Environment and Integrative Managerial Issues",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T004",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "2. The Management Environment and Integrative Managerial Issues",
+  "new": "The Management Environment and Integrative Managerial Issues",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T005",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "3. Foundations of Decision Making and Planning",
+  "new": "Foundations of Decision Making and Planning",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T006",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "3. Foundations of Decision Making and Planning",
+  "new": "Foundations of Decision Making and Planning",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T007",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "4. Organization Design and Structure",
+  "new": "Organization Design and Structure",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T008",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "5. Managing Human Resources",
+  "new": "Managing Human Resources",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T009",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "6. Managing Change and Innovation",
+  "new": "Managing Change and Innovation",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T010",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "7. Individual Behaviour, Groups and Work Teams",
+  "new": "Individual Behaviour, Groups and Work Teams",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T011",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "8. Motivating and Rewarding Employees",
+  "new": "Motivating and Rewarding Employees",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T012",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "8. Motivating and Rewarding Employees",
+  "new": "Motivating and Rewarding Employees",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T013",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "9. Leadership, Trust, Communication and Information",
+  "new": "Leadership, Trust and Communication",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T014",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "9. Leadership, Trust, Communication and Information",
+  "new": "Leadership, Trust and Communication",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T015",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "topic",
+  "old": "10. Foundations of Control and Operations Management",
+  "new": "Foundations of Control and Operations Management",
+  "finding_severity": "rule",
+  "source": "topic label must equal the live topic name"
+ },
+ {
+  "id": "AMS101-T003",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "| Union strike threat | Specific | Pressure group (also internal workforce) |",
+  "new": "| Union strike threat | Specific | Suppliers (of labour); credit pressure group if argued |",
+  "finding_severity": "unclear",
+  "source": "guide lesson 2.1 classes a union as a supplier of labour (as does bank question LIVE-ROW-210)"
+ },
+ {
+  "id": "AMS101-T004",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "5. **Issue intensity:** greatness of harm, consensus of wrong, probability of harm, immediacy, proximity to victims, concentration of effect.",
+  "new": "5. **Issue intensity:** greatness of harm, consensus of wrong, probability of harm, immediacy, proximity to victims, concentration of effect.\n\n(Also credit the wording used in the class slides: morality, values, personality, experience, the organisation's culture and the issue being faced.)",
+  "finding_severity": "class material differs",
+  "source": "class slide \"Factors Determining Ethical Behavior\" (lecture 3, Integrative Managerial Issues)"
+ },
+ {
+  "id": "AMS101-T005",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "3. **Satisficing / immediate gratification:** taking the quickest option.",
+  "new": "3. **Immediate gratification bias:** wanting a quick payoff and avoiding immediate cost or effort (taking the first quick option instead of searching further).",
+  "finding_severity": "wrong fact",
+  "source": "satisficing is not a bias; class slide \"Common Errors\" (Exhibit 4-5)"
+ },
+ {
+  "id": "AMS101-T005",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "5. **Self-serving bias / confirmation bias:** seeking information that confirms the friend's recommendation.",
+  "new": "5. **Confirmation bias:** seeking information that confirms the friend's recommendation and discounting information that contradicts it.",
+  "finding_severity": "wrong fact",
+  "source": "self-serving bias means taking credit for success and blaming failure on outside factors (guide lesson 7.4)"
+ },
+ {
+  "id": "AMS101-T006",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "question",
+  "old": "(b) Explain management by objectives (MBO), its four elements, and how the entrepreneur could apply it to her branch managers. (6 marks)",
+  "new": "(b) Explain management by objectives (MBO) and how the entrepreneur could apply it to her branch managers. (6 marks)",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9: a list of \"four elements\" of MBO is not in the class slides or the guide, so that part was removed"
+ },
+ {
+  "id": "AMS101-T006",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "using them to evaluate employee performance. Elements:",
+  "new": "using them to evaluate employee performance. Key features:",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9"
+ },
+ {
+  "id": "AMS101-T006",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "marking_points[2]",
+  "old": "(a) Two valid points under each heading (6 marks)",
+  "new": "(a) Two valid points under each heading, 1.5 marks per heading (6 marks)",
+  "finding_severity": "unclear",
+  "source": "marking point gave no rule for splitting 6 marks over 8 points"
+ },
+ {
+  "id": "AMS101-T006",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "marking_points[3]",
+  "old": "(b) MBO defined with four elements (4 marks)",
+  "new": "(b) MBO defined and its key features explained (4 marks)",
+  "finding_severity": "guide coverage",
+  "source": "owner decision 9"
+ },
+ {
+  "id": "AMS101-T007",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "3. **Chain of command:**",
+  "new": "3. **Chain of command (authority and responsibility):**",
+  "finding_severity": "class material differs",
+  "source": "class slide \"Elements in Organizational Design\" (lecture 6) names this element \"Authority & responsibility\""
+ },
+ {
+  "id": "AMS101-T009",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "question",
+  "old": "(c) Explain FOUR reasons for resistance to change shown in the case, and FOUR techniques",
+  "new": "(c) Explain FOUR reasons why staff resist change, using the case where you can, and FOUR techniques",
+  "finding_severity": "unclear",
+  "source": "the case shows three of the four reasons"
+ },
+ {
+  "id": "AMS101-T009",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "6. **Selecting people who accept change.**\n7. **Coercion** (last resort).",
+  "new": "6. **Coercion** (last resort).",
+  "finding_severity": "unclear",
+  "source": "guide lesson 6.3 teaches six techniques; \"selecting people who accept change\" is not one of them"
+ },
+ {
+  "id": "AMS101-T014",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "2. **Message:** the new leave policy.\n3. **Encoding:** converting the message into symbols (written words and jargon in the memo).",
+  "new": "2. **Encoding:** converting the message into symbols (written words and jargon in the memo).\n3. **Message:** the new leave policy.",
+  "finding_severity": "unclear",
+  "source": "order of the seven parts in guide lesson 9.5: sender, encoding, message, channel, decoding, receiver, feedback"
+ },
+ {
+  "id": "AMS101-T014",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "2. **Language/jargon:** words mean different things to different people. Remedy: use simple, clear language suited to the audience.",
+  "new": "2. **Language/jargon:** words mean different things to different people. Remedy: use simple, clear language suited to the audience, and use feedback (ask questions, invite responses) to check understanding.",
+  "finding_severity": "unclear",
+  "source": "guide lesson 9.6: feedback is a remedy, not a barrier"
+ },
+ {
+  "id": "AMS101-T014",
+  "file": "AMS101_Theory_Questions.json",
+  "what_changed": "model_answer",
+  "old": "4. **Lack of feedback:** no check on understanding. Remedy: ask questions, invite responses, use FAQs.\n5. **Emotions:** anxiety about leave entitlements distorts interpretation. Remedy: communicate calmly and acknowledge concerns.\n6. **Defensiveness / national culture / selective perception.**",
+  "new": "4. **Emotions:** anxiety about leave entitlements distorts interpretation. Remedy: communicate calmly and acknowledge concerns.\n5. **Defensiveness / national culture / selective perception.**",
+  "finding_severity": "unclear",
+  "source": "guide lesson 9.6: \"lack of feedback\" is not one of the six barriers taught"
+ },
+ {
+  "id": "Guide Home page, \"About this course\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "The exam is mostly objective (CBT). Be ready for some theory questions too, where you define, list and explain.",
+  "new": "The exam can be multiple choice, theory or a mix of both, and your lecturer has the final say on the format.",
+  "finding_severity": "rule",
+  "source": "owner decision 8; the official outline states no exam format"
+ },
+ {
+  "id": "Guide 1.4 Why study management, \"Explain more\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "A football fan gains least.",
+  "new": "Of an employee, a manager, a business owner and a football fan, the football fan gains least from studying management.",
+  "finding_severity": "unclear",
+  "source": "leftover answer fragment; see bank question LIVE-ROW-61"
+ },
+ {
+  "id": "Guide 1.5 History of management, \"Must know\", item 4",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "TQM (total quality management, the quality revolution of the 1980s-90s).",
+  "new": "TQM (total quality management: begun by W. Edwards Deming in the 1950s; the quality revolution swept business in the 1980s-90s).",
+  "finding_severity": "class material differs",
+  "source": "class hand-out on the history of management dates TQM to the 1950s (Deming)"
+ },
+ {
+  "id": "Guide 2.4 Globalization, \"Explain more\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "EU: 12 countries, regaining economic strength against United States and Japan, removing barriers on border controls, taxes, subsidies, employment, investment, trade, nationalist policies and travel (all of the above). EMU: shared currency, euro. NAFTA: Mexico, Canada, United States.",
+  "new": "EU: created by the unification of 12 countries (Update: it has 27 member countries today), to regain economic strength against United States and Japan, removing barriers on border controls, taxes, subsidies, employment, investment, trade, nationalist policies and travel. EMU: shared currency, euro. NAFTA: Mexico, Canada, United States. Update: NAFTA was replaced by the USMCA on 1 July 2020 (same three countries).",
+  "finding_severity": "wrong fact",
+  "source": "EU: 12 founding countries, 27 members since 2020; USMCA in force 1 July 2020 (USTR); \"(all of the above)\" removed with the rewording of LIVE-ROW-255"
+ },
+ {
+  "id": "Guide 2.5 Ethics, \"Must know\" (after the 4 views)",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "\"Principled\" is not one.",
+  "new": "\"Principled\" is not one. The class slides list three of these views (utilitarian, rights, theory of justice) and name the factors that determine ethical behaviour as morality, values, personality, experience, the organization's culture and the issue being faced.",
+  "finding_severity": "class material differs",
+  "source": "class slides \"Different Views of Ethics\" and \"Factors Determining Ethical Behavior\" (lecture 3)"
+ },
+ {
+  "id": "Guide 3.1 Decision-making process, \"Explain more\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "Confirmation bias is the most common bias. Sunk costs are irrelevant to future decisions. Bias is reduced by seeking expert advice.",
+  "new": "Confirmation bias is the most common bias. Sunk costs are irrelevant to future decisions. Bias is reduced by seeking expert advice.\n12 common decision errors and biases:\n- Overconfidence: thinking you know more than you do.\n- Immediate gratification: wanting quick rewards and avoiding immediate costs.\n- Anchoring effect: fixing on the first information received and not adjusting for later information.\n- Selective perception: seeing and interpreting events through your own biased views.\n- Confirmation: looking for information that supports past choices and discounting information that contradicts them.\n- Framing: choosing and stressing some aspects of a situation while leaving out others.\n- Availability: relying on events that are most recent and vivid in memory.\n- Representation: judging how likely something is by how closely it resembles other events.\n- Randomness: trying to find meaning in chance events.\n- Sunk costs: forgetting that current choices cannot correct the past.\n- Self-serving: taking credit for successes and blaming failures on outside factors.\n- Hindsight: believing, after the outcome is known, that you would have predicted it.",
+  "finding_severity": "guide coverage",
+  "source": "class slide \"Common Errors\" (Exhibit 4-5, lecture 4) lists these twelve; needed for theory question AMS101-T005 (b)"
+ },
+ {
+  "id": "Guide 4.1, \"Must know\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "6 elements of design: work specialization, departmentalization, chain of command, span of control, centralization/decentralization, formalization.",
+  "new": "6 elements of design: work specialization, departmentalization, chain of command (the class slides call this element \"authority and responsibility\"), span of control, centralization/decentralization, formalization.",
+  "finding_severity": "class material differs",
+  "source": "class slide \"Elements in Organizational Design\" (lecture 6)"
+ },
+ {
+  "id": "Guide 10.4 Operations management, \"Must know\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "6 functions: planning, scheduling, purchasing, controlling, quality control, inventory control.",
+  "new": "6 functions: planning, scheduling, purchasing, controlling, quality control, inventory control. (The class slide says \"seven main functions\" but its list repeats purchasing, which leaves these six. If a question asks how many the slide gives, the slide's number is seven.)",
+  "finding_severity": "class material differs",
+  "source": "class slide \"Functions of Operations Management\" (lecture 10)"
+ },
+ {
+  "id": "Guide Topic 10, \"One-minute recap\"",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "guide text",
+  "old": "Operations: 3 goals, 6 functions, 4 types;",
+  "new": "Operations: 3 goals, 6 functions (the slide says seven), 4 types;",
+  "finding_severity": "class material differs",
+  "source": "class slide \"Functions of Operations Management\" (lecture 10)"
+ },
+ {
+  "id": "Guide: all 10 topic openers",
+  "file": "GUIDE_FIX_LIST.md",
+  "what_changed": "check only: add the heading \"What you must know\" above each topic's opening summary if it is missing on the platform",
+  "old": "",
+  "new": "",
+  "finding_severity": "rule",
+  "source": "the text export shows no such heading; may only be the export"
+ },
+ {
+  "id": "AMS101 study guide (T0-T10)",
+  "file": "AMS101_Study_Guide_Platform_Files/T0.md to T10.md",
+  "what_changed": "study guide rebuilt as full platform files",
+  "old": "Live study guide on the platform only (no source files); guide edits listed in GUIDE_FIX_LIST.md for hand-editing on the platform.",
+  "new": "Full guide provided as platform files T0.md (home page) and T1.md to T10.md (one per topic, 54 lessons), transcribed word for word from the live guide (22 Dec 2026), with all 9 edits in GUIDE_FIX_LIST.md applied and the 'What you must know' heading added to each topic's opening summary (fix list item 10). Replace the live guide with these files.",
+  "finding_severity": "rule",
+  "source": "live study guide PDF (22 Dec 2026) + GUIDE_FIX_LIST.md"
+ },
+ {
+  "held": [
+   {
+    "id": "Drive file \"AMS 101 _ PRINCIPLES OF MANAGEMENT .pdf\" (headed BUS 120, about 80 scanned pages)",
+    "why": "Scan with no readable text and too large to download, so it could not be checked for past theory questions. All readable AMS101 past papers in Drive are multiple choice only, so no past theory question was added."
+   }
+  ]
+ },
+ {
+  "rejected": [
+   {
+    "id": "LIVE-ROW-345 to LIVE-ROW-520, and all questions labelled \"Foundations of Decision Making and Planning\" or \"Leadership, Trust and Communication\" (bank02, bank03, bank04, bank09 topic-label findings)",
+    "why": "The labels are the live topic names on the platform. The rule is that question labels equal the live topic names, so they are not changed to the longer guide headings."
+   },
+   {
+    "id": "LIVE-ROW-240, 386, 470, 473, 474, 475, 476, 479, 487, 498, 520, 522, 591, 633, 647, 689, 995 (proposed change of answer letter) and LIVE-ROW-139, 239, 255, 263, 269, 365, 449, 521, 573, 590, 616, 618, 775, 782, 784, 970, 980, 1022, 1033 (proposed NOT/EXCEPT stems)",
+    "why": "Finding agreed, proposed fix replaced by a better one: the question stem and the answer letter are kept and the marked option now states the answer itself, as the owner rule asks."
+   },
+   {
+    "id": "LIVE-ROW-755 (removing the guide 10.1 trap line)",
+    "why": "Question reworded, but the guide line is kept as exam advice."
+   },
+   {
+    "id": "AMS101-T006 (b) (add \"four elements of MBO\" to guide 3.5)",
+    "why": "The class slides on planning do not list four elements of MBO, so under owner decision 9 that part of the question was removed instead of extending the guide."
+   },
+   {
+    "id": "AMS101-T014 (b) barrier \"selective perception\"",
+    "why": "Left in the list of other creditable barriers: it is a correct barrier and costs nothing. Only \"lack of feedback\" was removed as a barrier."
+   }
+  ]
+ },
+ {
+  "kept_as_class_material": [
+   {
+    "id": "Guide home page, \"How you're assessed\"",
+    "why": "CA 30 to 40 marks, exam 60 to 70 marks, 2 to 3 hours and 65% attendance are stated in the official course outline (lecture roster 2024/2025), so they stay."
+   },
+   {
+    "id": "Guide 2.5 and LIVE-ROW-326, 327, 332, 333 (four views of ethics)",
+    "why": "The class slides list three views; the long-taught text and the past questions use four. Main text kept; one line added to the guide giving the slide version."
+   },
+   {
+    "id": "Guide 4.1, LIVE-ROW-590, LIVE-ROW-1310, AMS101-T007 (\"chain of command\")",
+    "why": "The class slide names this element \"authority and responsibility\". Same content; the slide label was added in brackets to the guide and T007, the questions are unchanged."
+   },
+   {
+    "id": "Guide 10.4 and LIVE-ROW-1152 (functions of operations management)",
+    "why": "The slide says \"seven\" but lists six different functions (purchasing twice). The six names are kept and a note gives the slide's number. Owner to confirm (QUESTIONS.json)."
+   },
+   {
+    "id": "Guide 10.1 trap line (\"none of the above\")",
+    "why": "Kept as exam advice: the past question may appear in its original form even though the bank copy (LIVE-ROW-755) is now reworded."
+   },
+   {
+    "id": "Guide 2.4 NAFTA and EU, LIVE-ROW-252 to 257",
+    "why": "Long-taught version kept as the main text; changes added as \"Update:\" lines in the guide only."
+   }
+  ]
+ }
+]

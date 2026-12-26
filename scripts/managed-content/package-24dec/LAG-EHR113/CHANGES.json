@@ -1,0 +1,54 @@
+{
+ "course": "LAG-EHR113",
+ "changes": [
+  {
+   "id": "EHR113-001 to EHR113-136 (all 136)",
+   "file": "LAG-EHR113_Question_Bank.json",
+   "what_changed": "Topic labels written exactly as the live topic names; the 30 Nov source file had number prefixes. No question moved topic.",
+   "old": "e.g. \"1. Introduction to Economics\"",
+   "new": "e.g. \"Introduction to Economics\"",
+   "finding_severity": "rule",
+   "source": "BUILD_RULES topic label decision; labels checked against bank_all.json"
+  },
+  {
+   "id": "EHR113-080",
+   "file": "LAG-EHR113_Question_Bank.json",
+   "field": "explanation",
+   "what_changed": "Removed a cross-check that used figures not in the question. Answer A unchanged.",
+   "old": "Income approach: 520 + 90 + 70 + 200 = ₦880bn. This equals GDP 1,000 − depreciation 70 − (indirect taxes 60 − subsidies 10).",
+   "new": "Income approach: add all the factor incomes: wages 520 + rent 90 + interest 70 + profits 200 = ₦880bn. This is net domestic product at factor cost; adding net factor income from abroad would give national income.",
+   "finding_severity": "unclear",
+   "source": "Recomputed in Python: 520+90+70+200 = 880; guide Lesson 6.2"
+  },
+  {
+   "id": "T0.md, How you are assessed",
+   "file": "LAG-EHR113_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "Removed the marks split and exam length; no official outline states them.",
+   "old": "- Continuous assessment (tests and assignments): 30 to 40 marks.\n- Final exam: 60 to 70 marks, lasting 2 to 3 hours.",
+   "new": "- Your final mark combines continuous assessment (tests and assignments) and a final exam.",
+   "finding_severity": "rule",
+   "source": "Owner decision 8; EHRM 100L outlines file in Drive says 'Outline not yet available' for this course"
+  },
+  {
+   "id": "T0.md, title",
+   "file": "LAG-EHR113_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "Full course code in the title, spaced as in the LAG-EHR 210 guide.",
+   "old": "# EHR 113 Study Guide by CampusIntell",
+   "new": "# LAG-EHR 113 Study Guide by CampusIntell",
+   "finding_severity": "typo",
+   "source": "Course list in the EHRM 100L outlines file in Drive (LAG-EHR113)"
+  },
+  {
+   "id": "T10.md, Lesson 10.1",
+   "file": "LAG-EHR113_Study_Guide_Platform_Files/T10.md",
+   "what_changed": "The sentence now matches its example (output 5%, population 3%, output per head up 1.94%).",
+   "old": "- If population grows faster than output, **per capita** income falls. *Example:*",
+   "new": "- Output per head rises only if output grows faster than population; if population grows faster than output, **per capita** income falls. *Example:*",
+   "finding_severity": "unclear",
+   "source": "Recomputed in Python: (1.05/1.03 - 1) x 100 = 1.94"
+  }
+ ],
+ "held": [],
+ "rejected": [],
+ "kept_as_class_material": []
+}

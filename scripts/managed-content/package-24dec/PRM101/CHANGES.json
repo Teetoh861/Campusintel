@@ -1,0 +1,397 @@
+{
+ "course": "PRM101",
+ "changes": [
+  {
+   "id": "PRM101-001 to PRM101-180 (all 180)",
+   "file": "PRM101_Question_Bank.json",
+   "field": "topic",
+   "what_changed": "Topic labels written exactly as the live topic names; the 30 Nov source file had number prefixes. No question moved topic.",
+   "old": "e.g. \"1. Procurement and the Basic Requirements for Sourcing Goods and Services\"",
+   "new": "e.g. \"Procurement and the Basic Requirements for Sourcing Goods and Services\"",
+   "finding_severity": "rule",
+   "source": "BUILD_RULES topic label decision; bank_all.json"
+  },
+  {
+   "id": "PRM101-097",
+   "file": "PRM101_Question_Bank.json",
+   "field": "question",
+   "what_changed": "Weights written into the question so it can be answered on its own. Answer B unchanged.",
+   "old": "Using the same weights, Supplier A charges ₦78,000 per bag while the lowest price among the suppliers is ₦72,000. How many price points does A score?",
+   "new": "A buyer uses weights of quality 40, delivery 30, price 20 and service 10. Supplier A charges ₦78,000 per bag while the lowest price among the suppliers is ₦72,000. How many price points does A score?",
+   "finding_severity": "unclear",
+   "source": "Python: 20 x 72,000 / 78,000 = 18.46; Guide Lesson 6.3"
+  },
+  {
+   "id": "PRM101-154",
+   "file": "PRM101_Question_Bank.json",
+   "field": "question",
+   "what_changed": "The 35% test is on procurement funds, not all of the body's funds. Answer A unchanged.",
+   "old": "The Public Procurement Act 2007 applies to federal procurement and to any body that gets at least what share of its funds from the Federation share of the Consolidated Revenue Fund?",
+   "new": "The Public Procurement Act 2007 applies to federal procurement and to any other body that gets at least what share of the funds appropriated for its procurement from the Federation share of the Consolidated Revenue Fund?",
+   "finding_severity": "unclear",
+   "source": "Finance Act 2020, new s.15(c): https://assets.kpmg.com/content/dam/kpmg/ng/pdf/tax/finance-act-2020-Gazetted.pdf"
+  },
+  {
+   "id": "PRM101-154",
+   "file": "PRM101_Question_Bank.json",
+   "field": "explanation",
+   "what_changed": "Same correction in the explanation.",
+   "old": "Under s.15 the Act covers any body receiving at least 35% of its funds from the Federation share of the Consolidated Revenue Fund.",
+   "new": "Under s.15 the Act also covers any other body that gets at least 35% of the funds appropriated for its procurement from the Federation share of the Consolidated Revenue Fund.",
+   "finding_severity": "unclear",
+   "source": "Finance Act 2020, new s.15(c): https://assets.kpmg.com/content/dam/kpmg/ng/pdf/tax/finance-act-2020-Gazetted.pdf"
+  },
+  {
+   "id": "PRM101-162",
+   "file": "PRM101_Question_Bank.json",
+   "field": "explanation",
+   "what_changed": "Says that the years are imprisonment. Answer B unchanged.",
+   "old": "A company is debarred for at least 5 years and fined 25% of the procurement value; its directors face 3 to 5 years. A public officer faces at least 5 years and summary dismissal.",
+   "new": "A company is debarred for at least 5 years and fined 25% of the procurement value; its directors face 3 to 5 years' imprisonment. A public officer faces at least 5 years' imprisonment and summary dismissal.",
+   "finding_severity": "unclear",
+   "source": "Public Procurement Act 2007 s.58(5) to (7): https://lawcarenigeria.com/public-procurement-act-2007/"
+  },
+  {
+   "id": "T0.md, How you are assessed",
+   "file": "PRM101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "Marks split and exam length removed: no official PRM101 outline states them.",
+   "old": "- Continuous assessment (tests and assignments): 30 to 40 marks.\n- Final exam: 60 to 70 marks, lasting 2 to 3 hours.\n",
+   "new": "",
+   "finding_severity": "rule",
+   "source": "OWNER_DECISIONS rule 8"
+  },
+  {
+   "id": "T0.md, The law in this guide",
+   "file": "PRM101_Study_Guide_Platform_Files/T0.md",
+   "what_changed": "Law note now names every law the guide uses.",
+   "old": "mainly: **Public Procurement Act 2007**; **Nigeria Customs Service Act 2023**.",
+   "new": "mainly: **Sale of Goods Act 1893** (and state Sale of Goods Laws); **Companies and Allied Matters Act 2020**; **Public Procurement Act 2007**, as amended by the **Finance Act 2020**; **Nigeria Customs Service Act 2023**. It also refers to the **CIPSMN (Establishment) Act 2007** and the **Nigerian Oil and Gas Industry Content Development Act 2010**.",
+   "finding_severity": "unclear",
+   "source": "Guide Lessons 3.2 to 3.5, 5.4, 6.4, 7.2, 8.6, 9.3, 9.4"
+  },
+  {
+   "id": "T4.md, Lesson 4.1",
+   "file": "PRM101_Study_Guide_Platform_Files/T4.md",
+   "what_changed": "Cross-reference corrected.",
+   "old": "The seven objectives (Lesson 4.2)",
+   "new": "The seven objectives (Lesson 4.3)",
+   "finding_severity": "typo",
+   "source": "Guide lesson headings"
+  },
+  {
+   "id": "T9.md, Lesson 9.3",
+   "file": "PRM101_Study_Guide_Platform_Files/T9.md",
+   "what_changed": "35% test stated correctly, to match PRM101-154.",
+   "old": "any other body that gets **at least 35%** of its funds from the Federation share of the Consolidated Revenue Fund",
+   "new": "any other body that gets **at least 35%** of the funds appropriated for its procurement from the Federation share of the Consolidated Revenue Fund",
+   "finding_severity": "unclear",
+   "source": "Finance Act 2020, new s.15(c): https://assets.kpmg.com/content/dam/kpmg/ng/pdf/tax/finance-act-2020-Gazetted.pdf"
+  },
+  {
+   "id": "T9.md, One-minute recap",
+   "file": "PRM101_Study_Guide_Platform_Files/T9.md",
+   "what_changed": "Same correction in the recap.",
+   "old": "bodies with **35%+** federal funding",
+   "new": "bodies with **35%+** federal funding for their procurement",
+   "finding_severity": "unclear",
+   "source": "Finance Act 2020, new s.15(c): https://assets.kpmg.com/content/dam/kpmg/ng/pdf/tax/finance-act-2020-Gazetted.pdf"
+  },
+  {
+   "id": "T9.md, Lesson 9.4",
+   "file": "PRM101_Study_Guide_Platform_Files/T9.md",
+   "what_changed": "Missing approval rule added.",
+   "old": "**Other methods (exceptions, must be justified):**\n",
+   "new": "**Other methods (exceptions, must be justified):** since the Finance Act 2020, using any method other than open competitive bidding also needs the **approval of the Bureau (BPP)**, requested by the accounting officer (s.24(1)(b)).\n",
+   "finding_severity": "unclear",
+   "source": "Finance Act 2020, new s.24(1)(b), gazetted text: https://assets.kpmg.com/content/dam/kpmg/ng/pdf/tax/finance-act-2020-Gazetted.pdf"
+  }
+ ],
+ "held": [
+  {
+   "id": "PRM101-018; Guide Topic 2 (Lesson 2.1, recap, theory answer)",
+   "why": "Quotation marks around \"other lawful means\"; the course text found has \"other legal means\". Not a checker finding, original book not seen, answer B not affected. Left unchanged; in QUESTIONS.json."
+  },
+  {
+   "id": "T0.md, 65% attendance line",
+   "why": "Not confirmed for this course; left as is, same as the other guides. In QUESTIONS.json."
+  }
+ ],
+ "rejected": [],
+ "kept_as_class_material": [],
+ "review": [
+  {
+   "id": "PRM101-097",
+   "decision": "agree"
+  },
+  {
+   "id": "PRM101-162",
+   "decision": "agree"
+  },
+  {
+   "id": "PRM101-154",
+   "decision": "agree, better fix: guide changed too"
+  },
+  {
+   "id": "Guide Lesson 4.1",
+   "decision": "agree"
+  },
+  {
+   "id": "Guide T0, assessment",
+   "decision": "agree"
+  },
+  {
+   "id": "Guide T0, law note",
+   "decision": "agree, better fix: two more Acts named"
+  },
+  {
+   "id": "Guide Lesson 9.4",
+   "decision": "agree, better fix: confirmed in the gazetted Act, section number added"
+  }
+ ],
+ "verification": [
+  {
+   "ids": [
+    "PRM101-015"
+   ],
+   "item": "Miles, General Electric, about 1947",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-017",
+    "PRM101-020"
+   ],
+   "item": "Menon (1993): seven functions; buying static, procurement strategic",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-018"
+   ],
+   "item": "Lysons (2000) definition",
+   "result": "author confirmed; the quoted words differ (\"other legal means\" in the source). See held and QUESTIONS.json",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-019"
+   ],
+   "item": "Siropolis (1977): five activities",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-021"
+   ],
+   "item": "\"Procurement\" from the armed forces, then US industry",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/ENT%20324.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-022"
+   ],
+   "item": "Dobler et al. (1996): function v department",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-027"
+   ],
+   "item": "Three classes of needs",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-059",
+    "PRM101-060",
+    "PRM101-061",
+    "PRM101-062",
+    "PRM101-063",
+    "PRM101-064",
+    "PRM101-065",
+    "PRM101-066"
+   ],
+   "item": "Dobler et al. (1996): three levels, five rights, seven objectives, most fundamental; ten advantages",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/ENT%20324.pdf ; https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-073",
+    "PRM101-074"
+   ],
+   "item": "Dobler and Burt (1996): six supplier-oriented actions, in order",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-075"
+   ],
+   "item": "Four objectives of supply market research",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-090"
+   ],
+   "item": "Baily et al. (1996): attributes of a good supplier",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-112"
+   ],
+   "item": "Dobler and Burt: five prerequisites for competitive bidding",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-120"
+   ],
+   "item": "Four stages of face-to-face negotiation",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-125",
+    "PRM101-126",
+    "PRM101-128",
+    "PRM101-129"
+   ],
+   "item": "Dobler and Burt (1996) international sourcing; Monczka and Trent (1991) global sourcing; IPO; benefits",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-146",
+    "PRM101-147",
+    "PRM101-151"
+   ],
+   "item": "Fearon et al. (1993) similarities and differences; six agency roles",
+   "result": "confirmed in a National Open University of Nigeria course text (secondary source; original book not seen)",
+   "source": "https://nou.edu.ng/coursewarecontent/HCM%20343%20Procurement%20%26%20Supply%20Management.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-039",
+    "PRM101-041",
+    "PRM101-042",
+    "PRM101-043",
+    "PRM101-044",
+    "PRM101-045",
+    "PRM101-046",
+    "PRM101-047",
+    "PRM101-048",
+    "PRM101-049",
+    "PRM101-050",
+    "PRM101-051",
+    "PRM101-052",
+    "PRM101-053",
+    "PRM101-054",
+    "PRM101-038"
+   ],
+   "item": "Sale of Goods Act 1893 ss.1, 2, 5, 6, 11, 12, 14, 16, 18, 20, 21, 23, 25, 62",
+   "result": "confirmed against the text of the Act (state Sale of Goods Laws not opened)",
+   "source": "https://www.irishstatutebook.ie/eli/1893/act/71/enacted/en/print"
+  },
+  {
+   "ids": [
+    "PRM101-057",
+    "PRM101-133",
+    "PRM101-135",
+    "PRM101-136",
+    "PRM101-138"
+   ],
+   "item": "Incoterms 2020: sea-only rules, risk under CIF/CIP/FOB, DPU",
+   "result": "confirmed (carrier guides; the ICC rule book is a paid publication and was not opened)",
+   "source": "https://ups.com/us/en/supplychain/resources/incoterms-2020 ; https://www.dhl.com/gb-en/home/freight/help-center-for-european-road-and-rail/incoterms-2020-rules.html"
+  },
+  {
+   "ids": [
+    "PRM101-137"
+   ],
+   "item": "CIP = Clauses (A); CIF = Clauses (C)",
+   "result": "confirmed",
+   "source": "https://www.marsh.com/om/en/industries/cargo/insights/incoterms-2010-replaced-with-incoterms-2020.html"
+  },
+  {
+   "ids": [
+    "PRM101-058",
+    "PRM101-132"
+   ],
+   "item": "Incoterms do not decide ownership or payment method",
+   "result": "confirmed",
+   "source": "https://trade.gov/know-your-incoterms ; https://library.iccwbo.org/clp/clp-incoterms-qa-2020.htm"
+  },
+  {
+   "ids": [
+    "PRM101-134"
+   ],
+   "item": "DDP: seller clears for import and bears all risk to destination",
+   "result": "confirmed in substance; the word \"maximum\" was not in the pages opened",
+   "source": "https://ups.com/us/en/supplychain/resources/incoterms-2020 ; https://www.dhl.com/gb-en/home/freight/help-center-for-european-road-and-rail/incoterms-2020-rules.html"
+  },
+  {
+   "ids": [
+    "PRM101-131"
+   ],
+   "item": "Incoterms published by the ICC; 11 rules",
+   "result": "confirmed (the 1936 first-issue date in the explanation was not seen)",
+   "source": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+  },
+  {
+   "ids": [
+    "PRM101-139",
+    "PRM101-140",
+    "PRM101-141"
+   ],
+   "item": "UCP 600 arts 2, 3, 5; in force 1 July 2007",
+   "result": "confirmed against the rules",
+   "source": "https://library.iccwbo.org/content/tfb/RULES/tfb-ucp600-rules.htm ; https://eclass-b.uoa.gr/modules/document/file.php/LAW1023/UCP%20600.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-030"
+   ],
+   "item": "FLO sets Fairtrade standards; Twin and Traidcraft",
+   "result": "confirmed",
+   "source": "https://www.wiego.org/wp-content/uploads/2019/09/Global-Trade-What-Fair-and-Ethical-Trade.pdf"
+  },
+  {
+   "ids": [
+    "PRM101-103"
+   ],
+   "item": "CIPSMN Act 2007",
+   "result": "confirmed",
+   "source": "https://lawcarenigeria.com/chartered-institute-of-purchasing-and-supply-management-of-nigeria-establishment-act-2007/"
+  },
+  {
+   "ids": [
+    "PRM101-144"
+   ],
+   "item": "Form M for all imports, through an authorised dealer",
+   "result": "confirmed (PAAR sentence in the explanation not opened)",
+   "source": "https://gtbank.com/business-banking/international-trade/imports-exports/form-m"
+  },
+  {
+   "ids": [
+    "PRM101-145"
+   ],
+   "item": "Nigeria Customs Service Act 2023 repealed CEMA",
+   "result": "confirmed (signing date and advance rulings in the explanation not seen)",
+   "source": "https://www.mondaq.com/nigeria/international-trade-investment/1748818/the-nigerian-customs-service-act-2023-in-perspective-a-critical-legal-review"
+  }
+ ]
+}

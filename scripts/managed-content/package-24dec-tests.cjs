@@ -3,9 +3,9 @@
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const path = require('node:path')
-const { ACTOR, COURSES, ENGINE_MIGRATION, PREFIX } = require('./package-24dec-config.cjs')
+const { ACTOR, COURSES, ENGINE_MIGRATION, PREFIX, RETIRE_MIGRATION } = require('./package-24dec-config.cjs')
 const { KINDS } = require('./package-24dec.cjs')
-const { courseMigrationSql, engineSql } = require('./package-24dec-sql.cjs')
+const { courseMigrationSql, engineSql, retireSql } = require('./package-24dec-sql.cjs')
 const { uuidV5 } = require('./source-manifest.cjs')
 
 const ROOT = path.resolve(__dirname, '../..')
@@ -26,6 +26,7 @@ declare
   created uuid[] := (select array_agg(c.id) from public.courses c
     where exists (select 1 from public.managed_content_items i where i.course_id = c.id and i.created_by = package)
       and not exists (select 1 from public.managed_content_items i where i.course_id = c.id and i.created_by <> package));
+  touched uuid[] := (select array_agg(distinct item_id) from public.managed_content_publications where acted_by = package);
 begin
   delete from public.managed_content_publications p using public.managed_content_items i
     where i.id = p.item_id and package in (p.acted_by, i.created_by);
@@ -37,7 +38,7 @@ begin
         order by r.lock_version desc limit 1),
       (published_revision, published_parent_revision, lock_version) = (select p.revision, p.parent_revision, p.lock_version
         from public.managed_content_publications p where p.item_id = i.id order by p.lock_version desc limit 1)
-    where i.created_by <> package and exists (select 1 from public.managed_content_revisions v where v.item_id = i.id and v.authored_by = package);
+    where i.created_by <> package and i.id = any (touched);
   delete from public.managed_content_revisions where authored_by = package;
   delete from public.managed_content_items where created_by = package and parent_item_id is not null;
   delete from public.managed_content_items where created_by = package;
@@ -101,7 +102,7 @@ function databaseTestSql(plan) {
     'create function pg_temp.listed(p_course uuid) returns integer language sql stable as $$',
     '  select count(*)::integer from public.course_applicability a join public.institutional_courses c on c.id = a.institutional_course_id',
     '  where c.repository_course_id = p_course $$;',
-    'create temporary table seen(course uuid primary key, published text, history text);', '']
+    'create temporary table seen(course uuid primary key, published text, history text, items integer);', '']
   for (const course of rows) {
     const id = quote(course.courseId), label = text => quote(`${course.code}: ${text}`), call = action => `private.apply_package_course('${course.rule}', '${action}')`
     const now = state.courses.find(row => row.courseId === course.courseId).kinds
@@ -110,7 +111,7 @@ function databaseTestSql(plan) {
       `  ${quote(JSON.stringify(Object.fromEntries(KINDS.filter(kind => now[kind].length).map(kind => [kind, now[kind].length]))))}::jsonb, ${label('publishes every item of hers and every one it had')});`,
       `select is((select count(*)::int from public.managed_content_items a join public.managed_content_items q on q.id = a.parent_item_id where a.course_id = ${id}`,
       `  and a.published_revision is not null and a.published_parent_revision is distinct from q.published_revision), 0, ${label('every answer and rubric follows its published question')});`,
-      `insert into seen values (${id}, pg_temp.published(${id}), pg_temp.history());`,
+      `insert into seen values (${id}, pg_temp.published(${id}), pg_temp.history(), (select count(*) from public.managed_content_items where course_id = ${id}));`,
       `select is(${call('apply')}, 'unchanged', ${label('applied already')});`,
       `select is(pg_temp.history(), (select history from seen where course = ${id}), ${label('and nothing is written again')});`,
       `select is(${call('rollback')}, 'rolled-back', ${label('rolls back')});`,
@@ -123,7 +124,18 @@ function databaseTestSql(plan) {
     }
     lines.push(`select is(${call('apply')}, 'applied', ${label('applies again')});`,
       `select is(pg_temp.published(${id}), (select published from seen where course = ${id}), ${label('and publishes the same')});`,
-      `select is((select count(*)::int from public.managed_content_items where course_id = ${id}), ${Object.values(now).reduce((sum, list) => sum + list.length, 0)}, ${label('no item twice')});`)
+      `select is((select count(*)::int from public.managed_content_items where course_id = ${id}), (select items from seen where course = ${id}), ${label('no item twice')});`)
+    const retired = course.items.filter(entry => entry.retire)
+    if (retired.length) {
+      lines.push(`select is((select count(*)::int from public.managed_content_items where id = any (${uuids(retired.map(entry => entry.itemId))}) and published_revision is null and approved_revision = current_revision), ${retired.length}, ${label('the topic that goes is off the site, its item and history there')});`,
+        `select is((select jsonb_agg((r.payload->>'number')::int order by i.position) from public.managed_content_items i join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision`,
+        `  where i.course_id = ${id} and i.kind = 'note'), ${quote(JSON.stringify(now.note.map((_row, index) => index + 1)))}::jsonb, ${label('the topics are numbered one after another, in the order of the page')});`,
+        'savepoint retired;',
+        `insert into public.managed_content_revisions(item_id, revision, payload, authored_by) select item_id, revision + 1, payload, gen_random_uuid() from public.managed_content_revisions where item_id = '${retired[0].itemId}' and revision = ${retired[0].base};`,
+        `update public.managed_content_items set current_revision = current_revision + 1 where id = '${retired[0].itemId}';`,
+        `select throws_ok($$select ${call('rollback')}$$, 'P0001', ${quote(`${course.rule}: publication differs from the expected source`)}, ${label('an operator\'s edit of the topic that went is not published over')});`,
+        'rollback to savepoint retired;')
+    }
     if (course.catalogue) {
       lines.push(`select is((select jsonb_build_array(c.id, c.course_code, c.display_title, c.is_free) from public.institutional_courses c where c.repository_course_id = ${id}),`,
         `  ${quote(JSON.stringify([course.catalogue.id, course.code, course.title, false]))}::jsonb, ${label('its catalogue row, a paid course')});`,
@@ -146,12 +158,13 @@ function databaseTestSql(plan) {
       `  where d.key = ${quote(department)} and l.key = ${quote(level)} and p.key = ${quote(period)}), array[${[...had, ...codes].sort().map(quote).join(', ')}]::text[], ${quote(`${key}: exactly the owner's courses`)});`)
   }
   for (const course of rows.filter(row => row.copyOf)) {
-    const source = rows.find(row => row.code === course.copyOf)
+    const source = rows.find(row => row.code === course.copyOf), kinds = (course.absent ?? []).length ? " and i.kind <> 'course_overview'" : ''
+    // A source's link to its own withdrawn theory question ('theory') is not on a copy.
     lines.push(`-- ${course.code} is ${course.copyOf} under its own code.`,
-      `select is((select md5(string_agg(i.kind || i.source_key || md5((r.payload - 'title')::text), ',' order by i.kind, i.source_key)) from public.managed_content_items i`,
-      `  join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision where i.course_id = ${quote(course.courseId)}),`,
-      `  (select md5(string_agg(i.kind || i.source_key || md5((r.payload - 'title')::text), ',' order by i.kind, i.source_key)) from public.managed_content_items i`,
-      `  join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision where i.course_id = ${quote(source.courseId)}),`,
+      `select is((select md5(string_agg(i.kind || i.source_key || md5((r.payload - 'title' - 'theory')::text), ',' order by i.kind, i.source_key)) from public.managed_content_items i`,
+      `  join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision where i.course_id = ${quote(course.courseId)}${kinds}),`,
+      `  (select md5(string_agg(i.kind || i.source_key || md5((r.payload - 'title' - 'theory')::text), ',' order by i.kind, i.source_key)) from public.managed_content_items i`,
+      `  join public.managed_content_revisions r on r.item_id = i.id and r.revision = i.published_revision where i.course_id = ${quote(source.courseId)}${kinds}),`,
       `  ${quote(`${course.code}: every question, topic and answer is ${course.copyOf}'s`)});`)
   }
   // What it refuses: on a course the site had, with an item it revises, and on a new one.
@@ -249,7 +262,8 @@ function studentsTestSql(plan) {
 function moduleOutputs(outputs, plan, banks) {
   const { coursesModule, sectionsModule } = require('./official-banks.cjs')
   const { EXAM_QUESTIONS } = require('./official-banks/decisions.cjs')
-  const entries = plan.courses.map(({ code, contentKey, sections, catalogue, title, units, minutes }) => ({ code, slug: contentKey, sections,
+  // A course with no practice questions (ACC121) is on none of them.
+  const entries = plan.courses.filter(course => (COURSES.find(row => row.code === course.copyOf) ?? course).expected.questions).map(({ code, contentKey, sections, catalogue, title, units, minutes }) => ({ code, slug: contentKey, sections,
     ...(catalogue ? { course: { title, level: Number(catalogue.level.slice(0, 3)), semester: catalogue.period === 'second-semester' ? 2 : 1, units,
       examQuestions: EXAM_QUESTIONS, examMinutes: minutes } } : {}) }))
   for (const [name, module] of [['official-bank-sections.ts', sectionsModule], ['official-bank-courses.ts', coursesModule]]) {
@@ -281,6 +295,10 @@ const REVIEWED = [
   ['human-resource-information-systems model_answer theory-answer:EHR311-T002 ', 'database', 'database software among the elements of an HR information system'],
   ['human-resource-information-systems model_answer theory-answer:EHR311-T002 ', 'server', 'servers among the hardware of an HR information system'],
   ['human-resource-information-systems model_answer theory-answer:EHR311-T012 ', 'database', "IPPIS, the federal government's payroll and personnel database"],
+  ['introduction-sociology-1 note guide-topic:7 ', 'unverified', 'gossip as spreading unverified information about others'],
+  ['introduction-sociology-1 model_answer theory-answer:SOC101-T015 ', 'AI', 'job loss through automation and AI, a problem of technology'],
+  ['entrepreneurship-innovation theory_question theory:ENT211-T004 ', 'self-assessment', "the entrepreneur's self-assessment profile the course teaches"],
+  ['entrepreneurship-innovation model_answer theory-answer:ENT211-T004 ', 'self-assessment', "the entrepreneur's self-assessment profile the course teaches"],
 ]
 function reviewed(source) {
   const open = "\n  // The owner's package of 24 Dec 2026: the words its courses teach.\n", list = /(const REVIEWED = \[\n[\s\S]*?)\n\]\n/
@@ -313,11 +331,14 @@ function seeded() {`, where)
   })
   edit(at('lib/campus-bot/chat-memory.test.cjs'), source => {
     const where = 'chat-memory'
+    // Its first version (PR 2) counted no topic that goes.
+    source = source.replace(/\n\/\/ The guide topics of the owner's package of 24 Dec 2026's new courses[\s\S]*?(?=\ntest\('every currently published topic)/, '')
     source = pin(source, "\ntest('every currently published topic", `
-// The guide topics of the owner's package of 24 Dec 2026's new courses, a copy's among them.
+// The guide topics of the owner's package of 24 Dec 2026's new courses, a copy's among them, less those it takes off the site.
 const { COURSES: PACKAGE_24DEC } = ${config}
 const PACKAGE_TOPICS = PACKAGE_24DEC.filter(course => course.catalogue)
   .reduce((sum, course) => sum + (PACKAGE_24DEC.find(row => row.code === course.copyOf) ?? course).expected.topics, 0)
+  - PACKAGE_24DEC.reduce((sum, course) => sum + Object.keys((PACKAGE_24DEC.find(row => row.code === course.copyOf) ?? course).retired ?? {}).length, 0)
 
 test('every currently published topic`, where)
     return source.replaceAll('  assert.equal(report.topics, 1006)', '  assert.equal(report.topics, 1006 + PACKAGE_TOPICS)')
@@ -348,11 +369,14 @@ function storedTexts() {
   return (stored ??= readStoredTexts())
 }
 function readStoredTexts() {\n`, where)
+    source = source.replace(/  \/\/ The owner's package of 24 Dec 2026: every topic, home page and theory item[\s\S]*?(?=  const texts = \[\]\n)/, '')
     return pin(source, '  const texts = []\n', `  // The owner's package of 24 Dec 2026: every topic, home page and theory item it adds or revises.
   const package24 = require(path.join(root, 'scripts/managed-content/package-24dec.cjs'))
   for (const course of package24.packagePlan(calc20.publishedWithUpdate(after13A, update20)).courses) {
-    for (const row of course.items.filter(entry => STUDY_KINDS.includes(entry.kind))) published.set(row.itemId,
-      { course: course.contentKey, kind: row.kind, sourceKey: row.sourceKey, payload: row.after })
+    for (const row of course.items.filter(entry => STUDY_KINDS.includes(entry.kind))) {
+      if (row.retire) published.delete(row.itemId)
+      else published.set(row.itemId, { course: course.contentKey, kind: row.kind, sourceKey: row.sourceKey, payload: row.after })
+    }
   }
   const texts = []\n`, where)
   })
@@ -361,7 +385,7 @@ function readStoredTexts() {\n`, where)
 /** Everything the package writes, after every earlier layer's outputs. `banks` are the bank imports, for the app's lists. */
 function addOutputs(outputs, plan, banks) {
   undoOutputs(outputs)
-  outputs.push([path.join(MIGRATIONS, ENGINE_MIGRATION), engineSql()], ...plan.courses.map(course => [path.join(MIGRATIONS, course.migration), courseMigrationSql(course)]),
+  outputs.push([path.join(MIGRATIONS, ENGINE_MIGRATION), engineSql()], [path.join(MIGRATIONS, RETIRE_MIGRATION), retireSql()], ...plan.courses.map(course => [path.join(MIGRATIONS, course.migration), courseMigrationSql(course)]),
     [path.join(TESTS, `${PREFIX}.test.sql`), databaseTestSql(plan)], [path.join(TESTS, `${PREFIX}_students.test.sql`), studentsTestSql(plan)])
   moduleOutputs(outputs, plan, banks)
   appPins(outputs)

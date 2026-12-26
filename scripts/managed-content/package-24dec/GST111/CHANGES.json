@@ -1,0 +1,6105 @@
+{
+ "course": "GST111",
+ "changes": [
+  {
+   "id": "LIVE-ROW-111",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer contradicts itself.",
+   "old": {
+    "explanation": "A paragraph should have at least three sentences; single-sentence paragraphs are rare. Two sentences is too few, since paragraphs of only two or three sentences risk inadequate development."
+   },
+   "new": {
+    "explanation": "A paragraph should have at least three sentences; single-sentence paragraphs are rare. Two sentences is too few to state one idea, support it and round it off."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 7 (\"write a minimum of three sentences in a paragraph\")",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-197",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typos in options C and D.",
+   "old": {
+    "options": {
+     "C": "Making assertions and statement that guide the speakers speech",
+     "D": "Keeping quite so that the speaker is not distracted"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "Making assertions and statements that guide the speaker's speech",
+     "D": "Keeping quiet so that the speaker is not distracted"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-198",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Apostrophes added in options A and D.",
+   "old": {
+    "options": {
+     "A": "The listener dictates the pace and speed of the speakers delivery",
+     "D": "Examining the speakers attitude and comportment"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "The listener dictates the pace and speed of the speaker's delivery",
+     "D": "Examining the speaker's attitude and comportment"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-201",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typos in options A and B.",
+   "old": {
+    "options": {
+     "A": "Conducting surveys of course outlines and topic before hand",
+     "B": "Making intelligent speculations about the lecturers sources"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "Conducting surveys of course outlines and topic beforehand",
+     "B": "Making intelligent speculations about the lecturer's sources"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-209",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "\"Systemic\" corrected to \"Systematic\".",
+   "old": {
+    "options": {
+     "D": "Systemic and orderly"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "Systematic and orderly"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-211",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "All of the above: appropriate words, good paragraphing, coherence and standard writing conventions"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision on all/none answers",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-214",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "The narrative essay has all but one of the following feature"
+   },
+   "new": {
+    "question": "The narrative essay has all but one of the following features"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-218",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "All of the above: punctuation, capitalization, spelling and letter shapes"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision on all/none answers",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-226",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem number agreement; apostrophe in option B.",
+   "old": {
+    "question": "Prescribed text usually",
+    "options": {
+     "B": "Constitute the lecturers sole sources"
+    }
+   },
+   "new": {
+    "question": "Prescribed texts usually",
+    "options": {
+     "B": "Constitute the lecturer's sole sources"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-228",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Apostrophe in option D.",
+   "old": {
+    "options": {
+     "D": "Students educational experience may be balanced"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "Students' educational experience may be balanced"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-229",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing word in option B.",
+   "old": {
+    "options": {
+     "B": "It reduces the stress campus rigors"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "It reduces the stress of campus rigours"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-231",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-232",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Garbled stem put right.",
+   "old": {
+    "question": "The dictionary contain all but information on"
+   },
+   "new": {
+    "question": "The dictionary contains information on all but"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-243",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Apostrophe added in the stem. Option C \"University\" is left as it is: it is how the past paper prints it, it is plainly wrong, and the explanation already deals with it.",
+   "old": {
+    "question": "One of these is a punctuation mark used in dialogue after a speakers name"
+   },
+   "new": {
+    "question": "One of these is a punctuation mark used in dialogue after a speaker's name"
+   },
+   "finding_severity": "typo",
+   "source": "Drive past papers gst-105.pdf Q50 and Gst 105 Test Questions.pdf Q98 (both print \"University\")",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-244",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Real person's name removed from the explanation (it is the author of a book cited in the Study Session 9 reference list).",
+   "old": {
+    "explanation": "(the example of initials used a real person's name; not repeated here)"
+   },
+   "new": {
+    "explanation": "example of initials is now \"A. B. Okoro\""
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 9 references; RULES check 10",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-245",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Spelling of option C; option D now names the mark.",
+   "old": {
+    "options": {
+     "C": "Aprostrophe",
+     "D": "Quotation"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "Apostrophe",
+     "D": "Quotation marks"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-247",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself; apostrophe added in option A. Key D unchanged.",
+   "old": {
+    "options": {
+     "A": "Authors name & year of publication",
+     "D": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "Author's name & year of publication",
+     "D": "All of the above: author, year, title, place of publication and publisher"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision; read of item",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-254",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "'humble:"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: 'humble"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-255",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "Com'plaint:"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: com'plaint"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-256",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "con'cern"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: con'cern"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-257",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "pro'fessor"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: pro'fessor"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-258",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "indi'cation"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: indi'cation"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-259",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Instruction written into the stem (the past paper gives it once above the group of questions). Key unchanged.",
+   "old": {
+    "question": "'capitalism"
+   },
+   "new": {
+    "question": "Choose the word that has the same stress pattern as the given word: 'capitalism"
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper gst-105.pdf Q62-70 heading \"…that has the SAME STRESS PATTERNS as the one set out at beginning\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-278",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-285",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation now matches the options and the course definition.",
+   "old": {
+    "explanation": "Summarising is a note-taking or writing skill. Listening involves receiving, attending to, understanding and responding."
+   },
+   "new": {
+    "explanation": "Listening is made up of receiving, perceiving and decoding the meaning of spoken words, so A, B and C are components. Summarising is a note-taking skill, so D is the answer."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 1",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-303",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-304",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the text\".",
+   "old": {
+    "explanation": "The text explicitly notes that standard, day-to-day conversations with peers and acquaintances do not require the rigorous attention of a lecture, classifying them as \"informal listening\"."
+   },
+   "new": {
+    "explanation": "Ordinary day-to-day conversations with people around you are informal listening, so D is correct. Formal listening (B) belongs to specific settings such as the classroom, and total and partial (A, C) are not types of listening."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 1",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-306",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the curriculum\".",
+   "old": {
+    "explanation": "The curriculum explicitly ties effective note-taking to active listening. Note-taking complements and reinforces what is absorbed through listening during a lecture."
+   },
+   "new": {
+    "explanation": "Note-taking complements listening: you cannot remember everything you hear, so you record the main points while you listen. So D is correct."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 1",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-307",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-308",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-309",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the curriculum\".",
+   "old": {
+    "explanation": "The curriculum formally categorizes listening into \"informal\" (casual conversations) and \"formal\" (academic lectures requiring rigorous attention)."
+   },
+   "new": {
+    "explanation": "Listening is of two kinds: formal (specific settings such as the classroom) and informal (normal conversations), so D is correct."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 1",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-317",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typos in options B and C.",
+   "old": {
+    "options": {
+     "B": "Listening make us philosophers, in that it prepare our minds to understand the meaning of topics being taught",
+     "C": "Listening simply put, is the ability to hear, and it's important because weust hear before we speak"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "Listening makes us philosophers, in that it prepares our minds to understand the meaning of topics being taught",
+     "C": "Listening simply put, is the ability to hear, and it's important because we must hear before we speak"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-326",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"all of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "all of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "all of the above: persuade, convince and sell an idea"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-331",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Writing Skills I: The Paragraph"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-333",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of these\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of these"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of these: meanings, pronunciation, context of usage and spelling"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-334",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_is used to introduce a list"
+   },
+   "new": {
+    "question": "__________is used to introduce a list"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-336",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-340",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills II: Comprehension and Summary"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-347",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "The main purpose of reading is to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ a written material."
+   },
+   "new": {
+    "question": "The main purpose of reading is to ____________ a written material."
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-350",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "None of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "None of the above: books, chapters and web pages can all be cited"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-353",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo.",
+   "old": {
+    "question": "Identify the incorrectly spellled word below"
+   },
+   "new": {
+    "question": "Identify the incorrectly spelled word below"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-355",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "The \"period\" is also written as \\_\\_\\_\\_\\_\\_\\_\\_\\_ in punctuation"
+   },
+   "new": {
+    "question": "The \"period\" is also written as _________ in punctuation"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-357",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Arrangement in the library catalogue is in \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ order"
+   },
+   "new": {
+    "question": "Arrangement in the library catalogue is in __________ order"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-359",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Wrong sentence removed from the explanation (long and short vowels also differ in quality). Key C unchanged.",
+   "old": {
+    "explanation": "A colon-like mark written after a vowel symbol is a length mark showing that the vowel is long, as in the contrast between /i:/ in seat and /I/ in sit, so C is correct. It changes only the length, not the quality of the sound. Aspiration (D) and labialisation (A) are different features of consonants, and colony (B) is not a phonetic term at all."
+   },
+   "new": {
+    "explanation": "A colon-like mark written after a vowel symbol is a length mark showing that the vowel is long, as in the contrast between /i:/ in seat and /I/ in sit, so C is correct. Aspiration (D) and labialisation (A) are different features of consonants, and colony (B) is not a phonetic term at all."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Class note Study Session 2 (tense/lax: \"qualitative differences over and above the quantitative\")",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-359",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-362",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-367",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Interrogative sentences \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_"
+   },
+   "new": {
+    "question": "Interrogative sentences __________________"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-368",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-369",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-370",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "The main function of \\_\\_\\_\\_\\_\\_\\_\\_ is to separate independent clause"
+   },
+   "new": {
+    "question": "The main function of ________ is to separate independent clause"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-376",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Arrangement of materials on the shelves is done using\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_"
+   },
+   "new": {
+    "question": "Arrangement of materials on the shelves is done using__________"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-379",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Apostrophes are used \\_\\_\\_\\_\\_\\_\\_\\_"
+   },
+   "new": {
+    "question": "Apostrophes are used ________"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-380",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"all of these\" option now states the answer itself. Key C unchanged.",
+   "old": {
+    "options": {
+     "C": "all of these"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "all of these: every pair listed is an irregular noun"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-385",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Listening Skills"
+   },
+   "new": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-388",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"Both A and D\" option now states the answer itself. Key B unchanged.",
+   "old": {
+    "options": {
+     "B": "Both A and D"
+    },
+    "explanation": "The Research and Bibliographic Department, known as the Gandhi Library, holds research materials including PhD theses and old and current newspapers dating back to 1930, so B, which combines A and D, is correct. Choosing A or D alone leaves out the other holding. Law books (C) are not what this department is known for."
+   },
+   "new": {
+    "options": {
+     "B": "Both PhD theses and old and current newspapers"
+    },
+    "explanation": "The Research and Bibliographic Department, known as the Gandhi Library, holds research materials including PhD theses and old and current newspapers dating back to 1930, so B, which names both, is correct. Choosing A or D alone leaves out the other holding. Law books (C) are not what this department is known for."
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision; class note Study Session 12",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-395",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"none of these\" option now states the answer itself. Key C unchanged.",
+   "old": {
+    "options": {
+     "C": "none of these"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "none of these: all three are steps"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-397",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills I: The Paragraph"
+   },
+   "new": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-400",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-409",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Vocabulary Development"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-412",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-413",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation described option D wrongly.",
+   "old": {
+    "explanation": "The correct spelling is sheriff, with one r and two f's, so A is correct. Option B doubles the r and drops an f, C drops an f, and D doubles both the r and the f, so all three are misspellings."
+   },
+   "new": {
+    "explanation": "The correct spelling is sheriff, with one r and two f's, so A is correct. Option B doubles the r and drops an f, C drops an f, and D doubles the r, so all three are misspellings."
+   },
+   "finding_severity": "unclear",
+   "source": "letter count in code",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-419",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"Both C and D\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "Both C and D"
+    },
+    "explanation": "Information sources fall into two categories: primary sources (first-hand accounts such as original research reports, diaries or novels) and secondary sources (works that analyse or explain a primary source). So the correct choice is A, which combines C and D. Choosing C or D alone leaves out the other category, and B (tertiary) is not one of the two categories."
+   },
+   "new": {
+    "options": {
+     "A": "Both primary and secondary"
+    },
+    "explanation": "Information sources fall into two categories: primary sources (first-hand accounts such as original research reports, diaries or novels) and secondary sources (works that analyse or explain a primary source). So the correct choice is A, which names both. Choosing C or D alone leaves out the other category, and B (tertiary) is not one of the two categories."
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision; class note Study Session 12",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-420",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Declarative sentences end with a/an \\_\\_\\_\\_\\_"
+   },
+   "new": {
+    "question": "Declarative sentences end with a/an _____"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-444",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option D (\"open/cosed\"). The question itself is kept although it repeats LIVE-ROW-387.",
+   "old": {
+    "options": {
+     "D": "open/cosed"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "open/close"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-445",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo; explanation no longer refers to \"the curriculum\".",
+   "old": {
+    "question": "Wowels cannot be articulated when the lips are -----------------",
+    "explanation": "English vowels are officially described by three lip postures: rounded, spread, and neutral. \"Pursed\" is not an accepted phonetic category in the curriculum."
+   },
+   "new": {
+    "question": "Vowels cannot be articulated when the lips are -----------------",
+    "explanation": "English vowels are described by three lip postures: rounded, spread and neutral. Pursed is not one of them, so C is correct."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 2",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-447",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option D.",
+   "old": {
+    "options": {
+     "D": "dipththongs"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "diphthongs"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-448",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem punctuation and capital letter.",
+   "old": {
+    "question": "In English ……. Is one of the best ways to acquire new words."
+   },
+   "new": {
+    "question": "In English, ……. is one of the best ways to acquire new words."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-448",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-453",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray full stop removed.",
+   "old": {
+    "explanation": "In English phonology, closing diphthongs glide toward a higher, closer vowel position (ending in /ɪ/ or /ʊ/). Centering diphthongs glide toward the center of the mouth, ending in the schwa (/ə/). Therefore, a closing diphthong never ends in a schwa. ."
+   },
+   "new": {
+    "explanation": "In English phonology, closing diphthongs glide toward a higher, closer vowel position (ending in /ɪ/ or /ʊ/). Centering diphthongs glide toward the center of the mouth, ending in the schwa (/ə/). Therefore, a closing diphthong never ends in a schwa."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-454",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-458",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer says pursed lips completely block the airflow. Key D unchanged.",
+   "old": {
+    "explanation": "English vowels are officially described by three lip postures: rounded, spread, and neutral. \"Pursed\" completely obstructs the airflow, preventing proper vowel articulation."
+   },
+   "new": {
+    "explanation": "English vowels are described by three lip postures: rounded, spread and neutral. Pursed is not one of them, so D is correct."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Class note Study Session 2, degree of lip rounding",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-463",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "None of the above"
+    },
+    "explanation": "The lungs, glottis and tongue are all organs of speech, so none of the above."
+   },
+   "new": {
+    "options": {
+     "D": "None of the above: all three are organs of speech"
+    },
+    "explanation": "The lungs, glottis and tongue are all organs of speech, so D, none of the above, is the answer."
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-469",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Wrong phonetic symbol in option B (/ɵ/ is a vowel symbol; the dental fricative is /θ/).",
+   "old": {
+    "options": {
+     "B": "/ɵ/"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "/θ/"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "IPA chart; the item's own explanation",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-473",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options kept as in the past paper; explanation now shows why rib cage is preferred to thorax. Key D unchanged.",
+   "old": {
+    "explanation": "The lungs are housed in the rib cage."
+   },
+   "new": {
+    "explanation": "The lungs are sponge-like tissues housed within the rib cage, which protects them, so D is the answer expected. Thorax (B) is the wider chest region that contains the rib cage, so rib cage is the more exact term; the larynx (C) holds the vocal folds and the spinal cord (A) is part of the nervous system."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 2 (\"housed within the rib cage\"); Drive GST111 TEST COMPILATION and GST 105 TEST BANK (same four options)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-483",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-489",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option B.",
+   "old": {
+    "options": {
+     "B": "Coplement of the noun"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "Complement of the noun"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-492",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-510",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "new": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-512",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-514",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem punctuation.",
+   "old": {
+    "question": "In scanning a reading material. the reader seeks to --------------------"
+   },
+   "new": {
+    "question": "In scanning a reading material, the reader seeks to --------------------"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-516",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-517",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Information Retrieval Tools"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-523",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-524",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All\" option now states the answer itself. Key B unchanged.",
+   "old": {
+    "options": {
+     "B": "All"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "All: numbers, graphs and charts, and texts"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-524",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-529",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-533",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "options": {
+     "A": "Get out\\!",
+     "B": "Look out\\!",
+     "D": "Oh, my goodness\\!"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "Get out!",
+     "B": "Look out!",
+     "D": "Oh, my goodness!"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-543",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "Which clause patterns is reflected in this sentence : Kofi became the president."
+   },
+   "new": {
+    "question": "Which clause pattern is reflected in this sentence: Kofi became the president."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-546",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-554",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-560",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" option now states the answer itself. Key B unchanged.",
+   "old": {
+    "options": {
+     "B": "None of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "None of the above: we read for more than one purpose"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-560",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills I: The Paragraph"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-586",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stress mark moved to the right syllable (antecedent is stressed on the third syllable). Key A unchanged.",
+   "old": {
+    "question": "In the word \"an.TE.ce.dent,\" the stressed syllable is marked by:",
+    "explanation": "In an.TE.ce.dent, the stressed syllable stands out through higher pitch, among other cues."
+   },
+   "new": {
+    "question": "In the word \"an.te.CE.dent,\" the stressed syllable is marked by:",
+    "explanation": "In an.te.CE.dent, the stressed syllable stands out through higher pitch, among other cues."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Standard dictionary transcription /ˌæntɪˈsiːdnt/; class note Study Session 3 names the word without marking its stress",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-589",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Hyphen restored in the suffix.",
+   "old": {
+    "question": "The suffix \" ette\" in \"cigarette\" is a:"
+   },
+   "new": {
+    "question": "The suffix \"-ette\" in \"cigarette\" is a:"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-595",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Spelling of balloon in option A.",
+   "old": {
+    "options": {
+     "A": "\"baLOON\""
+    }
+   },
+   "new": {
+    "options": {
+     "A": "\"balLOON\""
+    }
+   },
+   "finding_severity": "typo",
+   "source": "dictionary spelling",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-596",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray \"A.\" removed from option B.",
+   "old": {
+    "options": {
+     "B": "A. stress-moving"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "stress-moving"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-597",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray \"A.\" and stray space removed from options.",
+   "old": {
+    "options": {
+     "B": "stress- conserving",
+     "D": "A. stress-moving"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "stress-conserving",
+     "D": "stress-moving"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-603",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing word \"function\" added to the stem.",
+   "old": {
+    "question": "When one's intonation betrays his emotion on the subject matter, it is said to have performed a/an -------------------."
+   },
+   "new": {
+    "question": "When one's intonation betrays his emotion on the subject matter, it is said to have performed a/an ------------------- function."
+   },
+   "finding_severity": "typo",
+   "source": "compare LIVE-ROW-772",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-605",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing word \"function\" added to the stem.",
+   "old": {
+    "question": "When one's intonation betrays their emotion on the subject matter, it is said to perform a/an _______."
+   },
+   "new": {
+    "question": "When one's intonation betrays their emotion on the subject matter, it is said to perform a/an _______ function."
+   },
+   "finding_severity": "typo",
+   "source": "compare LIVE-ROW-772",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-616",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "All of the above."
+    }
+   },
+   "new": {
+    "options": {
+     "D": "All of the above: polar questions, polite requests and requests for repetition"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-626",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "A verb which always occurs with an object is a/an \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ verb."
+   },
+   "new": {
+    "question": "A verb which always occurs with an object is a/an _____________ verb."
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-627",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Parentheses are used to enclose\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ within a sentence"
+   },
+   "new": {
+    "question": "Parentheses are used to enclose____________ within a sentence"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-630",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of these\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of these"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of these: date of birth, place of birth and career achievements"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-631",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-646",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer calls Africa Who's Who a one-country source; it now uses the course grouping. Key B unchanged.",
+   "old": {
+    "explanation": "International Who's Who is a universal and current biographical source, because it covers notable people from all over the world and is kept up to date. Options A and D describe sources limited to one country, such as Africa Who's Who or Newswatch Who's Who. Option C, 'international and local', is not a category used for biographical sources."
+   },
+   "new": {
+    "explanation": "International Who's Who is a universal and current biographical source, because it covers notable people from all over the world and is kept up to date. Options A and D point to the other group, national and local sources, such as Africa Who's Who or Newswatch Who's Who. Option C, 'international and local', is not a category used for biographical sources."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Class note Study Session 12, Biographical Sources",
+   "review": "improved",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-654",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of these\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of these"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of these: each one describes a bibliography"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-663",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "new": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-669",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-670",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-673",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "Any of these can be used as method of saving information materials retrieved from an electronic source EXCEPT \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_"
+   },
+   "new": {
+    "question": "Any of these can be used as method of saving information materials retrieved from an electronic source EXCEPT __________"
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-673",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-674",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-676",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"all of the above\" option now states the answer itself. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "all of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "all of the above: empirical methods, critique and rationalisation"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-682",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-689",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Writing Skills I: The Paragraph"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-696",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-698",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of these\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of these"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of these: print, non-print and audio-visual resources"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-700",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-703",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-704",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "How many forms does state-of-being verbs and action verbs have"
+   },
+   "new": {
+    "question": "How many forms do state-of-being verbs and action verbs have?"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-706",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing space in option D.",
+   "old": {
+    "options": {
+     "D": "havinga wide span of recognition."
+    }
+   },
+   "new": {
+    "options": {
+     "D": "having a wide span of recognition."
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-709",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Information Retrieval Tools"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-715",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question; the editor's note is gone. Key D unchanged.",
+   "old": {
+    "question": "Mr. Dokunboh thanked the lady. (Note: intended underline is \"the lady\")"
+   },
+   "new": {
+    "question": "In the sentence \"Mr. Dokunboh thanked the lady\", the underlined phrase \"the lady\" is the ..."
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-736",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Spelling of option C.",
+   "old": {
+    "options": {
+     "C": "foreward"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "foreword"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "dictionary",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-737",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-738",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation now supports the key. Key D unchanged.",
+   "old": {
+    "explanation": "Both highlighting and underlining are methods used during the reading process to physically mark out important ideas for later review."
+   },
+   "new": {
+    "explanation": "Highlighting is the system of identifying and marking out the important ideas in a text as you read, so D is correct. Underlining (B) is simply one way of doing that marking, study reading (A) is a whole method of reading and paraphrasing (C) is restating ideas in your own words."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 4 (\"Highlight key points… a system of highlighting or underlining\")",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-739",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-741",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation rewritten to open with the answer; reference to \"the curriculum\" removed.",
+   "old": {
+    "explanation": "Options B, C, and D are standard reading misconceptions taught against in the curriculum (you don't read a math textbook the way you read a novel; not everything is equally important). Option A is factually possible (especially during skimming/scanning) and is the only mathematically correct statement here."
+   },
+   "new": {
+    "explanation": "A reader can reach about 600 words per minute, the speed a university student should aim for by the end of the programme, so A is correct. Options B, C and D are the common misconceptions about reading: you do not need to read everything, texts cannot all be read the same way, and not everything on a page is equally important."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 4",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-745",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "Which clause patterns is reflected in this sentence : The man bought his wife a present."
+   },
+   "new": {
+    "question": "Which clause pattern is reflected in this sentence: The man bought his wife a present."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-747",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Doubled word in option A.",
+   "old": {
+    "options": {
+     "A": "an initial capital letter and a a final full stop"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "an initial capital letter and a final full stop"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-754",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "One of these is not a Correlative conjunctions"
+   },
+   "new": {
+    "question": "One of these is not a correlative conjunction"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-765",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question. Key D unchanged.",
+   "old": {
+    "question": "The man jogs regularly."
+   },
+   "new": {
+    "question": "In the sentence \"The man jogs regularly\", the word \"regularly\" is a/an ..."
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-768",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-769",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-771",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills I: Strategies for Effective Reading"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-772",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Speaking Skills II: The Syllable, Stress and Intonation"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-778",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"all of the above\" option now states the answer itself. Key B unchanged.",
+   "old": {
+    "options": {
+     "B": "all of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "all of the above: both rationalisation and critique"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-782",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation listed the tape recorder as an audio-visual aid; it is an audio aid. Key A unchanged.",
+   "old": {
+    "explanation": "Electronic books, electronic journals, electronic images, library software and CD-ROMs are non-print resources, managed by the Automation Section and accessed in the E-Library (A). Audio-visual resources (C) refer to aids like projectors, televisions and tape recorders, and B and D wrongly include print materials."
+   },
+   "new": {
+    "explanation": "Electronic books, electronic journals, electronic images, library software and CD-ROMs are non-print resources, managed by the Automation Section and accessed in the E-Library (A). Audio-visual resources (C) refer to aids like LCD projectors, televisions and VCD players, and B and D wrongly include print materials."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Class note Study Session 12, 12.6 Audiovisual Resources",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-792",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "Which clause patterns is reflected in this sentence : Jesus wept."
+   },
+   "new": {
+    "question": "Which clause pattern is reflected in this sentence: Jesus wept."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-796",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing word in stem.",
+   "old": {
+    "question": "Voicing occurs as a result the ------------------ of the vocal folds."
+   },
+   "new": {
+    "question": "Voicing occurs as a result of the ------------------ of the vocal folds."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-800",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray backslashes removed (they showed in front of the blank line, the exclamation mark or the asterisk).",
+   "old": {
+    "question": "The asterisk sign (\\*) in a search is known as ............."
+   },
+   "new": {
+    "question": "The asterisk sign (*) in a search is known as ............."
+   },
+   "finding_severity": "typo",
+   "source": "read of item; same defect in all 14 questions",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-814",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Speaking Skills I: The Sounds of English"
+   },
+   "new": {
+    "topic": "Reading Skills III: Study Reading"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-818",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Missing space in stem.",
+   "old": {
+    "question": "Not waiting for the lecture to end before drawing yourconclusion on the content suggests --------------"
+   },
+   "new": {
+    "question": "Not waiting for the lecture to end before drawing your conclusion on the content suggests --------------"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-820",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem grammar.",
+   "old": {
+    "question": "Which clause patterns is reflected in this sentence : The priest pronounced the couple man and wife."
+   },
+   "new": {
+    "question": "Which clause pattern is reflected in this sentence: The priest pronounced the couple man and wife."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-841",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option A.",
+   "old": {
+    "options": {
+     "A": "erpressions are paraphrased with new words"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "expressions are paraphrased with new words"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-843",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Reading Skills II: Comprehension and Summary"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-845",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "ANSWER CHANGED from C to D: 3S3R is a real study-reading method; 3RQS is the made-up one. Explanation rewritten.",
+   "old": {
+    "answer": "C",
+    "explanation": "SQ3R and PQRST are standard, established study reading techniques taught in the curriculum. The others are distractors. Let students know to look for the fake acronyms."
+   },
+   "new": {
+    "answer": "D",
+    "explanation": "3RQS is not a study-reading technique, so D is the answer. SQ3R (Survey, Question, Read, Recall, Review), PQRST (Preview, Question, Read, Summary, Test) and 3S3R (Survey, Study-read, Speech-read; Recite, Reflect, Recollect) are all recognised methods."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 6, 6.3.3 \"The 3S3R and OK4R Techniques\"",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-854",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"none of the above\" option now states the answer itself. Key C unchanged.",
+   "old": {
+    "options": {
+     "C": "none of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "none of the above: all three are steps"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-855",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "ANSWER CHANGED from D to A. The course rule is that a new paragraph starts when you end your introduction, so D cannot be the exception; A is. Explanation rewritten. Listed in QUESTIONS.json for confirmation.",
+   "old": {
+    "answer": "D",
+    "explanation": "Once a topic sentence introduces an idea, you must remain in that same paragraph to explain, illustrate, and provide details for that idea before starting a new one."
+   },
+   "new": {
+    "answer": "A",
+    "explanation": "A new paragraph is started when you begin a new idea (C), when you want to contrast information (B) and when you end your introduction (D). Once the essay has been concluded there is nothing more to begin, so A is the case in which a new paragraph is not called for."
+   },
+   "finding_severity": "doubtful",
+   "source": "Class note Study Session 7, 7.8 \"How Do I Know When to Start a New Paragraph?\"",
+   "review": "improved",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-871",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Garbled stem put right. Topic label corrected.",
+   "old": {
+    "question": "When a word is long word is shortened to make it less awkward for speech, it is referred to as a………"
+   },
+   "new": {
+    "question": "When a long word is shortened to make it less awkward for speech, it is referred to as a………"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-871",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-877",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options were broken (\"Local and local\", \"A & B\") and two were equally right. Rewritten so the marked option gives the full course answer. Key B unchanged. Topic label corrected.",
+   "old": {
+    "options": {
+     "A": "Local and local",
+     "B": "Universal and current",
+     "C": "A & B",
+     "D": "National and local"
+    },
+    "explanation": "In library classification, biographical sources are categorized by geography (Universal/International, National, Local) and by time (Current, Retrospective). \"Universal and current\" correctly identifies two of these distinct categories."
+   },
+   "new": {
+    "options": {
+     "A": "Universal and current only",
+     "B": "Universal and current, and national and local",
+     "C": "Primary and secondary",
+     "D": "National and local only"
+    },
+    "explanation": "Biographical sources are categorised into two groups: universal and current (for example International Who's Who and Webster's Biographical Dictionary) and national and local (for example Africa Who's Who and Newswatch Who's Who). B is the only option that gives both groups; A and D each give one, and primary and secondary (C) is how information sources in general are divided."
+   },
+   "finding_severity": "doubtful",
+   "source": "Class note Study Session 12: \"Biographical sources are categorized into: universal and current, national and local\"",
+   "review": "improved",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-877",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-881",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "new": {
+    "topic": "Vocabulary Development"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-883",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of the above."
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of the above: meanings, pronunciation, context of usage and spelling."
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-886",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem asked for largest then smallest while every option gives the smallest (morpheme) first; stem order corrected. Typo in option B. Key D unchanged.",
+   "old": {
+    "question": "The largest grammatical unit in English is the------and the smallest is the ---------",
+    "options": {
+     "B": "MMorpheme---------- lexis."
+    }
+   },
+   "new": {
+    "question": "The smallest grammatical unit in English is the------and the largest is the ---------",
+    "options": {
+     "B": "Morpheme---------- lexis."
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "Class note hierarchy: morpheme → word → phrase → clause → sentence",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-887",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stray \"[No]\" removed and prefix written as un-. Options kept as in the past paper; the explanation now says why derivational is preferred to bound. Key D unchanged.",
+   "old": {
+    "question": "The prefix –un in the word \"unreliable\" can be described as a [No] --------- morpheme.",
+    "explanation": "Bound morphemes like \"un-\" are derivational because they significantly alter the core meaning of the root word (changing 'reliable' to its negative opposite)."
+   },
+   "new": {
+    "question": "The prefix un- in the word \"unreliable\" can be described as a/an --------- morpheme.",
+    "explanation": "The prefix un- cannot stand alone, so it is a bound morpheme, and more exactly a derivational one, because it makes a new word with the opposite meaning (reliable, unreliable). Derivational is the most specific description, so D is the answer. It is not inflectional (A), since it does not mark tense or number, and it is not free (B)."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 9; Drive past paper (same options)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-890",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem kept as in the past paper; explanation rewritten so it no longer contradicts the stem. Key B unchanged.",
+   "old": {
+    "explanation": "While \"persistent\" has a positive connotation, \"stubborn\" carries a negative connotative meaning indicating an unreasonable refusal to change one's mind."
+   },
+   "new": {
+    "explanation": "Stubborn carries a negative connotation (an unreasonable refusal to change), so B is the only pair in which the two words are not both positive; persistent is its positive partner. In each of the other pairs both words are positive."
+   },
+   "finding_severity": "doubtful",
+   "source": "Class note Study Session 9 (exercise on word pairs with positive connotation)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-893",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo. Topic label corrected.",
+   "old": {
+    "question": "The first reading of a passaage is often targeted at ----------------"
+   },
+   "new": {
+    "question": "The first reading of a passage is often targeted at ----------------"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-893",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Vocabulary Development"
+   },
+   "new": {
+    "topic": "Reading Skills II: Comprehension and Summary"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-895",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo.",
+   "old": {
+    "question": "How may morphemes can be found in the word \"boyish\"?"
+   },
+   "new": {
+    "question": "How many morphemes can be found in the word \"boyish\"?"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-897",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the text\". Topic label corrected.",
+   "old": {
+    "explanation": "The text explicitly notes that anyone found guilty of copyright infringement is \"liable to prosecution under the law\"."
+   },
+   "new": {
+    "explanation": "Anyone who infringes copyright is liable to prosecution under the law, so C is correct. Killing or automatically jailing the offender is not what the law provides."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 15",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-897",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Vocabulary Development"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-898",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo.",
+   "old": {
+    "question": "The words Inflectional and Derivational are used to described sub-groups of which grammatical unit?"
+   },
+   "new": {
+    "question": "The words Inflectional and Derivational are used to describe sub-groups of which grammatical unit?"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-900",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Editor's note removed from the explanation.",
+   "old": {
+    "explanation": "A thesaurus specifically focuses on providing synonymous terms and antonyms rather than general definitions. (Advise students that C is the most academically precise answer)."
+   },
+   "new": {
+    "explanation": "A thesaurus specifically focuses on providing synonymous terms and antonyms rather than general definitions."
+   },
+   "finding_severity": "rule",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-903",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options A and D were identical (\"Across\"); D replaced with a misspelling. Explanation opens with the answer. Key A unchanged.",
+   "old": {
+    "options": {
+     "D": "Across"
+    },
+    "explanation": "Testing orthography. The correct spelling uses one 'c' and two 's's."
+   },
+   "new": {
+    "options": {
+     "D": "Accross"
+    },
+    "explanation": "\"Across\" is spelled with one c and a double s, so A is correct. The other three are misspellings."
+   },
+   "finding_severity": "unclear",
+   "source": "code check of options",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-904",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Vocabulary Development"
+   },
+   "new": {
+    "topic": "Reading Skills II: Comprehension and Summary"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-905",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem order corrected to match the options (morpheme first). Key A unchanged.",
+   "old": {
+    "question": "The largest grammatical unit in English is the ______ and the smallest is the ______."
+   },
+   "new": {
+    "question": "The smallest grammatical unit in English is the ______ and the largest is the ______."
+   },
+   "finding_severity": "unclear",
+   "source": "as LIVE-ROW-886",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-912",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"all of the above\" option now states the answer itself. Key C unchanged.",
+   "old": {
+    "options": {
+     "C": "all of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "all of the above: every pair listed is an irregular noun"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-914",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question (the underlining was lost). Key unchanged.",
+   "old": {
+    "question": "My mother cooks very well."
+   },
+   "new": {
+    "question": "What type of adverb is 'very well' in the sentence: My mother cooks very well?"
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-917",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Option A (\"My sister ran away\") was also intransitive; replaced with a transitive sentence so only D is correct. Explanation extended. Key D unchanged.",
+   "old": {
+    "options": {
+     "A": "My sister ran away"
+    },
+    "explanation": "Intransitive verbs do not take a direct object. \"Cried\" stands completely alone without an object receiving the action."
+   },
+   "new": {
+    "options": {
+     "A": "My sister kicked the ball"
+    },
+    "explanation": "An intransitive verb has a subject but no object. In \"The baby cried\" nothing receives the action, so D is correct. Kicked (A) and ate (B) each take an object, and is (C) is a linking verb followed by a complement."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 10 (transitive vs intransitive: \"The baby slept\")",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-918",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked option read \"Gradeable ad non-gradeable\"; tall, taller, tallest are gradable only. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "Gradeable ad non-gradeable"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "Gradable"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 10, Gradable and Non-gradable Adjectives",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-919",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question. Key unchanged.",
+   "old": {
+    "question": "She walks briskly."
+   },
+   "new": {
+    "question": "What type of adverb is 'briskly' in the sentence: She walks briskly?"
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-922",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question. Key unchanged.",
+   "old": {
+    "question": "Tade travelled to Ibadan."
+   },
+   "new": {
+    "question": "What type of adverbial is 'to Ibadan' in the sentence: Tade travelled to Ibadan?"
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-926",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-927",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem now names the words that were underlined. Key unchanged.",
+   "old": {
+    "question": "Mr. Dokunboh donated some books. The underlined word is"
+   },
+   "new": {
+    "question": "Mr. Dokunboh donated some books. \"Some books\" is the __________."
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-929",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem made into a question. Key unchanged.",
+   "old": {
+    "question": "Mr. Dokunboh thanked the lady."
+   },
+   "new": {
+    "question": "Mr. Dokunboh thanked the lady. \"The lady\" is the __________."
+   },
+   "finding_severity": "unclear",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-934",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-935",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked option read \"Gradeable and non-gradeable\"; tall, taller, tallest are gradable only. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "Gradeable and non-gradeable"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "Gradable"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 10",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-939",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation corrected: it said \"several\" is not an indefinite pronoun, which is wrong. Options and key A kept as in the past paper (see QUESTIONS.json).",
+   "old": {
+    "explanation": "\"Everyone,\" \"anyone,\" and \"someone\" are standard indefinite pronouns. \"Several\" is typically categorized as an indefinite determiner/quantifier."
+   },
+   "new": {
+    "explanation": "All four words can be used as indefinite pronouns, but someone, anyone and everyone are the singular \"-one\" forms, while several is plural and is also used as a determiner (several books). Several is therefore the odd one out, and A is the answer expected."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 10 (plural indefinite pronouns: \"both, several, few…\"); Drive GST111 TEST COMPILATION (same four options)",
+   "review": "improved",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-942",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Option D repeated the marked answer in reverse order (\"syntax and morphology\"); replaced so only one option is correct. Key C unchanged.",
+   "old": {
+    "options": {
+     "D": "syntax and morphology"
+    }
+   },
+   "new": {
+    "options": {
+     "D": "syntax and semantics"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "comparison of options",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-945",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key A unchanged. Topic label corrected.",
+   "old": {
+    "options": {
+     "A": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of the above: each one describes a bibliography"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-945",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Information Retrieval Tools"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-946",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Doubled word in stem.",
+   "old": {
+    "question": "There are are how many basic clause patterns in the English simple sentence"
+   },
+   "new": {
+    "question": "There are how many basic clause patterns in the English simple sentence?"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-948",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options B and C were imperatives too (\"Do walk quickly\", \"let's go to France\"); replaced so only A is imperative. Capital letter added in A. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "take the bus home",
+     "B": "Do walk quickly",
+     "C": "let’s go to France"
+    },
+    "explanation": "An imperative sentence issues a direct command or request, typically with the subject \"you\" implied. \"Take the bus home\" is the clearest example of a standard imperative structure."
+   },
+   "new": {
+    "options": {
+     "A": "Take the bus home",
+     "B": "He walks quickly.",
+     "C": "Are we going to France?"
+    },
+    "explanation": "An imperative sentence gives a directive with the subject \"you\" understood, as in \"Take the bus home\", so A is correct. \"He walks quickly\" is a statement, \"Are we going to France?\" is a question and \"I don't believe that!\" is an exclamation."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 11 (directives include suggesting: \"Let's go by bus\")",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-950",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation no longer refers to \"the text\".",
+   "old": {
+    "explanation": "The text explicitly defines grammar as the system of rules determining how words are formed and combined to make sentences, summarizing it as \"the study of sentence structure\"."
+   },
+   "new": {
+    "explanation": "Grammar is the system of rules that determines how words are formed and combined into sentences; in short, it is the study of sentence structure, so C is correct."
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 10 introduction",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-951",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem now names the clause (nothing was underlined); explanation opens with the answer and says why C is preferred to D. Options kept. Key C unchanged.",
+   "old": {
+    "question": "The banks which had failed to comply were sanctioned. The underlined word in this sentence is:",
+    "explanation": "Assuming \"which had failed to comply\" is underlined, it is a restrictive relative clause because it provides essential, identifying information about exactly which banks were sanctioned, and is not set off by commas."
+   },
+   "new": {
+    "question": "The banks which had failed to comply were sanctioned. The clause \"which had failed to comply\" is a/an:",
+    "explanation": "\"Which had failed to comply\" is a restrictive relative clause, so C is correct: it identifies which banks were sanctioned and is not set off by commas. \"Relative clause\" (D) is true but less exact, so the more specific label is the answer."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 11 (defining/restrictive relative clause)",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-952",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option A. Topic label corrected.",
+   "old": {
+    "options": {
+     "A": "experessions"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "expressions"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-952",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-959",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Grammar II: Clauses and Sentences"
+   },
+   "new": {
+    "topic": "Writing Skills II: Essay Writing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-960",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "ANSWER CHANGED from C to D (SVA). Explanation rewritten.",
+   "old": {
+    "answer": "C",
+    "explanation": "Subject (The plane) + Verb (took) + Object/Particle (off) + Adverbial of time (at noon). Advise students that SVOA or SVA are the likely keyed options depending on the examiner)."
+   },
+   "new": {
+    "answer": "D",
+    "explanation": "The plane is the subject, took off is the verb (a phrasal verb with no object) and at noon is an adverbial of time, so the pattern is SVA (D). SVOA (C) would need an object, and there is none."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 11: \"S V A  The plane took off at eight o'clock.\"",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-964",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options A \"False\" and D \"True\" (left over from another question) replaced with real distractors. Key C unchanged.",
+   "old": {
+    "options": {
+     "A": "False",
+     "D": "True"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "Journal",
+     "D": "Dictionary"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "Drive past paper prints the same broken options; class note Study Session 12 audio-visual aids",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-965",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "ANSWER CHANGED from A to B. The checker reported only the typo \"setion\". On review the item also had two right options (A PhD thesis, D newspapers) and a broken combined option \"A & C\" (in the past paper's own order it meant theses and newspapers). Option B now states that answer. Same content as LIVE-ROW-388.",
+   "old": {
+    "question": "The research and bibliographic setion of the library houses..........",
+    "options": {
+     "B": "A & C"
+    },
+    "answer": "A",
+    "explanation": "The Research and Bibliographic section of the UNILAG Library (the Mahatma Gandhi Library) specifically houses postgraduate research materials like PhD theses, dissertations, and government papers."
+   },
+   "new": {
+    "question": "The research and bibliographic section of the library houses..........",
+    "options": {
+     "B": "PhD theses and old & current newspapers"
+    },
+    "answer": "B",
+    "explanation": "The Research and Bibliographic Department (the Gandhi Library) holds PhD theses of the University and old and current newspapers going back to 1930, together with government papers, so B, which names both, is correct. A and D each give only one of the two, and law books (C) are not among its listed holdings."
+   },
+   "finding_severity": "typo",
+   "source": "Class note Study Session 12: the department holds \"newspapers (old and current) dated to as far back as 1930 … PhD theses from the University\"",
+   "review": "own",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-966",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Broken option \"a & b\" replaced by the answer it stood for; explanation no longer says there are three categories. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "a & b"
+    },
+    "explanation": "Information sources are officially divided into primary, secondary, and tertiary sources."
+   },
+   "new": {
+    "options": {
+     "A": "Primary and secondary"
+    },
+    "explanation": "Information sources are divided into two categories: primary sources (first-hand accounts) and secondary sources (works that analyse or explain a primary source), so A is correct. Tertiary (B) is not one of the two categories, and C and D each give only one of them."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 12: \"categorized into two distinct areas namely Primary and Secondary\"",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-967",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation called \"Ocean\" a proper noun, which is wrong; rewritten on the concrete/abstract test. Key B unchanged. Topic label corrected.",
+   "old": {
+    "explanation": "\"Ocean\" (capitalized here), \"John\", and \"Kaduna\" function as proper nouns. \"mathematics\" is a common noun (uncapitalized) identifying a general field of study."
+   },
+   "new": {
+    "explanation": "Mathematics is an abstract noun, something you cannot see or touch, so B is the odd one out. Ocean, John and Kaduna all name concrete things: a body of water, a person and a place."
+   },
+   "finding_severity": "doubtful",
+   "source": "Class note Study Session 10, sub-classes of nouns",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-967",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "new": {
+    "topic": "Grammar I: Word Classes and Phrases"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-968",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All of the above\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All of the above"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All of the above: date of birth, place of birth and career achievements"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-969",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option C.",
+   "old": {
+    "options": {
+     "C": "Geographical soures"
+    }
+   },
+   "new": {
+    "options": {
+     "C": "Geographical sources"
+    }
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-971",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked option \"A, B & C\" (which referred to itself) now states the answer. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "A, B & C"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All three: print, non-print and audio-visual resources"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 12",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-972",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options were broken (\"Local& local\", \"A & B\") and two were equally right. Rewritten so the marked option gives the full course answer. Key C unchanged.",
+   "old": {
+    "options": {
+     "A": "Local& local",
+     "B": "A & B",
+     "C": "Universal and current",
+     "D": "National and local"
+    },
+    "explanation": "In library classification, biographical sources (like Who's Who) are categorized by geography (Universal/International, National, Local) and by time (Current, Retrospective). \"Universal and current\" correctly identifies two of these distinct categories."
+   },
+   "new": {
+    "options": {
+     "A": "Universal and current only",
+     "B": "Primary and secondary",
+     "C": "Universal and current, and national and local",
+     "D": "National and local only"
+    },
+    "explanation": "Biographical sources are categorised into two groups: universal and current (for example International Who's Who and Webster's Biographical Dictionary) and national and local (for example Africa Who's Who and Newswatch Who's Who). C is the only option that gives both groups; A and D each give one, and primary and secondary (B) is how information sources in general are divided."
+   },
+   "finding_severity": "doubtful",
+   "source": "Class note Study Session 12",
+   "review": "improved",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-973",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Capital letters and plural in stem.",
+   "old": {
+    "question": "University of lagos phD thesis and government papers can be found in ..........."
+   },
+   "new": {
+    "question": "University of Lagos PhD theses and government papers can be found in ..........."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-974",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"All\" option now states the answer itself. Key A unchanged.",
+   "old": {
+    "options": {
+     "A": "All"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "All: periodical, book and newspaper indexes"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "BUILD_RULES owner decision",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-978",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "new": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-982",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Broken option \"a & b\" (which pointed at Primary and Tertiary) replaced by the answer it stood for; editor's note removed from the explanation. Key D unchanged.",
+   "old": {
+    "options": {
+     "D": "a & b"
+    },
+    "explanation": "Academic information is fundamentally classified by its proximity to original research into Primary sources and Secondary sources. (The original test layout assigns Primary and Secondary to options A and B)."
+   },
+   "new": {
+    "options": {
+     "D": "Primary and secondary"
+    },
+    "explanation": "Information sources are divided into two categories: primary sources (first-hand accounts) and secondary sources (works that analyse or explain a primary source), so D is correct. Tertiary (B) is not one of the two categories, and A and C each give only one of them."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 12",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-983",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked option \"A, B & C\" (which referred to itself) now states the answer. Key B unchanged.",
+   "old": {
+    "options": {
+     "B": "A, B & C"
+    }
+   },
+   "new": {
+    "options": {
+     "B": "All three: print, non-print and audio-visual resources"
+    }
+   },
+   "finding_severity": "rule",
+   "source": "Class note Study Session 12",
+   "review": "improved",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-984",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "ANSWER CHANGED from A to D. Not reported by the checkers; found on review. Option D \"A & C\" (theses and newspapers) was the right answer, and it now states the answer itself. Same content as LIVE-ROW-388.",
+   "old": {
+    "options": {
+     "D": "A & C"
+    },
+    "answer": "A",
+    "explanation": "The Research and Bibliographic section of the UNILAG Library (the Mahatma Gandhi Library) specifically houses postgraduate research materials like PhD theses and government papers."
+   },
+   "new": {
+    "options": {
+     "D": "Both PhD theses and old and current newspapers"
+    },
+    "answer": "D",
+    "explanation": "The Research and Bibliographic Department (the Gandhi Library) holds PhD theses of the University and old and current newspapers going back to 1930, together with government papers, so D, which names both, is correct. A and C each give only one of the two, and law books (B) are not among its listed holdings."
+   },
+   "finding_severity": "wrong answer",
+   "source": "Class note Study Session 12",
+   "review": "own",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-985",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation claimed primary sources are the most reliable; corrected. Key D unchanged.",
+   "old": {
+    "explanation": "Primary sources are the original, unedited data or firsthand accounts, making them the most direct and reliable evidence. Secondary sources interpret or filter that primary data, making them one step removed."
+   },
+   "new": {
+    "explanation": "False, so D is correct. Neither type is more reliable in itself: a primary source is a first-hand account, a secondary source analyses or explains it, and which one you use depends on the topic."
+   },
+   "finding_severity": "wrong fact",
+   "source": "Class note Study Session 12, Sources of Information",
+   "review": "agree",
+   "group": "answer"
+  },
+  {
+   "id": "LIVE-ROW-1006",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Information Retrieval Tools"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-1007",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo (\"In –text\").",
+   "old": {
+    "question": "In –text citation appears in the manuscript"
+   },
+   "new": {
+    "question": "In-text citation appears in the manuscript"
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-1011",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Stem typo.",
+   "old": {
+    "question": "An offence of self-plagiarism is said to have been commited if .........."
+   },
+   "new": {
+    "question": "An offence of self-plagiarism is said to have been committed if .........."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-1012",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-1013",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Explanation tidied (it began with a small letter and said \"ellipses or et al.\"). Key A follows the class note and is unchanged.",
+   "old": {
+    "explanation": "works with more than six authors require listing the first six, followed by ellipses or \"et al.\" to indicate the remaining authors."
+   },
+   "new": {
+    "explanation": "In the reference list the first six authors are named and et al. replaces the rest, so A is correct."
+   },
+   "finding_severity": "typo",
+   "source": "Class note Study Session 15: \"If there are more than 6 authors do not list any names after the 6th, write et al. in their place\"",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-1014",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Option C \"ALA\" was also not a referencing style; replaced with \"APA\" so only B is correct. Explanation updated. Key B unchanged.",
+   "old": {
+    "options": {
+     "C": "ALA"
+    },
+    "explanation": "MLA (Modern Language Association) and Harvard are standard academic citation styles. NLA stands for the Nigerian Library Association, which is a professional body, not a referencing style."
+   },
+   "new": {
+    "options": {
+     "C": "APA"
+    },
+    "explanation": "NLA is the Nigerian Library Association, a professional body and not a referencing style, so B is the answer. MLA, APA and Harvard are all referencing styles."
+   },
+   "finding_severity": "unclear",
+   "source": "Class note Study Session 15 (referencing styles)",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "LIVE-ROW-1015",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Topic label corrected (the question belongs to another topic of the guide).",
+   "old": {
+    "topic": "Style Manual: Citation and Referencing"
+   },
+   "new": {
+    "topic": "Understanding the Library, Information Resources and Use"
+   },
+   "finding_severity": "rule",
+   "source": "guide topic where the point is taught",
+   "review": "agree",
+   "group": "topic"
+  },
+  {
+   "id": "LIVE-ROW-1016",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Typo in option B; explanation opens with the answer.",
+   "old": {
+    "options": {
+     "B": "Havard refence style"
+    },
+    "explanation": "APA, MLA, and Harvard are standard, globally recognized referencing styles taught in the curriculum. \"Toronto reference Style\" acts as the distractor."
+   },
+   "new": {
+    "options": {
+     "B": "Harvard reference style"
+    },
+    "explanation": "There is no Toronto referencing style, so A is the answer. APA, MLA and Harvard are real referencing styles."
+   },
+   "finding_severity": "typo",
+   "source": "read of item",
+   "review": "agree",
+   "group": "wording"
+  },
+  {
+   "id": "Home page: About this course",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Exam-format claim replaced with the standard line.",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "rule",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Topic 2: Manner of articulation",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "One line added explaining \"seven groups\".",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "unclear",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Topic 3: Restrictions",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "/hɑːʃ/ (a real word, \"harsh\") corrected to /hɑːsh/ with the reason for each unacceptable form.",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "wrong fact",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Topic 3: Syntactic criterion",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "AUgust (adj) corrected to AUgust (n) / auGUST (adj); stray \"...\" removed.",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "wrong fact",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Topic 3: Phonological criterion",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "baLOON corrected to balLOON.",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "typo",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Topic 9: Neologism row",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "\"nice (once foolish)\" brought into line with the class note (\"pretending to be good\").",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "class material differs",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "Home page; Topics 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Short points added for every confirmed guide-coverage gap (GUIDE_FIX_LIST items 7 to 19), including a \"Search strategies\" lesson in Topic 13 built from Study Session 14.",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "guide coverage",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "All topics: layout",
+   "file": "GUIDE_FIX_LIST.md",
+   "what_changed": "Check on the platform for the standard headings and for a repeated opening paragraph (GUIDE_FIX_LIST item 20).",
+   "old": "see GUIDE_FIX_LIST.md",
+   "new": "see GUIDE_FIX_LIST.md",
+   "finding_severity": "rule",
+   "source": "Class notes, Study Sessions 1-15 (Drive folder \"GST111 (Communication in English)\"); guide_live_export.txt"
+  },
+  {
+   "id": "LIVE-ROW-830",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Marked \"None of the above\" replaced: each option now states a type of MCQ option, and only B (the zero answer) is right. Answer letter unchanged.",
+   "old": {
+    "options": {
+     "A": "All of the above",
+     "B": "None of the above",
+     "C": "Both a and b",
+     "D": "Only a"
+    },
+    "explanation": "A \"zero answer\" is an option such as \"none of the above\"."
+   },
+   "new": {
+    "options": {
+     "A": "Options that are only partly correct",
+     "B": "Options such as \"none of the above\" or \"don't know\"",
+     "C": "Options that are logically true but not stated in the text",
+     "D": "Options that the writer suggests but the text does not confirm"
+    },
+    "explanation": "A \"zero answer\" is an option such as \"none of the above\" or \"don't know\": it gives no content of its own as the answer. Partly correct answers, answers that are logically true but not in the text, and answers the writer suggests but the text does not confirm are the other MCQ traps."
+   },
+   "finding_severity": "rule",
+   "source": "final_checks section 3 (marked none-of-the-above); guide Reading Skills II, MCQ traps: \"zero answers\" (none of the above, don't know)"
+  },
+  {
+   "id": "LIVE-ROW-497",
+   "file": "GST111_Question_Bank.json",
+   "what_changed": "Options that differed only by letter case are labelled so they are clearly distinct; correct content and answer letter unchanged.",
+   "old": {
+    "options": {
+     "A": "CHALlenge/chalLENGE",
+     "B": "CHALlenge/CHALlenge",
+     "C": "CHALLENGE/challenge",
+     "D": "chalLENGE/CHALlenge"
+    }
+   },
+   "new": {
+    "options": {
+     "A": "CHALlenge/chalLENGE (first syllable for the noun, second for the verb)",
+     "B": "CHALlenge/CHALlenge (first syllable for both)",
+     "C": "CHALLENGE/challenge (whole word stressed for the noun, no stress for the verb)",
+     "D": "chalLENGE/CHALlenge (second syllable for the noun, first for the verb)"
+    }
+   },
+   "finding_severity": "unclear",
+   "source": "final_checks section 3 (options differing only by letter case)"
+  },
+  {
+   "id": "Study guide: full platform files",
+   "file": "GST111_Study_Guide_Platform_Files/T0.md to T14.md",
+   "what_changed": "The study guide is now supplied as full platform files (T0 home page, T1 to T14 one per topic), transcribed word for word from the live guide of 22 December 2026, with every edit in GUIDE_FIX_LIST.md (items 1 to 20) already applied. Layout (item 20): each topic opens with 'What you must know', each lesson opens with 'Must know', and the repeated first paragraph of each topic is removed. The live guide has no one-minute recaps and none were written. The home page's empty 'How you're assessed' heading was removed after its only line was deleted under item 1.",
+   "old": "live study guide (platform export of 22 December 2026, 50 pages); no editable guide files",
+   "new": "GST111_Study_Guide_Platform_Files/T0.md to T14.md (14 topics, 74 lessons) replacing the live guide",
+   "finding_severity": "rule",
+   "source": "Live guide PDF of 22 December 2026; GUIDE_FIX_LIST.md",
+   "review": "agree",
+   "group": "guide"
+  }
+ ],
+ "held": [
+  {
+   "id": "LIVE-ROW-443",
+   "finding": "unclear",
+   "why": "The four phonetic symbols are lost (\"/?,?,?,?/\") in every copy of the past paper in Drive, so the original cannot be restored with certainty. Left unchanged.",
+   "recommendation": "Restore as /θ, ð, ʃ, ʒ/ and change option D \"consonants\" to \"nasals\", or remove the question."
+  },
+  {
+   "id": "LIVE-ROW-975",
+   "finding": "doubtful",
+   "why": "Options overlap (Google is in three of them) and the original options could not be found in any Drive past paper. Left unchanged.",
+   "recommendation": "Remove unless the original paper is found."
+  },
+  {
+   "id": "LIVE-ROW-880",
+   "finding": "doubtful",
+   "why": "The class note gives only one use of the colon (to introduce a list), so the key D cannot be confirmed; the explanation also admits a colon does separate a title from a subtitle. Left unchanged.",
+   "recommendation": "Keep key D only if the lecturer's answer is known; otherwise remove."
+  },
+  {
+   "id": "LIVE-ROW-1010",
+   "finding": "unclear",
+   "why": "The class note supports both C (\"use the title\") and D (its own example cites title, year and page). Left unchanged with key C.",
+   "recommendation": "Confirm the lecturer's key; D matches the class note example most closely."
+  },
+  {
+   "id": "LIVE-ROW-260",
+   "finding": "guide coverage",
+   "why": "No course material says who provides the course outline, so key C (lecturers) cannot be confirmed. Left unchanged; no guide line added.",
+   "recommendation": "Keep key C."
+  }
+ ],
+ "kept_as_class_material": [
+  {
+   "id": "LIVE-ROW-557",
+   "item": "Explanation: \"nice, which once meant pretending to be good\"",
+   "class_version": "Class note Study Session 9 table: nice, old meaning \"pretending to be good\"",
+   "outside_version": "Etymology: nice once meant foolish/ignorant",
+   "action": "Question unchanged. The guide (which says \"foolish\") is brought into line with the class note: see GUIDE_FIX_LIST item 6."
+  },
+  {
+   "id": "LIVE-ROW-534",
+   "item": "Explanation and guide: LC letters \"O, X and Y are reserved\"",
+   "class_version": "Class note Study Session 13: \"O, X and Y are reserved for future expansion\"",
+   "outside_version": "The published LC scheme leaves I, O, W, X and Y unused",
+   "action": "Unchanged."
+  },
+  {
+   "id": "LIVE-ROW-870",
+   "item": "Key A (semi-colon) for the mark that separates \"phrases and clauses which occur in a series\"",
+   "class_version": "Class note Study Session 8 uses exactly this wording for the semi-colon (\"…which occur in a series and which already have internal commas\")",
+   "outside_version": "General usage: the comma also separates items in a series",
+   "action": "Unchanged."
+  },
+  {
+   "id": "LIVE-ROW-1013",
+   "item": "Key A: more than six authors, list six then et al.",
+   "class_version": "Class note Study Session 15 (APA 6th edition table)",
+   "outside_version": "APA 7th edition lists up to 20 authors",
+   "action": "Key unchanged; explanation tidied only."
+  },
+  {
+   "id": "Guide Topic 12: Africana collection",
+   "item": "\"old newspapers back to 1930 (West African Pilot)\"",
+   "class_version": "Class note Study Session 12: \"dated to as far back as 1930 (West Africa pilot…)\"",
+   "outside_version": "The West African Pilot was founded in 1937",
+   "action": "Unchanged."
+  },
+  {
+   "id": "Guide Topic 13: Library of Congress classification",
+   "item": "\"O, X, Y reserved\"",
+   "class_version": "Class note Study Session 13",
+   "outside_version": "I, O, W, X, Y unused",
+   "action": "Unchanged."
+  },
+  {
+   "id": "Guide Topic 14: APA style",
+   "item": "APA 6th edition rules (3 to 5 authors in full at first citation; place of publication; \"Retrieved … from\")",
+   "class_version": "Class note Study Session 15: \"at present, it is in its 6th edition\"",
+   "outside_version": "APA 7th edition (2019)",
+   "action": "Unchanged."
+  }
+ ],
+ "rejected": [
+  {
+   "id": "LIVE-ROW-869",
+   "why": "Low-confidence finding that option B (\"…taking History\") is also wrongly capitalised. Capitalising a subject name is common and arguable; A (\"nfl\") is the only clear error, so the key is safe. No change."
+  },
+  {
+   "id": "LIVE-ROW-557",
+   "why": "Checker wanted \"pretending to be good\" changed to \"foolish\". The class note itself gives \"pretending to be good\", so the explanation stays (listed under kept_as_class_material)."
+  },
+  {
+   "id": "LIVE-ROW-243 (option C)",
+   "why": "Checker wanted option C \"University\" replaced. Both Drive copies of the past paper print \"University\"; it is plainly wrong and already handled in the explanation. Only the apostrophe in the stem was fixed."
+  },
+  {
+   "id": "LIVE-ROW-870",
+   "why": "Checker wanted \"and already contain commas\" added to the stem. The stem follows the class note wording for the semi-colon, so it stays (kept as class material)."
+  },
+  {
+   "id": "Guide Topic 14 APA \"Update\" line",
+   "why": "Optional line on APA 7th edition not added: the class note teaches the 6th edition and APA 7 (2019) is not a 2025-2026 change."
+  }
+ ],
+ "exact_repeats_kept": [
+  [
+   "LIVE-ROW-303",
+   "LIVE-ROW-308"
+  ],
+  [
+   "LIVE-ROW-387",
+   "LIVE-ROW-444"
+  ],
+  [
+   "LIVE-ROW-387",
+   "LIVE-ROW-459"
+  ],
+  [
+   "LIVE-ROW-445",
+   "LIVE-ROW-458"
+  ],
+  [
+   "LIVE-ROW-657",
+   "LIVE-ROW-736"
+  ],
+  [
+   "LIVE-ROW-706",
+   "LIVE-ROW-740"
+  ],
+  [
+   "LIVE-ROW-603",
+   "LIVE-ROW-605"
+  ],
+  [
+   "LIVE-ROW-685",
+   "LIVE-ROW-715"
+  ],
+  [
+   "LIVE-ROW-996",
+   "LIVE-ROW-1003"
+  ]
+ ],
+ "review_of_findings": [
+  {
+   "checker": "bank01",
+   "finding": 0,
+   "id": "LIVE-ROW-211",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 1,
+   "id": "LIVE-ROW-218",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 2,
+   "id": "LIVE-ROW-247",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 3,
+   "id": "LIVE-ROW-244",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 4,
+   "id": "LIVE-ROW-243",
+   "severity": "typo",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 5,
+   "id": "LIVE-ROW-254",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 6,
+   "id": "LIVE-ROW-255",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 7,
+   "id": "LIVE-ROW-256",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 8,
+   "id": "LIVE-ROW-257",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 9,
+   "id": "LIVE-ROW-258",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 10,
+   "id": "LIVE-ROW-259",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 11,
+   "id": "LIVE-ROW-197",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 12,
+   "id": "LIVE-ROW-198",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 13,
+   "id": "LIVE-ROW-201",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 14,
+   "id": "LIVE-ROW-209",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 15,
+   "id": "LIVE-ROW-214",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 16,
+   "id": "LIVE-ROW-226",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 17,
+   "id": "LIVE-ROW-228",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 18,
+   "id": "LIVE-ROW-229",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 19,
+   "id": "LIVE-ROW-232",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 20,
+   "id": "LIVE-ROW-245",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 21,
+   "id": "LIVE-ROW-247",
+   "severity": "typo",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 22,
+   "id": "LIVE-ROW-231",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank01",
+   "finding": 23,
+   "id": "LIVE-ROW-111",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 24,
+   "id": "LIVE-ROW-86",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 25,
+   "id": "LIVE-ROW-88",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 26,
+   "id": "LIVE-ROW-120",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 27,
+   "id": "LIVE-ROW-143",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 28,
+   "id": "LIVE-ROW-166",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 29,
+   "id": "LIVE-ROW-167",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 30,
+   "id": "LIVE-ROW-168",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 31,
+   "id": "LIVE-ROW-169",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 32,
+   "id": "LIVE-ROW-170",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 33,
+   "id": "LIVE-ROW-173",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 34,
+   "id": "LIVE-ROW-174",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 35,
+   "id": "LIVE-ROW-177",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 36,
+   "id": "LIVE-ROW-178",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 37,
+   "id": "LIVE-ROW-179",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 38,
+   "id": "LIVE-ROW-180",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 39,
+   "id": "LIVE-ROW-181",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 40,
+   "id": "LIVE-ROW-182",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 41,
+   "id": "LIVE-ROW-183",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 42,
+   "id": "LIVE-ROW-184",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 43,
+   "id": "LIVE-ROW-203",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 44,
+   "id": "LIVE-ROW-210",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 45,
+   "id": "LIVE-ROW-213",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 46,
+   "id": "LIVE-ROW-217",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 47,
+   "id": "LIVE-ROW-219",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 48,
+   "id": "LIVE-ROW-220",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 49,
+   "id": "LIVE-ROW-221",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 50,
+   "id": "LIVE-ROW-226",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 51,
+   "id": "LIVE-ROW-228",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank01",
+   "finding": 52,
+   "id": "LIVE-ROW-260",
+   "severity": "guide coverage",
+   "decision": "held",
+   "note": ""
+  },
+  {
+   "checker": "bank01",
+   "finding": 53,
+   "id": "LIVE-ROW-233 to LIVE-ROW-242",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 0,
+   "id": "LIVE-ROW-359",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 1,
+   "id": "LIVE-ROW-458",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 2,
+   "id": "LIVE-ROW-443",
+   "severity": "unclear",
+   "decision": "held",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 3,
+   "id": "LIVE-ROW-473",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 4,
+   "id": "LIVE-ROW-413",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 5,
+   "id": "LIVE-ROW-285",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 6,
+   "id": "LIVE-ROW-326",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 7,
+   "id": "LIVE-ROW-333",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 8,
+   "id": "LIVE-ROW-350",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 9,
+   "id": "LIVE-ROW-380",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 10,
+   "id": "LIVE-ROW-388",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 11,
+   "id": "LIVE-ROW-395",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 12,
+   "id": "LIVE-ROW-419",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 13,
+   "id": "LIVE-ROW-463",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 14,
+   "id": "LIVE-ROW-304",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 15,
+   "id": "LIVE-ROW-306",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 16,
+   "id": "LIVE-ROW-309",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 17,
+   "id": "LIVE-ROW-445",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 18,
+   "id": "LIVE-ROW-308",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank02",
+   "finding": 19,
+   "id": "LIVE-ROW-444",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank02",
+   "finding": 20,
+   "id": "LIVE-ROW-445",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank02",
+   "finding": 21,
+   "id": "LIVE-ROW-317",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 22,
+   "id": "LIVE-ROW-353",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 23,
+   "id": "LIVE-ROW-447",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 24,
+   "id": "LIVE-ROW-448",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 25,
+   "id": "LIVE-ROW-453",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 26,
+   "id": "LIVE-ROW-469",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 27,
+   "id": "LIVE-ROW-489",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 28,
+   "id": "LIVE-ROW-514",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank02",
+   "finding": 29,
+   "id": "LIVE-ROW-334, 347, 355, 357, 367, 370, 376, 379, 420",
+   "severity": "typo",
+   "decision": "agree",
+   "note": "Backslashes removed."
+  },
+  {
+   "checker": "bank02",
+   "finding": 30,
+   "id": "LIVE-ROW-278",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 31,
+   "id": "LIVE-ROW-303",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 32,
+   "id": "LIVE-ROW-307",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 33,
+   "id": "LIVE-ROW-308",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 34,
+   "id": "LIVE-ROW-331",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 35,
+   "id": "LIVE-ROW-336",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 36,
+   "id": "LIVE-ROW-340",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 37,
+   "id": "LIVE-ROW-362",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 38,
+   "id": "LIVE-ROW-368",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 39,
+   "id": "LIVE-ROW-369",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 40,
+   "id": "LIVE-ROW-385",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 41,
+   "id": "LIVE-ROW-397",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 42,
+   "id": "LIVE-ROW-400",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 43,
+   "id": "LIVE-ROW-409",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 44,
+   "id": "LIVE-ROW-412",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 45,
+   "id": "LIVE-ROW-454",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 46,
+   "id": "LIVE-ROW-483",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 47,
+   "id": "LIVE-ROW-492",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 48,
+   "id": "LIVE-ROW-510",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 49,
+   "id": "LIVE-ROW-512",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 50,
+   "id": "LIVE-ROW-516",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 51,
+   "id": "LIVE-ROW-517",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank02",
+   "finding": 52,
+   "id": "LIVE-ROW-262",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 53,
+   "id": "LIVE-ROW-263",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 54,
+   "id": "LIVE-ROW-270",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 55,
+   "id": "LIVE-ROW-274",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 56,
+   "id": "LIVE-ROW-324",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 57,
+   "id": "LIVE-ROW-275",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 58,
+   "id": "LIVE-ROW-276",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 59,
+   "id": "LIVE-ROW-281",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 60,
+   "id": "LIVE-ROW-280",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 61,
+   "id": "LIVE-ROW-282",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 62,
+   "id": "LIVE-ROW-310",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 63,
+   "id": "LIVE-ROW-311",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 64,
+   "id": "LIVE-ROW-315",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 65,
+   "id": "LIVE-ROW-314",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 66,
+   "id": "LIVE-ROW-327",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 67,
+   "id": "LIVE-ROW-357",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 68,
+   "id": "LIVE-ROW-377",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 69,
+   "id": "LIVE-ROW-401",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank02",
+   "finding": 70,
+   "id": "LIVE-ROW-406",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 0,
+   "id": "LIVE-ROW-586",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 1,
+   "id": "LIVE-ROW-557",
+   "severity": "wrong fact",
+   "decision": "kept as class material",
+   "note": "Class note gives \"pretending to be good\"."
+  },
+  {
+   "checker": "bank03",
+   "finding": 2,
+   "id": "LIVE-ROW-646",
+   "severity": "wrong fact",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 3,
+   "id": "LIVE-ROW-646",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 4,
+   "id": "LIVE-ROW-738",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 5,
+   "id": "LIVE-ROW-741",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 6,
+   "id": "LIVE-ROW-534",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 7,
+   "id": "LIVE-ROW-715",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 8,
+   "id": "LIVE-ROW-765",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 9,
+   "id": "LIVE-ROW-603",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 10,
+   "id": "LIVE-ROW-596",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 11,
+   "id": "LIVE-ROW-597",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 12,
+   "id": "LIVE-ROW-595",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 13,
+   "id": "LIVE-ROW-589",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 14,
+   "id": "LIVE-ROW-706",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 15,
+   "id": "LIVE-ROW-736",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 16,
+   "id": "LIVE-ROW-747",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 17,
+   "id": "LIVE-ROW-754",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 18,
+   "id": "LIVE-ROW-543, LIVE-ROW-745",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 19,
+   "id": "LIVE-ROW-704",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 20,
+   "id": "LIVE-ROW-533, LIVE-ROW-626, LIVE-ROW-627, LIVE-ROW-673",
+   "severity": "typo",
+   "decision": "agree",
+   "note": "Backslashes removed."
+  },
+  {
+   "checker": "bank03",
+   "finding": 21,
+   "id": "LIVE-ROW-657 / LIVE-ROW-736",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank03",
+   "finding": 22,
+   "id": "LIVE-ROW-706 / LIVE-ROW-740",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank03",
+   "finding": 23,
+   "id": "LIVE-ROW-603 / LIVE-ROW-605",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank03",
+   "finding": 24,
+   "id": "LIVE-ROW-685 / LIVE-ROW-715",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "bank03",
+   "finding": 25,
+   "id": "LIVE-ROW-524, LIVE-ROW-560, LIVE-ROW-616, LIVE-ROW-630, LIVE-ROW-654, LIVE-ROW-676, LIVE-ROW-686, LIVE-ROW-698, LIVE-ROW-778",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 26,
+   "id": "LIVE-ROW-537",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 27,
+   "id": "LIVE-ROW-542",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 28,
+   "id": "LIVE-ROW-565",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 29,
+   "id": "LIVE-ROW-742",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 30,
+   "id": "LIVE-ROW-546, LIVE-ROW-572, LIVE-ROW-574, LIVE-ROW-629",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 31,
+   "id": "LIVE-ROW-669",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 32,
+   "id": "LIVE-ROW-564",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 33,
+   "id": "LIVE-ROW-636",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank03",
+   "finding": 34,
+   "id": "LIVE-ROW-523",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 35,
+   "id": "LIVE-ROW-524",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 36,
+   "id": "LIVE-ROW-529",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 37,
+   "id": "LIVE-ROW-546",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 38,
+   "id": "LIVE-ROW-554",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 39,
+   "id": "LIVE-ROW-560",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank03",
+   "finding": 40,
+   "id": "LIVE-ROW-631",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 41,
+   "id": "LIVE-ROW-674",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 42,
+   "id": "LIVE-ROW-703",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 43,
+   "id": "LIVE-ROW-663",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 44,
+   "id": "LIVE-ROW-669",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 45,
+   "id": "LIVE-ROW-673",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 46,
+   "id": "LIVE-ROW-689",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 47,
+   "id": "LIVE-ROW-696",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 48,
+   "id": "LIVE-ROW-709",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 49,
+   "id": "LIVE-ROW-768",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 50,
+   "id": "LIVE-ROW-769",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 51,
+   "id": "LIVE-ROW-772",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 52,
+   "id": "LIVE-ROW-670",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 53,
+   "id": "LIVE-ROW-682",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 54,
+   "id": "LIVE-ROW-700",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 55,
+   "id": "LIVE-ROW-737",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 56,
+   "id": "LIVE-ROW-739",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank03",
+   "finding": 57,
+   "id": "LIVE-ROW-771",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 0,
+   "id": "LIVE-ROW-845",
+   "severity": "wrong answer",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 1,
+   "id": "LIVE-ROW-960",
+   "severity": "wrong answer",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 2,
+   "id": "LIVE-ROW-939",
+   "severity": "wrong answer",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 3,
+   "id": "LIVE-ROW-966",
+   "severity": "wrong answer",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 4,
+   "id": "LIVE-ROW-982",
+   "severity": "wrong answer",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 5,
+   "id": "LIVE-ROW-887",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 6,
+   "id": "LIVE-ROW-942",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 7,
+   "id": "LIVE-ROW-903",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 8,
+   "id": "LIVE-ROW-917",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 9,
+   "id": "LIVE-ROW-948",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 10,
+   "id": "LIVE-ROW-1014",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 11,
+   "id": "LIVE-ROW-1010",
+   "severity": "unclear",
+   "decision": "held",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 12,
+   "id": "LIVE-ROW-855",
+   "severity": "doubtful",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 13,
+   "id": "LIVE-ROW-870",
+   "severity": "doubtful",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 14,
+   "id": "LIVE-ROW-880",
+   "severity": "doubtful",
+   "decision": "held",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 15,
+   "id": "LIVE-ROW-890",
+   "severity": "doubtful",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 16,
+   "id": "LIVE-ROW-967",
+   "severity": "doubtful",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 17,
+   "id": "LIVE-ROW-975",
+   "severity": "doubtful",
+   "decision": "held",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 18,
+   "id": "LIVE-ROW-877",
+   "severity": "doubtful",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 19,
+   "id": "LIVE-ROW-972",
+   "severity": "doubtful",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 20,
+   "id": "LIVE-ROW-869",
+   "severity": "unclear",
+   "decision": "rejected",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 21,
+   "id": "LIVE-ROW-918",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 22,
+   "id": "LIVE-ROW-935",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 23,
+   "id": "LIVE-ROW-886",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 24,
+   "id": "LIVE-ROW-905",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 25,
+   "id": "LIVE-ROW-914",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 26,
+   "id": "LIVE-ROW-919",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 27,
+   "id": "LIVE-ROW-922",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 28,
+   "id": "LIVE-ROW-929",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 29,
+   "id": "LIVE-ROW-927",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 30,
+   "id": "LIVE-ROW-951",
+   "severity": "unclear",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 31,
+   "id": "LIVE-ROW-964",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 32,
+   "id": "LIVE-ROW-782",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 33,
+   "id": "LIVE-ROW-985",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 34,
+   "id": "LIVE-ROW-854",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 35,
+   "id": "LIVE-ROW-883",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 36,
+   "id": "LIVE-ROW-912",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 37,
+   "id": "LIVE-ROW-945",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 38,
+   "id": "LIVE-ROW-968",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 39,
+   "id": "LIVE-ROW-974",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 40,
+   "id": "LIVE-ROW-971",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 41,
+   "id": "LIVE-ROW-983",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 42,
+   "id": "LIVE-ROW-897",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 43,
+   "id": "LIVE-ROW-950",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 44,
+   "id": "LIVE-ROW-900",
+   "severity": "rule",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 45,
+   "id": "LIVE-ROW-841",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 46,
+   "id": "LIVE-ROW-796",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 47,
+   "id": "LIVE-ROW-818",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 48,
+   "id": "LIVE-ROW-792",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 49,
+   "id": "LIVE-ROW-820",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 50,
+   "id": "LIVE-ROW-871",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 51,
+   "id": "LIVE-ROW-893",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 52,
+   "id": "LIVE-ROW-895",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 53,
+   "id": "LIVE-ROW-898",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 54,
+   "id": "LIVE-ROW-946",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 55,
+   "id": "LIVE-ROW-952",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 56,
+   "id": "LIVE-ROW-965",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 57,
+   "id": "LIVE-ROW-969",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 58,
+   "id": "LIVE-ROW-973",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 59,
+   "id": "LIVE-ROW-1007",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 60,
+   "id": "LIVE-ROW-1011",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 61,
+   "id": "LIVE-ROW-1013",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 62,
+   "id": "LIVE-ROW-1016",
+   "severity": "typo",
+   "decision": "agree",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 63,
+   "id": "LIVE-ROW-814",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 64,
+   "id": "LIVE-ROW-881",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 65,
+   "id": "LIVE-ROW-904",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 66,
+   "id": "LIVE-ROW-926",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 67,
+   "id": "LIVE-ROW-934",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 68,
+   "id": "LIVE-ROW-945",
+   "severity": "rule",
+   "decision": "improved",
+   "note": ""
+  },
+  {
+   "checker": "bank04",
+   "finding": 69,
+   "id": "LIVE-ROW-959",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 70,
+   "id": "LIVE-ROW-978",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 71,
+   "id": "LIVE-ROW-1012",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 72,
+   "id": "LIVE-ROW-1015",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 73,
+   "id": "LIVE-ROW-1006",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 74,
+   "id": "LIVE-ROW-843",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "Topic label corrected."
+  },
+  {
+   "checker": "bank04",
+   "finding": 75,
+   "id": "LIVE-ROW-853",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 76,
+   "id": "LIVE-ROW-852",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 77,
+   "id": "LIVE-ROW-885",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 78,
+   "id": "LIVE-ROW-899",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 79,
+   "id": "LIVE-ROW-797",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 80,
+   "id": "LIVE-ROW-997",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 81,
+   "id": "LIVE-ROW-791",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 82,
+   "id": "LIVE-ROW-889",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 83,
+   "id": "LIVE-ROW-896",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 84,
+   "id": "LIVE-ROW-875",
+   "severity": "guide coverage",
+   "decision": "agree",
+   "note": "Gap confirmed by searching the guide text. Point added in GUIDE_FIX_LIST.md; question unchanged."
+  },
+  {
+   "checker": "bank04",
+   "finding": 85,
+   "id": "LIVE-ROW-1003",
+   "severity": "duplicate",
+   "decision": "agree",
+   "note": "Exact repeat confirmed. No change: every past question is kept (owner rule). Listed in QUESTIONS.json."
+  },
+  {
+   "checker": "guide",
+   "finding": 0,
+   "id": "Home page: About this course",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 1,
+   "id": "Home page: Topics list / Topic 13",
+   "severity": "guide coverage",
+   "decision": "improved",
+   "note": "Session 14 content added as a \"Search strategies\" lesson inside Topic 13 (GUIDE_FIX_LIST 19b), so the 14 live topic names and the question labels stay as they are; making it a separate topic is put to the owner."
+  },
+  {
+   "checker": "guide",
+   "finding": 2,
+   "id": "Topic 3: The syllable > Restrictions",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 3,
+   "id": "Topic 3: Predicting stress (b) Syntactic criterion",
+   "severity": "wrong fact",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 4,
+   "id": "Topic 3: Predicting stress (a) Phonological criterion",
+   "severity": "typo",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 5,
+   "id": "Topic 2: Manner of articulation (seven groups)",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 6,
+   "id": "Topic 12: Africana collection holdings",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 7,
+   "id": "Topic 13: Library of Congress classification",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 8,
+   "id": "Topic 14: Referencing styles / APA style",
+   "severity": "class material differs",
+   "decision": "kept as class material",
+   "note": ""
+  },
+  {
+   "checker": "guide",
+   "finding": 9,
+   "id": "All 14 topics: layout",
+   "severity": "rule",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  },
+  {
+   "checker": "guide",
+   "finding": 10,
+   "id": "All 14 topics: opening paragraph",
+   "severity": "unclear",
+   "decision": "agree",
+   "note": "In GUIDE_FIX_LIST.md."
+  }
+ ],
+ "review_totals": {
+  "improved": 36,
+  "agree": 232,
+  "held": 5,
+  "kept as class material": 6,
+  "rejected": 1
+ }
+}

@@ -1,0 +1,232 @@
+[
+ {
+  "id": "SOC101-T001",
+  "topic": "Introduction to Sociology",
+  "question": "Tunde graduated with a second-class upper in 2021 and has not found a job in four years. His uncle says, \"He is lazy; he should try harder.\"\n\n(a) Using C. Wright Mills' **sociological imagination**, distinguish between a *private trouble* and a *public issue*, and show how Tunde's situation can be read as both. (6 marks)\n\n(b) Identify FOUR social forces in Nigeria that a sociologist would examine to explain graduate unemployment instead of blaming Tunde alone. (4 marks)\n\n(c) Critically assess the uncle's explanation from a sociological standpoint, and state ONE limitation of explaining Tunde's case only in terms of public issues. (5 marks)",
+  "marks": 15,
+  "model_answer": "**(a) Sociological imagination**\n\nMills described the sociological imagination as the quality of mind that lets a person see the link between **personal biography** and **history/social structure**.\n\n- A **private trouble** is a problem that occurs within an individual's character and immediate relations, and whose solution lies within the person's own control (e.g. one person failing to prepare for interviews).\n- A **public issue** goes beyond the individual. It concerns the structure of society and affects many people at once, so its causes and solutions lie in institutions (economy, education, government).\n\nTunde's case as a **private trouble:** he personally faces frustration, dependence on family, loss of self-esteem; his CV, choice of course and job-search strategy may play a part.\n\nTunde's case as a **public issue:** when millions of graduates are unemployed at the same time, the cause cannot be the laziness of each one. It points to the structure of the Nigerian economy and labour market. Mills' own example: if one man is unemployed it is a personal trouble; if millions are, it is a public issue.\n\n**(b) Social forces (any four)**\n\n1. Slow economic growth, recession and inflation reducing job creation.\n2. Mismatch between university curricula and labour-market skills (education institution).\n3. Rapid population growth and the large number of graduates produced every year.\n4. Collapse of industries and over-reliance on oil (structure of the economy).\n5. Rural–urban migration concentrating job seekers in Lagos.\n6. Corruption, nepotism and \"connection\" (*man-know-man*) in recruitment.\n7. Government policy: hiring embargoes, weak support for SMEs.\n\n**(c) Assessment of the uncle's view**\n\n- The uncle **individualises** a social problem: he treats a structural pattern as a personal failing (\"blaming the victim\").\n- Sociology looks for **patterns and regularities**; the fact that unemployment is widespread and follows lines such as region, course of study and family background shows it is socially produced.\n- His view ignores unequal access to opportunities (stratification), so it cannot explain why equally hard-working graduates get different outcomes.\n- Acting on his view (just \"try harder\") leaves the structural causes unchanged.\n\n**Limitation of seeing it only as a public issue:** it can ignore **agency**. Individuals still make choices (skills acquisition, entrepreneurship, job-search effort) and two graduates in the same structure may fare differently. The sociological imagination links *both* levels rather than replacing one with the other.",
+  "marking_points": [
+   "(a) Meaning of the sociological imagination (biography and history) (2 marks)",
+   "(a) Private trouble vs public issue distinguished (2 marks)",
+   "(a) Tunde's case applied as both (2 marks)",
+   "(b) Four relevant social forces, 1 mark each (4 marks)",
+   "(c) Uncle individualises a social problem / ignores patterns, with explanation (3 marks)",
+   "(c) Limitation: neglects individual agency (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T002",
+  "topic": "Introduction to Sociology",
+  "question": "(a) A classmate argues that \"sociology cannot be a science because human beings have free will and cannot be studied like chemicals.\" Explain FIVE characteristics which sociologists claim make sociology a science. (5 marks)\n\n(b) Discuss THREE limitations of studying society scientifically, and explain how Max Weber's idea of *Verstehen* responds to the classmate's objection. (6 marks)\n\n(c) Explain how Auguste Comte's positivism and his law of three stages support the scientific claim of sociology. (5 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Characteristics of sociology as a science (any five)**\n\n1. **Systematic:** it follows a logical order of inquiry (problem, hypothesis, data, analysis, conclusion).\n2. **Empirical:** its claims are based on observation and evidence, not speculation.\n3. **Objective / value-free:** the researcher aims to keep personal bias out of findings.\n4. **Testable / verifiable:** hypotheses can be checked by other researchers.\n5. **Reliable:** repeating the study under similar conditions gives similar results.\n6. **Theoretical:** it builds general explanations (theories) from findings.\n7. **Cumulative:** new studies build on earlier ones.\n\n**(b) Limitations (any three)**\n\n1. Human behaviour is complex and influenced by many variables at once, so exact laboratory control is rarely possible.\n2. People change their behaviour when they know they are being studied, which affects validity.\n3. Values, beliefs and the researcher's own culture make full objectivity hard.\n4. Ethical limits: researchers cannot freely experiment on people.\n5. Social phenomena change over time, so prediction is less exact than in natural science.\n\n**Weber's *Verstehen*:** Weber accepted that people act with meanings and motives, unlike chemicals. He argued that sociology must therefore use **interpretive understanding** (*Verstehen*): putting oneself in the actor's position to grasp the meaning they attach to their action. This does not abandon science; it adds a method suited to human action, while Weber still insisted on value-free analysis.\n\n**(c) Comte**\n\n- Comte coined the word *sociology* (socius + logos) and first called it **social physics**.\n- **Positivism:** knowledge should come from observation, comparison and experiment, as in the natural sciences; society can be studied scientifically to discover its laws.\n- **Law of three stages:** human thought passes through the **theological** stage (events explained by gods/supernatural), the **metaphysical** stage (abstract forces), and the **positive (scientific)** stage (explanation by observation and laws). Sociology belongs to the positive stage.\n- He divided sociology into **social statics** (order) and **social dynamics** (change), showing it has its own laws to study.",
+  "marking_points": [
+   "(a) Five characteristics explained, 1 mark each (5 marks)",
+   "(b) Three limitations, 1 mark each (3 marks)",
+   "(b) Verstehen explained and applied to the objection (3 marks)",
+   "(c) Positivism explained (2 marks)",
+   "(c) Three stages named and explained (2 marks)",
+   "(c) Link to sociology as science (statics/dynamics or social physics) (1 mark)"
+  ]
+ },
+ {
+  "id": "SOC101-T003",
+  "topic": "Introduction to Sociology",
+  "question": "Imagine Émile Durkheim, Karl Marx and Max Weber visiting a Lagos factory where workers do repetitive jobs for low pay while the owners grow richer.\n\n(a) Explain how Marx would analyse the situation, using the concepts of class struggle and alienation. (6 marks)\n\n(b) Explain how Durkheim would analyse the division of labour in the factory, using mechanical and organic solidarity and anomie. (6 marks)\n\n(c) Explain how Weber would analyse the factory's management, using his types of authority and bureaucracy. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Marx**\n\n- Society is divided by ownership of the **means of production**: the **bourgeoisie** (factory owners) and the **proletariat** (workers who sell their labour).\n- The workers produce the wealth, but the owners take it: the owners get richer while wages stay low. Their interests are opposed, which produces **class struggle**.\n- **Alienation:** the worker is cut off from (i) the product, which belongs to the owner, and (ii) the work process, which is repetitive and controlled by others.\n- Marx would predict growing class consciousness and conflict (strikes, unions), with change coming through struggle. Ideas that make workers accept their position are **false consciousness**.\n\n**(b) Durkheim**\n\n- **Mechanical solidarity** binds simple societies through sameness: similar work, beliefs and a strong **collective conscience**.\n- **Organic solidarity** binds modern societies through **interdependence** arising from a specialised **division of labour**; like organs of a body, each worker needs the others.\n- The factory's specialised tasks are therefore a source of social cohesion, not merely exploitation.\n- But if change is too rapid, rules are unclear or pay is seen as unjust, workers experience **anomie** (normlessness). Durkheim treated this as an abnormal form of the division of labour (the \"anomic\" division of labour), which leads to disorder rather than solidarity.\n\n**(c) Weber**\n\n- Weber's three types of authority: **traditional** (custom), **charismatic** (personal qualities of a leader), and **legal-rational** (rules and office).\n- Factory management rests on **legal-rational authority**: managers are obeyed because of their position in formal rules.\n- Its typical form is **bureaucracy**: hierarchy of offices, written rules, specialisation, impersonality, appointment and promotion by merit/qualification, and records.\n- Bureaucracy is efficient, but growing **rationalisation** can make work impersonal for the workers. Weber would also see stratification in **class, status and party**, not only ownership.",
+  "marking_points": [
+   "(a) Bourgeoisie/proletariat and class struggle applied (3 marks)",
+   "(a) Alienation explained and applied to the factory: workers cut off from the product and from the work process (3 marks)",
+   "(b) Mechanical vs organic solidarity applied (4 marks)",
+   "(b) Anomie / abnormal division of labour (2 marks)",
+   "(c) Three types of authority, legal-rational identified (3 marks)",
+   "(c) Features of bureaucracy and their effect (3 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T004",
+  "topic": "Basic Concepts of Sociological Analysis",
+  "question": "A first-year student from a rural village in Kogi State arrives in UNILAG. She is surprised that students address lecturers by first name on WhatsApp, eat in public while walking and dress in ways her community considers improper. She says, \"These Lagos people have no culture.\"\n\n(a) Explain the concepts of culture shock and ethnocentrism as shown in her reaction, and contrast ethnocentrism with cultural relativism. (6 marks)\n\n(b) Distinguish between folkways, mores and laws, using examples from the case or Nigerian society, and explain the role of sanctions. (7 marks)\n\n(c) Explain how diffusion, acculturation and assimilation could describe what happens to her over four years. (3 marks)",
+  "marks": 16,
+  "model_answer": "**(a)**\n\n- **Culture** (Tylor, 1871): that complex whole which includes knowledge, belief, art, morals, law, custom and other capabilities acquired by people as members of society. Her claim that Lagos people \"have no culture\" is false; they have a *different* culture.\n- **Culture shock:** the disorientation, anxiety or confusion felt on entering an unfamiliar culture where the familiar cues no longer apply.\n- **Ethnocentrism:** judging other cultures by the standards of one's own and seeing one's own culture as superior.\n- **Cultural relativism:** understanding a practice in terms of the culture in which it occurs, without judging it by outside standards. A relativist would ask *why* students relate to lecturers this way in an urban university.\n\n**(b) Norms**\n\n- **Folkways** (Sumner, 1906): everyday customs; breaking them attracts mild disapproval (eating while walking, how to greet).\n- **Mores:** norms with strong moral weight; violation brings strong reaction (indecent dressing in her community, disrespect to elders).\n- **Laws:** formal norms made and enforced by the state (examination malpractice, theft, cultism).\n- **Sanctions** enforce norms. They can be **positive** (rewards: praise, prizes) or **negative** (punishment: gossip, fines, expulsion), and **formal** (by official bodies: university disciplinary panel, courts) or **informal** (by ordinary people: frowning, ridicule). Sanctions produce conformity and social control.\n\n**(c) Culture contact**\n\n- **Diffusion:** spread of cultural traits from one group to another (she picks up Lagos slang or fashion).\n- **Acculturation:** adopting traits of another culture while keeping her own identity (she addresses lecturers by first name on WhatsApp but still greets elders at home in the traditional way).\n- **Assimilation:** full absorption into the new culture until she is no longer distinguishable (she drops her village norms completely).",
+  "marking_points": [
+   "(a) Culture shock explained (2 marks)",
+   "(a) Ethnocentrism explained and applied (2 marks)",
+   "(a) Contrast with cultural relativism (2 marks)",
+   "(b) Folkways, mores and laws distinguished with examples (4 marks)",
+   "(b) Sanctions: positive/negative, formal/informal (3 marks)",
+   "(c) Diffusion, acculturation and assimilation applied, 1 mark each (3 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T005",
+  "topic": "Basic Concepts of Sociological Analysis",
+  "question": "The *Eyo* festival in Lagos draws masquerades, tourists, traders and politicians every few years.\n\n(a) Analyse the festival from the functionalist perspective. (6 marks)\n\n(b) Analyse the same festival from the conflict perspective. (6 marks)\n\n(c) Analyse it from the symbolic interactionist perspective, and state which of the three perspectives is macro and which is micro. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Functionalism** (Durkheim, Parsons, Merton)\n\n- Society is a system of interrelated parts, each contributing to stability and consensus.\n- The festival **reinforces shared values** and the **collective conscience**: it honours ancestors and Lagos traditions.\n- It promotes **social integration and solidarity**: people of different backgrounds celebrate together.\n- It transmits culture to the young (**socialisation**) and maintains **social control** (rules about dress and conduct during Eyo).\n- **Manifest functions:** honouring the dead, celebrating culture. **Latent functions:** tourism income, business for traders, media attention.\n\n**(b) Conflict perspective** (Marx, Dahrendorf)\n\n- Society is marked by inequality and competition for scarce resources and power.\n- The festival may serve the interests of the powerful: politicians use it for prestige and votes; chiefs and families control access to roles and income.\n- Profits from tourism and sponsorship go mostly to elites and companies, not ordinary participants.\n- Rules may exclude groups (e.g. women, non-indigenes) and so reproduce inequality; it can act as **ideology** that hides inequality behind \"unity\".\n\n**(c) Symbolic interactionism** (Mead, Cooley, Blumer)\n\n- Focuses on how people create **meanings** through face-to-face interaction and symbols.\n- The white Eyo robe, the *opambata* staff and the hat are symbols whose meaning is shared and learned; participants interpret and negotiate these meanings.\n- Identities are formed and displayed (being a masquerade, a Lagosian), and meanings change over time (a sacred rite becoming a tourist spectacle).\n\n**Macro vs micro:** functionalism and conflict theory are **macro** (large-scale structures); symbolic interactionism is **micro** (everyday interaction).",
+  "marking_points": [
+   "(a) Functionalist assumptions stated (2 marks)",
+   "(a) Functions applied to the festival (integration, values, manifest/latent) (4 marks)",
+   "(b) Conflict assumptions stated (2 marks)",
+   "(b) Inequality/power interests applied (4 marks)",
+   "(c) Interactionist assumptions stated (2 marks)",
+   "(c) Symbols and meanings applied (2 marks)",
+   "(c) Macro/micro identified correctly (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T006",
+  "topic": "Social Structure and Dynamics",
+  "question": "In a southeastern community, a man whose family is labelled *Osu* cannot marry a freeborn woman, though he is a successful engineer.\n\n(a) Explain social stratification and distinguish between FOUR systems of stratification, indicating which are open and which are closed. (8 marks)\n\n(b) Explain the type of stratification shown by the *Osu* case and show the tension between his ascribed and achieved positions. (4 marks)\n\n(c) Contrast the functionalist (Davis and Moore) and Marxist explanations of stratification. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a) Social stratification** is a structured, systematic ranking of people into hierarchical layers with unequal access to resources, opportunities, power and privileges. It is a feature of society, persists over generations, is universal but variable, and is supported by beliefs.\n\nSystems:\n\n1. **Slavery:** people are owned as property; most extreme inequality; closed.\n2. **Caste:** rank fixed by **birth**, with **endogamy** (marriage within the caste) and little or no mobility; the **most rigid**, closed (e.g. India's varna order: Brahmins, Kshatriyas, Vaishyas, Shudras).\n3. **Estate:** feudal ranks based on **land ownership** and law (nobility, clergy, peasants); largely closed.\n4. **Class:** ranking based mainly on economic position (wealth, income, occupation); **open**, allowing mobility.\n\n**(b)** The *Osu* system is **caste-like**: status is ascribed by birth into a family once dedicated to deities, and it is enforced through **endogamy** (marriage restrictions) and stigma. His **achieved** status (engineer, wealth) would raise his position in a class system, but the **ascribed** caste label overrides it in marriage. This shows that in closed systems birth outweighs achievement, and that a society may contain more than one system at once.\n\n**(c) Theories**\n\n- **Functionalist (Davis and Moore):** stratification is **necessary and functional**. Some positions are more important and need scarce talent and long training; higher rewards motivate the most able to fill them. Inequality thus serves society.\n- **Marxist:** stratification arises from ownership or non-ownership of the **means of production**. It serves the ruling class, not society; it produces exploitation and **class struggle**; it is maintained by ideology and can be abolished.\n- **Contrast:** functionalists see consensus and necessity; Marxists see conflict and exploitation. Critics of Davis and Moore note that rewards often reflect power and inheritance, not importance (the *Osu* engineer shows talent is blocked, not rewarded).",
+  "marking_points": [
+   "(a) Meaning of stratification (2 marks)",
+   "(a) Four systems explained, 1 mark each (4 marks)",
+   "(a) Open/closed correctly indicated (2 marks)",
+   "(b) Caste-like system identified with features (2 marks)",
+   "(b) Ascribed vs achieved tension explained (2 marks)",
+   "(c) Functionalist view (3 marks)",
+   "(c) Marxist view and contrast (3 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T007",
+  "topic": "Social Structure and Dynamics",
+  "question": "(a) Using the University of Lagos as an example, distinguish between primary groups, secondary groups, aggregates and social categories. (8 marks)\n\n(b) Explain the concepts of power and authority and Weber's three types of legitimate authority, applying them to (i) a Vice-Chancellor, (ii) a traditional ruler, and (iii) a popular student activist. (6 marks)\n\n(c) Explain Michels' \"iron law of oligarchy\" and show how it might apply to a students' union. (3 marks)",
+  "marks": 17,
+  "model_answer": "**(a)**\n\n- **Social group:** two or more people who **interact**, share a sense of belonging (group consciousness) and common expectations.\n- **Primary group** (Cooley): small, intimate, face-to-face, long-lasting, **expressive** relationships valued for themselves: a student's close roommates or family.\n- **Secondary group:** larger, **impersonal**, goal-oriented (**instrumental**) relationships as a **means to an end**: a faculty, a departmental association, the university as a formal organisation.\n- **Aggregate:** people who are in the same place at the same time but do not interact or share identity; **short-lived**: students queuing at the bank or waiting at the gate.\n- **Social category:** people who **share a characteristic** but do not necessarily interact or meet: all 100-level students, all female students.\n\n**(b)**\n\n- **Power:** the ability to carry out one's will despite resistance (Weber).\n- **Authority:** **legitimate** power, accepted as rightful by those subject to it.\n\nTypes:\n\n1. **Legal-rational:** based on rules and office. (i) The Vice-Chancellor is obeyed because of the position under university law.\n2. **Traditional:** based on custom and long-standing beliefs. (ii) The traditional ruler (Oba) inherits authority from tradition.\n3. **Charismatic:** based on exceptional personal qualities that inspire followers. (iii) The student activist commands loyalty through personal appeal.\n\n**(c) Iron law of oligarchy (Michels):** large organisations, even democratic ones, end up controlled by a few leaders, because they need specialised leadership, leaders control information and resources, and members are passive. A students' union may become dominated by a small clique who keep re-electing themselves or their allies and serve their own interests.",
+  "marking_points": [
+   "(a) Meaning of a social group (1 mark)",
+   "(a) Primary group with example (2 marks)",
+   "(a) Secondary group with example (2 marks)",
+   "(a) Aggregate with example (1 mark)",
+   "(a) Social category with example (2 marks)",
+   "(b) Power and authority distinguished (2 marks)",
+   "(b) Three types of authority applied to the three cases (4 marks)",
+   "(c) Iron law explained and applied (3 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T008",
+  "topic": "Socialization and Human Behaviour",
+  "question": "A 19-year-old who grew up with grandparents in a village moves to Lagos, joins a church, a hostel peer group, and later the Nigerian Army, where he must unlearn old habits.\n\n(a) Distinguish between primary, secondary, anticipatory socialization and resocialization, applying each to his life. (8 marks)\n\n(b) Explain Cooley's looking-glass self and Mead's stages of the self (play, game, generalized other; 'I' and 'me'). (6 marks)\n\n(c) Explain why the army is described as a total institution. (2 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Types of socialization**\n\n- **Socialization** is the lifelong process by which people learn the culture of their society and develop a self.\n- **Primary socialization:** first and most important, in early childhood, mainly in the family. His grandparents taught him language, values and basic norms.\n- **Secondary socialization:** later learning from agents outside the family (school, peers, church, workplace). The church and hostel peer group teach him new norms in Lagos.\n- **Anticipatory socialization:** learning the norms of a role **before** entering it. While preparing to join the army, he may start keeping fit and learning military discipline.\n- **Resocialization:** **unlearning** old norms and learning new ones, often in a sharp break. Army training strips old habits and replaces them with military ones.\n\n**(b) Theories of the self**\n\n- **Cooley's looking-glass self:** the self develops from how we **imagine others see and judge us**: (1) we imagine how we appear to others; (2) we imagine their judgement; (3) we feel pride or shame. Others act as a mirror.\n- **Mead:** the self arises through **social interaction** and the use of symbols (language and gestures), by **taking the role of the other**.\n  - **Play stage:** the child imitates particular roles (playing \"mother\").\n  - **Game stage:** the child takes several roles at once and follows rules (a football team).\n  - **Generalized other:** the child internalises the expectations of society as a whole.\n  - **\"I\"** is the spontaneous, creative part of the self; **\"me\"** is the socialised part shaped by others' expectations.\n\n**(c) Total institution**\n\nA total institution (Goffman's term) is a place where people are cut off from wider society and all aspects of life (sleeping, eating, working) are controlled by one authority under strict rules. The army fits: recruits live in barracks, wear uniforms, follow routines and are resocialized.",
+  "marking_points": [
+   "(a) Primary socialization applied (2 marks)",
+   "(a) Secondary socialization applied (2 marks)",
+   "(a) Anticipatory socialization applied (2 marks)",
+   "(a) Resocialization applied (2 marks)",
+   "(b) Cooley's looking-glass self (three elements) (3 marks)",
+   "(b) Mead's stages and I/me (3 marks)",
+   "(c) Total institution explained and applied (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T009",
+  "topic": "Socialization and Human Behaviour",
+  "question": "In a Nigerian university, some students join cults or engage in \"Yahoo Yahoo\" internet fraud to become rich quickly; some read hard; some keep attending lectures out of habit though they no longer expect to graduate well; some stop attending lectures and smoke all day; some protest to change the system.\n\n(a) Using Merton's strain theory, explain FIVE modes of adaptation and classify each of these students. (10 marks)\n\n(b) Explain how labelling theory (Becker) might explain why a student once caught cheating goes on to become a habitual offender. (4 marks)\n\n(c) State TWO functions of deviance according to Durkheim. (2 marks)",
+  "marks": 16,
+  "model_answer": "**(a) Merton's strain theory**\n\nDeviance arises when society stresses **cultural goals** (such as wealth and success) but does not give everyone equal access to the **institutional (legitimate) means** (education, good jobs). The resulting strain (anomie) produces five adaptations:\n\n| Adaptation | Goals | Means | Student in the case |\n|---|---|---|---|\n| **Conformity** | Accept | Accept | Reads hard to pass and get a good job |\n| **Innovation** | Accept | Reject | Yahoo Yahoo fraudster (wants wealth by illegitimate means); cultists seeking money and power |\n| **Ritualism** | Reject/abandon | Accept | Keeps attending lectures out of habit but no longer expects to succeed |\n| **Retreatism** | Reject | Reject | Stops attending lectures and smokes all day (drops out) |\n| **Rebellion** | Reject and replace | Reject and replace | Protests to change the system and replace its goals and means |\n\n**(b) Labelling theory**\n\n- Becker argued that deviance is not a quality of the act but the result of others **applying a label**.\n- Once caught and labelled a \"cheat\", the student is treated as such by lecturers and peers; opportunities may close and he is excluded from conforming groups.\n- He may accept the label as his identity and go on to further deviance, so the label becomes a **self-fulfilling prophecy** (Merton's term): he becomes the habitual offender he was said to be.\n\n**(c) Functions of deviance (Durkheim; any two)**\n\n1. It clarifies moral boundaries (shows what is right and wrong).\n2. It unites people against the wrongdoer (social cohesion).\n3. It can promote social change by challenging outdated norms.",
+  "marking_points": [
+   "(a) Strain theory explained (goals vs means) (3 marks)",
+   "(a) Five adaptations explained, 1 mark each (5 marks)",
+   "(a) Students correctly classified (2 marks)",
+   "(b) Labelling and its consequences explained (4 marks)",
+   "(c) Two functions of deviance (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T010",
+  "topic": "Research Methods in Sociology",
+  "question": "You are asked to study \"The effect of mobile money on the savings habits of traders in Balogun Market, Lagos\".\n\n(a) State a testable hypothesis for the study and identify its independent and dependent variables. (3 marks)\n\n(b) Outline the steps you would follow in the research process. (5 marks)\n\n(c) The market has no complete list of traders. Recommend and justify a suitable sampling technique, and explain why simple random sampling would be difficult. (4 marks)\n\n(d) Explain FOUR ethical issues you must address in the study. (4 marks)",
+  "marks": 16,
+  "model_answer": "**(a)** Hypothesis: *Traders who use mobile money save more regularly than traders who do not.* (Any clear, testable statement of a relationship between two variables.)\n\n- **Independent variable (cause):** use of mobile money.\n- **Dependent variable (effect):** savings habit (frequency/amount of saving).\n\n**(b) Research process**\n\n1. Choose and define the research problem.\n2. Review the literature.\n3. Formulate hypotheses or research questions.\n4. Choose a research design (e.g. cross-sectional survey, mixed methods).\n5. Collect the data (questionnaires, interviews, observation).\n6. Analyse the data.\n7. Interpret the findings and draw conclusions.\n8. Report the results.\n\n**(c) Sampling**\n\n- Simple random sampling requires a complete **sampling frame** giving every trader an equal chance; Balogun has no such list, so it is hard to apply.\n- Suitable choices:\n  - **Cluster/multi-stage sampling:** divide the market into sections (lines/plazas), randomly select sections, then select traders within them. This remains probability-based without a full list.\n  - **Quota sampling:** fill quotas by product type or gender, if a quick non-probability approach is acceptable.\n  - **Stratified sampling**, if sections are known, to ensure each trade type is represented.\n- Credit any technique justified by the absence of a frame and the market's structure.\n\n**(d) Ethics (any four)**\n\n1. **Informed consent:** traders agree voluntarily after the purpose is explained.\n2. **Confidentiality:** information about savings is protected.\n3. **Anonymity:** names are not linked to responses.\n4. **Avoiding harm:** no financial, social or psychological harm (e.g. exposing savings to theft or tax officials).\n5. **Honesty / no deception:** findings are reported truthfully.\n6. **Right to withdraw** at any time.",
+  "marking_points": [
+   "(a) Testable hypothesis (1 mark)",
+   "(a) IV and DV correctly identified (2 marks)",
+   "(b) Steps of the research process in order (5 marks)",
+   "(c) Suitable technique justified (3 marks)",
+   "(c) Why simple random sampling is difficult (no frame) (1 mark)",
+   "(d) Four ethical issues explained, 1 mark each (4 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T011",
+  "topic": "Research Methods in Sociology",
+  "question": "Two researchers study drug use among young people in Mushin. Researcher A distributes 500 questionnaires. Researcher B lives in the area for six months, takes part in daily life and interviews users she reaches through referrals.\n\n(a) Identify and compare the research approaches of A and B (quantitative vs qualitative), giving THREE points of contrast. (6 marks)\n\n(b) Identify the sampling technique and data-collection method used by B, and explain why they suit this population. (4 marks)\n\n(c) Explain reliability and validity, and state which researcher's findings are likely to be more reliable and which more valid, with reasons. (4 marks)\n\n(d) Explain how triangulation could strengthen the study. (2 marks)",
+  "marks": 16,
+  "model_answer": "**(a)** A uses a **quantitative** approach; B uses a **qualitative** approach (ethnography).\n\n| Point | Quantitative (A) | Qualitative (B) |\n|---|---|---|\n| Data | Numerical; measures and quantifies | Non-numerical; words, meanings |\n| Aim | Measure frequency, test hypotheses, generalise | Understand meaning, context and depth |\n| Tools | Structured questionnaires, statistics | Participant observation, in-depth interviews |\n| Sample | Large | Small |\n| Researcher | Detached | Involved |\n\n**(b)** B uses **snowball sampling** (one participant refers others) and **participant observation / ethnography** with in-depth interviews. Drug users are a **hidden, hard-to-reach population** with no sampling frame and fear of exposure; trust built over months and referrals from insiders allow access and honest data.\n\n**(c)**\n\n- **Reliability:** consistency; repeating the study gives similar results.\n- **Validity:** accuracy; the study measures what it claims to measure.\n- A's standardised questionnaires are more **reliable** (easy to repeat). B's immersion gives more **valid** data, since users may lie on a questionnaire about illegal behaviour but reveal the truth to a trusted observer.\n\n**(d) Triangulation** means combining methods, data sources or researchers to cross-check findings. Using both A's survey and B's ethnography (mixed methods) gives breadth and depth and confirms results.",
+  "marking_points": [
+   "(a) Approaches correctly identified (2 marks)",
+   "(a) Three points of contrast, 1 mark each (3 marks)",
+   "(a) Clear comparison presentation (1 mark)",
+   "(b) Snowball sampling and ethnography identified (2 marks)",
+   "(b) Suitability for a hidden population (2 marks)",
+   "(c) Reliability and validity defined (2 marks)",
+   "(c) Correct judgement with reasons (2 marks)",
+   "(d) Triangulation explained (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T012",
+  "topic": "Social Institutions and Social Change",
+  "question": "Chief Okafor, an Igbo man, has three wives and lives in a compound with his sons and their families. His grandson, a banker in Lagos, has one wife and lives with her and their two children in a flat in Lekki.\n\n(a) Identify and explain the forms of marriage and types of family shown in the case. (6 marks)\n\n(b) Explain the rules of descent and residence likely to apply in Chief Okafor's family, and the residence rule in the grandson's case. (4 marks)\n\n(c) Discuss FIVE functions of the family, and explain how social change (urbanisation, education, economy) has altered the family in Nigeria. (8 marks)",
+  "marks": 18,
+  "model_answer": "**(a)**\n\n- **Marriage forms:** Chief Okafor practises **polygyny** (one man, several wives), a type of **polygamy**. The grandson practises **monogamy**.\n- **Family types:** Chief Okafor's compound is an **extended family** (several generations and married sons living together). The grandson's is a **nuclear family** (parents and their children).\n\n**(b)**\n\n- **Descent:** **patrilineal**; descent, inheritance and lineage are traced through the male line (common among the Igbo). Primogeniture may apply (first son inherits headship).\n- **Residence:** **patrilocal**; the sons' wives moved into the husband's father's compound.\n- The grandson's family is **neolocal**: the couple set up a new home apart from both sets of parents.\n\n**(c) Functions (any five)**\n\n1. **Reproduction** (replacement of the human species).\n2. **Socialization** of children (first agent of socialization).\n3. **Economic support** (production and consumption).\n4. **Emotional support** and affection.\n5. **Regulation of sexual behaviour.**\n6. **Social placement / status** (ascribed status, name, lineage).\n7. **Protection** and care of the young, sick and old.\n\n**Social change and the family**\n\n- **Urbanisation** and migration break up extended households and favour nuclear families in small city apartments.\n- **Education** and women's employment change gender roles, delay marriage and reduce family size.\n- **The economy** (wage work, cost of living) weakens the family as a unit of production; the state, schools and hospitals take over some functions.\n- Extended-family ties remain (remittances, obligations), so change is gradual and adaptive (Ogburn's **cultural lag** may appear where values lag behind material change).",
+  "marking_points": [
+   "(a) Polygyny and monogamy identified (2 marks)",
+   "(a) Extended and nuclear families explained (4 marks)",
+   "(b) Patrilineal descent (1 mark)",
+   "(b) Patrilocal and neolocal residence (3 marks)",
+   "(c) Five functions, 1 mark each (5 marks)",
+   "(c) Effects of social change explained (3 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T013",
+  "topic": "Social Institutions and Social Change",
+  "question": "(a) Explain the meaning of social change and distinguish between FOUR types of social change, with Nigerian examples. (6 marks)\n\n(b) Discuss FOUR causes of social change, illustrating with the spread of mobile phones in Nigeria. (6 marks)\n\n(c) The #EndSARS protests of 2020 began online and spread across Nigerian cities. Classify the movement using the types of social movement, and explain its stages. (6 marks)",
+  "marks": 18,
+  "model_answer": "**(a)** **Social change** is the alteration over time in the culture, structure or functioning of society, including its values, norms and relationships. It is constant and inevitable.\n\nTypes (any four):\n\n1. **Planned** (deliberate policy, e.g. Universal Basic Education) vs **unplanned** (unexpected results of events).\n2. **Evolutionary** (gradual, simple to complex) vs **revolutionary** (sudden, radical, e.g. the 1966 coup ending the First Republic).\n3. **Progressive** (improvement) vs **retrogressive** (decline).\n4. **Peaceful (orderly)** vs **conflict-driven** (civil war 1967–70).\n5. Local, national and global change.\n\n**(b) Causes (any four)**\n\n1. **Technology:** mobile phones changed communication, banking (mobile money) and business.\n2. **Ideas and values:** new ideas about independence of youth, individualism.\n3. **Population:** growth of young urban population created demand.\n4. **Economy:** cheaper devices, telecom liberalisation (GSM, 2001) and new jobs.\n5. **Conflict** and power changes.\n6. **Contact with other cultures / globalization** (diffusion of foreign technology).\n7. **The environment** (natural events).\n\nEach cause should be linked to mobile phones where possible.\n\n**(c) Social movements**\n\nA **social movement** is a purposeful, organised group effort to promote or resist change.\n\n- **Types:** alterative (change part of individuals), redemptive (total change of individuals), **reformative** (partial change in society), **transformative/revolutionary** (total change of society).\n- #EndSARS is mainly **reformative**: it demanded the end of a police unit and police reform, not the overthrow of the state.\n\n**Stages:**\n\n1. **Preliminary (emergence):** discontent about police brutality spreads on social media.\n2. **Coalescence:** people organise, leaders/hashtags emerge, protests are coordinated, media attention grows.\n3. **Institutionalisation (bureaucratisation):** organisations, legal aid and funding structures form; demands are formalised (panels of inquiry).\n4. **Decline:** through success, co-optation, repression, or loss of interest.",
+  "marking_points": [
+   "(a) Meaning of social change (2 marks)",
+   "(a) Four types with examples, 1 mark each (4 marks)",
+   "(b) Four causes of social change, 1 mark each (4 marks)",
+   "(b) Causes linked to the spread of mobile phones in Nigeria (2 marks)",
+   "(c) Type of movement correctly classified with reason (2 marks)",
+   "(c) Four stages explained and applied (4 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T014",
+  "topic": "Contemporary Issues in Sociology",
+  "question": "A Lagos student watches Korean dramas on Netflix, wears clothes made in China, receives money from a cousin in the UK through a fintech app and joins an online climate campaign.\n\n(a) Define globalization and explain Appadurai's five \"scapes\", applying each to the student's life. (7 marks)\n\n(b) Compare the views of hyperglobalists, sceptics and transformationalists on globalization. (6 marks)\n\n(c) Using Wallerstein's world-systems theory, explain Nigeria's position in the world economy and evaluate ONE benefit and ONE cost of globalization for Nigeria. (5 marks)",
+  "marks": 18,
+  "model_answer": "**(a)** **Globalization** is the growing **interconnectedness and interdependence** of the world's peoples and countries through flows of goods, money, people, information and ideas. Malcolm Waters: a process in which the **constraints of geography** on economic, political, social and cultural arrangements **recede**, and people become increasingly aware that they are receding.\n\n**Appadurai's scapes:**\n\n1. **Ethnoscapes** (flows of **people**): her cousin's migration to the UK.\n2. **Mediascapes** (flows of **images and information**): Korean dramas on Netflix.\n3. **Technoscapes** (flows of **technology**): the fintech app and the internet.\n4. **Financescapes** (flows of **money**): the remittance from the UK.\n5. **Ideoscapes** (flows of **ideas** and ideologies): the climate campaign.\n\n(Clothes made in China illustrate global trade, which can be linked to financescapes/technoscapes.)\n\n**(b) Three views**\n\n- **Hyperglobalists:** globalization is a **real, new** epoch; the nation-state is declining and a single global market and culture are emerging.\n- **Sceptics:** globalization is **exaggerated**; the world economy is regionalised and nation-states remain powerful; today's integration is not unprecedented.\n- **Transformationalists:** globalization is real and is **transforming** societies and states, but its outcome is uncertain; states adapt rather than disappear.\n\n**(c) World-systems theory**\n\nWallerstein divides the world economy into the **core** (rich industrial countries), the **semi-periphery** and the **periphery** (poor countries supplying raw materials and cheap labour). Wealth flows towards the core. Nigeria, exporting crude oil and importing manufactured goods, is largely **peripheral** (some argue semi-peripheral).\n\n- **Benefit (any one):** access to technology, foreign direct investment, remittances, wider markets, information.\n- **Cost (any one):** dependency on oil and imports, collapse of local industries, brain drain, loss of cultural identity, widening inequality.\n- The evaluation should weigh the two (e.g. benefits are unevenly distributed).",
+  "marking_points": [
+   "(a) Definition of globalization (2 marks)",
+   "(a) Five scapes applied, 1 mark each (5 marks)",
+   "(b) Three views explained, 2 marks each (6 marks)",
+   "(c) Core/semi-periphery/periphery and Nigeria's position (3 marks)",
+   "(c) One benefit and one cost evaluated (2 marks)"
+  ]
+ },
+ {
+  "id": "SOC101-T015",
+  "topic": "Contemporary Issues in Sociology",
+  "question": "In a Nigerian city, children in private schools learn coding on laptops while public-school pupils in nearby rural areas have no electricity or internet. Women and persons with disabilities are under-represented in tech jobs.\n\n(a) Explain the digital divide and identify FOUR forms of inequality illustrated in the case. (6 marks)\n\n(b) Distinguish equality from equity, and explain FOUR principles of social justice that could guide policy here. (6 marks)\n\n(c) Discuss FOUR ways of promoting diversity and inclusion in Nigeria's technology sector, and ONE problem linked to technology in society. (5 marks)",
+  "marks": 17,
+  "model_answer": "**(a)** The **digital divide** is the gap between people who have access to, and the skills to use, digital technology (computers, internet) and those who do not.\n\nForms of inequality (any four):\n\n1. **Economic/class:** private (wealthier) vs public school pupils.\n2. **Spatial:** urban vs rural access (electricity, internet).\n3. **Gender:** women under-represented in tech.\n4. **Disability:** persons with disabilities excluded.\n5. **Educational:** unequal skills and quality of schooling.\n6. **Digital** inequality itself (access and use).\n\n**(b) Equality vs equity**\n\n- **Equality:** treating everyone the same, giving the same resources.\n- **Equity:** giving according to **need** so that people reach fair outcomes (extra support for rural schools).\n\n**Principles of social justice (any four):**\n\n1. **Access:** fair access to goods and services (education, internet).\n2. **Equity:** fair distribution according to need.\n3. **Participation:** everyone has a voice in decisions that affect them.\n4. **Human rights:** respect for the rights and dignity of all.\n5. **Diversity:** recognising and valuing differences.\n\n**(c) Promoting diversity and inclusion (any four)**\n\n1. **Inclusive policies** and anti-discrimination laws in hiring.\n2. Scholarships and coding programmes for girls and rural youth.\n3. Accessible technology and workplaces for persons with disabilities.\n4. Investment in rural electricity and broadband.\n5. Applying the **federal character principle** or affirmative action.\n6. Awareness campaigns against prejudice.\n\n**Problem linked to technology (any one):** digital surveillance and privacy loss; cybercrime; misinformation on social media; job loss through automation/AI; widening inequality through the digital divide.",
+  "marking_points": [
+   "(a) Digital divide explained (2 marks)",
+   "(a) Four forms of inequality, 1 mark each (4 marks)",
+   "(b) Equality vs equity distinguished (2 marks)",
+   "(b) Four principles of social justice, 1 mark each (4 marks)",
+   "(c) Four inclusion measures (4 marks)",
+   "(c) One technology problem (1 mark)"
+  ]
+ }
+]
