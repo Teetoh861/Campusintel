@@ -3,7 +3,8 @@
 // is a doorbell, never evidence: only its id, type and references are read, and nothing in it is stored except its
 // SHA-256. Answers: 2xx once stored and handled, 400 for a delivery we refuse (Bachs stops), 413 for an oversized body,
 // 5xx for our own transient failure so Bachs retries. A retried event is stored as a duplicate and handled again,
-// which is safe because fulfilment returns its first answer.
+// which is safe because fulfilment returns its first answer. A collection.succeeded also names its payment: when the
+// order already has another, that one is read from Bachs by its id and recorded as an extra payment.
 import 'server-only'
 import { createHash } from 'node:crypto'
 import { z } from 'zod'
@@ -11,7 +12,7 @@ import { ProviderRejectedError } from './provider'
 import type { PaymentProvider, WebhookEvent } from './provider'
 import { call } from './rpc'
 import type { PaymentRpc } from './rpc'
-import { verifyOrder } from './verify'
+import { recordSecondPayment, verifyOrder } from './verify'
 
 export const WEBHOOK_MAX_BYTES = 64 * 1024
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
@@ -84,9 +85,12 @@ export async function handleDelivery(deps: WebhookDeps, request: Request): Promi
       p_event_type: event.type, p_order_id: ORDER_EVENTS.has(event.type) ? orderId : null,
       p_body_hash: createHash('sha256').update(raw, 'utf8').digest('hex') }, recorded)
     if (ORDER_EVENTS.has(event.type) && orderId !== null) {
-      const result = await verifyOrder({ rpc: deps.rpc, providerFor: id => id === provider.id ? provider : deps.providerFor(id) },
-        orderId, 'webhook', 'system:webhook', { checkoutHint: event.checkoutId })
-      return { status: 200, body: { received: true, duplicate: stored.state === 'duplicate', result: result.state } }
+      const verify = { rpc: deps.rpc, providerFor: (id: string) => id === provider.id ? provider : deps.providerFor(id) }
+      const result = await verifyOrder(verify, orderId, 'webhook', 'system:webhook', { checkoutHint: event.checkoutId })
+      const second = event.chargeId !== undefined && (result.state === 'settled' || result.state === 'fulfilment')
+        ? await recordSecondPayment(verify, orderId, event.chargeId, 'webhook', 'system:webhook') : 'none'
+      return { status: 200, body: { received: true, duplicate: stored.state === 'duplicate', result: result.state,
+        ...(second !== 'none' ? { second_payment: second } : {}) } }
     }
     if (REFUND_EVENTS.has(event.type)) await handleRefundEvent(deps, provider, event)
     return { status: 200, body: { received: true, duplicate: stored.state === 'duplicate' } }

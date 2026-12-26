@@ -22,18 +22,21 @@ export type CheckoutSnapshot = {
   checkoutId: string
   status: 'open' | 'completed' | 'expired' | 'cancelled'
   reference: string | null
-  payment: null | {
-    id: string
-    status: string
-    /** What arrived. */
-    amountKobo: number | null
-    /** What the provider asked for, its processing fee included; absent or null when it did not say. */
-    requestedKobo?: number | null
-    currency: string | null
-    method: PaymentMethod | 'other' | null
-    paidAt: string | null
-  }
+  payment: null | ProviderPayment
 }
+export type ProviderPayment = {
+  id: string
+  status: string
+  /** What arrived. */
+  amountKobo: number | null
+  /** What the provider asked for, its processing fee included; absent or null when it did not say. */
+  requestedKobo?: number | null
+  currency: string | null
+  method: PaymentMethod | 'other' | null
+  paidAt: string | null
+}
+/** The provider's answer about one payment, read by its own id: the payment, and the order and checkout it names. */
+export type PaymentSnapshot = { reference: string | null; checkoutId: string | null; payment: ProviderPayment }
 
 export type WebhookEvent = {
   id: string
@@ -41,6 +44,8 @@ export type WebhookEvent = {
   checkoutId: string | null
   reference: string | null
   refundId: string | null
+  /** The payment a collection.succeeded names; absent on every other event, and when it names none. */
+  chargeId?: string
 }
 export type WebhookCheck = { ok: true; event: WebhookEvent } | { ok: false; reason: 'malformed' | 'timestamp' | 'signature' }
 
@@ -57,6 +62,8 @@ export interface PaymentProvider {
   createCheckout(input: CheckoutRequest): Promise<CreatedCheckout>
   verifyWebhook(rawBody: string, headers: Headers): WebhookCheck
   getCheckout(checkoutId: string, options?: { signal?: AbortSignal }): Promise<CheckoutSnapshot>
+  /** One payment by the provider's id for it: how a second payment is confirmed, since a checkout names only one. */
+  getPayment(paymentId: string, options?: { signal?: AbortSignal }): Promise<PaymentSnapshot>
   /** Absent when the provider cannot refund; refunds are then settled manually with our bank reference. */
   refund?(input: RefundRequest): Promise<RefundSnapshot>
   getRefund?(refundId: string): Promise<RefundSnapshot>
@@ -89,13 +96,34 @@ export function safeProviderMessage(value: unknown): string | null {
 }
 
 const PAID = new Set(['succeeded', 'accepted', 'overpaid'])
+// The provider marks a payment paid, then completes its checkout. A checkout still not completed this long after its
+// payment was made is not going to complete by itself.
+const COMPLETES_WITHIN_MS = 10 * 60_000
 
+/** A payment that can be recorded as it stands. */
+export type PaidPayment = { action: 'fulfil'; paymentId: string; status: 'succeeded' | 'accepted' | 'overpaid';
+  amountKobo: number; requestedKobo: number | null; currency: string; method: PaymentMethod; paidAt: string | null }
 export type CheckoutDecision =
-  | { action: 'fulfil'; paymentId: string; status: 'succeeded' | 'accepted' | 'overpaid'; amountKobo: number;
-      requestedKobo: number | null; currency: string; method: PaymentMethod; paidAt: string | null }
+  | PaidPayment
   | { action: 'outcome'; outcome: 'cancelled' | 'expired'; providerStatus: string }
   | { action: 'wait'; providerStatus: string }
-  | { action: 'review'; reason: 'reference-mismatch' | 'unsupported-method' | 'unreadable-amount' }
+  | { action: 'review'; reason: 'reference-mismatch' | 'unsupported-method' | 'unreadable-amount'
+      | 'checkout-not-completed' }
+
+/** A paid payment as it would be recorded, or why a person must look at it. */
+function readPaid(payment: ProviderPayment):
+  PaidPayment | { action: 'review'; reason: 'unsupported-method' | 'unreadable-amount' } {
+  if (payment.method !== 'card' && payment.method !== 'bank_transfer' && payment.method !== 'opay') {
+    return { action: 'review', reason: 'unsupported-method' }
+  }
+  if (payment.amountKobo === null || payment.amountKobo <= 0 || payment.currency === null) {
+    return { action: 'review', reason: 'unreadable-amount' }
+  }
+  const requested = payment.requestedKobo
+  return { action: 'fulfil', paymentId: payment.id, status: payment.status as PaidPayment['status'],
+    amountKobo: payment.amountKobo, requestedKobo: typeof requested === 'number' && requested > 0 ? requested : null,
+    currency: payment.currency, method: payment.method, paidAt: payment.paidAt }
+}
 
 /**
  * Fulfil only a completed checkout for this order whose payment is succeeded, accepted or overpaid, with an exact
@@ -103,26 +131,42 @@ export type CheckoutDecision =
  * (part 1's rules), never here; the amount the provider asked for travels with them, so its processing fee is not
  * counted as an overpayment, and an unreadable one is left out rather than holding the payment. A failed attempt leaves
  * the checkout open for another try, so it is a wait, not an ending; an expired checkout can still be paid late, which
- * a later check fulfils.
+ * a later check fulfils. A paid payment on a checkout that is not completed is never an ending and never a plan: it waits
+ * while the checkout may still be completing, then goes to review.
  */
-export function decideCheckout(snapshot: CheckoutSnapshot, orderId: string): CheckoutDecision {
+export function decideCheckout(snapshot: CheckoutSnapshot, orderId: string, now: number = Date.now()): CheckoutDecision {
   if (snapshot.reference !== orderId) return { action: 'review', reason: 'reference-mismatch' }
   const payment = snapshot.payment
-  if (snapshot.status === 'completed' && payment !== null && PAID.has(payment.status)) {
-    if (payment.method !== 'card' && payment.method !== 'bank_transfer' && payment.method !== 'opay') {
-      return { action: 'review', reason: 'unsupported-method' }
-    }
-    if (payment.amountKobo === null || payment.amountKobo <= 0 || payment.currency === null) {
-      return { action: 'review', reason: 'unreadable-amount' }
-    }
-    const requested = payment.requestedKobo
-    return { action: 'fulfil', paymentId: payment.id, status: payment.status as 'succeeded' | 'accepted' | 'overpaid',
-      amountKobo: payment.amountKobo, requestedKobo: typeof requested === 'number' && requested > 0 ? requested : null,
-      currency: payment.currency, method: payment.method, paidAt: payment.paidAt }
+  if (payment !== null && PAID.has(payment.status)) {
+    if (snapshot.status === 'completed') return readPaid(payment)
+    return payment.paidAt !== null && now - Date.parse(payment.paidAt) < COMPLETES_WITHIN_MS
+      ? { action: 'wait', providerStatus: payment.status } : { action: 'review', reason: 'checkout-not-completed' }
   }
   if (snapshot.status === 'cancelled') return { action: 'outcome', outcome: 'cancelled', providerStatus: 'cancelled' }
   if (snapshot.status === 'expired') return { action: 'outcome', outcome: 'expired', providerStatus: 'expired' }
   return { action: 'wait', providerStatus: payment?.status ?? snapshot.status }
+}
+
+// Money that never arrived, or that has all gone back: nothing to record.
+const NOTHING_HELD = new Set(['failed', 'expired', 'cancelled', 'incomplete', 'refunded', 'auto_refunded'])
+const NOT_PAID_YET = new Set(['created', 'open', 'processing'])
+
+export type SecondPaymentDecision = PaidPayment | { action: 'none' } | { action: 'wait' }
+  | { action: 'review'; reason: 'reference-mismatch' | 'unsupported-method' | 'unreadable-amount' | 'unknown-status' }
+
+/**
+ * Another payment for an order that already has one, read from the provider by its own id. It must name this order or,
+ * when it names none, this order's checkout. Whatever its checkout's state, the money is there, so it can be recorded;
+ * fulfil_payment then records it as an extra payment, which never grants.
+ */
+export function decideSecondPayment(snapshot: PaymentSnapshot, order: { id: string; checkout_id: string | null }):
+  SecondPaymentDecision {
+  const ours = snapshot.reference !== null ? snapshot.reference === order.id
+    : snapshot.checkoutId !== null && snapshot.checkoutId === order.checkout_id
+  if (!ours) return { action: 'review', reason: 'reference-mismatch' }
+  if (PAID.has(snapshot.payment.status)) return readPaid(snapshot.payment)
+  if (NOTHING_HELD.has(snapshot.payment.status)) return { action: 'none' }
+  return NOT_PAID_YET.has(snapshot.payment.status) ? { action: 'wait' } : { action: 'review', reason: 'unknown-status' }
 }
 
 const EVENT_ID = /^[A-Za-z0-9_.:-]{1,200}$/
@@ -138,6 +182,7 @@ export function parseEventEnvelope(rawBody: string): WebhookEvent | null {
   if (typeof id !== 'string' || !EVENT_ID.test(id) || typeof type !== 'string' || !EVENT_TYPE.test(type)) return null
   const fields = typeof data === 'object' && data !== null ? data as Record<string, unknown> : {}
   const reference = (value: unknown) => typeof value === 'string' && REFERENCE.test(value) ? value : null
+  const chargeId = type === 'collection.succeeded' ? reference(fields.charge_id) : null
   return { id, type, checkoutId: reference(fields.checkout_id), reference: reference(fields.reference),
-    refundId: reference(fields.refund_id) }
+    refundId: reference(fields.refund_id), ...(chargeId !== null ? { chargeId } : {}) }
 }
