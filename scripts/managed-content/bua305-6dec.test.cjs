@@ -137,7 +137,9 @@ test('the generated layer: one item each, guarded, applied once, and the earlier
   const written = (file, text) => file.endsWith('/bua305_6dec.test.sql') ? text.replace('select no_plan();', 'select no_plan();\n' + later) : text
   // The calculations update of 20 Dec 2026 opens it with its own rollbacks first (calc-20dec-tests.cjs).
   const calc20 = /\nselect is\(array\[[^;]*?'the calculations update of 20 Dec 2026: [^']*rolled back for this earlier-layer test'\);/g
-  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8').replace(calc20, '').replace(/\n-- BEGIN handoff-8dec rollback\n[\s\S]*?-- END handoff-8dec rollback\n?/g, '\n'), written(file, text), `${path.basename(file)} is current`)
+  // The owner's package of 24 Dec 2026 opens it with its own undo before that (package-24dec-tests.cjs).
+  const package24 = /\n-- BEGIN package-24dec:[\s\S]*?\n-- END package-24dec(?=\n)/g
+  for (const [file, text] of outputs) assert.equal(fs.readFileSync(file, 'utf8').replace(package24, '').replace(calc20, '').replace(/\n-- BEGIN handoff-8dec rollback\n[\s\S]*?-- END handoff-8dec rollback\n?/g, '\n'), written(file, text), `${path.basename(file)} is current`)
 })
 
 test('a payload that changes anything but her sentence is refused', () => {
